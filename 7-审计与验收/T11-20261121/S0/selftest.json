@@ -1,0 +1,22 @@
+[
+ {
+  "check": "审计 audit_delivery.py",
+  "pass": true,
+  "detail": "exit=0 status=PASS_WITH_OPEN_GATES"
+ },
+ {
+  "check": "冷存 MANIFEST 完整性",
+  "pass": true,
+  "detail": "53880 条：缺失 0 / 大小不符 0 / 抽样 200 SHA 错 0"
+ },
+ {
+  "check": "打包预检展开体积",
+  "pass": true,
+  "detail": "9418 文件 / 1.107 GiB（上限 1.2 GiB）"
+ },
+ {
+  "check": "证据 SHA 追溯",
+  "pass": true,
+  "detail": "CPU 20/20 通过；GPU同硬件全1000-20261108 status_sha256 OK；GPU完整候选板-20261109 status_sha256 OK"
+ }
+]

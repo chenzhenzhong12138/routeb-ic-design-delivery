@@ -1,0 +1,89 @@
+--- port1_q06.cu	2026-11-26 04:50:57.684195000 +0800
++++ attr2p_q06.cu	2026-11-26 04:50:57.691125100 +0800
+@@ -222,6 +222,8 @@
+     uint32_t tokens[12];
+     uint16_t final_hidden[12][16];
+     uint16_t logits[12][256];
++    uint64_t gen_start_cycle, gen_end_cycle, step_cycle[12];
++    uint64_t sec[2][4];
+     // Caller owns placement. RV32 firmware puts this in SDRAM, not the 8 KiB stack.
+     mini_native_workspace workspace;
+ } mini_native_result;
+@@ -239,6 +241,13 @@
+ // Native one-layer autoregressive model. No answer/intent/position table.
+ // Compile without fast-math or FP contraction: binary32 boundaries are the ABI.
+ 
++__device__ static inline uint64_t t10_rdcycle(void) {
++    uint32_t hi0, lo, hi1;
++    do { __asm__ volatile ("csrr %0, 0xb80" : "=r"(hi0));
++         __asm__ volatile ("csrr %0, 0xb00" : "=r"(lo));
++         __asm__ volatile ("csrr %0, 0xb80" : "=r"(hi1)); } while (hi0 != hi1);
++    return ((uint64_t)hi0 << 32) | (uint64_t)lo;
++}
+ __device__ static float bf(uint16_t x) {
+     union { uint32_t u; float f; } v = {.u=(uint32_t)x << 16};
+     return v.f;
+@@ -405,9 +414,11 @@
+     int8_t (*qi)[12]=result->workspace.qi, (*iqi)[8]=result->workspace.iqi;
+     uint16_t (*attended)[8]=result->workspace.attended;
+     unsigned length=0;
++    result->gen_start_cycle=t10_rdcycle();
+     for(unsigned step=0;step<12;++step) {
+         unsigned rows=step ? 1 : prompt_count, start=length;
+         length+=rows;
++        uint64_t _t_proj=t10_rdcycle();
+         for(unsigned row=0;row<rows;++row) {
+             unsigned token=step ? result->tokens[step-1] : prompt[row];
+             for(unsigned j=0;j<16;++j) hidden[row][j]=rounded((float)m->weight[MINI_EMBEDDING][token*16+j]*m->scale[MINI_EMBEDDING]);
+@@ -422,6 +433,8 @@
+             rope(queries[row]+8,start+row);
+             matmul_q(m,MINI_INDEX_Q,actq,acts,16,8,0,index_queries[row]);
+         }
++        result->sec[step?1:0][0]+=t10_rdcycle()-_t_proj;
++        uint64_t _t_attn=t10_rdcycle();
+         float ks=quantize(&cache[0][0],length*12,&ki[0][0]);
+         float iks=quantize(&index_cache[0][0],length*8,&iki[0][0]);
+         float qs=quantize(&queries[0][0],rows*12,&qi[0][0]);
+@@ -429,6 +442,8 @@
+         float score=clamp((qs*ks)/3.4641016151377544f), index=clamp(iqs*iks);
+         if(mini_native_scalar_attention(user,step==0,rows,length,&qi[0][0],&ki[0][0],&iqi[0][0],&iki[0][0],score,index,ks,&attended[0][0])) return -2;
+         if(step) ++result->p2_calls; else ++result->p1_calls;
++        result->sec[step?1:0][1]+=t10_rdcycle()-_t_attn;
++        uint64_t _t_exp=t10_rdcycle();
+         for(unsigned row=0;row<rows;++row) {
+             float value[8], projected[16], router[2]; int8_t activation[16]; uint16_t routed[16], shared[16];
+             for(unsigned j=0;j<8;++j) value[j]=bf(attended[row][j]);
+@@ -442,6 +457,8 @@
+             result->p3_calls+=2;
+             for(unsigned j=0;j<16;++j) hidden[row][j]=rounded(hidden[row][j]+(bf(routed[j])+bf(shared[j])));
+         }
++        result->sec[step?1:0][2]+=t10_rdcycle()-_t_exp;
++        uint64_t _t_lm=t10_rdcycle();
+         float final[16], logits[256];
+         norm(m,MINI_FINAL_NORM,hidden[rows-1],final);
+         matmul(m,MINI_LM_HEAD,final,16,256,1,logits);
+@@ -453,8 +470,11 @@
+         }
+         result->tokens[result->count++]=best;
+         
++        result->sec[step?1:0][3]+=t10_rdcycle()-_t_lm;
++        result->step_cycle[step]=t10_rdcycle()-result->gen_start_cycle;
+         if(best==4) break;
+     }
++    result->gen_end_cycle=t10_rdcycle()-result->gen_start_cycle;
+     return 0;
+ }
+ 
+@@ -634,6 +654,12 @@
+         printf("\n");
+     }
+     printf("STUDENT_NATIVE_GPU_COMPLETE count=%u p1=%u p2=%u p3=%u\n",result->count,result->p1_calls,result->p2_calls,result->p3_calls);
++    printf("STUDENT_NATIVE_GEN_CYCLE end=%llu\n",(unsigned long long)result->gen_end_cycle);
++    for(unsigned step=0;step<result->count;++step)
++        printf("STUDENT_NATIVE_STEP_CYCLE step=%u cycle=%llu\n",step,(unsigned long long)result->step_cycle[step]);
++    printf("STUDENT_NATIVE_SECTION prefill_proj_q=%llu prefill_attn=%llu prefill_expert=%llu prefill_lm=%llu decode_proj_q=%llu decode_attn=%llu decode_expert=%llu decode_lm=%llu\n",
++        (unsigned long long)result->sec[0][0],(unsigned long long)result->sec[0][1],(unsigned long long)result->sec[0][2],(unsigned long long)result->sec[0][3],
++        (unsigned long long)result->sec[1][0],(unsigned long long)result->sec[1][1],(unsigned long long)result->sec[1][2],(unsigned long long)result->sec[1][3]);
+     fflush(stdout);
+     cudaFree(exp);cudaFree(silu);cudaFree(device_input);cudaFree(device_result);cudaFree(device_status);
+     free(input);free(result);

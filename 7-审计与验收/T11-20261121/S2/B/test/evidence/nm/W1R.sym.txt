@@ -1,0 +1,361 @@
+00000000 ? crt0.o
+00000000 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+000000b0 ? crt_init
+000000c4 ? data_init
+000000dc ? data_loop
+000000f4 ? data_done
+000000f4 ? bss_init
+00000104 ? bss_loop
+00000114 ? bss_done
+00000124 ? infinit_loop
+00000000 ? boot-helper.o
+00000128 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? boot.c
+0000012c ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000650 ? $d
+00000654 ? $x
+00000668 ? $d
+0000066c ? $x
+00008fe8 D str.1 size=15
+00008ff8 D str.0 size=14
+00000000 ? helpers.c
+000009bc ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? cmd_bios.c
+00000d34 T flush_cpu_dcache size=8
+00000d34 ? $d
+00000d38 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000d3c T help_handler size=204
+00000e08 T uptime_handler size=56
+00000e40 T ident_handler size=92
+00000e9c T crc_handler size=188
+00000000 ? cmd_mem.c
+00000f58 T mem_list_handler size=40
+00000f58 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000f80 T mem_write_handler size=356
+000010e4 T mem_copy_handler size=260
+000011e8 T mem_cmp_handler size=308
+0000131c T mem_read_handler size=184
+000013d4 T mem_test_handler size=180
+00001488 T mem_speed_handler size=312
+00000000 ? cmd_boot.c
+000015c0 T reboot_handler size=16
+000015c0 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+000015d0 T boot_handler size=300
+00000000 ? cmd_litedram.c
+000016fc T sdram_test_handler size=12
+000016fc ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00001708 T sdram_mr_write_handler size=200
+00000000 ? main.c
+000017d0 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? complete.c
+00001ad4 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+10000144 D tab_pressed size=4
+00000000 ? readline.c
+00001d94 T cread_add_char size=312
+00001d94 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+10000154 D hist_max size=4
+10000150 D hist_add_idx size=4
+1000014c D hist_cur size=4
+10000148 D hist_num size=4
+1000042c D hist_lines size=640
+00009068 D esccmds size=144
+00000000 ? student_mini_native_session.c
+00002690 T counter size=44
+00002690 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+000026bc T step_done size=92
+00002718 T print64 size=16
+00002728 T student_mini_native_session size=1448
+00002d88 T attention size=412
+00002cd0 T expert size=184
+00002dc4 ? $d
+00002e64 ? $x
+00000000 ? student_mini_native_nano.c
+00002f24 T rne15 size=116
+00002f24 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00002f98 T quantize size=480
+0000339c T mini_native_scalar_attention.part.0 size=1068
+0000381c T matmul size=380
+00003860 ? $d
+000038d8 ? $x
+00003998 T norm size=352
+00003af8 T rope size=616
+00000000 ? operator_scalar.c
+000045d4 T finite_positive size=52
+000045d4 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00004608 T round_q11_to_q6 size=64
+00004648 T exp_approx size=184
+0000a0fc D course_exp_q15_q6_lut size=2050
+000090f8 D course_silu_q11_q6_lut size=4098
+00000000 ? memcpy-asm.S.o
+0000529c ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? memmove.S.o
+000052c0 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? memset.S.o
+000052fc ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? strcmp.S.o
+00005318 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? strcpy.c
+00005338 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? strlen.c
+00005354 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? strncmp.c
+00005370 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? strncpy.c
+000053ac ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? strnlen.c
+000053e4 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? fgetc.c
+00005408 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? fputc.c
+00005484 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? fputs.c
+000054d4 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? printf.c
+00005544 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? puts.c
+0000558c ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? strtoul.c
+00005608 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? vfiprintf.c
+0000575c T __ultoa_invert size=244
+0000575c ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00005850 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? stdio.c
+00005f18 T litex_getc size=32
+00005f18 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00005f38 T litex_putc size=60
+10000130 D __stdio size=16
+00000000 ? comparesf2.c
+00005f74 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? addsf3.c
+00006070 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? subsf3.c
+000062b8 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? mulsf3.c
+000062c4 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? divsf3.c
+000064d8 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? lshrdi3.c
+00006718 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? ashldi3.c
+00006754 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? udivmoddi4.c
+00006790 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? floatsisf.c
+00006a90 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? floatunsisf.c
+00006b4c ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? fixsfsi.c
+00006be8 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? clzsi2.c
+00006c60 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? ctzsi2.c
+00006cf0 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? udivdi3.c
+00006d64 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? umoddi3.c
+00006d6c ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? crc16.c
+00006d90 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+0000aa94 D crc16_table size=1024
+00000000 ? crc32.c
+00006de0 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+0000ae94 D crc_table size=1024
+00000000 ? system.c
+00006f54 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? memtest.c
+0000700c T print_size size=140
+0000700c ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00007098 T print_progress size=72
+000070e0 T seed_to_data_32 size=44
+000071a0 ? $d
+000071a4 ? $x
+000071d0 ? $d
+000071d4 ? $x
+000072c4 ? $d
+000072c8 ? $x
+000073b4 ? $d
+000073b8 ? $x
+0000763c ? $d
+00007640 ? $x
+00000000 ? uart.c
+00007858 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+10000164 D rx_consume size=4
+10000168 D rx_produce size=4
+10000160 D tx_produce size=4
+1000015c D tx_consume size=4
+100006ac D rx_buf size=128
+1000072c D tx_buf size=128
+00000000 ? isr.c
+00007abc ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? sdram.c
+00007bd8 T cdelay size=16
+00007bd8 ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? utils.c
+00007ddc ? $xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0
+00000000 ? ctype_.c
+00000000 ? errno.c
+0000b318 ? __bios_cmd_start
+0000b364 ? __bios_init_start
+0000b368 ? __bios_init_end
+0000b364 ? __bios_cmd_end
+00005338 T strcpy size=28
+00006754 T __ashldi3 size=60
+0000b33c D __bios_cmd_mem_copy size=4
+00005544 T printf size=72
+0000b314 D stdout size=4
+10000000 ? _fdata
+0000b318 D __bios_cmd_flush_l2_cache size=4
+00000c54 T command_dispatcher size=152
+000064d8 T __divsf3 size=576
+00007fa8 T sdram_get_supported_memory size=12
+000052c0 T memmove size=60
+0000b330 D __bios_cmd_mem_cmp size=4
+0000b350 D __bios_cmd_reboot size=4
+00001ad4 T complete size=704
+00006be8 T __fixsfsi size=120
+10000140 D sl_idx size=4
+10000090 D s_mem_copy size=16
+10000158 D errno size=4
+00007fb4 ? _etext
+000062b8 T __subsf3 size=12
+00004734 T course_exp_neg_q15 size=72
+000079a0 T uart_write size=128
+00007bfc T sdram_get_cl size=8
+0000b338 D __bios_cmd_mem_test size=4
+00005408 T getc size=124
+0000529c T memcpy size=36
+000037c8 T mini_native_scalar_attention size=84
+00007b28 T isr size=176
+00001f0c T readline size=1924
+00004f10 T course_w8a8_expert size=908
+0000b344 D __bios_cmd_mem_read size=4
+0000558c T puts size=124
+00007260 T memtest_addr size=256
+10000080 D s_mem_test size=16
+00000cec T init_dispatcher size=72
+0000b35c D __bios_cmd_sdram_test size=4
+00005f74 T __lesf2 size=96
+100003ec D out size=64
+0000499c T course_q22_requantize_int8 size=516
+00005608 T strtoul size=340
+00007abc T irq_attach size=100
+1000016c D sl size=640
+00005850 T __i_vfprintf size=1736
+00007f3c T print_progress size=108
+00006790 T __udivmoddi4 size=768
+00007984 T uart_read_nonblock size=28
+00000604 T boot size=132
+00007ca0 T sdram_init size=316
+10000000 D s_flush_l2_cache size=16
+00006068 T __nesf2 size=4
+00006d6c T __umoddi3 size=36
+00000b4c T crcbios size=116
+00006d64 T __udivdi3 size=8
+0000b324 D __bios_cmd_uptime size=4
+000053e4 T strnlen size=36
+00007738 T memtest size=288
+100007b8 ? _ebss
+100000c0 D s_mem_list size=16
+10002000 ? _fstack
+00003178 T mini_native_scalar_expert size=548
+0000b34c D __bios_cmd_serialboot size=4
+00007858 T uart_isr size=220
+0000606c T __gtsf2 size=4
+00006718 T __lshrdi3 size=60
+0000b360 D __bios_cmd_sdram_init size=4
+00004d44 T course_merge_softmax size=460
+00006c60 T __clzsi2 size=144
+00007a20 T uart_init size=132
+00006de0 T crc32 size=372
+0000b30c D stdin size=4
+100000e0 D s_reboot size=16
+10000060 D s_mem_cmp size=16
+10000040 D s_ident size=16
+00007aa4 T uart_sync size=24
+00000000 ? _ftext
+0000477c T course_silu_q11 size=96
+00000000 ? _start
+00006a90 T __floatsisf size=188
+00007c80 T sdram_leveling size=32
+00005370 T strncmp size=60
+00006d90 T crc16 size=80
+000053ac T strncpy size=56
+00006060 T __eqsf2 size=4
+00007b20 T irq_detach size=8
+00000bc0 T get_param size=148
+00007bf0 T sdram_get_freq size=12
+0000b354 D __bios_cmd_boot size=4
+0000b358 D __bios_cmd_sdram_mr_write size=4
+10000010 D s_flush_cpu_dcache size=16
+00007ddc T print_size size=352
+00007c30 T sdram_software_control_off size=36
+0000b32c D __bios_cmd_help size=4
+00005f74 T __cmpsf2 size=96
+000052fc T memset size=28
+0000b334 D __bios_cmd_mem_speed size=4
+000017d0 T main size=772
+00000020 ? trap_entry
+00007c54 T sdram_mode_register_write size=44
+00006064 T __ltsf2 size=4
+10000050 D s_help size=16
+10000100 D s_sdram_mr_write size=16
+00000128 ? boot_helper
+00005484 T putc size=80
+10000030 D s_uptime size=16
+000062c4 T __mulsf3 size=532
+0000b328 D __bios_cmd_ident size=4
+00005318 T strcmp size=32
+100000f0 D s_boot size=16
+0000012c T jsmn_parse size=1220
+00004ba0 T course_stable_topk size=420
+0000710c T memtest_access size=108
+00005408 T fgetc size=124
+10000110 D s_sdram_test size=16
+00005fd4 T __gesf2 size=96
+00006fc0 T busy_wait_us size=76
+0000b310 D stderr size=4
+00006f6c T busy_wait size=84
+000009bc T dump_bytes size=400
+00003d60 T mini_native_generate size=2164
+00005484 T fputc size=80
+0000b320 D __bios_cmd_crc size=4
+00007c0c T sdram_software_control_on size=36
+00006cf0 T __ctzsi2 size=116
+10000140 ? _edata
+100007b8 ? _end
+00007360 T memtest_data size=444
+00006034 T __unordsf2 size=44
+0000b340 D __bios_cmd_mem_write size=4
+0000b4a8 ? _edata_rom
+00007934 T uart_read size=80
+000005f0 T jsmn_init size=20
+0000b31c D __bios_cmd_flush_cpu_dcache size=4
+00004700 T course_bf16_rne_bits size=52
+100007ac D irq_table size=12
+00001ecc T hist_init size=64
+00006b4c T __floatunsisf size=156
+0000b348 D __bios_cmd_mem_list size=4
+100000a0 D s_mem_write size=16
+0000a900 D _ctype_ size=257
+00007c04 T sdram_get_cwl size=8
+000047dc T course_int32_scale_to_q5_11 size=448
+00006f54 T flush_l2_cache size=24
+0000b368 ? _fdata_rom
+00005354 T strlen size=28
+10000020 D s_crc size=16
+000054d4 T fputs size=112
+100000b0 D s_mem_read size=16
+00007fb8 ? _frodata
+0000751c T memspeed size=540
+0000b364 D __bios_init_student_mini_native_session size=4
+10000140 ? _fbss
+10000070 D s_mem_speed size=16
+10000120 D s_sdram_init size=16
+00006070 T __addsf3 size=584
+00000688 T serialboot size=820
+00007be8 T sdram_get_databits size=8
+00007178 T memtest_bus size=232
+100000d0 D s_serialboot size=16
+00005850 T vfprintf size=1736
+0000b298 ? _erodata

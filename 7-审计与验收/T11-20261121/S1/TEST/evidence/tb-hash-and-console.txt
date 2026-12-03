@@ -1,0 +1,42 @@
+# T-B independent hash / console verification (tester)
+
+# sim_rom.init measured with Get-FileHash -Algorithm SHA256 on S1/work/runs/<V>/sim_rom.init
+# variant  sim_rom_init_sha256  lines  !=V0
+V0  495d1ebdc636a907d198147ce83072ba0a7e57c52eeaef2639b38bac0abfc9c1  11505  no
+V1  495d1ebdc636a907d198147ce83072ba0a7e57c52eeaef2639b38bac0abfc9c1  11505  no
+V2  495d1ebdc636a907d198147ce83072ba0a7e57c52eeaef2639b38bac0abfc9c1  11505  no
+V4  7eb7827791af6641e2b16e29ab8af2975bd98d25717b1151acef45d3a59a406c  11553  YES
+V6  45814f6f33c5fb12c4e3a5479d45d0ea61e033315ca9bf9c81f4c59fc7d521e1  11539  YES
+V7  9d42366c050ace16498f46319bf49d011fb70d7627bd33e35d7988496118f19b  11515  YES
+V8  45814f6f33c5fb12c4e3a5479d45d0ea61e033315ca9bf9c81f4c59fc7d521e1  11539  YES
+V11  8cda67f840734e33814c65e7f8fcc72589fea3636a4e2bd8b38cb7916d7e86bb  13563  YES
+V12  4befa7421df278ae9379ae5081dcb92527526cd6cb01f68004c57addb7483a24  12389  YES
+V13  1eba5c8a0ca9ad4a0c67a43f56a83e23bd6d6c78a376aeba8cb3557dfb2c23d5  11923  YES
+V14  d90ecaf05966a5e315a5e49eb2c0c3beceb9c39940d857d63a07d913cde02645  11623  YES
+V15  94764e9453cd9d0b88c0f960bd9171b0a77748544b6e4608dd65cebf6926b555  11761  YES
+V16  495d1ebdc636a907d198147ce83072ba0a7e57c52eeaef2639b38bac0abfc9c1  11505  no
+
+# STUDENT_NATIVE_CPU line (cycles/instructions/ibus/dbus) extracted from T-B/variants/<V>/console.log
+# variant  cycles instructions ibus dbus
+V0  cycles=7184546 instructions=3987658 ibus=2556800 dbus=1045926
+V1  cycles=7184546 instructions=3987658 ibus=2556800 dbus=1045926
+V2  cycles=7184546 instructions=3987658 ibus=2556800 dbus=1045926
+V3  cycles=7184546 instructions=3987658 ibus=2556800 dbus=1045926
+V4  cycles=7384562 instructions=3990314 ibus=2857504 dbus=1041286
+V5  cycles=7184546 instructions=3987658 ibus=2556800 dbus=1045926
+V6  cycles=7135212 instructions=3987658 ibus=2506624 dbus=1040230
+V7  cycles=7015533 instructions=3987658 ibus=2276384 dbus=1042086
+V8  cycles=7135212 instructions=3987658 ibus=2506624 dbus=1040230
+V9  cycles=7184546 instructions=3987658 ibus=2556800 dbus=1045926
+V10  cycles=7184546 instructions=3987658 ibus=2556800 dbus=1045926
+V11  cycles=6342099 instructions=3987658 ibus=1197760 dbus=1042086
+V12  cycles=6565447 instructions=3987658 ibus=1555232 dbus=1030630
+V13  cycles=7149510 instructions=3987658 ibus=2431264 dbus=1079622
+V14  cycles=7135071 instructions=3987658 ibus=2458784 dbus=1042950
+V15  cycles=6170800 instructions=3994314 ibus=943168 dbus=1037350
+V16  cycles=7184546 instructions=3987658 ibus=2556800 dbus=1045926
+
+# Vsim sha256 (S1/work/runs/V0/Vsim) = aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf
+# gates console.norm sha256 (measured) = 1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8 for V0,V4,V6,V11,V15 sampled
+# gates/baseline/console.norm == gates/V0/console.norm : True (byte identical)
+# gates/baseline.digest.txt = 33a185c7... = strict-version digest, not the functional one

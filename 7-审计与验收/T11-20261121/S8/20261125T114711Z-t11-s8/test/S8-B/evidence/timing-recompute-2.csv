@@ -1,0 +1,3 @@
+q,ttft_cycles,console_step0,sum_adjacent_diffs,n_intervals,decode_mean,per_token_decode_x100_div100,session_cycles,console_abs_cycles,tail_after_last_step,verdict
+00,2538186,2538186,2091122,3,697040.67,697040.67,4629536,4629536,228,same_definition
+06,4446863,4446863,8768680,10,876868.00,876868.00,13215771,13215771,228,same_definition

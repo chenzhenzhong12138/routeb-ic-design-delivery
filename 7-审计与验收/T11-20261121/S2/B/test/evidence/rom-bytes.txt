@@ -1,0 +1,8 @@
+G1: bios.bin 46252
+G2: bios.bin 46252
+G3: bios.bin 46252
+W1R: bios.bin 46252
+W2R: bios.bin 46252
+W1K: bios.bin 46252
+W2K: bios.bin 46252
+W3K: bios.bin 46252

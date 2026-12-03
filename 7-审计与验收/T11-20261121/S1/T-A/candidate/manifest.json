@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "task_id": "S1-T-A",
+  "frozen_at": "2026-11-21T16:33:56+08:00",
+  "workroot": "D:\\BaiduNetdiskDownload\\集成电路设计与分析-RouteB交付",
+  "candidate_kind": "static-audit",
+  "candidate": {
+    "touched_files": [],
+    "source_sha256": {
+      "student-mini-v1-cpu-gpu/sources/integration/litex/native_nano_bios/student_mini_native_session.c": "ba182e227fbacbbad8d71916c78e67191f954b925e010264e4d65d79b27518ce",
+      "student-mini-v1-cpu-gpu/sources/software/student_mini_native_nano.c": "3d45d0a4587ebcc0489f97835dd874781648d9c4561bbe0e044ad8e197cbd1e6",
+      "student-mini-v1-cpu-gpu/sources/scripts/assemble_student_mini_native_session.py": "7d11924ed6e0d317f851b4f6264ea1587e9501e8c44d3c93844f90f5ad1234da"
+    },
+    "source_sha256_note": "以上三项是只读审计输入，本任务对其零写入；touched_files 为空、diff_lines 为 0。",
+    "image_sha256": null,
+    "binary_sha256": null,
+    "build_command": null,
+    "null_reason": "静态审计任务：不构建、不产出镜像与二进制。填任何值都会伪装成存在候选二进制，故留 null。",
+    "diff_lines": 0
+  },
+  "frozen_evidence": [
+    {
+      "path": "7-审计与验收/T11-20261121/S1/T-A/COUNTER-AUDIT.md",
+      "sha256": "e4b761a5f10809c694a5cd72a113846b54f70f8edd8a0bdfc181910b53568fd0"
+    },
+    {
+      "path": "7-审计与验收/T11-20261121/S1/T-A/counter-sites.csv",
+      "sha256": "d9df719b12b92536cb2fb7a3480e5f53da1289d01ce64c406c5176fc3f337e04"
+    },
+    {
+      "path": "7-审计与验收/T11-20261121/S1/T-A/candidate/notes.md",
+      "sha256": "8123112698aa7f2e26901eba9f965d5a0f2812dd4acd7eddccd8ff40f12eb73a"
+    }
+  ],
+  "no_running_processes": true,
+  "no_running_processes_check": "Get-Process Vsim -> 0；本任务未启动 Vsim / native_nano / 任何编译器。",
+  "tokens": [
+    0
+  ],
+  "tokens_note": "schema 缺省占位；本任务不产出 token。比对用的封存序列为 [92,16,15,8,4]。",
+  "notes_path": "candidate/notes.md",
+  "conclusion_last_line": "CONCLUSION: 口径正确，EVIDENCE §3 残差表可直接引用",
+  "stop_condition": "SC1 未触发（末行不是 需重算）"
+}

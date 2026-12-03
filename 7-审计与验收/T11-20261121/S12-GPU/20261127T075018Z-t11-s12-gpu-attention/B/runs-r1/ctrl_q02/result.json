@@ -1,0 +1,17 @@
+{
+ "tag": "ctrl_q02",
+ "exit": 0,
+ "tokens": [
+  23,
+  52,
+  109,
+  4
+ ],
+ "steps": 4,
+ "instrs": 507538,
+ "cycles": 4983099,
+ "ipc": 0.102,
+ "host_seconds": 37.43,
+ "tokenlines_sha256": "b506fb8bf7bc79c781eb4bccb4bc4691b6dcf2e585c1a7dbb4509a23dbaac56b",
+ "status_line": "STUDENT_NATIVE_GPU status=0 count=4"
+}

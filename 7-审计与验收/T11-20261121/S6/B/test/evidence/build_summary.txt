@@ -1,0 +1,24 @@
+S6-B · tester 自建 tc 根的构建结果（原文，来自 wsl 输出）
+生成: 2026-11-23T21:0x+08:00（本轮第二次测试）
+根: D:\RouteB-work\T11-20261121-S6\tc（由 S4 的 chain/course/src/tools/preflight 复制而来；填充源从 b/src 复制）
+
+build 输出（s4a_build.py 的 stdout，三行 JSON）:
+{"bid": "C0", "rom_bytes": 45996, "bios_sha256": "026855f44d763dc68b8db1af2666a915f9da50cdc6d4427844bad39a1909f248", "init_sha256": "0deae0f18130690f2fa2db266c2038e515a97ea7b77c1ec1af094f974959ebbf", "build_s": 19.4, "nano_sha256": "b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b"}
+{"bid": "B0", "rom_bytes": 46524, "bios_sha256": "56bf297210ab64a1ebdc3299d4661b089a44f29781bbdd1aef2999914f5ef2fd", "init_sha256": "431eaf5ceeab3aa8822ee403760adf7fa5e2e1b1965255c4a689f4179f2cb983", "build_s": 18.2, "nano_sha256": "e5ddcad12a7e65d202f375c694b83855054cd16ccb98b6f296993780fbc91fbb"}
+{"bid": "Cp", "rom_bytes": 46524, "bios_sha256": "27a42d83946cdc36627c074eb0c2e613b654f45a737f4371fdbab75cb8b88ba1", "init_sha256": "58ea1acd51ea4fc5f1a06631d62ff462b73d80451cfbec8ba437346a32c364f7", "build_s": 17.6, "nano_sha256": "99535f5e60057c38d0031bf71242e976a5a3c4fb151f7c8151507bdd33c27920"}
+
+sha256sum（.bin 与 sim_rom.init）:
+026855f44d763dc68b8db1af2666a915f9da50cdc6d4427844bad39a1909f248  build/C0/software/bios/bios.bin
+56bf297210ab64a1ebdc3299d4661b089a44f29781bbdd1aef2999914f5ef2fd  build/B0/software/bios/bios.bin
+27a42d83946cdc36627c074eb0c2e613b654f45a737f4371fdbab75cb8b88ba1  build/Cp/software/bios/bios.bin
+0deae0f18130690f2fa2db266c2038e515a97ea7b77c1ec1af094f974959ebbf  build/C0/sim_rom.init
+431eaf5ceeab3aa8822ee403760adf7fa5e2e1b1965255c4a689f4179f2cb983  build/B0/sim_rom.init
+58ea1acd51ea4fc5f1a06631d62ff462b73d80451cfbec8ba437346a32c364f7  build/Cp/sim_rom.init
+
+尺寸:
+build/C0/software/bios/bios.bin 45996
+build/B0/software/bios/bios.bin 46524
+build/Cp/software/bios/bios.bin 46524
+
+结论: 三件的 ROM 大小与 bios/init SHA 与实现者 manifest 记录逐字节一致（C0 026855f4 / B0 56bf2972 / Cp 27a42d83）。
+构建命令与 manifest 的 build-commands.md 相同，只换了 --root/--bid（--root 指向 tc）。

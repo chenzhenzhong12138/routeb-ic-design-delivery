@@ -1,0 +1,44 @@
+T3 Python 环境证据 | 生成时间: 2026-11-20T02:41:02+08:00
+[系统 python3] Python 3.12.3
+[venv 路径] /home/czz/work/ic-routeb/.venv
+[venv python] Python 3.12.3
+[pip] pip 26.3 from /home/czz/work/ic-routeb/.venv/lib/python3.12/site-packages/pip (python 3.12)
+
+[requirements 选择] 1-技术栈与环境/requirements-tested-cpu.txt 存在 -> 按 3.2 使用该文件
+[requirements-reproducible.txt] 也存在，未使用（3.2 仅在其缺失时才回退）
+[requirements 行数] 29
+
+[步骤退出码] python3 -m venv .venv = 0 ; pip install -U pip = 0 ; pip install -r = 0
+[安装耗时] 25 s (pip install -r requirements-tested-cpu.txt)
+[解析结果] Successfully installed 29 个包，与 requirements 行数、pip freeze 行数完全一致（无额外包）
+
+[pip freeze 前 40 行] (共 29 行)
+certifi==2026.7.22
+charset-normalizer==3.5.2
+cocotb==2.1.0
+cocotb-test==0.2.6
+colorama==0.4.6
+find_libpython==0.5.1
+idna==3.20
+iniconfig==2.3.1
+litedram==2024.12
+liteeth==2024.12
+liteiclink==2025.4
+litescope==2024.12
+litex==2024.12
+meson==1.12.1
+migen==0.10.0
+ml_dtypes==0.5.4
+numpy==2.3.5
+packaging==26.3
+pluggy==1.6.0
+Pygments==2.21.0
+pyserial==3.5
+pytest==9.0.3
+pythondata-cpu-vexriscv==1.0.1.post407
+pythondata-misc-tapcfg==0.0.post517
+pythondata-software-compiler-rt==0.0.post6206
+pythondata-software-picolibc==1.7.9.post181
+PyYAML==6.0.3
+requests==2.34.2
+urllib3==2.8.0

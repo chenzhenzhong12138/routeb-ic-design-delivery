@@ -1,0 +1,64 @@
+{
+ "schema_version": 1,
+ "task_id": "S3-B",
+ "round": 0,
+ "status": "frozen",
+ "role": "quantification package (no candidate change)",
+ "touched_files": [],
+ "why_nothing_touched": "S3-B 是量化包：候选源码在 S3-A/r1 已冻结（V5），本包只加填充 asm 用于等大配对，填充源码只存在于 work_root 的 build 树内，不回写候选。",
+ "candidate_under_test": {
+  "build_id": "V5",
+  "source_sha256": {
+   "course/software/student_mini_native_nano.c": "1f8ade4eadbb6009c466a695760062801c0de76627d696b760fcc12423883512",
+   "course/software/operator_scalar.c": "0033aeca594b264570c6d4ddfd03d11bb4c3c69e7d3b6238970a4120c065c910"
+  },
+  "control_source_sha256": {
+   "course/software/student_mini_native_nano.c": "b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b"
+  }
+ },
+ "pair": {
+  "T": 46228,
+  "k": 3,
+  "contexts": [
+   "matmul",
+   "norm",
+   "rope"
+  ],
+  "compensation": {
+   "C": 232,
+   "A": 96
+  },
+  "bare": {
+   "C": 45996,
+   "A": 46132
+  },
+  "differential_bytes": 136,
+  "build_ids": [
+   "C-matmul",
+   "A-matmul",
+   "C-norm",
+   "A-norm",
+   "C-rope",
+   "A-rope"
+  ],
+  "build_command": "S3_REBUILD_OURS=1 make -j8 COURSE_ROOT=<build>/course COURSE_NATIVE_IMAGE_DIR=<image> (cwd=<build>/software/bios)"
+ },
+ "verification": {
+  "f1_bit_exact": true,
+  "pin_common": true,
+  "equal_t": true,
+  "init_sha_differs": true,
+  "single_instance": true,
+  "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8"
+ },
+ "results": {
+  "delta_gain_median_pp": 4.6581,
+  "delta_gain_adjusted_pp": 4.5952,
+  "r_op3_median": 0.267213,
+  "verdict": "SC4_BELOW_LINE",
+  "realization": 0.7549,
+  "f4_regression": "pass"
+ },
+ "work_root": "D:\\RouteB-work\\T11-20261121-S3",
+ "no_running_processes": true
+}

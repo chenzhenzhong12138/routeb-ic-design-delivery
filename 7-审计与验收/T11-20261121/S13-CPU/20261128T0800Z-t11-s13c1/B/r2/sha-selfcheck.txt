@@ -1,0 +1,234 @@
+# B/r2/sha-selfcheck.txt · s13c2 round 2 · 清单全量自检（2026-11-28T09:52+08:00）
+# 清单: candidate/evidence-sha.json（frozen_evidence 204 + moved_out 14）
+# 口径: mismatch = sha256 或字节数与清单不符; missing = 清单条目在应处位置不存在; extra = 清单内重复路径或越界(含 ..)条目。
+# moved_out 第 4 列为 /mnt/d/... 形式（照 candidate/moved-out.tsv 原样），自检时按 Windows 盘符换算后实算 SHA。
+# 本文件 sha-selfcheck.txt 是自检产出，不入清单（自指），故不在 204+14 之列。
+
+## frozen_evidence（204 条，交付树内）
+OK  C/runs/CAND/per-question.csv  f9b6f405016564c15770991c3b8e7ba7d82c8ca0aaa68b791c8fcb3003a8cd49  6274
+OK  C/runs/CAND/rom/bind_CAND.json  52c89c8bb4382833d1fdaf5c2971d459d2efc41b87bc21d4aee60a01eab11e4f  394
+OK  C/runs/CAND/rom/q02.init  c3792b084896736f8ef88a739f3e597ab50e0754b5ac41edc16ee8ef74b837c5  105759
+OK  C/runs/CAND/rom/q06.init  a459a0a69f1a7564fec7284b3c4b28f17bfd3385025fcb338e0889b0fbf148e2  105759
+OK  C/runs/CAND/runs/CAND/q02/console.log  3fdc3f2be5da1364bdb49b6a7735b5146d8d0c226f1fc2c7e58aa96340945443  7648
+OK  C/runs/CAND/runs/CAND/q02/console.norm.digest  31d3ca47e889f994c6ba98af272a1c00877f6184c7bba4208d793aa35fe9f886  65
+OK  C/runs/CAND/runs/CAND/q02/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs/CAND/runs/CAND/q02/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs/CAND/runs/CAND/q02/run.json  7b8956b22a623bc04aeca53285b80202f7672ced58dc6093d57a5ba9b4cc382f  1243
+OK  C/runs/CAND/runs/CAND/q06/console.log  e11f2dedf3b41a2e24162bf146642b90a3549be4f8728b004ea62632e1a00c5e  17715
+OK  C/runs/CAND/runs/CAND/q06/console.norm.digest  ec6f404db9154ff7d826fa9364cb8da7d6704034029daad238235b7db57a7f91  65
+OK  C/runs/CAND/runs/CAND/q06/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs/CAND/runs/CAND/q06/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs/CAND/runs/CAND/q06/run.json  85ad42b6b9fe9d8aa7f19d3f7a8ac27f707f8160f7724985156c3cb9a386e80c  1986
+OK  src/candidate/student_mini_native_nano.c  8054299774836b01e247a03e80a81ce82c21436d35414147cfc6890444ad1d7a  16141
+OK  pkg/bin/CAND/bios.elf  ebc7c05fd86595e70ccfe4ce1a8335ee5999294606df3695a00c29165442a472  382784
+OK  pkg/bin/CAND/bios.bin  c47a4cf5d36f5c1f17d4ea4f0718f7d5ff390ec572d93ec14b9c430dfd3352a0  47004
+OK  C/abl/A1/q02/console.log  fc883f0e338e51dbfd334a10ef936de73773b825d77b55f14df34cb001852c4c  7648
+OK  C/abl/A1/q02/run.json  3fb11962eec42ba459b24f94964e1e625b89c85916f9fbd0002c08cfc14f390b  1241
+OK  C/abl/A1/q02/console.norm.digest  31d3ca47e889f994c6ba98af272a1c00877f6184c7bba4208d793aa35fe9f886  65
+OK  C/abl/A1/q02/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/abl/A1/q02/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/abl/A1/rom/bind_A1.json  c716142d3f295c0733fdf82d0644754ed847289a428416ca59537265133d090a  392
+OK  C/abl/A1/q06/console.log  3c89883126a49342796a64cc7a419b281973ef0195f7c33b6ea915a0038d33fc  17715
+OK  C/abl/A1/q06/run.json  cf291e1a04cc24f10d008b5ff08c1d435f7acaecea0ccc99d6c874bfa2c9120b  1984
+OK  C/abl/A1/q06/console.norm.digest  ec6f404db9154ff7d826fa9364cb8da7d6704034029daad238235b7db57a7f91  65
+OK  C/abl/A1/q06/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/abl/A1/q06/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/abl/A2/q02/console.log  36b4b1fc1cfae9ddf2600732cc08b761404109e69e3731a746ae8d6b640331b5  7648
+OK  C/abl/A2/q02/run.json  6fa8bd0002710a611278de686dd5c0c3d86144e56c133228e32f5751b50a4229  1241
+OK  C/abl/A2/q02/console.norm.digest  31d3ca47e889f994c6ba98af272a1c00877f6184c7bba4208d793aa35fe9f886  65
+OK  C/abl/A2/q02/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/abl/A2/q02/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/abl/A2/rom/bind_A2.json  505f6b6b8e8711e27dd8a7e17e792260e09f787e9f2e68b5c49332c2c1983ab2  392
+OK  C/abl/A2/q06/console.log  dd1f44a7f8b4c08964692d5bcec66f917c1d43c7a3259631766dd53ddf4369ef  17715
+OK  C/abl/A2/q06/run.json  15e3e5c5d558018fee21d7d1edca21d88e5af270f2dffd948e004292c41b8332  1984
+OK  C/abl/A2/q06/console.norm.digest  ec6f404db9154ff7d826fa9364cb8da7d6704034029daad238235b7db57a7f91  65
+OK  C/abl/A2/q06/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/abl/A2/q06/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/abl/A3/q02/console.log  1930ea561598c68da010c641913a6c20304f97efbb1d478ed06aed55492e0a03  7648
+OK  C/abl/A3/q02/run.json  a6d12f99b2609e78b03a91a68cafd81771cb8dc1af3f3a7963f007e053de74d4  1241
+OK  C/abl/A3/q02/console.norm.digest  31d3ca47e889f994c6ba98af272a1c00877f6184c7bba4208d793aa35fe9f886  65
+OK  C/abl/A3/q02/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/abl/A3/q02/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/abl/A3/rom/bind_A3.json  7268e1926e23bef9a428ac30f8e4a2015bd3b3911fc02d333d3cbc4cff5f066d  392
+OK  C/abl/A3/q06/console.log  d7077a2cdb9d10baa3d0b8d3c3246b63222635604186099c268d3f26a89db704  17715
+OK  C/abl/A3/q06/run.json  4b97977debb05e58c0728c3e436ec672f45f7b8906c413c40bfa7c1b66a9c1df  1984
+OK  C/abl/A3/q06/console.norm.digest  ec6f404db9154ff7d826fa9364cb8da7d6704034029daad238235b7db57a7f91  65
+OK  C/abl/A3/q06/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/abl/A3/q06/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/abl/AL/q02/console.log  748094ad80bc39aebb4fe1ab52925d49010d71070a5587e10b69272b8e5bb1c7  7649
+OK  C/abl/AL/q02/run.json  9298f597d659084f3f0e743a114f37814ba290cd8271ebf933011d20a7bf1c46  1243
+OK  C/abl/AL/q02/console.norm.digest  31d3ca47e889f994c6ba98af272a1c00877f6184c7bba4208d793aa35fe9f886  65
+OK  C/abl/AL/q02/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/abl/AL/q02/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/abl/AL/rom/bind_AL.json  eabc70bbde9df43d223f4ba147a1abfcc6f46d91aab91e530815948e03ea9f4c  392
+OK  C/abl/AL/q06/console.log  867d4652d13effd864dd1e067d4a76bfbf7c7f0f7c83036c1e47d46844ed8d3b  17719
+OK  C/abl/AL/q06/run.json  2c77bfb5db0249d41d729c12a2e28d459f556d18716aa8b2934a9a43e2db7152  1989
+OK  C/abl/AL/q06/console.norm.digest  ec6f404db9154ff7d826fa9364cb8da7d6704034029daad238235b7db57a7f91  65
+OK  C/abl/AL/q06/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/abl/AL/q06/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/CAND/q00/console.log  2f79d40a016bb4ae21d190cee8bacefb2d465d1815e18ff1d6259b52191af83c  7650
+OK  C/runs12/CAND/q00/run.json  af02d5330bd5ca2e227addbadbdf50a00d83771c9ef52beadef5bd4296d7620a  1245
+OK  C/runs12/CAND/q00/console.norm.digest  a7581fc3b3b199d9e856da7747882b9eb4c294210ca25d996586941bc22c6cb5  65
+OK  C/runs12/CAND/q00/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/CAND/q00/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/CAND/q01/console.log  782ad8aff970ebabed8ff0bba7905c6ff9f5aa97bcc9c308d93ae09f7093e362  7650
+OK  C/runs12/CAND/q01/run.json  bbefc93838988831ec9659bfdd4c3c899a12a5e8e322b04d3ac9be04a3913b8d  1245
+OK  C/runs12/CAND/q01/console.norm.digest  d96d6935c0893983f301f75e5844e6791a2ed3589f9b6eb9320ed48ed93fffce  65
+OK  C/runs12/CAND/q01/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/CAND/q01/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/CAND/q02/console.log  1bb8c1e8480b0bb40479d9d37bd381901c73a407cbc6536b6b4fc9c8921648a7  7648
+OK  C/runs12/CAND/q02/run.json  cbaea6fb193a185ee34c202f4ae0296f32e0d85d39975d8bbe38cdd5a58f49d7  1243
+OK  C/runs12/CAND/q02/console.norm.digest  31d3ca47e889f994c6ba98af272a1c00877f6184c7bba4208d793aa35fe9f886  65
+OK  C/runs12/CAND/q02/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/CAND/q02/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/CAND/q03/console.log  638bc88c95582377ee7e4f66e3005eed0b5e7917e30d473126cf330190059a56  11960
+OK  C/runs12/CAND/q03/run.json  41999a36868785bfb4700e5d06b8285e40c963c9b4dbe147e7a92b368c0f6a83  1562
+OK  C/runs12/CAND/q03/console.norm.digest  1ef785dcbf180f2692b3f2d076f220a77a5d3963147ca375a20e6725e8797517  65
+OK  C/runs12/CAND/q03/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/CAND/q03/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/CAND/q04/console.log  d079d81e73b2661b09b3a07483d79de07dfe0754ea91047ba995e71bf86ab066  11960
+OK  C/runs12/CAND/q04/run.json  64e0bf66c060426bc384a6d88469c5cf8f164104a2ad0c78dcf69d1a8bb3f2d0  1562
+OK  C/runs12/CAND/q04/console.norm.digest  9bcb061bb4b52163264614e1c18f85a0beacfb4a584818726826465c05d45924  65
+OK  C/runs12/CAND/q04/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/CAND/q04/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/CAND/q05/console.log  a7ae56522d020670edeb659df62f8a80d8ca4e729f29f46eaf3aa1ca7bb2cd30  11960
+OK  C/runs12/CAND/q05/run.json  34fe7ed78e7bedc5508f7473d187c99430736af43ab0af913b2b7520828ed3c7  1553
+OK  C/runs12/CAND/q05/console.norm.digest  40dd6888a2bcdfda28dbe73c7be225d8a289e976fb9b8e568391030589189921  65
+OK  C/runs12/CAND/q05/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/CAND/q05/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/CAND/q06/console.log  ae2fc755ef89665c843709628655d718bc8ef80fad065912e9ec9b97ebdef2a8  17715
+OK  C/runs12/CAND/q06/run.json  910bdfc8ddf85c173c80afad78d12dc933251941533ae90c9ab8cce8ff5cc4c1  1987
+OK  C/runs12/CAND/q06/console.norm.digest  ec6f404db9154ff7d826fa9364cb8da7d6704034029daad238235b7db57a7f91  65
+OK  C/runs12/CAND/q06/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/CAND/q06/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/CAND/q07/console.log  0b0a9f1b3c3957c2cff81732f3fe610e54d7433fbbf8f83f9241785ad8453e4b  17715
+OK  C/runs12/CAND/q07/run.json  6285130ca8c67a8c31cc84409f9243be41d5d2c6a112998cdaa3f1065d16f766  1987
+OK  C/runs12/CAND/q07/console.norm.digest  f4cff98961525eb604d373d00f34fb3e9610afb0b194e2f2ea912b68469f8b57  65
+OK  C/runs12/CAND/q07/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/CAND/q07/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/CAND/q08/console.log  76f7dcfe05cef4ca79def8ccff3bec888165ecb66cfae78985ef5bc13d4995b9  17714
+OK  C/runs12/CAND/q08/run.json  47f80a3cf5bc957291404859a9087d80c9136cb37e6f0d03008ea59529ba874c  1987
+OK  C/runs12/CAND/q08/console.norm.digest  799c044773404516adec5558ff8cb42f8c98842edbe87aa0065a4a519fe72356  65
+OK  C/runs12/CAND/q08/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/CAND/q08/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/CAND/q09/console.log  d7185d7ed2cfd5c7d35a77b51be27822d7ebcd3b2548e8abddd74dce685f0d70  9087
+OK  C/runs12/CAND/q09/run.json  4d42b0de98e5f5797dfd727ad31569817f01cde5f9302db33f730aa0eedac9a3  1341
+OK  C/runs12/CAND/q09/console.norm.digest  bef46fea74b989b57d020ff54dff8773cdfd24fea30eeedf713c2f5acb4e1210  65
+OK  C/runs12/CAND/q09/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/CAND/q09/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/CAND/q10/console.log  13cf7815b33457f15faeff08cd5e5b069f290272794952b87c286a4e85820746  9087
+OK  C/runs12/CAND/q10/run.json  44a255aa7f6063c811b25948efaa7eb731f58df9830076bf35197615684f2549  1341
+OK  C/runs12/CAND/q10/console.norm.digest  ddac34168a55021e99d3e8f09db5a31ac4cdf80d2b8f2fe270109a6f07b03f52  65
+OK  C/runs12/CAND/q10/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/CAND/q10/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/CAND/q11/console.log  5c5a51bbd279bf664ec440e54c9ab6ea1feff9451aad1a407bae51df841760f1  9086
+OK  C/runs12/CAND/q11/run.json  1803413d4a9dc66ce09583980560049889e9777ee5141a022f7b609a78ac719f  1341
+OK  C/runs12/CAND/q11/console.norm.digest  0b9f7af7d073bd94850077faf142f86d9f4a9b77f53584ec9fad51c6c90487ff  65
+OK  C/runs12/CAND/q11/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/CAND/q11/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/CAND/rom/bind_CAND.json  0cd83c5c169848edce939d4b39c8e8f0d41435bb4f74b07d32fb723006ed4251  393
+OK  C/runs12/M0/q00/console.log  528b293ab90054dde3549c2c1acd2f155c60a8052c0fbb2670561266405cf68a  7651
+OK  C/runs12/M0/q00/run.json  b781a5f28179d6b886cdf00c6b0579b972c5ef78b6a5f4948554d550537a9b92  1237
+OK  C/runs12/M0/q00/console.norm.digest  a7581fc3b3b199d9e856da7747882b9eb4c294210ca25d996586941bc22c6cb5  65
+OK  C/runs12/M0/q00/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/M0/q00/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/M0/q01/console.log  bc92b74d64ec704ecf9a4e47b022a6b26a6fcd36b1d14b8e1c06679451071590  7651
+OK  C/runs12/M0/q01/run.json  2b3658e56beb6d15c253d23f4cc8a97f7f536671634084d4aff5fc8a790a6927  1246
+OK  C/runs12/M0/q01/console.norm.digest  d96d6935c0893983f301f75e5844e6791a2ed3589f9b6eb9320ed48ed93fffce  65
+OK  C/runs12/M0/q01/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/M0/q01/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/M0/q02/console.log  94ea70466cbf5788801ff93a9e21f5e42584b1e8eac8495c24c2e1c1c0d5729a  7649
+OK  C/runs12/M0/q02/run.json  b80f63d5d4d16e558cefaf50a2489e40595ae75d4c74bb6e2b4e6a4e795fab16  1244
+OK  C/runs12/M0/q02/console.norm.digest  31d3ca47e889f994c6ba98af272a1c00877f6184c7bba4208d793aa35fe9f886  65
+OK  C/runs12/M0/q02/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/M0/q02/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/M0/q03/console.log  4854e2b678bc1d07dfb146555a6511fd7df2a2e76fcfa5b5b4ef6c6086b25bb8  11960
+OK  C/runs12/M0/q03/run.json  f6c35e7e46620c31d04952f5be7d41414b9440b5888d33c729fd4a0689a1f4b1  1561
+OK  C/runs12/M0/q03/console.norm.digest  1ef785dcbf180f2692b3f2d076f220a77a5d3963147ca375a20e6725e8797517  65
+OK  C/runs12/M0/q03/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/M0/q03/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/M0/q04/console.log  04a1d029c91caef459c77452ea77e6d7b04de3b280de13c12e89f700565e363a  11960
+OK  C/runs12/M0/q04/run.json  39f19b7ee33ca5880cf776034eea58c40e1877d2640afe22b2868581d421a752  1552
+OK  C/runs12/M0/q04/console.norm.digest  9bcb061bb4b52163264614e1c18f85a0beacfb4a584818726826465c05d45924  65
+OK  C/runs12/M0/q04/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/M0/q04/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/M0/q05/console.log  5ca6ba2222e10441ff018f63c2a4ec9337d2ffb68c3fcd82865f857429da4880  11960
+OK  C/runs12/M0/q05/run.json  c53cfc6c5b173d057d8428c3c6ba0ff88db642f777dab6bb0a126f9d836408a1  1561
+OK  C/runs12/M0/q05/console.norm.digest  40dd6888a2bcdfda28dbe73c7be225d8a289e976fb9b8e568391030589189921  65
+OK  C/runs12/M0/q05/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/M0/q05/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/M0/q06/console.log  cc07b8d7d378c893780797fed268775fc659a288907fd9878241c47b26654234  17719
+OK  C/runs12/M0/q06/run.json  7bd3fa061e2c7701196426dcdc1d58ea6b75e3c5c26cf5296a898cf2069bfafb  1990
+OK  C/runs12/M0/q06/console.norm.digest  ec6f404db9154ff7d826fa9364cb8da7d6704034029daad238235b7db57a7f91  65
+OK  C/runs12/M0/q06/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/M0/q06/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/M0/q07/console.log  9c518d89ec5cec2f4ef660a506769a5b607b9a4e3969673ab6e071daced07f17  17718
+OK  C/runs12/M0/q07/run.json  bf8630dd9657881700880d1e405883887ab0e8e442b6d7ab7521f4483b923877  1989
+OK  C/runs12/M0/q07/console.norm.digest  f4cff98961525eb604d373d00f34fb3e9610afb0b194e2f2ea912b68469f8b57  65
+OK  C/runs12/M0/q07/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/M0/q07/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/M0/q08/console.log  858fe7f3ae20cb62aa923f2215ceb150ada458a8f1a20051fe7ef0c0d7a22122  17716
+OK  C/runs12/M0/q08/run.json  cadc879cc7facbb33a07cbef02a68cd2a54de2b149da838aa7aab2cc06ffa98b  1988
+OK  C/runs12/M0/q08/console.norm.digest  799c044773404516adec5558ff8cb42f8c98842edbe87aa0065a4a519fe72356  65
+OK  C/runs12/M0/q08/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/M0/q08/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/M0/q09/console.log  e1f4bcfc2c76dd24f18ede0f12274e5eb37b302a356d50bfff8dba0bc79d9411  9088
+OK  C/runs12/M0/q09/run.json  0404bbf3132b94abf5d198603e23ea5c47a880a0848b5835923437bfd0999082  1340
+OK  C/runs12/M0/q09/console.norm.digest  bef46fea74b989b57d020ff54dff8773cdfd24fea30eeedf713c2f5acb4e1210  65
+OK  C/runs12/M0/q09/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/M0/q09/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/M0/q10/console.log  4cf1e77bf47c95ca64c8fc66243177239bd1f338c04edd3ac5c28affd0d4d57c  9088
+OK  C/runs12/M0/q10/run.json  c730f0edd2ec05509fe21d62c4821739bf358d486291fee5952ed614563474de  1341
+OK  C/runs12/M0/q10/console.norm.digest  ddac34168a55021e99d3e8f09db5a31ac4cdf80d2b8f2fe270109a6f07b03f52  65
+OK  C/runs12/M0/q10/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/M0/q10/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/M0/q11/console.log  82ce525dea589aa37ae737b04cc4bb6e0ac3201ad8d30b1386487115de66deb0  9086
+OK  C/runs12/M0/q11/run.json  ae40f7f39ff69c6e0c0d9775b3b0b28282e17e361a75f8a64aa4543c5a8363e6  1340
+OK  C/runs12/M0/q11/console.norm.digest  0b9f7af7d073bd94850077faf142f86d9f4a9b77f53584ec9fad51c6c90487ff  65
+OK  C/runs12/M0/q11/pgrep_before.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/M0/q11/pgrep_after.txt  9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  2
+OK  C/runs12/M0/rom/bind_M0.json  ac061f09c47ab5c07f91ee8bef1a8a68cc7281d4cf0ec78ddc34b05205b00204  391
+OK  src/arms/A1.c  ff59168b9cb258aac4d77849ea62165f575cdbf2403516cff9add36d382084eb  14261
+OK  src/arms/A2.c  c296d3c275d6d0dce432240894cd1e3957ebc77efd159f54fe0e68588ee449e9  14709
+OK  src/arms/A3.c  b7ca7e0e4e5153beb1a1dff0b8f631502fa87766adb75edb1b8cbe2eef4d4c54  15200
+OK  src/arms/AL.c  c20ddd351584172293ea66ffab6a4b577c609b01653cbd4deb4a87e3f51284c0  12413
+OK  src/arms/arm-hunks.json  be0b501c8c4b7740a7e718bed3f6cff7024e713944749adedc673dcb95040c6a  97
+OK  src/arms/genarms.py  140a3910d4395311d740e5e3501bc6b7db9b2d75f251f073e2a06db5360ad82b  2677
+OK  B/r2/make-A1.log  a077da07771b031777408d696dd58269dd66d833e11de03550f5990bfec89253  730
+OK  B/r2/make-A2.log  a9b525e98e48db5e5761dc7abc720e2794e35235de65f6e31f6f317003e144c4  712
+OK  B/r2/make-A3.log  2222489bf1e5289c6661139b7850941bf1cff7e6912f11ad2275c18fb6fc87c7  712
+OK  B/r2/make-AL.log  6ad2fb3ba519739ce765e8ae5b283f219dfb12ab4cf621428f7fd3483f5d3e71  782
+OK  B/r2/Makefile-before-AL  73c07593e870b6e0551eeda78abf60f1a58259fa606130f14156fb483e090e07  942
+OK  B/r2/make-AL-clean.log  9bbf8355b240b54e14c5296cb23515bc47554142aea2825c2b35796b7aad423f  296
+OK  B/r2/package_delivery-r2.txt  63c2978b171a736126be1f7c2585abc46fabc37ab3ab8243b17d320470f404c5  545
+OK  tools/run_s13.sh  9ca134e2d9d9e979759f7a3c4740c511f63ef4401ee8ae9026ca3c22e36cc43d  7533
+OK  B/bios-sha-r2.csv  51708145b79ecdb8966cf5bac117df0ef28b293a8bb19213107e388bbc03a54d  1790
+OK  C/ablation.csv  d81e7c8a7729b3e78034059921ca6219313792be10f3231140848315ab8bdcb9  12864
+OK  C/per-question-12.csv  0c663b90daf3cbe03f3a4b12b020cfa643f4cff5db9075b3ed98642bc4508cb8  33622
+OK  C/ablation.md  89086fcda294f2047a42598f9386f20e2c0ae92aad393633e7768b8c3b58cce9  9664
+OK  C/summary-12.md  c01f95e50c23e088f545af9c758afa0f031b6db86af063357cfb318428b60651  8524
+OK  B/E4-volume.md  d17732062f86d2c546f774fd6aa9f664aae856228866a0cb09b153c257978573  5531
+OK  candidate/manifest-s13c2.json  01c72679e11a4637bc55a3230777ffbe169e73fff52256489bc78aa4ebb839f9  1449
+
+## moved_out（14 条，已移出交付树；按 moved_to 实算并与 moved-out.tsv 三方比对）
+OK  C/runs/CAND/runs/CAND/q02/sim_mem.init  f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca  51  (与 tsv 一致, 已移出)
+OK  C/runs/CAND/runs/CAND/q02/sim_mem_1.init  99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7  557568  (与 tsv 一致, 已移出)
+OK  C/runs/CAND/runs/CAND/q02/sim_mem_2.init  98bfa7d0674d3cab1d24de49b50037ec76266f36b500107bf057461541d6eedd  557568  (与 tsv 一致, 已移出)
+OK  C/runs/CAND/runs/CAND/q02/sim_mem_3.init  c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e  544368  (与 tsv 一致, 已移出)
+OK  C/runs/CAND/runs/CAND/q02/sim_mem_4.init  51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061  540672  (与 tsv 一致, 已移出)
+OK  C/runs/CAND/runs/CAND/q02/sim_rom.init  c3792b084896736f8ef88a739f3e597ab50e0754b5ac41edc16ee8ef74b837c5  105759  (与 tsv 一致, 已移出)
+OK  C/runs/CAND/runs/CAND/q02/sim_sram.init  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  0  (与 tsv 一致, 已移出)
+OK  C/runs/CAND/runs/CAND/q06/sim_mem.init  f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca  51  (与 tsv 一致, 已移出)
+OK  C/runs/CAND/runs/CAND/q06/sim_mem_1.init  99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7  557568  (与 tsv 一致, 已移出)
+OK  C/runs/CAND/runs/CAND/q06/sim_mem_2.init  73ab7396337fbebb3036852219e7f6c5fb92520ae0232f1a0b33abf25fdaf6f2  557568  (与 tsv 一致, 已移出)
+OK  C/runs/CAND/runs/CAND/q06/sim_mem_3.init  c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e  544368  (与 tsv 一致, 已移出)
+OK  C/runs/CAND/runs/CAND/q06/sim_mem_4.init  51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061  540672  (与 tsv 一致, 已移出)
+OK  C/runs/CAND/runs/CAND/q06/sim_rom.init  a459a0a69f1a7564fec7284b3c4b28f17bfd3385025fcb338e0889b0fbf148e2  105759  (与 tsv 一致, 已移出)
+OK  C/runs/CAND/runs/CAND/q06/sim_sram.init  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  0  (与 tsv 一致, 已移出)
+
+## 汇总
+frozen_evidence: 204/204 一致
+moved_out: 14/14 一致（与 moved-out.tsv 14/14 匹配）
+mismatch=0 missing=0 extra=0
+本轮（round 2）刷新 2 条: C/ablation.md 634a57da…/7456 -> 89086fcd…/9664 ; C/summary-12.md 83af5fa5…/8341 -> c01f95e5…/8524
+结论: 清单与实际逐条一致（204+14 全通过），无 mismatch / missing / extra

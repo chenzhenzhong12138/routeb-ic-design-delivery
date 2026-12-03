@@ -1,0 +1,228 @@
+{
+ "P1": {
+  "ctrl": "C0",
+  "cand": "Q0",
+  "nCommon": 134,
+  "onlyC": [],
+  "onlyK": [
+   "rounded#0",
+   "matmul_q.constprop.0#0"
+  ],
+  "sameOrder": false,
+  "nAddrDiff": 96,
+  "sizeDiffSyms": [
+   {
+    "name": "matmul",
+    "idx": "matmul#0",
+    "ds": -4,
+    "addr": 14204,
+    "size": 284,
+    "size2": 280
+   },
+   {
+    "name": "norm",
+    "idx": "norm#0",
+    "ds": -4,
+    "addr": 14488,
+    "size": 352,
+    "size2": 348
+   },
+   {
+    "name": "rope",
+    "idx": "rope#0",
+    "ds": -8,
+    "addr": 14840,
+    "size": 616,
+    "size2": 608
+   },
+   {
+    "name": "mini_native_generate",
+    "idx": "mini_native_generate#0",
+    "ds": -16,
+    "addr": 15456,
+    "size": 2164,
+    "size2": 2148
+   }
+  ],
+  "shiftHist": {
+   "0": 38,
+   "204": 89,
+   "220": 1,
+   "1264": 3,
+   "-716": 1,
+   "-1348": 1,
+   "-2308": 1
+  },
+  "exact": false,
+  "funcAligned": false,
+  "state": "REORDER_INFEASIBLE",
+  "alignDetail": null
+ },
+ "P2": {
+  "ctrl": "C0",
+  "cand": "A0",
+  "nCommon": 134,
+  "onlyC": [],
+  "onlyK": [],
+  "sameOrder": true,
+  "nAddrDiff": 95,
+  "sizeDiffSyms": [
+   {
+    "name": "mini_native_scalar_expert",
+    "idx": "mini_native_scalar_expert#0",
+    "ds": 136,
+    "addr": 12504,
+    "size": 548,
+    "size2": 684
+   }
+  ],
+  "shiftHist": {
+   "0": 39,
+   "136": 95
+  },
+  "exact": false,
+  "funcAligned": true,
+  "state": "PIN_FUNC_ALIGNED",
+  "alignDetail": {
+   "changed": {
+    "name": "mini_native_scalar_expert",
+    "idx": "mini_native_scalar_expert#0",
+    "ds": 136,
+    "addr": 12504,
+    "size": 548,
+    "size2": 684
+   },
+   "n_after": 95,
+   "all_shift_ok": true,
+   "start_equal": true,
+   "end_equal_after_pad": true
+  }
+ },
+ "P3": {
+  "ctrl": "A0",
+  "cand": "M0",
+  "nCommon": 134,
+  "onlyC": [],
+  "onlyK": [
+   "rounded#0",
+   "matmul_q.constprop.0#0"
+  ],
+  "sameOrder": false,
+  "nAddrDiff": 96,
+  "sizeDiffSyms": [
+   {
+    "name": "matmul",
+    "idx": "matmul#0",
+    "ds": -4,
+    "addr": 14340,
+    "size": 284,
+    "size2": 280
+   },
+   {
+    "name": "norm",
+    "idx": "norm#0",
+    "ds": -4,
+    "addr": 14624,
+    "size": 352,
+    "size2": 348
+   },
+   {
+    "name": "rope",
+    "idx": "rope#0",
+    "ds": -8,
+    "addr": 14976,
+    "size": 616,
+    "size2": 608
+   },
+   {
+    "name": "mini_native_generate",
+    "idx": "mini_native_generate#0",
+    "ds": -16,
+    "addr": 15592,
+    "size": 2164,
+    "size2": 2148
+   }
+  ],
+  "shiftHist": {
+   "0": 38,
+   "204": 89,
+   "220": 1,
+   "1264": 3,
+   "-852": 1,
+   "-1484": 1,
+   "-2444": 1
+  },
+  "exact": false,
+  "funcAligned": false,
+  "state": "REORDER_INFEASIBLE",
+  "alignDetail": null
+ },
+ "P4": {
+  "ctrl": "A0",
+  "cand": "Q0",
+  "nCommon": 134,
+  "onlyC": [],
+  "onlyK": [
+   "rounded#0",
+   "matmul_q.constprop.0#0"
+  ],
+  "sameOrder": false,
+  "nAddrDiff": 96,
+  "sizeDiffSyms": [
+   {
+    "name": "mini_native_scalar_expert",
+    "idx": "mini_native_scalar_expert#0",
+    "ds": -136,
+    "addr": 12504,
+    "size": 684,
+    "size2": 548
+   },
+   {
+    "name": "matmul",
+    "idx": "matmul#0",
+    "ds": -4,
+    "addr": 14340,
+    "size": 284,
+    "size2": 280
+   },
+   {
+    "name": "norm",
+    "idx": "norm#0",
+    "ds": -4,
+    "addr": 14624,
+    "size": 352,
+    "size2": 348
+   },
+   {
+    "name": "rope",
+    "idx": "rope#0",
+    "ds": -8,
+    "addr": 14976,
+    "size": 616,
+    "size2": 608
+   },
+   {
+    "name": "mini_native_generate",
+    "idx": "mini_native_generate#0",
+    "ds": -16,
+    "addr": 15592,
+    "size": 2164,
+    "size2": 2148
+   }
+  ],
+  "shiftHist": {
+   "0": 38,
+   "68": 89,
+   "84": 1,
+   "1128": 2,
+   "1264": 1,
+   "-852": 1,
+   "-1484": 1,
+   "-2444": 1
+  },
+  "exact": false,
+  "funcAligned": false,
+  "state": "REORDER_INFEASIBLE",
+  "alignDetail": null
+ }
+}

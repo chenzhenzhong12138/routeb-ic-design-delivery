@@ -1,0 +1,38 @@
+=== MAPS_HIT 2026-11-27T17:36:01+08:00 pid=433 etimes=1 ===
+--- /proc/433/cmdline ---
+/mnt/d/RouteB-work/T11-S12-GPU-20261127T075018Z-t11-s12-gpu-attention/bin/b/ctrl_s12_q02 /home/czz/t10/img/q02/image.bin 
+--- ps -eo pid,etimes,args ---
+    433       1 /mnt/d/RouteB-work/T11-S12-GPU-20261127T075018Z-t11-s12-gpu-attention/bin/b/ctrl_s12_q02 /home/czz/t10/img/q02/image.bin
+--- /proc/433/maps (rtlsim/ramulator/pocl/chipstar) ---
+72a90c65c000-72a90c718000 r--p 00000000 00:47 844424931775104            /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/vortex/third_party/ramulator/libramulator.so
+72a90c718000-72a90cab1000 r-xp 000bc000 00:47 844424931775104            /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/vortex/third_party/ramulator/libramulator.so
+72a90cab1000-72a90cb59000 r--p 00455000 00:47 844424931775104            /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/vortex/third_party/ramulator/libramulator.so
+72a90cb59000-72a90cb6e000 r--p 004fd000 00:47 844424931775104            /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/vortex/third_party/ramulator/libramulator.so
+72a90cb6e000-72a90cb72000 rw-p 00512000 00:47 844424931775104            /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/vortex/third_party/ramulator/libramulator.so
+72a90cb77000-72a90cbbd000 r--p 00000000 00:47 2814749767292707           /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/librtlsim.so
+72a90cbbd000-72a90cd18000 r-xp 00046000 00:47 2814749767292707           /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/librtlsim.so
+72a90cd18000-72a90cd41000 r--p 001a1000 00:47 2814749767292707           /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/librtlsim.so
+72a90cd41000-72a90cd44000 r--p 001c9000 00:47 2814749767292707           /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/librtlsim.so
+72a90cd44000-72a90cd47000 rw-p 001cc000 00:47 2814749767292707           /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/librtlsim.so
+72a90f9ed000-72a90f9f6000 r--p 00000000 00:47 2814749767292708           /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/libvortex-rtlsim.so
+72a90f9f6000-72a90f9fc000 r-xp 00009000 00:47 2814749767292708           /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/libvortex-rtlsim.so
+72a90f9fc000-72a90f9fe000 r--p 0000f000 00:47 2814749767292708           /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/libvortex-rtlsim.so
+72a90f9fe000-72a90f9ff000 r--p 00011000 00:47 2814749767292708           /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/libvortex-rtlsim.so
+72a90f9ff000-72a90fa00000 rw-p 00012000 00:47 2814749767292708           /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/libvortex-rtlsim.so
+72a917200000-72a9172ab000 r--p 00000000 08:30 10801                      /home/czz/t11s9gpu-20261125T195013Z/tools/pocl/lib/libpocl.so.2.14.0
+72a9172ab000-72a91766a000 r-xp 000ab000 08:30 10801                      /home/czz/t11s9gpu-20261125T195013Z/tools/pocl/lib/libpocl.so.2.14.0
+72a91766a000-72a91771f000 r--p 0046a000 08:30 10801                      /home/czz/t11s9gpu-20261125T195013Z/tools/pocl/lib/libpocl.so.2.14.0
+72a91771f000-72a917720000 ---p 0051f000 08:30 10801                      /home/czz/t11s9gpu-20261125T195013Z/tools/pocl/lib/libpocl.so.2.14.0
+72a917720000-72a917752000 r--p 0051f000 08:30 10801                      /home/czz/t11s9gpu-20261125T195013Z/tools/pocl/lib/libpocl.so.2.14.0
+72a917752000-72a917756000 rw-p 00551000 08:30 10801                      /home/czz/t11s9gpu-20261125T195013Z/tools/pocl/lib/libpocl.so.2.14.0
+72a918000000-72a918089000 r--p 00000000 08:30 10764                      /home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/lib/libCHIP.so
+72a918089000-72a9182c3000 r-xp 00089000 08:30 10764                      /home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/lib/libCHIP.so
+72a9182c3000-72a918367000 r--p 002c3000 08:30 10764                      /home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/lib/libCHIP.so
+72a918367000-72a918368000 ---p 00367000 08:30 10764                      /home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/lib/libCHIP.so
+72a918368000-72a9183be000 r--p 00367000 08:30 10764                      /home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/lib/libCHIP.so
+72a9183be000-72a9183c3000 rw-p 003bd000 08:30 10764                      /home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/lib/libCHIP.so
+72a91842e000-72a918434000 r--p 00000000 08:30 86838                      /home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu/libOpenCL.so.1.0.0
+72a918434000-72a91843b000 r-xp 00006000 08:30 86838                      /home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu/libOpenCL.so.1.0.0
+72a91843b000-72a91843f000 r--p 0000d000 08:30 86838                      /home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu/libOpenCL.so.1.0.0
+72a91843f000-72a918440000 r--p 00010000 08:30 86838                      /home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu/libOpenCL.so.1.0.0
+72a918440000-72a918441000 rw-p 00011000 08:30 86838                      /home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu/libOpenCL.so.1.0.0

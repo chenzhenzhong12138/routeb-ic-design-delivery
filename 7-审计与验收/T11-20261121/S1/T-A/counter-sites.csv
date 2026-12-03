@@ -1,0 +1,8 @@
+site_id,file,line,symbol,macro,depth_in_scope,nested_parent,counts_printf,notes
+S01,student-mini-v1-cpu-gpu/sources/integration/litex/native_nano_bios/student_mini_native_session.c,35,attention,OP1_OP2_BEGIN,0,,false,op1/op2 区间起点；prefill!=0 记 op1、prefill==0 记 op2；区间体内仅 session.c:36 一条调用
+S02,student-mini-v1-cpu-gpu/sources/integration/litex/native_nano_bios/student_mini_native_session.c,37,attention,OP1_OP2_END,0,,false,op_cycles[prefill?0:1]+=counter(0)-begin；与 S01 同区间，一次调用只命中一个累加器
+S03,student-mini-v1-cpu-gpu/sources/integration/litex/native_nano_bios/student_mini_native_session.c,41,expert,OP3_BEGIN,0,,false,op3 区间起点；每 row 调两次（routed + shared），两处共用同一累加器
+S04,student-mini-v1-cpu-gpu/sources/integration/litex/native_nano_bios/student_mini_native_session.c,43,expert,OP3_END,0,,false,op_cycles[2]+=counter(0)-begin
+S05,student-mini-v1-cpu-gpu/sources/integration/litex/native_nano_bios/student_mini_native_session.c,67,student_mini_native_session,SESSION_BEGIN,0,,false,timer.start=counter(0)；同行前置的 counter(1) 读 minstret，落在 cycles 区间之外
+S06,student-mini-v1-cpu-gpu/sources/integration/litex/native_nano_bios/student_mini_native_session.c,69,student_mini_native_session,SESSION_END,0,,false,cycles=counter(0)-timer.start；同行后续的 counter(1) 落在区间之外；session 是单跨度不是分段求和
+S07,student-mini-v1-cpu-gpu/sources/integration/litex/native_nano_bios/student_mini_native_session.c,30,step_done,STEP_PROBE,0,,false,session 区间内的只读探针（t->step[step]=counter(0)-t->start），不构成被加区间、不进 Σop；每次 step 一次

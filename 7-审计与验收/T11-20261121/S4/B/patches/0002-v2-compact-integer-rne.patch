@@ -1,0 +1,49 @@
+--- a/src/V5_nano.c
++++ b/src/V6_nano.c
+@@ -30,6 +30,24 @@
+     if(r>0x4000u || (r==0x4000u && (q&1u))) ++q;
+     return n<0 ? -(int64_t)q : (int64_t)q;
+ }
++/* S4-B r1 v2: down 段输出的紧凑整数 RNE (直接产出 bf16 位型)。
++   语义 = course_bf16_rne_bits((float)acc*ds), ds = C*2^E, E = e-156。
++   值域 |acc| <= 16*127*127 = 258064 < 2^18 -> int->fp32 精确; 双重舍入在该域
++   经穷举 0 处差异 (equivalence-proof.md §3)。返回位型, 截断由 uint16 存储完成。*/
++static uint32_t bf16_q(int32_t acc, uint32_t c, uint32_t e) {
++    if(!acc) return 0;
++    uint32_t s=(uint32_t)acc>>31;
++    uint32_t pre=((e+16u)<<7)|(s<<15);            /* e 与符号先打包, 少一个跨调用活变量 */
++    uint32_t a=(uint32_t)((acc ^ -(int32_t)s) + (int32_t)s);
++    uint64_t p=(uint64_t)a*(uint64_t)c;
++    uint32_t lo=(uint32_t)p, hi=(uint32_t)(p>>32);
++    uint32_t u=((hi<<18)|(lo>>14))|((lo<<17)!=0u);  /* (u>>14) 且 bit0 = sticky */
++    uint32_t z=(uint32_t)__builtin_clz(u);          /* 4..22 */
++    uint32_t y=u+(1u<<(23-z));
++    uint32_t q=y>>(24-z);
++    q-=(((y<<(z+8))==0)&~q&1u);                     /* ties-to-even */
++    return pre-(z<<7)+q-128u;                       /* q==256 时 +128 进位到指数 */
++}
+ static float quantize(const float *x, unsigned n, int8_t *out) {
+     float peak=0;
+     for(unsigned i=0;i<n;++i) { float a=x[i]<0 ? -x[i] : x[i]; if(a>peak) peak=a; }
+@@ -145,7 +163,9 @@
+     int8_t intermediate[16];
+     int32_t gate_acc[16], up_acc[16];
+     const int8_t *wg=m->weight[gate]+offset, *wu=m->weight[up]+offset, *wd=m->weight[down]+offset;
+-    const float gs=input_scale*m->scale[gate], us=input_scale*m->scale[up], ds=0x1p-6f*m->scale[down];
++    const float gs=input_scale*m->scale[gate], us=input_scale*m->scale[up];
++    union { float f; uint32_t u; } du; du.f=m->scale[down];
++    const uint32_t dc=0x800000u|(du.u&0x7fffffu), de=du.u>>23;
+     for(unsigned jb=0;jb<16;jb+=2) {
+         int32_t a0=0,a1=0,b0=0,b1=0;
+         const int8_t *pg=wg+jb, *pu=wu+jb;
+@@ -171,8 +191,8 @@
+             c0+=hk*pd[0]; c1+=hk*pd[1];
+             pd+=16;
+         }
+-        out[jb]=course_bf16_rne_bits((float)c0*ds);
+-        out[jb+1]=course_bf16_rne_bits((float)c1*ds);
++        out[jb]=(uint16_t)bf16_q(c0,dc,de);
++        out[jb+1]=(uint16_t)bf16_q(c1,dc,de);
+     }
+     return 0;
+ }

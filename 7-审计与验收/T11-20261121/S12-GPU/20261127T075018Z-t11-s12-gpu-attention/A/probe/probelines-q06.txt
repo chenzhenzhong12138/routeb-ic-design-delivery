@@ -1,0 +1,11 @@
+S12_PROBE step=0 prefill=1 rows=11 length=11 visible=66 count=38 cyc_total=1333512 cyc_scores=234614 cyc_softmax=344630 cyc_out=748243 score_calls=66
+S12_PROBE step=1 prefill=0 rows=1 length=12 visible=12 count=12 cyc_total=220124 cyc_scores=43559 cyc_softmax=103098 cyc_out=71041 score_calls=12
+S12_PROBE step=2 prefill=0 rows=1 length=13 visible=13 count=13 cyc_total=233918 cyc_scores=48650 cyc_softmax=114512 cyc_out=68330 score_calls=13
+S12_PROBE step=3 prefill=0 rows=1 length=14 visible=14 count=14 cyc_total=241566 cyc_scores=50891 cyc_softmax=122291 cyc_out=65958 score_calls=14
+S12_PROBE step=4 prefill=0 rows=1 length=15 visible=15 count=15 cyc_total=254602 cyc_scores=52790 cyc_softmax=132596 cyc_out=66790 score_calls=15
+S12_PROBE step=5 prefill=0 rows=1 length=16 visible=16 count=16 cyc_total=271215 cyc_scores=58109 cyc_softmax=141828 cyc_out=68848 score_calls=16
+S12_PROBE step=6 prefill=0 rows=1 length=17 visible=17 count=17 cyc_total=283877 cyc_scores=61779 cyc_softmax=150786 cyc_out=68882 score_calls=17
+S12_PROBE step=7 prefill=0 rows=1 length=18 visible=18 count=18 cyc_total=294290 cyc_scores=65326 cyc_softmax=157948 cyc_out=68587 score_calls=18
+S12_PROBE step=8 prefill=0 rows=1 length=19 visible=19 count=19 cyc_total=311035 cyc_scores=68664 cyc_softmax=168671 cyc_out=71270 score_calls=19
+S12_PROBE step=9 prefill=0 rows=1 length=20 visible=20 count=20 cyc_total=317534 cyc_scores=72590 cyc_softmax=177738 cyc_out=64776 score_calls=20
+S12_PROBE step=10 prefill=0 rows=1 length=21 visible=21 count=21 cyc_total=333697 cyc_scores=76119 cyc_softmax=184818 cyc_out=70330 score_calls=21

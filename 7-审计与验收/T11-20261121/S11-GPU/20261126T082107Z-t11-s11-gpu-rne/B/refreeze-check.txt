@@ -1,0 +1,16 @@
+=== S11G-B refreeze-check (round 1) 2026-11-26T18:05+08:00 ===
+manifest=evidence:B/manifest.json + tasks/S11G-B/candidate/manifest.json（同内容）
+entries=126
+no_root=0 no_sha=0 unresolved=0 sha_mismatch=0
+bad_detail=[]
+gate_numbers_unchanged_from_r0=True
+candidate_binary_sha256_unchanged_from_r0=True
+candidate_source_sha256_unchanged_from_r0=True
+binary_sha256={"ctrl_q02": "d625c2a1c66222610b69390c3db26430fd381dfcd59cd69a5d7bf8cab6b27473", "ctrl_q06": "2f1f7f8d0dfee40c4e6a2647d4e7332d19047c702dda81639e5df4243ce68db0", "cand_q02": "3d1cb2ea4afd1607c257403171782196d94bfd47b5d84bb75845e5b0a058b7cf", "cand_q06": "33625e8c10d6fa8aac7f1049b82b8fbc4c8131c8b8832524bc95452668c101ee"}
+evidence_files=126 total_bytes=773005 (0.74 MiB) 200MiB_ok=True
+round=1 supersedes_frozen_at=2026-11-26T17:41:00+08:00 frozen_at=2026-11-26T18:05:00+08:00
+声明1：本轮未重编（四个二进制 mtime 仍为 2026-11-26T17:18:44–52，脚本闸门 BINARY_UNCHANGED=True）
+声明2：本轮未改候选源码（B/src/cand_q0{2,6}.cu sha 与 r0 一致）
+声明3：本轮未改 B 门数字（gate_numbers 逐字保留 r0）
+声明4：8 次重跑 cycles/instrs/tokenlines 与 r0 逐项相同（8/8 SAME）
+verdict=PASS

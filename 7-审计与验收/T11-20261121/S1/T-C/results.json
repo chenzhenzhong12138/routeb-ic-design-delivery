@@ -1,0 +1,456 @@
+{
+  "schema_version": 2,
+  "round": 2,
+  "planner_ref": "plan.md r2 §2.4 + lead 修复轮 2 指令",
+  "built_from": "3d45d0a4587ebcc0489f97835dd874781648d9c4561bbe0e044ad8e197cbd1e6",
+  "x_V0": 7184546,
+  "c_read": 7.212891,
+  "c_read_method": "empty_probe",
+  "c_read_note": "empty build 内建 256 对空探针微基准 PROBE_TC5 bench_cycles=3693 → c_read=bench/512；任务书模板 (S_empty−x_V0)/2 = -137561 为负（落位漂移 −3.83% 吞没分辨率），按任务书 §5.1 记“分辨率不足”。",
+  "status": "FROZEN",
+  "passA": {
+    "s_instr": 7707436,
+    "sum_blocks": 7250877,
+    "probe_cost": 26991,
+    "closure_before": 0.940764,
+    "closure_after": 0.937262,
+    "overhead_vs_V0": 0.07278,
+    "bit_exact": true,
+    "dump_cost": 95795,
+    "probe_events": 1871,
+    "rerun_in_round2": false,
+    "matmul_callsites": [
+      {
+        "id": "mm1",
+        "file": "student-mini-v1-cpu-gpu/sources/software/student_mini_native_nano.c",
+        "line": 171,
+        "cycles": 69841,
+        "calls": 13,
+        "per_call_cycles": 5372.38
+      },
+      {
+        "id": "mm2",
+        "file": "student-mini-v1-cpu-gpu/sources/software/student_mini_native_nano.c",
+        "line": 172,
+        "cycles": 36465,
+        "calls": 13,
+        "per_call_cycles": 2805
+      },
+      {
+        "id": "mm3",
+        "file": "student-mini-v1-cpu-gpu/sources/software/student_mini_native_nano.c",
+        "line": 174,
+        "cycles": 69915,
+        "calls": 13,
+        "per_call_cycles": 5378.08
+      },
+      {
+        "id": "mm4",
+        "file": "student-mini-v1-cpu-gpu/sources/software/student_mini_native_nano.c",
+        "line": 175,
+        "cycles": 70221,
+        "calls": 13,
+        "per_call_cycles": 5401.62
+      },
+      {
+        "id": "mm5",
+        "file": "student-mini-v1-cpu-gpu/sources/software/student_mini_native_nano.c",
+        "line": 176,
+        "cycles": 36127,
+        "calls": 13,
+        "per_call_cycles": 2779
+      },
+      {
+        "id": "mm6",
+        "file": "student-mini-v1-cpu-gpu/sources/software/student_mini_native_nano.c",
+        "line": 178,
+        "cycles": 70092,
+        "calls": 13,
+        "per_call_cycles": 5391.69
+      },
+      {
+        "id": "mm7",
+        "file": "student-mini-v1-cpu-gpu/sources/software/student_mini_native_nano.c",
+        "line": 190,
+        "cycles": 107218,
+        "calls": 13,
+        "per_call_cycles": 8247.54
+      },
+      {
+        "id": "mm8",
+        "file": "student-mini-v1-cpu-gpu/sources/software/student_mini_native_nano.c",
+        "line": 193,
+        "cycles": 19774,
+        "calls": 13,
+        "per_call_cycles": 1521.08
+      },
+      {
+        "id": "mm9",
+        "file": "student-mini-v1-cpu-gpu/sources/software/student_mini_native_nano.c",
+        "line": 202,
+        "cycles": 790631,
+        "calls": 5,
+        "per_call_cycles": 158126.2
+      }
+    ],
+    "leaf_blocks": [
+      {
+        "id": "logits_argmax",
+        "probe_id": 10,
+        "cycles": 93449,
+        "calls": 5,
+        "share_pct": 1.21
+      },
+      {
+        "id": "embed",
+        "probe_id": 11,
+        "cycles": 82941,
+        "calls": 13,
+        "share_pct": 1.08
+      },
+      {
+        "id": "norm",
+        "probe_id": 12,
+        "cycles": 607839,
+        "calls": 31,
+        "share_pct": 7.89
+      },
+      {
+        "id": "rope",
+        "probe_id": 13,
+        "cycles": 193626,
+        "calls": 26,
+        "share_pct": 2.51
+      },
+      {
+        "id": "quantize",
+        "probe_id": 14,
+        "cycles": 3134812,
+        "calls": 142,
+        "share_pct": 40.67
+      },
+      {
+        "id": "silu_requant",
+        "probe_id": 21,
+        "cycles": 658613,
+        "calls": 416,
+        "share_pct": 8.55
+      },
+      {
+        "id": "expert_gateup",
+        "probe_id": 22,
+        "cycles": 196731,
+        "calls": 416,
+        "share_pct": 2.55
+      },
+      {
+        "id": "expert_down",
+        "probe_id": 23,
+        "cycles": 241061,
+        "calls": 416,
+        "share_pct": 3.13
+      },
+      {
+        "id": "attn_scores",
+        "probe_id": 24,
+        "cycles": 242329,
+        "calls": 195,
+        "share_pct": 3.14
+      },
+      {
+        "id": "hidden_add",
+        "probe_id": 25,
+        "cycles": 133165,
+        "calls": 26,
+        "share_pct": 1.73
+      },
+      {
+        "id": "softmax",
+        "probe_id": 26,
+        "cycles": 396027,
+        "calls": 76,
+        "share_pct": 5.14
+      }
+    ]
+  },
+  "passB": {
+    "s_instr": 6505088,
+    "top_partition": {
+      "generate_prologue": 100235,
+      "step_loop": 6302361,
+      "dump_printf": 91949
+    },
+    "sum_blocks": 6494545,
+    "probe_cost": 6405,
+    "closure_before": 0.998379,
+    "closure_after": 0.997395,
+    "overhead_vs_V0": -0.094572,
+    "bit_exact": true,
+    "probe_events": 444,
+    "inner_sum_blocks": 6188003,
+    "loop_call_overhead": 114358,
+    "loop_call_overhead_pct": 1.76,
+    "blocks": [
+      {
+        "id": "mm_ckv",
+        "cycles": 53365,
+        "cycles_corrected": 53177,
+        "share_pct": 0.82,
+        "calls": 13,
+        "per_call_cycles": 4105,
+        "probe": "39+ / 45+"
+      },
+      {
+        "id": "mm_kpe",
+        "cycles": 27407,
+        "cycles_corrected": 27219,
+        "share_pct": 0.42,
+        "calls": 13,
+        "per_call_cycles": 2108.23,
+        "probe": "39+ / 45+"
+      },
+      {
+        "id": "mm_index_k",
+        "cycles": 54027,
+        "cycles_corrected": 53839,
+        "share_pct": 0.83,
+        "calls": 13,
+        "per_call_cycles": 4155.92,
+        "probe": "39+ / 45+"
+      },
+      {
+        "id": "mm_q_nope",
+        "cycles": 53377,
+        "cycles_corrected": 53189,
+        "share_pct": 0.82,
+        "calls": 13,
+        "per_call_cycles": 4105.92,
+        "probe": "39+ / 45+"
+      },
+      {
+        "id": "mm_q_pe",
+        "cycles": 27366,
+        "cycles_corrected": 27178,
+        "share_pct": 0.42,
+        "calls": 13,
+        "per_call_cycles": 2105.08,
+        "probe": "39+ / 45+"
+      },
+      {
+        "id": "mm_index_q",
+        "cycles": 53875,
+        "cycles_corrected": 53687,
+        "share_pct": 0.83,
+        "calls": 13,
+        "per_call_cycles": 4144.23,
+        "probe": "39+ / 45+"
+      },
+      {
+        "id": "mm_attn_out",
+        "cycles": 76203,
+        "cycles_corrected": 76015,
+        "share_pct": 1.17,
+        "calls": 13,
+        "per_call_cycles": 5861.77,
+        "probe": "39+ / 45+"
+      },
+      {
+        "id": "router_topk",
+        "cycles": 16373,
+        "cycles_corrected": 15998,
+        "share_pct": 0.25,
+        "calls": 26,
+        "per_call_cycles": 629.73,
+        "probe": "39+ / 45+ 与 193+ / 194+"
+      },
+      {
+        "id": "lm_head",
+        "cycles": 608186,
+        "cycles_corrected": 608114,
+        "share_pct": 9.35,
+        "calls": 5,
+        "per_call_cycles": 121637.2,
+        "probe": "39+ / 45+"
+      },
+      {
+        "id": "logits_argmax",
+        "cycles": 94883,
+        "cycles_corrected": 94811,
+        "share_pct": 1.46,
+        "calls": 5,
+        "per_call_cycles": 18976.6,
+        "probe": "202+ / 209+"
+      },
+      {
+        "id": "embed",
+        "cycles": 67296,
+        "cycles_corrected": 67108,
+        "share_pct": 1.03,
+        "calls": 13,
+        "per_call_cycles": 5176.62,
+        "probe": "168+ / 169+"
+      },
+      {
+        "id": "norm",
+        "cycles": 640243,
+        "cycles_corrected": 639796,
+        "share_pct": 9.84,
+        "calls": 31,
+        "per_call_cycles": 20653,
+        "probe": "47+ / 52+"
+      },
+      {
+        "id": "rope",
+        "cycles": 208267,
+        "cycles_corrected": 207892,
+        "share_pct": 3.2,
+        "calls": 26,
+        "per_call_cycles": 8010.27,
+        "probe": "54+ / 69+"
+      },
+      {
+        "id": "quantize",
+        "cycles": 2228145,
+        "cycles_corrected": 2226097,
+        "share_pct": 34.25,
+        "calls": 142,
+        "per_call_cycles": 15691.16,
+        "probe": "26+ / 34+"
+      },
+      {
+        "id": "p3_expert0",
+        "cycles": 144193,
+        "cycles_corrected": 144150,
+        "share_pct": 2.22,
+        "calls": 3,
+        "per_call_cycles": 48064.33,
+        "probe": "122+ / 142+"
+      },
+      {
+        "id": "p3_expert1",
+        "cycles": 478990,
+        "cycles_corrected": 478846,
+        "share_pct": 7.36,
+        "calls": 10,
+        "per_call_cycles": 47899,
+        "probe": "122+ / 142+"
+      },
+      {
+        "id": "p3_expert2",
+        "cycles": 633874,
+        "cycles_corrected": 633686,
+        "share_pct": 9.74,
+        "calls": 13,
+        "per_call_cycles": 48759.54,
+        "probe": "122+ / 142+"
+      },
+      {
+        "id": "attn_p1_prefill",
+        "cycles": 284999,
+        "cycles_corrected": 284985,
+        "share_pct": 4.38,
+        "calls": 1,
+        "per_call_cycles": 284999,
+        "probe": "77+ / 115+"
+      },
+      {
+        "id": "attn_p2_decode",
+        "cycles": 293492,
+        "cycles_corrected": 293434,
+        "share_pct": 4.51,
+        "calls": 4,
+        "per_call_cycles": 73373,
+        "probe": "77+ / 115+"
+      },
+      {
+        "id": "loop_residual",
+        "cycles": 143442,
+        "cycles_corrected": 142403,
+        "share_pct": 2.21,
+        "calls": 72,
+        "per_call_cycles": 1992.25,
+        "probe": "164+/166+ … 209+/210+（8 对）"
+      }
+    ],
+    "rom_bytes": 48644
+  },
+  "unattributed": {
+    "cycles": 10543,
+    "share_pct": 0.16,
+    "note": "顶层未归属 = S_instr − (generate_prologue + step_loop + dump_printf)，成分三项且全部可指认：(a) nano.c:163 `unsigned length=0;` 与 nano.c:213 `return 0;`；(b) dump 之后那条 PROBE_TC4 报告 printf（≈1.0e4，printf 走 UART，无法自计时）；(c) session.c:69 快照前的 229 cycles 尾部。已单列，未摊派。"
+  },
+  "max_block": {
+    "id": "quantize",
+    "cycles": 2228145,
+    "cycles_corrected": 2226097,
+    "share_pct": 34.25,
+    "calls": 142,
+    "per_call_cycles": 15691.16
+  },
+  "checks": {
+    "closure_before_A_pass": false,
+    "closure_after_A_pass": false,
+    "closure_before_B_pass": true,
+    "closure_after_B_pass": true,
+    "closure_B_le_1": true,
+    "unat_B_le_2pct": true,
+    "bit_exact_both": true,
+    "overlap_zero": true,
+    "identity": true
+  },
+  "builds": {
+    "empty": {
+      "source": "b2b70719ceb8ba4d4845ed441458c149af3ee3201c83417784f281298a4829d7",
+      "bios_bin": "08c1436a8ed89e1b1cd6d8e36d817f824c9d80f5f625432adc763432eb97d66d",
+      "sim_rom_init": "4b9c5518b778ef9f1e45d3c62d0327b2e0c63f07da6f824d8b233a4fb5d508a8",
+      "console": "cb177a124f19e5eef35d662923e79cbb84973dcd00129ad6d778c603562d033c",
+      "console_norm": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+      "Vsim": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf"
+    },
+    "passA": {
+      "source": "10cf48832ed5e3c4ff581b8aae572a299a691b21843c5733a050daf2d3dc4c12",
+      "bios_bin": "eb4852fbeac9cfbd9e82eba663064a64eb7775905b8d67e5d9ec97ef051b0925",
+      "sim_rom_init": "9c3e5cf7a1d2c8c87f3eba17bcbd42a5788a6b9dac785756c1c1ea74452d73b5",
+      "console": "d84bba2f8421e4721eb6d779f13c97c609c2bed7027d2109dda8c2cb66916271",
+      "console_norm": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+      "Vsim": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf"
+    },
+    "passB": {
+      "source": "e44a6489e5c4df4d419991f15970dac36e98b48257b9200e9177254e6d12d1f2",
+      "bios_bin": "31c8852f4020bd90cf655b0656d6318b14d9f426b8d46c97827c749bb9221cf1",
+      "sim_rom_init": "0b07d6f57e6f7aa30a8bc3e52538ed4b6cab833a3bab31c1d09df2e073a30a46",
+      "console": "2d5b65858e3a12f5c16cf82a51d7b1b608e9a5d5b83e55c1bc8bd484cc73bcb7",
+      "console_norm": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+      "Vsim": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf"
+    }
+  },
+  "rom": {
+    "empty": 47004,
+    "passA": 48348,
+    "passB": 48644,
+    "limit": 131072
+  },
+  "unattributed_readings": {
+    "a_independent_block": {
+      "cycles": 10543,
+      "share_pct": 0.1621,
+      "note": "unattributed 作为与 prologue/step_loop/dump 平级的独立分块——这是正解，即“各段之和与 session 之差”"
+    },
+    "b_residual_bucket": {
+      "cycles": 124901,
+      "share_pct": 1.9201,
+      "note": "把 step_loop 内的 loop_call_overhead(114358) 并入残差桶；仍 ≤2%，但会重复计入 step_loop 内已装部分，仅供对照"
+    },
+    "step_loop_identity": {
+      "step_loop": 6302361,
+      "s_instr": 6505088,
+      "gap": -202727,
+      "filled_by": {
+        "generate_prologue": 100235,
+        "dump_printf": 91949,
+        "unattributed": 10543
+      },
+      "gap_check": true
+    }
+  }
+}

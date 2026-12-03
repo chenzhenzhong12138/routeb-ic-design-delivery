@@ -1,0 +1,35 @@
+# S12G-B R1 8 次重跑串行时间线（runs-r1，launch.txt 原文摘取）
+# lock: LOCK_ACQUIRED 2026-11-27T17:35:59+08:00 pid=319
+arm,start,end,bin_sha256,img_sha256,stats_bytes,rc
+ctrl_q02,2026-11-27T17:36:00+08:00,2026-11-27T17:36:37+08:00,6ce0a79c12a7abaed7187a8f7d84b411446481fab2320a19e3958af3fccaf3e0,916941cb2e26280e30be46a82e9769bdd68fa7a44d641171ee16af2da3b34fda,2011,0
+cand_q02,2026-11-27T17:36:39+08:00,2026-11-27T17:37:17+08:00,d4336ea45d726793d2e57531d49a90d19a9c4c7e2be9137904a93f03d0216c1e,916941cb2e26280e30be46a82e9769bdd68fa7a44d641171ee16af2da3b34fda,2016,0
+ctrl_q02/rep2,2026-11-27T17:37:18+08:00,2026-11-27T17:37:55+08:00,6ce0a79c12a7abaed7187a8f7d84b411446481fab2320a19e3958af3fccaf3e0,916941cb2e26280e30be46a82e9769bdd68fa7a44d641171ee16af2da3b34fda,2011,0
+cand_q02/rep2,2026-11-27T17:37:57+08:00,2026-11-27T17:38:33+08:00,d4336ea45d726793d2e57531d49a90d19a9c4c7e2be9137904a93f03d0216c1e,916941cb2e26280e30be46a82e9769bdd68fa7a44d641171ee16af2da3b34fda,2016,0
+ctrl_q06,2026-11-27T17:38:34+08:00,2026-11-27T17:40:36+08:00,98645b03a63ff1ef719c0b5150de001e78177e825da3f74872f4367625b1aa47,94d7434739bf16bc8c4e488804e5a92cc6a90a1bbf3dfcb2f57e79c2a7976d96,2033,0
+cand_q06,2026-11-27T17:40:38+08:00,2026-11-27T17:42:38+08:00,024ba3f769c1fad68777a5a60d791b7c4f984f3d8767e4d5ada5db047a885cf2,94d7434739bf16bc8c4e488804e5a92cc6a90a1bbf3dfcb2f57e79c2a7976d96,2030,0
+ctrl_q06/rep2,2026-11-27T17:42:39+08:00,2026-11-27T17:44:52+08:00,98645b03a63ff1ef719c0b5150de001e78177e825da3f74872f4367625b1aa47,94d7434739bf16bc8c4e488804e5a92cc6a90a1bbf3dfcb2f57e79c2a7976d96,2033,0
+cand_q06/rep2,2026-11-27T17:44:53+08:00,2026-11-27T17:46:50+08:00,024ba3f769c1fad68777a5a60d791b7c4f984f3d8767e4d5ada5db047a885cf2,94d7434739bf16bc8c4e488804e5a92cc6a90a1bbf3dfcb2f57e79c2a7976d96,2030,0
+
+# R-B1 只读不覆盖证据：每腿同时存在运行时原件与留档副本
+-- ctrl_q02 --
+-rwxrwxrwx 1 czz czz    0 Nov 27 17:36 ramulator-grep.txt
+-rwxrwxrwx 1 czz czz 2011 Nov 27 17:36 ramulator.stats.log
+-rwxrwxrwx 1 czz czz 2011 Nov 27 17:36 ramulator.stats.runtime.log
+-rwxrwxrwx 1 czz czz 8503 Nov 27 17:36 run.log
+-- cand_q06 --
+-rwxrwxrwx 1 czz czz     0 Nov 27 17:42 ramulator-grep.txt
+-rwxrwxrwx 1 czz czz  2030 Nov 27 17:42 ramulator.stats.log
+-rwxrwxrwx 1 czz czz  2030 Nov 27 17:42 ramulator.stats.runtime.log
+-rwxrwxrwx 1 czz czz 18384 Nov 27 17:42 run.log
+# 缺失占位（应为空）
+NONE
+# 全局 ps 首尾
+=== B-r1-GLOBAL-before-all 2026-11-27T17:35:59+08:00 ===
+=== B-r1-GLOBAL-after-all 2026-11-27T17:46:51+08:00 ===
+# r0 B/runs/ 未被本轮触碰（mtime 早于 r1 起点 17:37）
+-rwxrwxrwx 1 czz czz 1333 2026-11-27T17:11 launch.txt
+-rwxrwxrwx 1 czz czz 5748 2026-11-27T17:10 maps-window.txt
+-rwxrwxrwx 1 czz czz    0 2026-11-27T17:11 probelines.txt
+# 体积
+165
+679695

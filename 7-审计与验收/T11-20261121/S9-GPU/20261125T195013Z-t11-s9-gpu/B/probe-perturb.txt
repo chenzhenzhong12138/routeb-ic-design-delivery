@@ -1,0 +1,17 @@
+# command=探针件 vs 同题无插桩件：token 行逐位 + PERF 差（T10 经验约 -0.8%，本轮仅作参考，不作收益依据）
+q02 attr2_q02 vs port_q02
+  tokenlines_equal=true (lines=4)
+  probe_cycles=5087490 uninstr_cycles=5096153 dcyc=-8663 dcyc_pct=-0.1700%
+  probe_instrs=516634 uninstr_instrs=517419 dins_pct=-0.1517%
+q02 attr2p_q02 vs port1_q02
+  tokenlines_equal=true (lines=4)
+  probe_cycles=4999290 uninstr_cycles=5007746 dcyc=-8456 dcyc_pct=-0.1689%
+  probe_instrs=508677 uninstr_instrs=509495 dins_pct=-0.1606%
+q06 attr2_q06 vs port_q06
+  tokenlines_equal=true (lines=11)
+  probe_cycles=17564586 uninstr_cycles=17630449 dcyc=-65863 dcyc_pct=-0.3736%
+  probe_instrs=1770546 uninstr_instrs=1778038 dins_pct=-0.4214%
+q06 attr2p_q06 vs port1_q06
+  tokenlines_equal=true (lines=11)
+  probe_cycles=17460095 uninstr_cycles=17451278 dcyc=8817 dcyc_pct=0.0505%
+  probe_instrs=1764521 uninstr_instrs=1763240 dins_pct=0.0727%

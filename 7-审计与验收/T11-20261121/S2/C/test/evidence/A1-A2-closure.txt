@@ -1,0 +1,24 @@
+# A1/A2 recompute — source: S2/C/runs/P2/console.log line with S2PROBE
+raw_line: S2PROBE q0=3029674 q0c=142 q1=272884/142 q2=48577/142 q3=2692100/142 n16=109 n8=17 noth=16 nall=142 nsum=3208 ov=0 bench256=3757 div4096=1048730 add4096=528416
+
+Q1=272884  Q2=48577  Q3=2692100  Sigma=3013561  Q0=3029674  calls=142
+closure_before = Sigma/Q0 = 3013561/3029674 = 0.994682
+c_read = bench256/512 = 3757/512 = 7.337890625
+probe_events(3 blocks x 2 rdcycle x 142 calls) = 852
+raw_gap = Q0 - Sigma = 16113  (0.531839% of Q0)
+
+## reading 1 — package formula (c_read * 2 * events)  [as in quantize-split.md / results.json]
+probe_cost = 7.337890625 * 2 * 852 = 12503.8
+closure_after = (3013561 - 12503.8)/3029674 = 0.990555
+unattributed = 3609.2 = 0.119129% of Q0
+
+## reading 2 — strict (one c_read per rdcycle read; the x2 is NOT justified by the probe design)
+probe_cost = 7.337890625 * 852 = 6251.9
+closure_after = 0.992618
+unattributed = 9861.1 = 0.325484% of Q0
+
+## reading 0 — no deduction (for reference only; plan 3-C step 2 requires deducting probe overhead)
+unattributed = 16113 = 0.531839% of Q0  -> would exceed the 0.5% gate
+
+VERDICT A1: closure_before 0.994682 in [0.98,1.00] OK; closure_after 0.990555 (pkg) / 0.992618 (strict) both in [0.98,1.00].
+VERDICT A2: unattributed/Q0 = 0.325484% (strict) <= 0.5% OK; pkg value 0.1191% is optimistic by 6,252 cycles (see D6).

@@ -1,0 +1,21 @@
+# F1 / F7 ceilings.csv 结构复算（tester-d 自解析 CSV，按引号规则）
+
+行数 = 4（1 表头 + 3 数据行）；每行列数 = [8,8,8,8] => 8 列 x 3 行  OK
+表头 = lever,share_pct,reducible_fraction,ceiling_pp,gate_status,gate_number,eliminated_reason,source_path
+
+行1 L1_code_size_ibus   share=63.1114  red=0.210951  ceil=13.3134  share*red=13.313413  gate=fail / G-L1
+行2 L2_quantize_softfloat share=34.25    red=0.140461  ceil=4.8108   share*red=4.810789   gate=fail / G-L2
+行3 L3_p3_weight_residency share=17.10   red=0.300000  ceil=5.1300   share*red=5.130000     gate=pass / G-L3
+=> 三行 share x reducible = ceiling_pp 全部成立（最大偏差 0.000013 = 4 位舍入）
+
+L1 行 eliminated_reason 原文（语义专查）：
+"G-L1 fail：r2=0.969287 >=0.50 通过；pin_feasible=no（pin_knobs=no：-falign-functions=64 与 V0 逐位相同=NOOP；
+ 链接脚本/段序未测）→ 不可施加；13.3134pp 是跨 build 落位/取指方差上界、不可兑现；S2/A 证 ibus 相同时仍差 -1.73pp"
+=> 该行未把 0.210951 说成"可削减 21%"，明确写"不可兑现"
+
+CSV 内 0.210951 出现 1 次（仅数值本身，无脚注）；
+decision.md §2 写明："换算系数 = 8.2506 x 2.5568 / 100 = 0.210951（每 1% 的 ibus 可削减比例对应 pp；
+ ceilings.csv 的 reducible_fraction 即此值，乘回 63.1114 x 0.210951 = 13.3134）"、"性质：…方差上界，不可兑现"；
+candidate/notes.md §3 写明："L1 的 reducible_fraction 不是「可交付比例」，而是斜率换算系数…
+ L1 的真实可交付比例是 0（pin_feasible=no）"
+=> "斜率换算系数" + "真实可交付比例 0" 两义在冻结包内均成立；CSV 表头/脚注本身未带该注（见 report 登记项 R1）

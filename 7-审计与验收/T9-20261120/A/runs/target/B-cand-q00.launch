@@ -1,0 +1,4 @@
+{"stage": "START", "tag": "B-cand-q00", "image": "/home/czz/t9/img/q00", "candidate": "/home/czz/t9/vsrc/candidate/student_mini_native_nano.c"}
+{"stage": "BINDINGS", "count": 20}
+{"stage": "BUILD_DONE", "rc": 0, "seconds": 30.91}
+{"stage": "RUN_DONE", "complete": true, "seconds": 8.55}

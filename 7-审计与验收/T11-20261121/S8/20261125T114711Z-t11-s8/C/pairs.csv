@@ -1,0 +1,3 @@
+q,ctrl_cycles,port_cycles,delta_cycles_pct,ctrl_instrs,port_instrs,delta_instrs_pct,ctrl_tokens,port_tokens,tokens_identical,hidden_logits_identical,tokens_eq_frozen,verdict
+q02,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,BLOCKED(env)
+q06,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,BLOCKED(env)

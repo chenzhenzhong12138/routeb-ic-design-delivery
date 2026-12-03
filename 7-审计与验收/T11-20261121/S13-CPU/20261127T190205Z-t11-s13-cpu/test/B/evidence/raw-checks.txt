@@ -1,0 +1,62 @@
+S13-B 独立验收 · 原始核对输出（tester-s13b，运行时刻 2026-11-28T03:30+08:00 起）
+环境（本会话实测）：
+  bash --version            -> 退出码 1（无可用 bash）
+  bash -n tools/run_s13.sh  -> 退出码 1（无法做语法检查，改人工逐行核）
+  wsl.exe -e echo ok        -> 退出码 -1（0xFFFFFFFF，Wsl/E_ACCESSDENIED 同前）
+  本机无 riscv64-unknown-elf-gcc / objdump / make；未尝试仿真（profile §12 R1）。
+
+[1] 文件 SHA（node crypto 现算）
+  source/M0_combined_nano.c    12413 B  c20ddd351584172293ea66ffab6a4b577c609b01653cbd4deb4a87e3f51284c0  与 B/manifest.json、profile §4 一致
+  src/candidate/M0_candidate.c 15823 B  ebf440705b3e5cedc91e8e80fdeeb45022819aea0661f3a035f2e8365f3ee5f9  与 B/manifest.json 一致
+  src/candidate/candidate.diff  5877 B  1dcab25d0326550ac9cb30a19b62607506d1ca07c20c479659d88334b69ae5e5  4 hunks / 88 行 与 manifest 一致
+  tools/run_s13.sh              4019 B  4e832aac38e4f064faaa3dcb38b9227166c60791de4e60f26215633a4f3e238a  91 行
+  bin/M0/bios.bin              46332 B  5aa7a54dcdb66845f60668ebbcc54218fb7d1c0fd7ce344b8f4472fca7d26432  mtime 2026-11-24 未改
+  bin/M0/bios.elf             377888 B  d467e36bf5742f77d4c0e4abc784861425a8679eb540dc416ed10410e4b97108  mtime 2026-11-24 未改
+
+[2] 补丁可重放（我自己写的 unified-diff 重放器，逐 hunk 按 @@ 偏移打到父版）
+  4 个 hunk 全部上下文/删除行逐字匹配；重放结果与 M0_candidate.c 在去掉末尾空行后逐字符相同（316 个 split 元素，即 315 个内容行 + 末尾换行）
+  => candidate.diff 与候选源互相自洽；manifest 的 round_trip_verified 声称成立
+
+[3] U3 逐函数等价（取函数体整段文本逐字符比较）
+  rounded            V0 12-12   (69 字符)   == M0 12-12
+  rne_float          V0 14-19   (158 字符)  == M0 14-19
+  quantize           V0 26-35   (365 字符)  == M0 33-42      <- cost-model 的 "365 字符全等" 核对通过
+  norm               V0 47-53   (381 字符)  == M0 86-92      <- "381 字符全等" 核对通过
+  rope               V0 54-70   (760 字符)  == M0 93-109     <- 表里写 V0 54-69（少一行），内容全等、仅行号笔误
+  matmul             V0 36-46   (426 字符)  != M0 64-84 (656)  -> 不可搬运，正确
+  matmul_q           V0 无，M0 43-62 新增                      -> 不可搬运，正确
+  lm_head 调用点      V0 202 == M0 258（53 字符逐字相同）；被调 matmul 已判不可搬运 -> M3 只给次数、单价未定，正确
+
+[4] U2 单价与分母
+  T-C decomposition.md 第 50 行：quantize 2,228,145 cycles / 142 calls / 15,691.16 per call（原值）
+  V0 元素数独立重算：每行 6*16(投影)+8(attn_out)+16(router)+16(activation)=136；13 行=1768
+                   序列 12*55+8*55+12*13+8*13 = 660+440+156+104 = 1360；lm_head 5*16=80
+                   合计 1768+1360+80 = 3208
+  13 行 / 5 步的来源：T-C §2 calls 列（13 embed、6 投影各 13、attn_out 13、rope 26=2*13、norm 31=2*13+5、lm_head 5、logits 5）
+                   => Σrows=13、steps=5 => prompt_count = 13-(5-1) = 9 => Σlength = 9+10+11+12+13 = 55
+  调用数独立复算：8*13+13+4*5+5 = 142（与 T-C 142 吻合）
+  单价：2,228,145/3208 = 694.5589 周期/元素（与 estimate.csv 一致）；2,228,145/142 = 15,691.16 周期/次
+  estimate.csv 复算：M1 300*694.5589=208,367.7 / 3100*694.5589=2,153,132.6；低位按 50% 单价 104,183.8 / 1,076,566.3
+                   M2 112*694.5589=77,790.6 / 336*694.5589=233,371.8；低位 38,895.3 / 116,685.9  —— 全部逐位吻合
+                   M3/M4 unit_cost=未定、四列区间留空（未给周期）—— 符合"不求假数"
+
+[5] U6 工具参数实证（脚本里的调用是否真能跑）
+  rom12.py 支持：--root --bid --questions --out --arch --bios-dir   （脚本用前四个，合法）
+  run1.py  支持：--root --bid --q --out --preflight --rom --images --cap（脚本用 --root/--bid/--q/--out/--rom/--cap，合法）
+  run.json 键核对（q02/q06 实读）：cpu.cycles/instructions/ibus_bytes/dbus_bytes/dma_bytes、ttft、decode、ops.1/2/3、
+                                   n_token、digest、complete_line、pgrep_before/after 均在而非空 -> emit_row 抽取不会 KeyError
+  锚点逐字段对照（B/protocol.md §2 表 vs S7-artifact12 封存 run.json）：
+    q02 digest 324c7cb8… / session 3,260,783 / ttft 1,485,680 / decode 封存 591624.3333333334（表写 591,624.33，**非逐字**）
+        instructions 1,747,453 / ibus 1,214,336 / dbus 457,124 / steps 4 / tokens 23,52,109,4 / ops 81,289|87,644|520,358 / complete_line 一致
+    q06 digest 88953f84… / session 11,951,180 / ttft 3,654,347 / decode 829660.3 / instructions 6,238,699 / ibus 5,025,568
+        dbus 1,539,824 / steps 11 / tokens 11 项 / ops 274,597|477,591|1,555,164 / complete_line 一致
+  脚本内无锚点 digest 常量：全文 grep 324c7cb8 / 88953f84 均无命中 -> "digest 比对"只在 protocol.md §3 由人工执行
+
+[6] U7 边界扫描
+  .sv/.v：限定 student-mini-v1-cpu-gpu / 6-源码引用 / 00-教师审阅 / 5-技术报告 四目录，共 512 个 .sv/.v，02:50 之后修改 0 个
+  run 目录写入 12 件（全部 mtime>=02:50）：request.md、profile.md、plan.md、dispatch.json、handoff.md、user-summary.md、
+    main-state.json、tasks/S13-A|S13-B/implement.md、src/candidate/{M0_candidate.c,candidate.diff}、tools/run_s13.sh
+    扩展名仅 .json .md .diff .c .sh —— 全在 profile §5 白名单
+  EV 目录：仅 A/（preflight.md、static-sites.md、runs/preflight-raw.log）与 B/（cost-model.md、counts.csv、estimate.csv、
+    manifest.json、notes.md、protocol.md、resume.md），无 C/、无 .bin/.elf
+  全库 验收结论.json：仅 1 个（9-GPU复现\整机DMA重建\DMA验收结论.json，非本轮产物）；02:50 后修改的 .html：0 个

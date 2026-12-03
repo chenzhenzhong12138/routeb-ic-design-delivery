@@ -1,0 +1,14 @@
+check_id,criterion,expected,observed,verdict
+P1.1,rom_bytes(Cp) == 46524(132 words),46524,46524,PASS
+P1.2,公共 .text 符号实例（除 expert）地址差=0 且尺寸差=0,133/133 全 0/0,"131/133 为 0/0；不齐 2 个：mini_native_scalar_attention.part.0(d_addr=1076,d_size=0) mini_native_scalar_attention(d_addr=1076,d_size=0)",FAIL
+P1.3a,addr_cp + head_pad == addr_v6,0x36c8 (14024),0x3248 (12872),FAIL
+P1.3b,addr_cp + size_cp == addr_v6 + size_v6,0x398c (14732),0x350c (13580),FAIL
+P1.3c,size_cp - size_v6 == head_pad,368,368,PASS
+P1.4a,"[addr_cp, addr_cp+head_pad) 全是 addi zero,zero,0",368 B 全是 nop,"0x30d8..0x3114 = prologue（addi sp,sp,-112 … mv s3,a5，共 60 B / 15 条）；nop 段实为 0x3114..0x3284（92 words = 368 B）",FAIL
+P1.4b,"addr_cp+head_pad 处指令 == 父版裸建 expert 首条指令(addi sp,sp,-112)",0x3248 = 0xf9010113,0x3248 落在 nop 串内部，值为 0x00000013（nop）,FAIL
+P1.5,Cp 单会话 bit-exact digest 1b815094… / count=5 p1=1 p2=4 p3=26,需实跑,NOT_RUN（P1.2/3/4 已 FAIL，按 §8-1 SC5 停，本包 0 次 Vsim）,NOT_RUN
+# 算式全部来自本包自己的三份符号表（b/sym/C0.csv、B0.csv、Cp.csv），没有一个数抄 S4
+# head_pad 需求 = addr_v6(expert) - addr_C0(expert) = 0x36c8 - 0x30d8 = 1520 B = 380 words
+# 任务书 §2 要求 head_pad <= 528 → 1520 > 528，且 528 - 1520 = -992 < 0 → 预算内无解
+# 计划里的 368 来自「父版 expert 在 0x3558」这一前提；实测父版裸建 expert 在 0x30d8（0x3558 是 V6 的 bf16_scaled.part.0 和 S4 C-T 无关），前提不成立
+# 结论 PIN_INFEASIBLE（SC5）；不跑配对、不调 T、不换落点（换落点也无解，见 pad-scheme.md §4）

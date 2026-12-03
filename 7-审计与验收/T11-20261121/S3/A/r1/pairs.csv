@@ -1,0 +1,2 @@
+context,build_id,member,rom_bytes,pin_common,sym_excluded,bit_exact,session,pp_vs_V0,delta_gain_pp,instructions,op3,status
+k=1,NOT_RUN,S3-A,0,n/a,n/a,true,0,0,0,0,0,blocked_before_pairing: G2 -138687 (need <= -250000) and G3 +136 B (need <= +32 B) both fail, so the equal-T padded pair was not built

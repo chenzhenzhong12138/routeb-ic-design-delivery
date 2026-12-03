@@ -1,0 +1,2 @@
+STUDENT_NATIVE_CPU_BEGIN prompt_tokens=9 max_tokens=12
+STUDENT_NATIVE_CPU status=-1 count=0 cycles=0:497 instructions=0:124 ibus_bytes=0:672 dbus_bytes=0:132 dma_bytes=0:0

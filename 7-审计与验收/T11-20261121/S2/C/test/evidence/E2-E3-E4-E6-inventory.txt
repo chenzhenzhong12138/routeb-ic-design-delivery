@@ -1,0 +1,35 @@
+# E2/E3/E4/E6 inventory (tester, measured after removing my own test/ subtree)
+S2 top-level entries: A, C
+S2/work exists: false ; S2/C/work exists: false
+forbidden files in S2 (验收结论.json / *.html / *.o / *.elf / *.init): []
+S2 total bytes incl. my test/ = 801032 ; minus my test/ (11922 B) = 789110 ; 20 MiB = 20971520 -> PASS
+S2/C bytes excl test/ = 88086 ; manifest.delivery_bytes_excl_test = 82113 ; diff = 5973 (= candidate/manifest.json 4315 + candidate/notes.md 1658 = 5973)
+S2/C candidate bytes = 5973
+S2 bytes excl my test/ = 789110 ; manifest.delivery_bytes_total = 783137 ; diff = 5973 (= the same 5,973 B: A package unchanged, C candidate/ undercounted)
+E4 pgrep: P1/P2/D1 each have pgrep.txt with pre_pgrep=0 post_pgrep=0 (+seconds, complete=True)
+E6 rounds: manifest.round=1  dispatch.round=1
+E3 A-tree: 112 files, newest mtime = 2026-11-21T17:57:23.733Z (manifest created_at 2026-11-21T18:17:08.590Z -> A untouched during C)
+E3 receipt/html: no 验收结论.json and no *.html anywhere in S2
+
+# file list with sizes (C, excl test/)
+   4315  candidate\manifest.json
+   1658  candidate\notes.md
+   7014  gates\D1\console.norm
+     65  gates\D1\digest.txt
+   7014  gates\P1\console.norm
+     65  gates\P1\digest.txt
+   7014  gates\P2\console.norm
+     65  gates\P2\digest.txt
+   4818  ibus-fit.md
+   2437  ibus-points.csv
+   4392  l1-l2-feasibility.md
+   4803  quantize-split.md
+  14638  results.json
+   9088  runs\D1\console.log
+     52  runs\D1\pgrep.txt
+   9239  runs\P1\console.log
+     52  runs\P1\pgrep.txt
+   9249  runs\P2\console.log
+     52  runs\P2\pgrep.txt
+   1028  sha-after.txt
+   1028  sha-before.txt

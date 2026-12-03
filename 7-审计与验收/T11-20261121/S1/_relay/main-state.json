@@ -1,0 +1,114 @@
+{
+  "run_id": "20261121T0820Z-s1-measure",
+  "workroot": "D:\\BaiduNetdiskDownload\\集成电路设计与分析-RouteB交付",
+  "relay_root": "7-审计与验收/T11-20261121/S1/_relay",
+  "deliverable_root": "7-审计与验收/T11-20261121/S1",
+  "branch_events": [
+    {
+      "at": "2026-11-21T16:20:00+08:00",
+      "event": "run_created",
+      "note": "relay run dir placed under S1/ per user allowlist (WORKFLOW §3 default relay-runs/ was not permitted)"
+    },
+    {
+      "at": "2026-11-21T08:18:56.600Z",
+      "event": "planner_spawned",
+      "note": "fresh subagent, no fork"
+    },
+    {
+      "at": "2026-11-21T08:25:57.704Z",
+      "event": "dispatch",
+      "task": "S1-T-A",
+      "role": "implementer",
+      "agent": "impl-s1-ta"
+    },
+    {
+      "at": "2026-11-21T08:34:49.607Z",
+      "event": "gate_A_passed",
+      "note": "CONCLUSION: 口径正确，EVIDENCE §3 残差表可直接引用"
+    },
+    {
+      "at": "2026-11-21T08:34:49.607Z",
+      "event": "dispatch",
+      "task": "S1-T-B",
+      "role": "implementer",
+      "agent": "impl-s1-tb"
+    },
+    {
+      "at": "2026-11-21T09:19:38.672Z",
+      "event": "T_B_repair_round_1",
+      "note": "round0 sigma=0 vacuous (6 variants with identical ROM); replaced by NOOP/LAYOUT/VOID split; sigma_all=5.7484pp n=8, sigma_core=1.6768pp n=5"
+    },
+    {
+      "at": "2026-11-21T09:19:38.672Z",
+      "event": "stop_condition_hit",
+      "note": "sigma_layout > 2pp -> stop further optimization, list affected historical conclusions"
+    },
+    {
+      "at": "2026-11-21T09:19:38.672Z",
+      "event": "dispatch",
+      "task": "S1-T-C",
+      "role": "implementer",
+      "agent": "impl-s1-tc"
+    },
+    {
+      "at": "2026-11-21T10:04:34.260Z",
+      "event": "T_C_frozen",
+      "note": "closure_after=0.9974, unattributed 0.16%, quantize=33.9% max block"
+    },
+    {
+      "at": "2026-11-21T10:04:34.262Z",
+      "event": "T_D_rescoped",
+      "note": "archived 12-question dirs already hold parent stride_rne15 metrics; T-D is sealed-evidence extraction, no Vsim"
+    }
+  ],
+  "roles": {
+    "planner": "planner",
+    "implementer": [
+      {
+        "task": "S1-T-A",
+        "agent": "impl-s1-ta",
+        "fresh": true,
+        "round": 0
+      },
+      {
+        "task": "S1-T-B",
+        "agent": "impl-s1-tb",
+        "fresh": true,
+        "round": 0
+      },
+      {
+        "task": "S1-T-C",
+        "agent": "impl-s1-tc",
+        "fresh": true,
+        "round": 0
+      },
+      {
+        "task": "S1-T-D",
+        "agent": "impl-s1-td",
+        "fresh": true,
+        "round": 0
+      }
+    ],
+    "tester": [
+      {
+        "task": "S1-T-A",
+        "agent": "test-s1-ta",
+        "fresh": true,
+        "round": 0
+      },
+      {
+        "task": "S1-T-B+T-C",
+        "agent": "test-s1-bc",
+        "fresh": true,
+        "round": 0
+      }
+    ]
+  },
+  "repair_round": 2,
+  "tool_calls": {
+    "main": 0,
+    "planner": 0,
+    "implementer": 0,
+    "tester": 0
+  }
+}

@@ -1,0 +1,135 @@
+{
+ "schema_version": 1,
+ "task_id": "S2-T-A",
+ "round": 0,
+ "frozen_at": "2026-11-22T00:58:29.502252+08:00",
+ "status": "BLOCKED",
+ "frozen": false,
+ "workroot": "D:\\\\BaiduNetdiskDownload\\\\集成电路设计与分析-RouteB交付",
+ "work_root": "D:\\\\RouteB-work\\\\T11-20261121-S2",
+ "toolchain": {
+  "gcc": "riscv64-unknown-elf-gcc 13.2.0",
+  "cflags_contract": "-ffp-contract=off -fno-fast-math"
+ },
+ "simulator": {
+  "Vsim_sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+  "rebuilt_with_verilog_5020": false
+ },
+ "anchor": {
+  "bios_bin_sha256": "a785f1420368fbb5ba5932d17654975dd83fc5a1dbd9b1e8b01d8f71e823a59c",
+  "init_sha256": "495d1ebdc636a907d198147ce83072ba0a7e57c52eeaef2639b38bac0abfc9c1",
+  "session": null,
+  "digest": null
+ },
+ "method": {
+  "name": "pair-equal-size-v1",
+  "T_bytes": 46148,
+  "K_bytes": 96,
+  "delta_bytes": 24
+ },
+ "builds": [
+  {
+   "build_id": "V0",
+   "source_sha256": "3d45d0a4587ebcc0489f97835dd874781648d9c4561bbe0e044ad8e197cbd1e6",
+   "rom_bytes": 46020,
+   "sim_rom_init_sha256": "495d1ebdc636a907d198147ce83072ba0a7e57c52eeaef2639b38bac0abfc9c1",
+   "symvec_sha256": "8a95c40bc3972a188175dc8897a5497248933ccce7cf38e7b08ea47e82a8ffd1",
+   "instructions": null,
+   "session_cycles": null,
+   "bit_exact": null,
+   "status": "VOID"
+  },
+  {
+   "build_id": "C1",
+   "source_sha256": "3d45d0a4587ebcc0489f97835dd874781648d9c4561bbe0e044ad8e197cbd1e6",
+   "rom_bytes": 46148,
+   "sim_rom_init_sha256": "9c9effeb686a07e7d513b05c124c1b8c93128c71b6b02ed6d759e1d7056a25ff",
+   "symvec_sha256": "bbf24b91354491c96a5807d76a8427e2f74fb5263608ae389b1f485271e0b388",
+   "instructions": null,
+   "session_cycles": null,
+   "bit_exact": null,
+   "status": "VOID"
+  },
+  {
+   "build_id": "A1",
+   "source_sha256": "1b604eaf9d17240301c0dbe76e8343cae50147f88eb60b2e537f189dc66a8305",
+   "rom_bytes": 46148,
+   "sim_rom_init_sha256": "010b3fa0de0d9c4ca6fa27f95e9343a55718715b3444ab5ef6994ea62b4faa03",
+   "symvec_sha256": "df1569937a6002f33a3a19f973a610364c2f73b37dc065fcf69efba536c25501",
+   "instructions": null,
+   "session_cycles": null,
+   "bit_exact": null,
+   "status": "VOID"
+  },
+  {
+   "build_id": "C2",
+   "source_sha256": "3d45d0a4587ebcc0489f97835dd874781648d9c4561bbe0e044ad8e197cbd1e6",
+   "rom_bytes": 46148,
+   "sim_rom_init_sha256": "6e53ce716eb451039502697cf291dfc7b2c66e6d1f21946375cf826a61ab253a",
+   "symvec_sha256": "38a0ef76e18e024466e7dc6fefb177aa56e731c996bac623e4c864fa2f13d379",
+   "instructions": null,
+   "session_cycles": null,
+   "bit_exact": null,
+   "status": "VOID"
+  },
+  {
+   "build_id": "A2",
+   "source_sha256": "1b604eaf9d17240301c0dbe76e8343cae50147f88eb60b2e537f189dc66a8305",
+   "rom_bytes": 46148,
+   "sim_rom_init_sha256": "4498162cf4e65ad3cb3bea8922abaf539ddfecfede32924ccd37782d134035b0",
+   "symvec_sha256": "75a912b8dc7dbed474f01babed17ca790f4389e823c5154edfb2dc3fa51771a2",
+   "instructions": null,
+   "session_cycles": null,
+   "bit_exact": null,
+   "status": "VOID"
+  },
+  {
+   "build_id": "C3",
+   "source_sha256": "3d45d0a4587ebcc0489f97835dd874781648d9c4561bbe0e044ad8e197cbd1e6",
+   "rom_bytes": 46148,
+   "sim_rom_init_sha256": "9c9effeb686a07e7d513b05c124c1b8c93128c71b6b02ed6d759e1d7056a25ff",
+   "symvec_sha256": "bbf24b91354491c96a5807d76a8427e2f74fb5263608ae389b1f485271e0b388",
+   "instructions": null,
+   "session_cycles": null,
+   "bit_exact": null,
+   "status": "VOID"
+  },
+  {
+   "build_id": "A3",
+   "source_sha256": "1b604eaf9d17240301c0dbe76e8343cae50147f88eb60b2e537f189dc66a8305",
+   "rom_bytes": 46148,
+   "sim_rom_init_sha256": "010b3fa0de0d9c4ca6fa27f95e9343a55718715b3444ab5ef6994ea62b4faa03",
+   "symvec_sha256": "df1569937a6002f33a3a19f973a610364c2f73b37dc065fcf69efba536c25501",
+   "instructions": null,
+   "session_cycles": null,
+   "bit_exact": null,
+   "status": "VOID"
+  }
+ ],
+ "precision": {
+  "f2_max_pairwise_pp": null,
+  "spread_pp": null,
+  "precision_pp": null,
+  "control_method": "none"
+ },
+ "frozen_evidence": [
+  {
+   "path": "S2/A/pairs.csv",
+   "sha256": "48efe5072b3b550299a468eff938fba46c20cf62c4bea6da9db3e3b62937bf57"
+  },
+  {
+   "path": "S2/A/controlled-method.md",
+   "sha256": "f47ba9931668e593aee3e4f549fc2b94f5ee5d3df3a29f1670d97bd8aa7c9f1b"
+  }
+ ],
+ "footprint_bytes": {
+  "work_root": 2605520723,
+  "delivery_S2": 12271
+ },
+ "no_running_processes": true,
+ "does_not_claim": [
+  "本包不产生收益",
+  "不等价于 S3 候选",
+  "symvec 相等只对同 T 同上下文成立"
+ ]
+}

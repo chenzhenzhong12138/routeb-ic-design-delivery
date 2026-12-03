@@ -1,0 +1,23 @@
+{
+ "q": "q08",
+ "member": "C",
+ "build_id": "C-T2",
+ "rom_bytes": 46436,
+ "prompt_tokens": 9,
+ "sim_rom_init_sha256": "e66e0e6275937257ab4e83a1c094c4a45f0dfa7b36e6e82deb90e147b903a69c",
+ "crc_tail": "7add2197",
+ "patch_sites": [
+  {
+   "rel": 648,
+   "rd": 11,
+   "imm_from": 9,
+   "imm_to": 9
+  },
+  {
+   "rel": 716,
+   "rd": 12,
+   "imm_from": 9,
+   "imm_to": 9
+  }
+ ]
+}

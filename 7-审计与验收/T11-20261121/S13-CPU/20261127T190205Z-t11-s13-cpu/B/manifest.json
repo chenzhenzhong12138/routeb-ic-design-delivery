@@ -1,0 +1,128 @@
+{
+ "schema_version": 1,
+ "task_id": "S13-B",
+ "run_id": "20261127T190205Z-s13-cpu",
+ "round": 1,
+ "role": "implementer",
+ "status": "static-only-unmeasured",
+ "compiled": false,
+ "measured": false,
+ "simulation_performed": false,
+ "frozen_at": "2026-11-28T03:56+08:00",
+ "parent_source": {
+  "path": "D:\\BaiduNetdiskDownload\\集成电路设计与分析-RouteB交付\\7-审计与验收\\T11-20261121\\M0-certification\\20261124T143319Z-t11-m0-certify\\B\\M0-candidate\\source\\M0_combined_nano.c",
+  "sha256": "c20ddd351584172293ea66ffab6a4b577c609b01653cbd4deb4a87e3f51284c0",
+  "lines": 270,
+  "bytes": 12413,
+  "read_only": true
+ },
+ "candidate_source": {
+  "path": "D:\\BaiduNetdiskDownload\\集成电路设计与分析-RouteB交付\\7-审计与验收\\relay-runs\\20261127T190205Z-s13-cpu\\src\\candidate\\M0_candidate.c",
+  "sha256": "8054299774836b01e247a03e80a81ce82c21436d35414147cfc6890444ad1d7a",
+  "lines": 318,
+  "bytes": 16141,
+  "copy_of_parent": true,
+  "lines_note": "行数按 wc -l 计：文件末尾有换行时 wc -l = split('\\n') 的元素数 − 1。父版 270 行、候选 318 行同口径（父版 12413 B 末尾有换行）。"
+ },
+ "source_sha256": {
+  "M0_source": "c20ddd351584172293ea66ffab6a4b577c609b01653cbd4deb4a87e3f51284c0",
+  "candidate": "8054299774836b01e247a03e80a81ce82c21436d35414147cfc6890444ad1d7a"
+ },
+ "patch": {
+  "path": "D:\\BaiduNetdiskDownload\\集成电路设计与分析-RouteB交付\\7-审计与验收\\relay-runs\\20261127T190205Z-s13-cpu\\src\\candidate\\candidate.diff",
+  "hunks": 4,
+  "lines": 91,
+  "diff_lines": 91,
+  "hunk_map": [
+   {
+    "hunk": 1,
+    "id": "M4",
+    "parent_lines": "91",
+    "candidate_lines": "91-103",
+    "unit_price_transferable": "int8->float+mul 子部分不可搬运",
+    "fix": "round1 D1：槽位改具名 id 映射（FINAL_NORM/ATTN_NORM/MOE_NORM 全覆盖），不再用 if(id<3)"
+   },
+   {
+    "hunk": 2,
+    "id": "M1",
+    "parent_lines": "236-237",
+    "candidate_lines": "248-278",
+    "unit_price_transferable": "可搬运（quantize 与 V0 逐字节相同）"
+   },
+   {
+    "hunk": 3,
+    "id": "M2",
+    "parent_lines": "249-251",
+    "candidate_lines": "290-295",
+    "unit_price_transferable": "可搬运（quantize 与 V0 逐字节相同）"
+   },
+   {
+    "hunk": 4,
+    "id": "M3",
+    "parent_lines": "262",
+    "candidate_lines": "306-310",
+    "unit_price_transferable": "不可搬运（V0 无 course_bf16_rne_bits 叶块）"
+   }
+  ],
+  "round_trip_verified": true,
+  "verified_note": "候选源 SHA 与字节数为落盘后实测；candidate.diff 可无损重放还原候选（本包机器校验通过）"
+ },
+ "touched_files": [
+  "src/candidate/M0_candidate.c",
+  "src/candidate/candidate.diff",
+  "tools/run_s13.sh",
+  "B/counts.csv",
+  "B/estimate.csv",
+  "B/cost-model.md",
+  "B/notes.md",
+  "B/manifest.json",
+  "B/protocol.md",
+  "B/resume.md"
+ ],
+ "notes_path": "B/notes.md",
+ "artifacts": {
+  "counts": "B/counts.csv",
+  "estimate": "B/estimate.csv",
+  "cost_model": "B/cost-model.md",
+  "notes": "B/notes.md",
+  "protocol": "B/protocol.md",
+  "resume": "B/resume.md",
+  "candidate": "src/candidate/M0_candidate.c",
+  "diff": "src/candidate/candidate.diff",
+  "run_script": "tools/run_s13.sh"
+ },
+ "markers": {
+  "[封存]": "S1/T-C/decomposition.md、S7-artifact12/A/runs/M0/q02|q06/run.json",
+  "[静态]": "本包从 M0 源(270行)、V0 源(214行)、rom12.py、archive/{02,06}/image-manifest.json 数出",
+  "[推算]": "前两者相乘/相除，公式写在 B/cost-model.md §3 与 B/estimate.csv 的 formula 列"
+ },
+ "not_performed": [
+  "未编译（本机无 riscv64-unknown-elf-gcc / make / objdump）",
+  "未运行任何仿真（WSL 被沙箱拒绝：Wsl/E_ACCESSDENIED，退出码 -1）",
+  "未跑 synth/place/route/STA",
+  "未改 .sv/.v",
+  "未写 验收结论.json、未更新任何 HTML",
+  "未删任何文件",
+  "未产生任何实测周期/指令/访存数字"
+ ],
+ "repair_round1": {
+  "round": 1,
+  "fail_items": [
+   "D1",
+   "D2",
+   "D3",
+   "D4",
+   "D5",
+   "D6"
+  ],
+  "all_fixed": true,
+  "fixed": {
+   "D1": "src/candidate/M0_candidate.c 第 91-103 行（表槽改具名 id：MINI_FINAL_NORM→0 / MINI_ATTN_NORM→1 / MINI_MOE_NORM→2）；B/estimate.csv M4 行；B/cost-model.md §3 末段；B/notes.md §1 hunk1 与新增 §1.1（头文件原文）",
+   "D2": "tools/run_s13.sh 锚点常量（ANCHOR_Q02/ANCHOR_Q06 全文）+ per-question digest 断言 + exit 1；B/protocol.md §3 第 1 条",
+   "D3": "B/protocol.md §2 锚点表 decode 改全精度（591624.3333333334 / 829660.3）+ 逐字复制说明与 run.json 行号出处",
+   "D4": "B/cost-model.md §1.1 标记改 [静态+反推] + §1.2 前脚注（13−(5−1)=9 算式与前提）",
+   "D5": "B/cost-model.md §2 rope 行 V0 54–70（M0 93–109）；B/notes.md 新增「行号口径」小节",
+   "D6": "B/manifest.json candidate_source.lines 318（wc -l 口径 + lines_note）；B/notes.md 头行 318 行"
+  }
+ }
+}

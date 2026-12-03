@@ -1,0 +1,16 @@
+{
+ "tag": "noise_port_q02",
+ "exit": 0,
+ "tokens": [
+  23,
+  52,
+  109,
+  4
+ ],
+ "steps": 4,
+ "instrs": 517419,
+ "cycles": 5096153,
+ "ipc": 0.102,
+ "status_line": "[VXDRV]   Q_SEQNUM=255 target=256 CP_CTRL=0x00000001 CP_STATUS=0x00000001 Q_ERROR=0x00000000",
+ "host_seconds": 38.77
+}

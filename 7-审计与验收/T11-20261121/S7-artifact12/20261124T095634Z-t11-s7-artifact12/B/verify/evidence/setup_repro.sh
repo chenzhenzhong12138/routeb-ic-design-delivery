@@ -1,0 +1,20 @@
+#!/bin/bash
+set -e
+RES="/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S7-artifact12/20261124T095634Z-t11-s7-artifact12"
+RUN="/mnt/d/RouteB-work/T11-S7-artifact12-20261124T095634Z-t11-s7-artifact12"
+MY="$RES/B/verify/repro/root"
+mkdir -p "$MY/build/A0/software/bios" "$MY/build/M0/software/bios" "$MY/images/q09" "$MY/out" "$MY/tools"
+cp -p "$RUN/build/A0/software/bios/bios.elf" "$RUN/build/A0/software/bios/bios.bin" "$MY/build/A0/software/bios/"
+cp -p "$RUN/build/M0/software/bios/bios.elf" "$RUN/build/M0/software/bios/bios.bin" "$MY/build/M0/software/bios/"
+cp -rp "$RUN/preflight" "$MY/preflight"
+chmod +x "$MY/preflight/Vsim"
+cp -p $RUN/images/q09/*.init "$MY/images/q09/"
+cp -p "$RUN/tools/norm_console.py" "$RUN/tools/rom12.py" "$MY/tools/"
+echo "--- identity of my own copies"
+sha256sum "$MY/preflight/Vsim" "$MY/build/A0/software/bios/bios.bin" "$MY/build/M0/software/bios/bios.bin"
+echo "--- pgrep before"
+pgrep -x -c Vsim || true
+echo "--- regenerate q09 ROM with my own copy of rom12.py"
+python3 "$MY/tools/rom12.py" --root "$MY" --bid A0 --questions 09 --out "$MY/build/A0/rom"
+python3 "$MY/tools/rom12.py" --root "$MY" --bid M0 --questions 09 --out "$MY/build/M0/rom"
+sha256sum "$MY/build/A0/rom/q09.init" "$MY/build/M0/rom/q09.init"

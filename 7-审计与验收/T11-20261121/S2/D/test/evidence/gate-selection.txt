@@ -1,0 +1,29 @@
+# F2 三个 gate 逐条复算（tester-d，数值全部回源到冻结文件）
+
+G-L1  r2_ibus >= 0.50 且 pin_feasible == yes
+  r2        = 0.969287      <- S2/C/results.json#ibus.r2      ; 0.969287 >= 0.50 -> 过
+  pin_feasible = "no"       <- S2/C/results.json#feasibility.pin_feasible.value （derivation: ①yes ②yes ③no -> 合判 no）
+  pin_knobs = "no"          <- 同文件 #feasibility.pin_knobs.value（-falign-functions=64 与 V0 逐位相同 = NOOP）
+  => gate 合判 FAIL -> L1 淘汰（判据式写对：两个子项一个过一个不过）
+
+G-L2  div_share >= 0.20 且 bit_exact_div_free == yes
+  div_share = 0.140461 = 14.0461%  <- S2/C/results.json#div.div_share ; 14.0461% < 20% -> 不过
+  bit_exact_div_free = "yes"       <- S2/C/results.json#feasibility.bit_exact_div_free.value（仅 1 build/1 用例的经验事实）
+  => gate 合判 FAIL -> L2 淘汰（SC2）
+
+G-L3  17.10 x 30% >= 2 x precision_paired
+  17.10 x 0.30 = 5.1300 ; 2 x 0.0066 = 0.0132
+  5.1300 >= 0.0132 -> 过（余量 5.1168）
+  precision_paired = 0.0066 <- S2/A/pairs.csv#pp_delta_in_pair spread：max(-1.7295)-min(-1.7361) = 0.0066
+  p3 份额 = 7.36 + 9.74 = 17.10 <- S1/T-C/results.json#passB.blocks[p3_expert1 / p3_expert2].share_pct
+  => gate PASS -> L3 幸存
+
+G-M  ceiling_pp >= 2 x precision = 0.0132
+  L1 13.3134 / L2 4.8108 / L3 5.1300 全部 >= 0.0132 -> 量级门全过（不改变结论）
+
+# F3 选择四步（plan §4.4）
+① 淘汰 gate_status != pass：L1(G-L1 pin_feasible=no)、L2(G-L2/SC2 14.0461%<20%) -> 剩 L3        [decision.md §3.1]
+② 幸存者取 ceiling 最大：唯一幸存 L3，5.1300                                             [§3.2]
+③ 前两名差 <= 0.5pp -> L3>L1>L2：不触发（仅 1 名）；稳健性 |5.1300-4.8108| = 0.3192 <= 0.5，即使 L2 幸存仍取 L3 [§3.3]
+④ 全淘汰 -> NONE：不成立（有幸存者），D 明写"不写 NONE"                                  [§3.4]
+结论 = L3（5.1300 pp，敏感性 6.1663 pp）  OK

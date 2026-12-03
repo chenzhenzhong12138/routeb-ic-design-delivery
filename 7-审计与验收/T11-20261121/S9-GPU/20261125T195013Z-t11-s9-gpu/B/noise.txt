@@ -1,0 +1,8 @@
+# command=比较 B/runs/noise_port_q02（父版 port_q02 同一二进制、同一镜像、同一命令重复一次）与 A/runs/port_q02
+用途：取本轮噪声 R，仅用于门槛，不作收益依据
+A/runs/port_q02        cycles=5096153 instrs=517419
+B/runs/noise_port_q02  cycles=5096153 instrs=517419
+|dcycles|=0  |dinstrs|=0  R_pct=0.000000%
+tokenlines 逐位一致=true（4 行）
+结论：R=0，确定性成立；判据退化为「严格下降 + ≥0.10%」
+注：q06 未单独重跑（预算限制）；同一二进制/镜像/链路，按同一定性确定性处理，q06 已知 A 与 B 父版数值可互校

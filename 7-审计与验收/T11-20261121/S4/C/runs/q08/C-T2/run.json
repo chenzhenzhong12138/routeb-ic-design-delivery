@@ -1,0 +1,135 @@
+{
+ "steps": [
+  {
+   "step": 0,
+   "token": 67,
+   "elapsed": 3674803
+  },
+  {
+   "step": 1,
+   "token": 69,
+   "elapsed": 4407082
+  },
+  {
+   "step": 2,
+   "token": 84,
+   "elapsed": 5159031
+  },
+  {
+   "step": 3,
+   "token": 97,
+   "elapsed": 5928324
+  },
+  {
+   "step": 4,
+   "token": 90,
+   "elapsed": 6718973
+  },
+  {
+   "step": 5,
+   "token": 56,
+   "elapsed": 7534610
+  },
+  {
+   "step": 6,
+   "token": 71,
+   "elapsed": 8368549
+  },
+  {
+   "step": 7,
+   "token": 51,
+   "elapsed": 9228312
+  },
+  {
+   "step": 8,
+   "token": 82,
+   "elapsed": 10108244
+  },
+  {
+   "step": 9,
+   "token": 8,
+   "elapsed": 11007726
+  },
+  {
+   "step": 10,
+   "token": 4,
+   "elapsed": 11927926
+  }
+ ],
+ "ops": {
+  "1": 193308,
+  "2": 412465,
+  "3": 1774494
+ },
+ "cpu": {
+  "status": 0,
+  "count": 11,
+  "cycles": 11928157,
+  "instructions": 6644399,
+  "ibus_bytes": 4109216,
+  "dbus_bytes": 1650058,
+  "dma_bytes": 0
+ },
+ "complete": {
+  "count": "11",
+  "p1": "1",
+  "p2": "10",
+  "p3": "38"
+ },
+ "complete_line": "STUDENT_NATIVE_CPU_COMPLETE count=11 p1=1 p2=10 p3=38",
+ "wall_s": 35.0,
+ "pgrep_before": "0",
+ "pgrep_after": "0",
+ "digest": "57d5ba63ff45789e354b95e33ac6a4f33319e4c295c2acadc828b131ece438e2",
+ "n_token": 11,
+ "n_hidden": 176,
+ "n_logits": 2816,
+ "anomaly": [],
+ "readmem_notfound": 0,
+ "tokens": [
+  [
+   0,
+   67
+  ],
+  [
+   1,
+   69
+  ],
+  [
+   2,
+   84
+  ],
+  [
+   3,
+   97
+  ],
+  [
+   4,
+   90
+  ],
+  [
+   5,
+   56
+  ],
+  [
+   6,
+   71
+  ],
+  [
+   7,
+   51
+  ],
+  [
+   8,
+   82
+  ],
+  [
+   9,
+   8
+  ],
+  [
+   10,
+   4
+  ]
+ ]
+}

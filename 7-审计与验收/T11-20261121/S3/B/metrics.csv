@@ -1,0 +1,7 @@
+context,member,build_id,ttft_cycles,per_token_decode_x100,session_cycles,metric_primary,n_tokens
+matmul,C,C-matmul,3948902,82794025,7260890,session,5
+matmul,A,A-matmul,3716603,80233850,6926184,session,5
+norm,C,C-norm,3947412,82773875,7258594,session,5
+norm,A,A-norm,3715052,80216250,6923929,session,5
+rope,C,C-rope,3911216,82190525,7199064,session,5
+rope,A,A-rope,3678993,79631250,6864470,session,5

@@ -1,0 +1,23 @@
+{
+  "identical": true,
+  "steps": 4,
+  "first_diffs": [],
+  "tokens": [
+    23,
+    52,
+    109,
+    4
+  ],
+  "tokens_b": [
+    23,
+    52,
+    109,
+    4
+  ],
+  "sha_a": "253324a5fc261e0c2bfd39fc513f8a293d2b7ba351d5515ee24fdbcc8694cee2",
+  "sha_b": "253324a5fc261e0c2bfd39fc513f8a293d2b7ba351d5515ee24fdbcc8694cee2",
+  "a_path": "/home/czz/t9/out/host/parent-q00.txt",
+  "b_path": "/home/czz/t9/out/host/candidate-q00.txt",
+  "steps_a": 4,
+  "steps_b": 4
+}

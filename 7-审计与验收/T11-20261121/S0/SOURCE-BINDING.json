@@ -1,0 +1,187 @@
+{
+  "schema": "routeb.source-binding/1",
+  "task": "T11-20261121 · S0",
+  "created_utc": "2026-11-21T06:14:03Z",
+  "workspace_root": "D:\\BaiduNetdiskDownload\\集成电路设计与分析-RouteB交付",
+  "scope": "只读来源绑定。执行并落盘 4 类命令（版本 / 二进制 SHA / git rev-parse HEAD / git status --porcelain），未编译、未跑仿真、未改任何 .sv/.v、未新增硬件身份。",
+  "conventions": {
+    "hash": "SHA-256，小写十六进制，PowerShell Get-FileHash -Algorithm SHA256",
+    "size_units": "字节；GB=10^9 B，GiB=2^30 B",
+    "relative_paths_are_relative_to": "workspace_root"
+  },
+  "gpu": {
+    "platform": "GPU · Vortex · RTLSIM（性能口径后端）",
+    "tool": {
+      "name": "Verilator",
+      "version_string": "Verilator 5.050 2026-07-01 rev v5.050",
+      "version_capture_file": "7-审计与验收/T11-20261121/S0/binding/gpu-verilator-version.txt",
+      "command": "wsl -d Ubuntu-24.04 -- /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/verilator/bin/verilator --version",
+      "install_root": "9-GPU复现/tools/verilator",
+      "launcher": {
+        "path": "9-GPU复现/tools/verilator/bin/verilator",
+        "bytes": 32093,
+        "sha256": "fb2cc573b1055cf096c90e1efc9966fe56bdb4b265c83590cf2a49f7a0defcdf"
+      },
+      "binary": {
+        "path": "9-GPU复现/tools/verilator/bin/verilator_bin",
+        "bytes": 19505384,
+        "sha256": "40a25f2221a514b53ccf4f1ca459f3b9f3060cb0bafd1d8b8f41016664c90586"
+      },
+      "cross_reference": "两个 SHA 与 B-REPORT §4 记录的 fb2cc573…/40a25f22… 一致，因此该安装树就是产出封存 GPU 产物的那一份工具"
+    },
+    "source": {
+      "repo": "9-GPU复现/vortex",
+      "head": "b8c5a24336026d9d029a67197160eee6b017f262",
+      "head_date": "2026-09-30 02:22:25 -0700",
+      "head_subject": "Merge branch 'master' of https://github.com/vortexgpgpu/vortex",
+      "head_capture_file": "7-审计与验收/T11-20261121/S0/binding/gpu-vortex-head.txt",
+      "status_porcelain": {
+        "capture_file": "7-审计与验收/T11-20261121/S0/binding/gpu-vortex-status-porcelain.txt",
+        "lines": 2430,
+        "modified": 2430,
+        "deleted": 0,
+        "untracked": 0,
+        "interpretation": "2430 行全部为 ' M'；git diff --stat / --numstat 均为空（0 行内容差异），core.autocrlf=true、core.fileMode=false。判定为 Windows 检出后索引 lstat/行尾规范化造成的脏标记，工作树内容与 HEAD 一致；原始 2430 行已原样落盘。"
+      },
+      "content_diff_lines": 0,
+      "config_flags": [
+        "-DVX_CFG_XLEN=32",
+        "-DNUM_CORES=1",
+        "-DNUM_WARPS=2",
+        "-DNUM_THREADS=4",
+        "-DFPU_TYPE=STD",
+        "-DTCU_TYPE_TFR",
+        "-DNDEBUG",
+        "-DPERF_ENABLE",
+        "VM_TRACE=0"
+      ],
+      "config_source": "7-审计与验收/T9-20261120/B/B-REPORT.md §4（与 T8 冻结配置一致）"
+    },
+    "artifacts": [
+      {
+        "path": "9-GPU复现/rtlsim-optimization/librtlsim.so",
+        "bytes": 2138824,
+        "sha256": "81028debeff2b9cd2ec1158701f868c27b681cb682b65fc3e997fee38bdc0e8c",
+        "matches_b_report": true,
+        "note": "B-REPORT §4 记录的 81028deb… 即此文件"
+      },
+      {
+        "path": "9-GPU复现/rtlsim-optimization/libvortex-rtlsim.so",
+        "bytes": 107528,
+        "sha256": "83114d4ca894d95510bda45b1da3d872923f0fde534cc3f6c5eadf0b293a11cf",
+        "matches_b_report": true
+      },
+      {
+        "path": "8-本轮实验/GPU同硬件全1000-20261108/replay-source-and-binary/librtlsim.so",
+        "bytes": 6135520,
+        "sha256": "1a868cd647315fdb9c451db89be4a5b785a8dff13494fc39178893c403ea0fd1",
+        "note": "整机1000条/候选板/整机协议/DMA重建共用此 SHA"
+      },
+      {
+        "path": "8-本轮实验/GPU完整候选板-20261109/source-and-apps/librtlsim.so",
+        "bytes": 6135520,
+        "sha256": "1a868cd647315fdb9c451db89be4a5b785a8dff13494fc39178893c403ea0fd1"
+      },
+      {
+        "path": "8-本轮实验/GPU适配器协议-20261105/…（整机协议门）",
+        "bytes": null,
+        "sha256": "d3eb74268f4504ab72e86be63571bc65966afec7a8cbf426187addc892b8fb81",
+        "note": "8-本轮实验/GPU整机协议-20261108/replay-source-and-binary/librtlsim.so"
+      },
+      {
+        "path": "9-GPU复现/host-simulation-o3/build-source/librtlsim.so",
+        "bytes": 6204168,
+        "sha256": "783385541b15c8952b8401deb66d0555c23d86307b779ce871829d93ce3b2d7f",
+        "note": "宿主 -O3 构建（仅影响宿主耗时，不作目标性能口径）"
+      }
+    ],
+    "verdict": "SOURCE_BOUND",
+    "verdict_note": "工具（版本+launcher SHA+bin SHA）、源码（commit+内容 diff=0）、产物（librtlsim.so SHA）三环齐备，且与 B-REPORT §4 记录逐项一致。"
+  },
+  "cpu": {
+    "platform": "CPU · VexRiscv RV32IM · CourseSimSoC（LiteX+Verilator Vsim）· 128 KiB ROM",
+    "tool": {
+      "name": "Verilator",
+      "version_string": "Verilator 5.040 2025-08-30 rev UNKNOWN.REV",
+      "version_capture_file": "7-审计与验收/T11-20261121/S0/binding/cpu-verilator-version.txt",
+      "command": "wsl -d Ubuntu-24.04 -- /mnt/d/.../9-GPU复现/tools/verilator-5.040/bin/verilator --version",
+      "install_root": "9-GPU复现/tools/verilator-5.040",
+      "launcher": {
+        "path": "9-GPU复现/tools/verilator-5.040/bin/verilator",
+        "bytes": 27046,
+        "sha256": "491c95e1a949a3df1f370c9d39318e159d08b246edf4363fb42d05ea88f74dbe"
+      },
+      "binary": {
+        "path": "9-GPU复现/tools/verilator-5.040/bin/verilator_bin",
+        "bytes": 17892800,
+        "sha256": "2b21379faf14b4557cb074d0f979cdfcdff96defad3440ef7bf8bbd649d94951"
+      },
+      "cross_reference": "launcher SHA 与封存 status.json 的 verilator_launcher_sha256(491c95e1…) 一致；版本串与 verilator_version 字段逐字相同",
+      "recorded_path_no_longer_exists": "/root/.cache/routeb-protocol-tools/verilator-5.040/bin/verilator（WSL 侧已不存在）；同一 launcher 的副本存于工作树，SHA 相同"
+    },
+    "git": {
+      "repository": false,
+      "probe": "git -C student-mini-v1-cpu-gpu rev-parse HEAD → fatal: not a git repository；工作区根目录亦无 .git",
+      "consequence": "CPU 侧不存在 commit 型身份，改用内容寻址（下列 SHA 链）替代；这是与 GPU 侧的口径差异，不是缺证。"
+    },
+    "identity": {
+      "candidate_variant": "stride_rne15",
+      "candidate_source": {
+        "path": "8-本轮实验/nano-fixedrom-final-stride_rne15-1794285560216420872/student_mini_native_nano.c",
+        "bytes": 232,
+        "sha256": "b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b",
+        "bytes_note": "232 行"
+      },
+      "parent_source": {
+        "path": "8-本轮实验/nano-fixedrom-baseline-1794284177187099883/student_mini_native_nano.c",
+        "bytes": 214,
+        "sha256": "3d45d0a4587ebcc0489f97835dd874781648d9c4561bbe0e044ad8e197cbd1e6"
+      },
+      "simulator": {
+        "path": "8-本轮实验/nano-fixedrom-final-stride_rne15-1794285560216420872/soc/gateware/obj_dir/Vsim",
+        "bytes": 11848488,
+        "sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+        "note": "18 个变体目录中的 Vsim 同 SHA，硬件模型唯一"
+      },
+      "rtl_wrapper": {
+        "path": "8-本轮实验/nano-fixedrom-final-stride_rne15-1794285560216420872/soc/gateware/sim.v",
+        "sha256": "716f9d6606a49f6a3376c98a48c01f1e719ce7e5c427d3061345e49707a2a151",
+        "note": "与基线的差异仅为 4 行自动生成时间戳注释"
+      },
+      "model_checkpoint": {
+        "path": "student-mini-v1-cpu-gpu/sources/build/student-mini/native-nano/876398eac822028468e275044f350988a847429d5c3a2f3aed2be1e74ca47572/ptq.npz",
+        "bytes": 15483,
+        "sha256": "809472c0b65cab930dbf05254f23bf6dd4a13f3b6b6ee76f08e4c086a9446b74",
+        "duplicate_locations": 3
+      },
+      "rom": {
+        "capacity_bytes": 131072,
+        "rom_init_words": 11499,
+        "bios_bytes": 45996,
+        "bios_sha256": "026855f44d763dc68b8db1af2666a915f9da50cdc6d4427844bad39a1909f248"
+      },
+      "build_script_sha256": "f6af2ed247c2dcc407adadc50f392c593c581c110fd5c5782cd6e4b0499cd905",
+      "fp_flags": [
+        "-ffp-contract=off",
+        "-fno-fast-math"
+      ],
+      "build_jobs": 2
+    },
+    "verdict": "SOURCE_BOUND_BY_CONTENT",
+    "verdict_note": "工具身份可现场复现（版本串+SHA 双证）；源码/模型/ROM/仿真器用内容 SHA 绑定。无 commit 可用，已如实记录。"
+  },
+  "gaps": [
+    "CPU status.json 记录的 python_executable=/home/camellia/socai/.../.venv/bin/python 在当前 WSL 不存在；等价 venv 在工作树内（S0 后被移入冷存，可由 setup.sh 重建）。",
+    "student-mini-v1-cpu-gpu/sources/scripts/run_student_mini_cpu.py 的默认 verilator 已被改为环境变量 + /usr/bin/verilator（5.020），与封存运行使用的 5.040 不同；复跑 CPU 算子必须显式设 COURSE_VERILATOR_BIN。",
+    "GPU 侧 9-GPU复现/vortex 是 Windows 参考副本；封存运行在 WSL 的 ~ 副本上完成，两者以同一 commit b8c5a243 与空 diff 对齐。",
+    "B-REPORT §4 提到的 /tmp/routeb-verilator 符号链接仍不存在；本文件用工作树内的 5.050 树（SHA 一致）替代该环。"
+  ],
+  "reverify_commands": [
+    "wsl -d Ubuntu-24.04 -- /mnt/d/<ROOT>/9-GPU复现/tools/verilator/bin/verilator --version   # 期望 Verilator 5.050 2026-07-01 rev v5.050",
+    "Get-FileHash -Algorithm SHA256 -LiteralPath '<ROOT>\\9-GPU复现\\tools\\verilator\\bin\\verilator_bin'   # 期望 40a25f22…",
+    "git -C '<ROOT>\\9-GPU复现\\vortex' rev-parse HEAD                                                      # 期望 b8c5a243…",
+    "git -C '<ROOT>\\9-GPU复现\\vortex' status --porcelain                                                  # 期望 2430 行 ' M'；git diff --stat 为空",
+    "Get-FileHash -Algorithm SHA256 -LiteralPath '<ROOT>\\9-GPU复现\\rtlsim-optimization\\librtlsim.so'      # 期望 81028deb…",
+    "wsl -d Ubuntu-24.04 -- /mnt/d/<ROOT>/9-GPU复现/tools/verilator-5.040/bin/verilator --version          # 期望 Verilator 5.040 2025-08-30 rev UNKNOWN.REV"
+  ]
+}

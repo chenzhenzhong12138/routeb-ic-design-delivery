@@ -1,0 +1,10 @@
+chain,item,path,sha256,bytes,note
+baseline,source,8-本轮实验/nano-fixedrom-baseline-1794284177187099883/student_mini_native_nano.c,3d45d0a4587ebcc0489f97835dd874781648d9c4561bbe0e044ad8e197cbd1e6,10684,tester 实算；与 profile §4/status.json 一致
+baseline,bios.bin,同上/soc/software/bios/bios.bin,a785f1420368fbb5ba5932d17654975dd83fc5a1dbd9b1e8b01d8f71e823a59c,46020,tester 实算
+baseline,Vsim,同上/soc/gateware/obj_dir/Vsim,aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf,11848488,tester 实算；二进制在包内（推翻 B/ 的"仅声明"）
+baseline,sim_rom.init,同上/soc/gateware/sim_rom.init,495d1ebdc636a907d198147ce83072ba0a7e57c52eeaef2639b38bac0abfc9c1,103545,仅登记，无冻结期望值
+C0,source,D:\RouteB-work\T11-S7-followup-20261124T071008Z-t11-s7-followup\src\combo_nano.c,b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b,11195,tester 实算；B/identity.csv 原为 NA
+C0,bios.bin,同上/build/C0/software/bios/bios.bin,026855f44d763dc68b8db1af2666a915f9da50cdc6d4427844bad39a1909f248,45996,tester 实算
+V5,source,同上/src/V5_nano.c,1f8ade4eadbb6009c466a695760062801c0de76627d696b760fcc12423883512,11721,tester 实算；B/identity.csv 原为 NA
+V5,bios.bin,同上/build/A0/software/bios/bios.bin,125210f59af14f930acec3062b48bfde68f949963d0f8c5d964564ef5cab177b,46132,tester 实算
+archive,Vsim,D:\RouteB-work\T11-S7-artifact12-20261124T095634Z-t11-s7-artifact12\preflight\Vsim,aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf,11848488,tester 实算；与 baseline 包内 obj_dir/Vsim 同 SHA

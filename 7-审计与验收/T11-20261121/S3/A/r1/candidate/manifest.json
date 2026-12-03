@@ -1,0 +1,49 @@
+{
+ "schema_version": 1,
+ "task_id": "S3-A",
+ "round": 1,
+ "status": "BLOCKED",
+ "blocked_code": "G2_and_G3",
+ "frozen_at": "2026-11-22T10:39:49Z",
+ "workroot": "/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付",
+ "work_root": "/mnt/d/RouteB-work/T11-20261121-S3",
+ "candidate": {
+  "build_id": "V5",
+  "touched_files": [
+   "course/software/student_mini_native_nano.c"
+  ],
+  "source_sha256": {
+   "course/software/student_mini_native_nano.c": "1f8ade4eadbb6009c466a695760062801c0de76627d696b760fcc12423883512",
+   "course/software/operator_scalar.c": "0033aeca594b264570c6d4ddfd03d11bb4c3c69e7d3b6238970a4120c065c910"
+  },
+  "control_source_sha256": {
+   "course/software/student_mini_native_nano.c": "b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b"
+  },
+  "binary_sha256": "125210f59af14f930acec3062b48bfde68f949963d0f8c5d964564ef5cab177b",
+  "image_sha256": "0ffa4842ef09b27c9fc1b526eb7b5b2a5370e4eeb37abd0c879e9d07a93f6ff9",
+  "build_command": "S3_REBUILD_OURS=1 make -j8 COURSE_ROOT=<build>/course COURSE_NATIVE_IMAGE_DIR=<image> (cwd=<build>/software/bios)",
+  "diff_lines": 36
+ },
+ "gates": {
+  "G1_bit_exact": true,
+  "G2_delta_instr": -138687,
+  "G2_pass": false,
+  "G3_expert_bytes": 684,
+  "G3_control_expert_bytes": 548,
+  "G3_bios": 46132,
+  "G3_pass": false,
+  "G4": "not_run"
+ },
+ "frozen_evidence": {
+  "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "count": "5",
+  "p1": 1,
+  "p2": 4,
+  "p3": 26,
+  "session": 6661785,
+  "op3": 880489
+ },
+ "no_running_processes": true,
+ "notes_path": "A/r1/candidate/notes.md",
+ "delivery_bytes_total": 16232
+}

@@ -1,0 +1,23 @@
+{
+ "q": "q10",
+ "member": "A",
+ "build_id": "A-T",
+ "rom_bytes": 46228,
+ "prompt_tokens": 10,
+ "sim_rom_init_sha256": "666f3090446bf055df38ffcc5cd7811aa101b781029ea3e1659d3e39de326061",
+ "crc_tail": "56c96777",
+ "patch_sites": [
+  {
+   "rel": 648,
+   "rd": 11,
+   "imm_from": 9,
+   "imm_to": 10
+  },
+  {
+   "rel": 716,
+   "rd": 12,
+   "imm_from": 9,
+   "imm_to": 10
+  }
+ ]
+}

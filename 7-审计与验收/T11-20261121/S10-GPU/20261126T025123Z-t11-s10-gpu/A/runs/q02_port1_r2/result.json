@@ -1,0 +1,20 @@
+{
+ "tag": "q02_port1_r2",
+ "exit": 0,
+ "tokens": [
+  23,
+  52,
+  109,
+  4
+ ],
+ "steps": 4,
+ "instrs": 509495,
+ "cycles": 5007746,
+ "ipc": 0.102,
+ "status": 0,
+ "status_count": 4,
+ "complete_count": 4,
+ "status_line": "STUDENT_NATIVE_GPU status=0 count=4",
+ "complete_line": "STUDENT_NATIVE_GPU_COMPLETE count=4",
+ "host_seconds": 39.37
+}

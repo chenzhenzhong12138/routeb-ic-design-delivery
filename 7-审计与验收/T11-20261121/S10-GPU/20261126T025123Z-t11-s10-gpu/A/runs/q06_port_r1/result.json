@@ -1,0 +1,27 @@
+{
+ "tag": "q06_port_r1",
+ "exit": 0,
+ "tokens": [
+  67,
+  69,
+  84,
+  97,
+  90,
+  56,
+  71,
+  51,
+  82,
+  8,
+  4
+ ],
+ "steps": 11,
+ "instrs": 1778038,
+ "cycles": 17630449,
+ "ipc": 0.101,
+ "status": 0,
+ "status_count": 11,
+ "complete_count": 11,
+ "status_line": "STUDENT_NATIVE_GPU status=0 count=11",
+ "complete_line": "STUDENT_NATIVE_GPU_COMPLETE count=11",
+ "host_seconds": 139.6
+}

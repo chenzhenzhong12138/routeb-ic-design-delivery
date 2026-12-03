@@ -1,0 +1,172 @@
+{
+ "main_18bit": [
+  {
+   "C": "0x9E1790",
+   "hi": 258064,
+   "evaluated": 516129,
+   "diff_value": 0,
+   "diff_bits": 0,
+   "first": null
+  },
+  {
+   "C": "0xA80BC3",
+   "hi": 258064,
+   "evaluated": 516129,
+   "diff_value": 0,
+   "diff_bits": 0,
+   "first": null
+  }
+ ],
+ "corner_up_to_2p18": [
+  {
+   "C": "0x9E1790",
+   "hi": 262144,
+   "evaluated": 524289,
+   "diff_value": 0,
+   "diff_bits": 0,
+   "first": null
+  },
+  {
+   "C": "0xA80BC3",
+   "hi": 262144,
+   "evaluated": 524289,
+   "diff_value": 0,
+   "diff_bits": 0,
+   "first": null
+  }
+ ],
+ "claimed_wrong_bound_256x127x127": [
+  {
+   "C": "0x9E1790",
+   "hi": 4129024,
+   "evaluated": 8258049,
+   "diff_value": 50,
+   "diff_bits": 50,
+   "first": {
+    "acc": -4125535,
+    "v5": "c39c",
+    "v6": "c39b"
+   }
+  },
+  {
+   "C": "0xA80BC3",
+   "hi": 4129024,
+   "evaluated": 8258049,
+   "diff_value": 62,
+   "diff_bits": 62,
+   "first": {
+    "acc": -4105800,
+    "v5": "c3a4",
+    "v6": "c3a5"
+   }
+  }
+ ],
+ "control_constant_perturbation": [
+  {
+   "base": "0x9E1790",
+   "perturbations_with_diff": 20,
+   "detail": [
+    {
+     "C": "0x9E1792",
+     "diff_value": 6,
+     "first": {
+      "acc": -239606,
+      "v5": "c190",
+      "v6": "c191"
+     }
+    },
+    {
+     "C": "0x9E1793",
+     "diff_value": 4,
+     "first": {
+      "acc": -167890,
+      "v5": "c14a",
+      "v6": "c14b"
+     }
+    },
+    {
+     "C": "0x9E1794",
+     "diff_value": 6,
+     "first": {
+      "acc": -196908,
+      "v5": "c16e",
+      "v6": "c16d"
+     }
+    }
+   ]
+  },
+  {
+   "base": "0xA80BC3",
+   "perturbations_with_diff": 18,
+   "detail": [
+    {
+     "C": "0xA80BC4",
+     "diff_value": 2,
+     "first": {
+      "acc": -170425,
+      "v5": "c15a",
+      "v6": "c15b"
+     }
+    },
+    {
+     "C": "0xA80BC5",
+     "diff_value": 4,
+     "first": {
+      "acc": -237893,
+      "v5": "c198",
+      "v6": "c199"
+     }
+    },
+    {
+     "C": "0xA80BC6",
+     "diff_value": 4,
+     "first": {
+      "acc": -135326,
+      "v5": "c12e",
+      "v6": "c12d"
+     }
+    }
+   ]
+  }
+ ],
+ "control_other_constants": [
+  {
+   "C": "0xFFFFFF",
+   "diff_value": 0,
+   "first": null
+  },
+  {
+   "C": "0xAAAAAB",
+   "diff_value": 1064,
+   "first": {
+    "acc": -255744,
+    "v5": "c1a6",
+    "v6": "c1a7"
+   }
+  },
+  {
+   "C": "0xD3A1B7",
+   "diff_value": 0,
+   "first": null
+  },
+  {
+   "C": "0x800001",
+   "diff_value": 0,
+   "first": null
+  },
+  {
+   "C": "0xB7A1C9",
+   "diff_value": 10,
+   "first": {
+    "acc": -136688,
+    "v5": "c140",
+    "v6": "c13f"
+   }
+  },
+  {
+   "C": "0x9B9B9B",
+   "diff_value": 0,
+   "first": null
+  }
+ ]
+}

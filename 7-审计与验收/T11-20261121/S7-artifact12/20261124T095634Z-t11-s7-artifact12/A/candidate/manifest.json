@@ -1,0 +1,99 @@
+{
+ "schema_version": 1,
+ "task_id": "S7A-12q",
+ "run_id": "20261124T095634Z-t11-s7-artifact12",
+ "frozen_at": "2026-11-24T18:29:50+08:00",
+ "workroot": "D:/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付",
+ "candidate": {
+  "touched_files": [],
+  "touched_files_note": "本轮不产生新候选源码；被比较的两件是固定可执行件 A0=V5_nano.c（1f8ade4e…）与 M0=combined_nano.c（c20ddd35…），源码一字未改",
+  "source_sha256": {
+   "D:/RouteB-work/T11-S7-followup-20261124T071008Z-t11-s7-followup/src/V5_nano.c": "1f8ade4eadbb6009c466a695760062801c0de76627d696b760fcc12423883512",
+   "D:/RouteB-work/T11-S7-followup-20261124T071008Z-t11-s7-followup/src/combined_nano.c": "c20ddd351584172293ea66ffab6a4b577c609b01653cbd4deb4a87e3f51284c0"
+  },
+  "image_sha256": "5aa7a54dcdb66845f60668ebbcc54218fb7d1c0fd7ce344b8f4472fca7d26432",
+  "image_note": "M0 = V5+量化复用叠加版 bios.bin（46,332 B）；对照件 A0 bios.bin = 125210f59af14f930acec3062b48bfde68f949963d0f8c5d964564ef5cab177b（46,132 B）",
+  "binary_sha256": "5aa7a54dcdb66845f60668ebbcc54218fb7d1c0fd7ce344b8f4472fca7d26432",
+  "build_command": "不重新构建：直接只读复用 D:/RouteB-work/T11-S7-followup-20261124T071008Z-t11-s7-followup/build/{A0,M0}/software/bios/{bios.elf,bios.bin}；本轮只生成逐题 ROM（tools/rom12.py --root RUN --bid {A0,M0} --questions 00..11）",
+  "diff_lines": 0
+ },
+ "frozen_evidence": [
+  {
+   "path": "freeze-12q.md",
+   "sha256": "5f8bfdea89d09be37abfbf275bb478d2a7963001f4ff44bc15b4d1f7f07816e8"
+  },
+  {
+   "path": "A/preflight.md",
+   "sha256": "44743e6ca3ac7e205dc33c15bfee7d85b23850237ee3703aa43a5b60d066f870"
+  },
+  {
+   "path": "A/identity.md",
+   "sha256": "c8b3a3bf8ac65f9cd576e2d6e342021da6a4b06720adb55678402145d0425585"
+  },
+  {
+   "path": "A/builds.csv",
+   "sha256": "41e72d7ebe6b03130976631f0e2bc33cc8636f478a7b5b5575609f749d7815ce"
+  },
+  {
+   "path": "A/bind12.csv",
+   "sha256": "fc147ea3c892dfe53b63510698127bdf790c48217bc1646a112744aabaddf232"
+  },
+  {
+   "path": "A/reuse-audit.csv",
+   "sha256": "5137d7897bac446b49a17aea577c63c08f2ea1e114d1374c81634bb7785981cd"
+  },
+  {
+   "path": "A/runlog.csv",
+   "sha256": "0fd905fbd0dd421967e6284c285720a4d8a73332fe97b27daa2451e9edf179d0"
+  },
+  {
+   "path": "A/pairs.csv",
+   "sha256": "bcd3c2392224743075e35377421462b4b3c473b7084ba5271008f5a88d37e524"
+  },
+  {
+   "path": "A/per-question.csv",
+   "sha256": "cfcad28fce53e00ac19914084e8f43990fc8825ac2ec5e6c6c0fa104c0b7c02e"
+  },
+  {
+   "path": "A/valid.csv",
+   "sha256": "e73c36d33c576da1b5344b09e31cee2a49f2cb15b3072a41517ff70b98026522"
+  },
+  {
+   "path": "A/results.json",
+   "sha256": "36197a74a27bc6635d3ee06efda8842eaee2a3914659ae328d35cde915705708"
+  },
+  {
+   "path": "A/voided.csv",
+   "sha256": "a3e691271fa9475131fdf3e8f574ef96f7b5fe317cae7e2c7cbfebf3af6c631b"
+  },
+  {
+   "path": "A/candidate/notes.md",
+   "sha256": "9c83621865163bcfb369e890024eb6c2c99a216925c566b408942bedb9796035"
+  }
+ ],
+ "no_running_processes": true,
+ "tokens": [
+  0
+ ],
+ "notes_path": "A/candidate/notes.md",
+ "measurement": {
+  "design": "A0（V5 裸建件）vs M0（V5+量化复用叠加版裸建件），12 题固定题面，逐题串行交替，整件整体运行表现",
+  "runs_total": 24,
+  "runs_fresh": 20,
+  "runs_reuse": 4,
+  "voided": 0,
+  "mean_r_pct": 10.5537,
+  "median_r_pct": 10.7142,
+  "min_r_pct": 9.0134,
+  "min_q": "q08",
+  "regressions": [],
+  "j1_j5": [
+   "PASS",
+   "PASS",
+   "PASS",
+   "PASS",
+   "PASS"
+  ],
+  "verdict": "满足（建议 M0 作下一交付候选）"
+ }
+}

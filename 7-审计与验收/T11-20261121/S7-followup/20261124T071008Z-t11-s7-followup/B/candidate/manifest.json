@@ -1,0 +1,229 @@
+{
+ "schema_version": 1,
+ "task_id": "S7F-B",
+ "round": 0,
+ "frozen_at": "2026-11-24T16:27:56+08:00",
+ "workroot": "/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付",
+ "candidate": {
+  "touched_files": [],
+  "note": "B 是测量包：四份算法源一字未改，只在派生副本体内插 nop（--anchor norm --comp-words）",
+  "source_sha256": {
+   "src/combo_nano.c": "b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b",
+   "src/quant_nano.c": "2b58635771f833644211980f0495c2548d31813aef9b74fb134c8c9762729fc2",
+   "src/V5_nano.c": "1f8ade4eadbb6009c466a695760062801c0de76627d696b760fcc12423883512",
+   "src/combined_nano.c": "c20ddd351584172293ea66ffab6a4b577c609b01653cbd4deb4a87e3f51284c0"
+  },
+  "built_members": {
+   "C0p": {
+    "member": "C0",
+    "anchor": "norm",
+    "comp_words": 58,
+    "rom_bytes": 46228,
+    "bios_sha256": "5976ad616e975ffccb423b34f85f26be7352099367caca7e2e1a939835699388",
+    "equals": "S4 C-norm（逐字节相同）"
+   },
+   "A0p": {
+    "member": "A0",
+    "anchor": "norm",
+    "comp_words": 24,
+    "rom_bytes": 46228,
+    "bios_sha256": "6577c9d31f0df9ae8b684537a7c41a1a93eceb265138e892abb2d69b674959e9",
+    "equals": "S4 A-norm（逐字节相同）"
+   },
+   "C0p-T2": {
+    "member": "C0",
+    "anchor": "norm",
+    "comp_words": 110,
+    "rom_bytes": 46436,
+    "bios_sha256": "ee925cf5de2484c56253eb4f387d62cb9987c7bd71c0b47c8f480f7957e12074"
+   },
+   "A0p-T2": {
+    "member": "A0",
+    "anchor": "norm",
+    "comp_words": 76,
+    "rom_bytes": 46436,
+    "bios_sha256": "6651c2d477a3fb748e03d9143cadc533e696df565a29919e62e750cd27f766be"
+   }
+  },
+  "build_command": [
+   "python3 B/build4b.py --root /mnt/d/RouteB-work/T11-S7-followup-20261124T071008Z-t11-s7-followup --src 'src/combo_nano.c' --bid C0p    --anchor norm --comp-words 58",
+   "python3 B/build4b.py --root ... --src 'src/V5_nano.c'    --bid A0p    --anchor norm --comp-words 24",
+   "python3 B/build4b.py --root ... --src 'src/combo_nano.c' --bid C0p-T2 --anchor norm --comp-words 110",
+   "python3 B/build4b.py --root ... --src 'src/V5_nano.c'    --bid A0p-T2 --anchor norm --comp-words 76"
+  ],
+  "diff_lines": 0
+ },
+ "tools_new": {
+  "B/build4b.py": "bc64a251075fb098459050d64509f09f540f25797d7e8493840e0579c26ef205",
+  "B/build.sh": "d1645c7b919575e370116c3bb209ac074257a92641917be4e7e4c11ea6403f79",
+  "B/runs.sh": "80ab9ac5ffc2fbf7a395dd3edbb2435486d5d070cce4577da533e9185880dd44",
+  "B/runs2.sh": "fbe8937336263ebc50cbbaff144bf8fdde6a01745e838156ed8a425e61a68695",
+  "B/count.sh": "fe6926ae87c7189558b726f5aa811f73683b2cff85511edc5cf6fb945c2a7a89",
+  "tool_bug_note": "build4b.py 只替换 A/tools/build4.py 的 pad_src_text（C 字符串转义 bug），其余逻辑 importlib 复用；A 的工具未改"
+ },
+ "pairs": {
+  "P1": {
+   "ctrl": "C0",
+   "cand": "Q0",
+   "state": "REORDER_INFEASIBLE",
+   "p_pp": null
+  },
+  "P2": {
+   "ctrl": "C0",
+   "cand": "A0",
+   "state": "PIN_FUNC_ALIGNED",
+   "p_pp": {
+    "q02": 2.505,
+    "q06": 7.4791
+   },
+   "mean_p_pp": 4.9921,
+   "r_pct": {
+    "q02": 4.5215,
+    "q06": 3.7748
+   }
+  },
+  "P3": {
+   "ctrl": "A0",
+   "cand": "M0",
+   "state": "REORDER_INFEASIBLE",
+   "p_pp": null
+  },
+  "P4": {
+   "ctrl": "A0",
+   "cand": "Q0",
+   "state": "REORDER_INFEASIBLE",
+   "p_pp": null
+  }
+ },
+ "drift_pp": 0.312,
+ "D": 0.58,
+ "method_uncertainty_pp": 0.58,
+ "X0": 7184546,
+ "alt_control": {
+  "metric": "Δinstructions%",
+  "additivity_residual_pct": {
+   "q02": -0.5588,
+   "q06": -0.4073
+  },
+  "tolerance_pct": 1,
+  "pass": true,
+  "boundary": "不换算 session 收益、不给 pp、不作候选优劣依据"
+ },
+ "shortlist": null,
+ "shortlist_candidate": null,
+ "verdict": "NO_GO(measurement)",
+ "verdict_class": "测量条件",
+ "b_state": "NO_GO(measurement)",
+ "budget": {
+  "tool_calls": 23,
+  "builds": 8,
+  "builds_failed": 4,
+  "runs_total": 15,
+  "runs_valid": 14,
+  "rerun_noise": 0
+ },
+ "no_running_processes": true,
+ "notes": [
+  "symbols-C0p.csv 与 symbols-A0p.csv 逐字节相同，因为钉住后这对的 134 个公共代码符号 addr/size/次序全等（0 差异）——这是 pin 证明，不是复制错误",
+  "P1/P3/P4 收益栏一律 NOT_MEASURED（REORDER_INFEASIBLE），不得读成「没有收益」",
+  "本轮唯一一次第二布局用在 P2（候选对全部 REORDER，候选级第二布局做不出来），理由见 drift.md 第 5 节",
+  "「quantize 6→1」静态计数复现不出（实测 6→7），已标未复核，不承载数字"
+ ],
+ "frozen_evidence": [
+  {
+   "path": "_b1-summary.json",
+   "bytes": 3714,
+   "sha256": "9e1b05b73bd278884b43e98daacd9caab0043fedfa707699e07c96224d67de40"
+  },
+  {
+   "path": "alt-control.md",
+   "bytes": 3973,
+   "sha256": "b8509ddba7a1e85f05c367faf6e8598d380fd8741c5f8a5e33ad6e559ddfa927"
+  },
+  {
+   "path": "bare.csv",
+   "bytes": 2545,
+   "sha256": "27f04997ed9a1689988a1e6ff539e3863a2d07250d132545d2e24bcb0fff0163"
+  },
+  {
+   "path": "candidate/notes.md",
+   "bytes": 2287,
+   "sha256": "0b01aa6b913f2a70bb9c360bb0c09af416c8a0ced8364b2da3299208f1df51e1"
+  },
+  {
+   "path": "drift.md",
+   "bytes": 4783,
+   "sha256": "d5795260ce531ee462a163e87969795c05f81afdbcae39967d7c550a6148dc11"
+  },
+  {
+   "path": "mechanism.md",
+   "bytes": 4023,
+   "sha256": "85cf341641f06c74ce0afb37969f9722b70db071ca911519fda843d2a8142d4c"
+  },
+  {
+   "path": "pair-feasibility.md",
+   "bytes": 4591,
+   "sha256": "89bae12f213574b9fdb756c8b7e18777c45ac3b856d3f0248f1243e242b11f55"
+  },
+  {
+   "path": "pairs.csv",
+   "bytes": 3384,
+   "sha256": "dd7ff950b0fd7bb2bd80f26e55cd98c6be167ef7c48ce2bc88f13c74954495ea"
+  },
+  {
+   "path": "per-question.csv",
+   "bytes": 4501,
+   "sha256": "9766f12bf541f3792e9cc4de96107466849097c9903b2a66f960b1e8b777270d"
+  },
+  {
+   "path": "pin.csv",
+   "bytes": 977,
+   "sha256": "fa60c9ed1e108ea71f23ce390e6617d12f45e9cf8203c072d990e9b3728cc820"
+  },
+  {
+   "path": "results.json",
+   "bytes": 3382,
+   "sha256": "12c435f1a4fa5c6dcc0a64a93ca8d636806f7fb9cbc6e96cefa24861999c9d9a"
+  },
+  {
+   "path": "side-effects.md",
+   "bytes": 4054,
+   "sha256": "b9b51935abce0c098da8caafe9bdbb3e01124876bda705479d4eeabc988e72d1"
+  },
+  {
+   "path": "symbols-A0p.csv",
+   "bytes": 4142,
+   "sha256": "63747e4fe9b77ef479ee0a39a43983327e3cfcc73d9e526efaeb3bafe42c2c8d"
+  },
+  {
+   "path": "symbols-C0p.csv",
+   "bytes": 4142,
+   "sha256": "63747e4fe9b77ef479ee0a39a43983327e3cfcc73d9e526efaeb3bafe42c2c8d"
+  },
+  {
+   "path": "symdiff-A0-M0.csv",
+   "bytes": 6375,
+   "sha256": "90cafd30b324280dbc9583e7f0dc8f786232ada3f304353d70c198e3cfa195de"
+  },
+  {
+   "path": "symdiff-A0-Q0.csv",
+   "bytes": 6288,
+   "sha256": "f96fab579374fd290596336e8edc299dca5576902c358a0ccb552317aab2238d"
+  },
+  {
+   "path": "symdiff-C0-A0.csv",
+   "bytes": 6257,
+   "sha256": "03e438597b6fa1e0b1f0dbbfbf75c2f3022709c408b2016c98fd844e66b2aacc"
+  },
+  {
+   "path": "symdiff-C0-Q0.csv",
+   "bytes": 6375,
+   "sha256": "55968be135d5cfbe831b9ff3c2492ba63e0ee07b5957d3229e08bc9850700bc3"
+  },
+  {
+   "path": "symdiff-C0p-A0p.csv",
+   "bytes": 6065,
+   "sha256": "e87d6b827121348979b93ce3a23514ddd3ad0a97ad56c2368c65713bdf9a1957"
+  }
+ ]
+}

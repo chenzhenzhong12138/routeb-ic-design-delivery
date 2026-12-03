@@ -1,0 +1,52 @@
+--- a/M0_combined_nano.c
++++ b/M0_combined_nano.c
+@@ -40,6 +40,27 @@
+     }
+     return s;
+ }
++static void matmul_q(const mini_native_model *m, unsigned id, const int8_t *a, float as,
++                     unsigned in, unsigned out, unsigned transpose, float *y) {
++    float s=as*m->scale[id];
++    const int8_t *w=m->weight[id];
++    unsigned stride=transpose ? 1 : out;
++    for(unsigned j=0;j<out;++j) {
++        int32_t acc=0;
++        if(in) {
++            const int8_t *p=w+(transpose ? j*in : j);
++            unsigned k=0;
++            for(;;) {
++                acc+=(int32_t)a[k]*(*p);
++                ++k;
++                if(k==in) break;
++                p+=stride;
++            }
++        }
++        y[j]=rounded((float)acc*s);
++    }
++}
++
+ static void matmul(const mini_native_model *m, unsigned id, const float *x,
+                    unsigned in, unsigned out, unsigned transpose, float *y) {
+     int8_t a[16];
+@@ -202,14 +223,15 @@
+             unsigned token=step ? result->tokens[step-1] : prompt[row];
+             for(unsigned j=0;j<16;++j) hidden[row][j]=rounded((float)m->weight[MINI_EMBEDDING][token*16+j]*m->scale[MINI_EMBEDDING]);
+             norm(m,MINI_ATTN_NORM,hidden[row],normalized[row]);
+-            matmul(m,MINI_CKV,normalized[row],16,8,0,cache[start+row]);
+-            matmul(m,MINI_KPE,normalized[row],16,4,0,cache[start+row]+8);
++            int8_t actq[16]; float acts=quantize(normalized[row],16,actq);
++            matmul_q(m,MINI_CKV,actq,acts,16,8,0,cache[start+row]);
++            matmul_q(m,MINI_KPE,actq,acts,16,4,0,cache[start+row]+8);
+             rope(cache[start+row]+8,start+row);
+-            matmul(m,MINI_INDEX_K,normalized[row],16,8,0,index_cache[start+row]);
+-            matmul(m,MINI_Q_NOPE,normalized[row],16,8,0,queries[row]);
+-            matmul(m,MINI_Q_PE,normalized[row],16,4,0,queries[row]+8);
++            matmul_q(m,MINI_INDEX_K,actq,acts,16,8,0,index_cache[start+row]);
++            matmul_q(m,MINI_Q_NOPE,actq,acts,16,8,0,queries[row]);
++            matmul_q(m,MINI_Q_PE,actq,acts,16,4,0,queries[row]+8);
+             rope(queries[row]+8,start+row);
+-            matmul(m,MINI_INDEX_Q,normalized[row],16,8,0,index_queries[row]);
++            matmul_q(m,MINI_INDEX_Q,actq,acts,16,8,0,index_queries[row]);
+         }
+         float ks=quantize(&cache[0][0],length*12,&ki[0][0]);
+         float iks=quantize(&index_cache[0][0],length*8,&iki[0][0]);

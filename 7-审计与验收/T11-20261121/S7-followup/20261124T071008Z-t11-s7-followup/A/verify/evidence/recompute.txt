@@ -1,0 +1,57 @@
+# verify/evidence/recompute.txt · tester 自己从原始产物重算（不经实现者 csv）
+
+## 1. manifest 冻结清单自校验
+A/candidate/manifest.json 的 frozen_evidence 共 54 条；tester 逐条 sha256 + 字节数重算：
+mismatch = 0 / 54。
+
+## 2. q02 四版 console.norm 摘要（自己 sha256 文件，不看 smoke.csv）
+C0 324c7cb8d628421f31f6c4598013b6684e4be400ffb39fa9c23f6dcd9899f7b0
+Q0 324c7cb8d628421f31f6c4598013b6684e4be400ffb39fa9c23f6dcd9899f7b0
+A0 324c7cb8d628421f31f6c4598013b6684e4be400ffb39fa9c23f6dcd9899f7b0
+M0 324c7cb8d628421f31f6c4598013b6684e4be400ffb39fa9c23f6dcd9899f7b0
+归档 S4/C/runs/q02/{A,C}/console.norm.digest 实测同值 → 4/4 逐位一致。
+
+## 3. 从 console.log 原始行重算四值（不采信 smoke.csv）
+C0 STUDENT_NATIVE_CPU status=0 count=4 cycles=0:3729137 instructions=0:2098584 ibus_bytes=0:1216736 dbus_bytes=0:553576 dma_bytes=0:0
+Q0 STUDENT_NATIVE_CPU status=0 count=4 cycles=0:3343862 instructions=0:1821946 ibus_bytes=0:1154816 dbus_bytes=0:503996 dma_bytes=0:0
+A0 STUDENT_NATIVE_CPU status=0 count=4 cycles=0:3667981 instructions=0:2024091 ibus_bytes=0:1261600 dbus_bytes=0:501008 dma_bytes=0:0
+M0 STUDENT_NATIVE_CPU status=0 count=4 cycles=0:3260783 instructions=0:1747453 ibus_bytes=0:1214336 dbus_bytes=0:457124 dma_bytes=0:0
+→ 与 smoke.csv 的 session/instr/ibus/dbus 四列逐字段相等（差 0）。
+
+## 4. 完成标记与步数（C0 原文）
+STUDENT_NATIVE_CPU_COMPLETE count=4 p1=1 p2=3 p3=14   （四版同值）
+TOKEN 行 4 条：step=0 token=23 / step=1 token=52 / step=2 token=109 / step=3 token=4
+每条 hidden=16 个十六进制浮点、logits=256 个 → 合计 hidden 64、logits 1024（非空输出，不是空 digest）。
+elapsed 序列 1774218 / 2404081 / 3055352 / 3728909
+ TTFT = 1774218（step0 elapsed）
+ decode = mean(629863, 651271, 673557) = 651563.7（与 profile §4.1 定义一致）
+
+## 5. 符号表行数（自己数 symbols-*.csv 数据行）
+C0 204 / Q0 206 / A0 204 / M0 206（type 列取值集合 TtWrRDdBb，type 在第 4 列即 p[2]）
+热函数（C0/A0）：session 0x2728/0x5a8、mini_native_scalar_expert 0x30d8/0x224(C0)、0x2ac(A0)、matmul 0x377c/0x11c(C0)、0x3804/0x11c(A0)、quantize 0x2ef8/0x1e0
+Q0/M0：matmul_q.constprop.0 @0x3c6c/0xd0、0x3cf4/0xd0；与 disasm.md 完全一致。
+
+## 6. 逐题 ROM 独立解码（bind.csv 复核）
+q02 C0 imm 字 0x400593>>20=4、0x400613>>20=4 == prompt_tokens 4
+q06 C0 imm 字 0xb00593>>20=11、0x400613>>20=11 == prompt_tokens 11
+8/8 imm_hits=2；crc32(bios[:-4]) 与 rom 尾 4 B 自洽（e760b16c/133113ee/53b62d90/3c91fee6/fc25bf43/dd0571ff/16de2f0f/153ddd8e）
+rom_bytes 45996/46196/46132/46332 = .init 词数×4（103491/103941/103797/104247 字符 ÷ 9）
+build/C0/rom/q02.init 与 images/q02/sim_rom.init 逐字节相同（byteEqual true）；q06 同。
+Q0/A0/M0 的 q02/q06 与归档 ROM 不等（arch_equal=false）—— 与 bind.csv 声明一致，属预期（源不同）。
+
+## 7. builds.csv 逐字段重算（自己 sha256 构建根里的产物）
+C0 bios 026855f4…=声明；sim_rom.init 0deae0f1…=声明；rom_bytes 45996=45996
+Q0 bios f19bdb63…；init 4e63bf41…；rom_bytes 46196
+A0 bios 125210f5…；init 0ffa4842…；rom_bytes 46132
+M0 bios 5aa7a54d…；init 41d479a5…；rom_bytes 46332
+compiled_src_sha 4/4 == 声明源 SHA（builds.csv 内部一致，C0 另有本题独立重建佐证）
+注：builds.csv 的 init_sha256 指 build/<bid>/sim_rom.init（构建默认 init），不是逐题 ROM；逐题 ROM SHA 在 bind.csv。
+
+## 8. 四源与父链（自己从 canonical 路径实测，不读实现者副本）
+combo b3ccf5cb…（/mnt/d/RouteB-work/T11-20261121-S4/src/combo_nano.c）
+Q0    2b586357…（T10-20261121/A/candidate.c）
+A0    1f8ade4e…（S4/src/V5_nano.c）
+M0    c20ddd35…（S7/A/src/combined_nano.c）
+patch: normalized-t10 e4c3dcbd…、normalized-p3 cd59fc47…
+combo+t10 → 2b586357…（== Q0）；combo+p3 → 1f8ade4e…（== A0）；combo+t10+p3 → c20ddd35…（== M0）
+→ 四源与 profile §3 逐字节相等，父链复现 3/3。

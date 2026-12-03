@@ -1,0 +1,96 @@
+=== start:t+1s 2026-11-26T17:52:26+08:00 ===
+   1454       1 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+   1454       1 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+   1468       0 sh -c -- env -u LD_PRELOAD /home/czz/t11s9gpu-20261125T195013Z/shim/llvm/bin/clang -O2 -ffp-contract=off -I/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/sw --target=riscv32-unknown-elf -O3 -mcmodel=medany --sysroot=/home/czz/t11s9gpu-20261125T195013Z/tools/riscv32-gnu-toolchain/riscv32-unknown-elf --gcc-toolchain=/home/czz/t11s9gpu-20261125T195013Z/tools/riscv32-gnu-toolchain -fno-rtti -fno-exceptions -nostartfiles -nostdlib -fdata-sections -ffunction-sections -I/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/sw -I/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/hw -I/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/vortex/sw/kernel/include -DVX_CFG_XLEN=32 -DVX_CFG_XLEN_32 -DNDEBUG -D__VORTEX__ -Xclang -target-feature -Xclang +xvortex -Xclang -target-feature -Xclang +zicond -mllvm -disable-loop-idiom-all -march=rv32imaf -mabi=ilp32f /tmp/pocl_vortex_program_eY1qDh.bc /home/czz/t11s9gpu-20261125T195013Z/tools/pocl/lib/../share/pocl/vortex/kernel_main.c /tmp/pocl_vortex_entries_B812kX.c /home/czz/t11s9gpu-20261125T195013Z/build/dcc89284535325e77db3315035b5bfbd571ddf7760d2aae014bbb42425f5254d/device_compat.o -fuse-ld=lld -Wl,-z,norelro -Wl,-Bstatic,--gc-sections,-T/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/vortex/sw/kernel/scripts/link32.ld,--defsym=STARTUP_ADDR=0x80000000 /home/czz/t11s9gpu-20261125T195013Z/build/dcc89284535325e77db3315035b5bfbd571ddf7760d2aae014bbb42425f5254d/kernel_compat/libvortex2.a -L/home/czz/t11s9gpu-20261125T195013Z/tools/libc32/lib -lm -lc /home/czz/t11s9gpu-20261125T195013Z/tools/libcrt32/lib/baremetal/libclang_rt.builtins-riscv32.a -o /tmp/pocl_vortex_program_ObCcHg.elf
+   1469       0 /home/czz/t11s9gpu-20261125T195013Z/shim/llvm/bin/clang -O2 -ffp-contract=off -I/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/sw --target=riscv32-unknown-elf -O3 -mcmodel=medany --sysroot=/home/czz/t11s9gpu-20261125T195013Z/tools/riscv32-gnu-toolchain/riscv32-unknown-elf --gcc-toolchain=/home/czz/t11s9gpu-20261125T195013Z/tools/riscv32-gnu-toolchain -fno-rtti -fno-exceptions -nostartfiles -nostdlib -fdata-sections -ffunction-sections -I/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/sw -I/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/hw -I/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/vortex/sw/kernel/include -DVX_CFG_XLEN=32 -DVX_CFG_XLEN_32 -DNDEBUG -D__VORTEX__ -Xclang -target-feature -Xclang +xvortex -Xclang -target-feature -Xclang +zicond -mllvm -disable-loop-idiom-all -march=rv32imaf -mabi=ilp32f /tmp/pocl_vortex_program_eY1qDh.bc /home/czz/t11s9gpu-20261125T195013Z/tools/pocl/lib/../share/pocl/vortex/kernel_main.c /tmp/pocl_vortex_entries_B812kX.c /home/czz/t11s9gpu-20261125T195013Z/build/dcc89284535325e77db3315035b5bfbd571ddf7760d2aae014bbb42425f5254d/device_compat.o -fuse-ld=lld -Wl,-z,norelro -Wl,-Bstatic,--gc-sections,-T/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/vortex/sw/kernel/scripts/link32.ld,--defsym=STARTUP_ADDR=0x80000000 /home/czz/t11s9gpu-20261125T195013Z/build/dcc89284535325e77db3315035b5bfbd571ddf7760d2aae014bbb42425f5254d/kernel_compat/libvortex2.a -L/home/czz/t11s9gpu-20261125T195013Z/tools/libc32/lib -lm -lc /home/czz/t11s9gpu-20261125T195013Z/tools/libcrt32/lib/baremetal/libclang_rt.builtins-riscv32.a -o /tmp/pocl_vortex_program_ObCcHg.elf
+=== mid#1 2026-11-26T17:52:30+08:00 ===
+   1454       5 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+   1454       5 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+=== mid#2 2026-11-26T17:52:34+08:00 ===
+   1454       9 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+   1454       9 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+=== mid#3 2026-11-26T17:52:38+08:00 ===
+   1454      13 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+   1454      13 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+=== mid#4 2026-11-26T17:52:42+08:00 ===
+   1454      17 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+   1454      17 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+=== mid#5 2026-11-26T17:52:46+08:00 ===
+   1454      21 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+   1454      21 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+=== mid#6 2026-11-26T17:52:50+08:00 ===
+   1454      25 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+   1454      25 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+=== mid#7 2026-11-26T17:52:54+08:00 ===
+   1454      29 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+   1454      29 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+=== mid#8 2026-11-26T17:52:58+08:00 ===
+   1454      33 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+   1454      33 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+=== mid#9 2026-11-26T17:53:02+08:00 ===
+   1454      37 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+   1454      37 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+=== mid#10 2026-11-26T17:53:06+08:00 ===
+   1454      41 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+   1454      41 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+=== mid#11 2026-11-26T17:53:10+08:00 ===
+   1454      45 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+   1454      45 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+=== mid#12 2026-11-26T17:53:14+08:00 ===
+   1454      49 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+   1454      49 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+=== mid#13 2026-11-26T17:53:18+08:00 ===
+   1454      53 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+   1454      53 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+=== mid#14 2026-11-26T17:53:22+08:00 ===
+   1454      57 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+   1454      57 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+=== mid#15 2026-11-26T17:53:27+08:00 ===
+   1454      61 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+   1454      61 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+=== mid#16 2026-11-26T17:53:31+08:00 ===
+   1454      65 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+   1454      65 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+=== mid#17 2026-11-26T17:53:35+08:00 ===
+   1454      69 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+   1454      69 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+=== mid#18 2026-11-26T17:53:39+08:00 ===
+   1454      73 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+   1454      73 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+=== mid#19 2026-11-26T17:53:43+08:00 ===
+   1454      77 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+   1454      77 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+=== mid#20 2026-11-26T17:53:47+08:00 ===
+   1454      81 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+   1454      81 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+=== mid#21 2026-11-26T17:53:51+08:00 ===
+   1454      85 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+   1454      85 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+=== mid#22 2026-11-26T17:53:55+08:00 ===
+   1454      89 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+   1454      89 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+=== mid#23 2026-11-26T17:53:59+08:00 ===
+   1454      94 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+   1454      94 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+=== mid#24 2026-11-26T17:54:03+08:00 ===
+   1454      98 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+   1454      98 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+=== mid#25 2026-11-26T17:54:07+08:00 ===
+   1454     102 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+   1454     102 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+=== mid#26 2026-11-26T17:54:11+08:00 ===
+   1454     106 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+   1454     106 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+=== mid#27 2026-11-26T17:54:15+08:00 ===
+   1454     110 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+   1454     110 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+=== mid#28 2026-11-26T17:54:19+08:00 ===
+   1454     114 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+   1454     114 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+=== mid#29 2026-11-26T17:54:23+08:00 ===
+   1454     118 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+   1454     118 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06 /home/czz/t10/img/q06/image.bin
+=== mid#30 2026-11-26T17:54:27+08:00 ===
+PID_GONE 1454
+=== end:after-wait rc=0 2026-11-26T17:54:28+08:00 ===
+PID_GONE 1454

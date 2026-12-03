@@ -1,0 +1,8 @@
+{
+ "exit_before": 0,
+ "exit_after": 0,
+ "identical_ignoring_checked_at": true,
+ "status_after": "SELECTED_SEALED_EVIDENCE_PASS_WITH_OPEN_GATES",
+ "open_gates_after": 6,
+ "completion_after": 81.25
+}

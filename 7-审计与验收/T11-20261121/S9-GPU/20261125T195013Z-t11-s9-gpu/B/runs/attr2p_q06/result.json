@@ -1,0 +1,46 @@
+{
+ "tag": "attr2p_q06",
+ "exit": 0,
+ "tokens": [
+  67,
+  69,
+  84,
+  97,
+  90,
+  56,
+  71,
+  51,
+  82,
+  8,
+  4
+ ],
+ "steps": 11,
+ "instrs": 1764521,
+ "cycles": 17460095,
+ "ipc": 0.101,
+ "sections": {
+  "prefill_proj_q": "575378",
+  "prefill_attn": "1569501",
+  "prefill_expert": "3715061",
+  "prefill_lm": "255751",
+  "decode_proj_q": "553900",
+  "decode_attn": "4695337",
+  "decode_expert": "3413111",
+  "decode_lm": "2557661"
+ },
+ "step_cycles": [
+  6117972,
+  7134679,
+  8178333,
+  9240051,
+  10325875,
+  11437947,
+  12573785,
+  13732314,
+  14918723,
+  16122447,
+  17353231
+ ],
+ "status_line": "[VXDRV]   Q_SEQNUM=255 target=256 CP_CTRL=0x00000001 CP_STATUS=0x00000001 Q_ERROR=0x00000000",
+ "host_seconds": 124.88
+}

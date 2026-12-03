@@ -1,0 +1,20 @@
+# verify/evidence/rebuild-c0.txt · tester 自己的构建（tc/ 根，全新干净副本）
+
+复制源：/mnt/d/RouteB-work/T11-20261121-S4 的 chain/ course/ src/ preflight/ images/q02（只读拷贝）
+脚本：tc/tools/t_rebuild_c0.sh（tester 自己写；只从 A-S1 的 build-commands.md 抄命令与顺序）
+命令：cd $T && python3 tools/build4.py --root $T --src 'src/combo_nano.c' --bid C0
+
+== 实测输出 ==
+== src sha ==
+b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b  tc/src/combo_nano.c
+{"bid": "C0", "rom_bytes": 45996, "bios_sha256": "026855f44d763dc68b8db1af2666a915f9da50cdc6d4427844bad39a1909f248",
+ "init_sha256": "0deae0f18130690f2fa2db266c2038e515a97ea7b77c1ec1af094f974959ebbf", "build_s": 16.2,
+ "compiled_src_sha": "b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b", "od_removed_count": 39, "n_sym": 204}
+BUILD_RC=0
+
+== 产物 ==
+026855f44d763dc68b8db1af2666a915f9da50cdc6d4427844bad39a1909f248  tc/build/C0/software/bios/bios.bin   （45996 B）
+0deae0f18130690f2fa2db266c2038e515a97ea7b77c1ec1af094f974959ebbf  tc/build/C0/sim_rom.init
+
+结论：bios_sha256 / rom_bytes / init_sha256 / n_sym / compiled_src_sha 与 A/builds.csv 的 C0 行逐字段相等
+（rebuilt_bios_sha_equal = true）。A-S1 可重建性：从 build-commands.md 到产物 SHA 用时约 5 分钟 < 20 分钟。

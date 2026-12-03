@@ -1,0 +1,54 @@
+{
+ "schema_version": 1,
+ "task_id": "S3-A",
+ "round": 0,
+ "status": "BLOCKED",
+ "blocked_code": "S3-SC1",
+ "frozen_at": "2026-11-22T10:19:06Z",
+ "workroot": "/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付",
+ "work_root": "/mnt/d/RouteB-work/T11-20261121-S3",
+ "candidate": {
+  "touched_files": [
+   "course/software/student_mini_native_nano.c"
+  ],
+  "source_sha256": {
+   "course/software/student_mini_native_nano.c": "1a7218da48c834c35a251ba2617261e7b5ff6e9ff20dc47efeb126e220bc62d9",
+   "course/software/operator_scalar.c": "0033aeca594b264570c6d4ddfd03d11bb4c3c69e7d3b6238970a4120c065c910",
+   "control_nano": "3d45d0a4587ebcc0489f97835dd874781648d9c4561bbe0e044ad8e197cbd1e6",
+   "control_operator": "0033aeca594b264570c6d4ddfd03d11bb4c3c69e7d3b6238970a4120c065c910"
+  },
+  "image_sha256": "98e1ab7b7de17500e27a933b94df3217a4d262dc71641fe163a510873de785ea",
+  "binary_sha256": "16c1e5ef7b29dcff5bf03e9170d05d63295bec7b5d1fa7cd07faa830f067bc85",
+  "build_command": "make -j8 COURSE_ROOT=<build>/course COURSE_NATIVE_IMAGE_DIR=<image>  (cwd=<build>/software/bios; -ffp-contract=off -fno-fast-math)",
+  "diff_lines": 39
+ },
+ "frozen_evidence": {
+  "build_id": "V2",
+  "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "digest_ok": true,
+  "count": "5",
+  "p1": "1",
+  "p2": "4",
+  "p3": "26",
+  "op3": 979071,
+  "op3_control": 1157677,
+  "r_p3": 0.15428
+ },
+ "no_running_processes": true,
+ "tokens": {
+  "tool_calls": 29,
+  "elapsed_seconds": 3300
+ },
+ "notes_path": "A/candidate/notes.md",
+ "delivery_bytes_excl_test": 14931,
+ "delivery_bytes_total": 14931,
+ "best_variant": "V2",
+ "candidates_measured": [
+  "CB0",
+  "PB1",
+  "V1H",
+  "V1",
+  "V1P",
+  "V2"
+ ]
+}

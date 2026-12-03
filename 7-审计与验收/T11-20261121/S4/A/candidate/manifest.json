@@ -1,0 +1,117 @@
+{
+ "schema_version": 1,
+ "task_id": "S4-A",
+ "frozen_at": "2026-11-22T20:14:26+08:00",
+ "workroot": "D:/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付",
+ "work_root": "D:/RouteB-work/T11-20261121-S4",
+ "candidate": {
+  "touched_files": [],
+  "source_sha256": {
+   "src/combo_nano.c": "b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b",
+   "src/V5_nano.c": "1f8ade4eadbb6009c466a695760062801c0de76627d696b760fcc12423883512",
+   "src/pristine_operator.c": "0033aeca594b264570c6d4ddfd03d11bb4c3c69e7d3b6238970a4120c065c910"
+  },
+  "image_sha256": "04b903f878d276f4c059592a0eb50c82ccd984617b676dc8325c34b594e2ec9e",
+  "binary_sha256": "125210f59af14f930acec3062b48bfde68f949963d0f8c5d964564ef5cab177b",
+  "build_command": "python3 tools/s4a_build.py --root /mnt/d/RouteB-work/T11-20261121-S4 --src 'src/V5_nano.c' --bid A0",
+  "build_command_measurement": "python3 tools/s4a_build.py --root /mnt/d/RouteB-work/T11-20261121-S4 --src 'src/V5_nano.c' --bid A-norm --anchor norm --comp-words 24",
+  "diff_lines": 0
+ },
+ "deliverable": {
+  "build_id": "A0",
+  "rom_bytes": 46132,
+  "bios_sha256": "125210f59af14f930acec3062b48bfde68f949963d0f8c5d964564ef5cab177b",
+  "sim_rom_init_sha256": "0ffa4842ef09b27c9fc1b526eb7b5b2a5370e4eeb37abd0c879e9d07a93f6ff9",
+  "session": 6661785,
+  "pp_vs_X0": -7.2762,
+  "note": "对外性能件：裸建、无填充"
+ },
+ "measurement_kit": {
+  "T": 46228,
+  "anchor": "norm",
+  "compC": 232,
+  "compA": 96,
+  "differential_bytes": 136,
+  "builds": {
+   "C-norm": "5976ad616e975ffccb423b34f85f26be7352099367caca7e2e1a939835699388",
+   "A-norm": "6577c9d31f0df9ae8b684537a7c41a1a93eceb265138e892abb2d69b674959e9"
+  },
+  "session": {
+   "C-norm": 7258594,
+   "A-norm": 6923929,
+   "delta_gain_pp": 4.6581
+  },
+  "note": "配对测量件：钉住到 T=46,228；绝对水位不可作为性能声明"
+ },
+ "binding": {
+  "P1": "not_reproducible_without_per_question_image",
+  "P1b": "PASS 12/12 (decode(rom) sha256 == case-status.bios_sha256)",
+  "P2": "q00 PASS / q07 PASS (token 序列与归档逐 step 相同)",
+  "rom_question_independence": "PROVEN(noise_only)"
+ },
+ "reproducibility_F2": {
+  "verdict": "PASS 判据①(四产物 SHA 相同)",
+  "session_delta_pp": 0,
+  "clean_root": "D:/RouteB-work/T11-20261121-S4/clean"
+ },
+ "frozen_evidence": [
+  {
+   "path": "candidate/notes.md",
+   "sha256": "f5a23cbb0dcd65f61b02b88eb5ff49a2b7a57cf173e2184908084946210aac81"
+  },
+  {
+   "path": "image-binding.md",
+   "sha256": "3b68114086825ce46353bc55632b98ec1355b87e8bab146aa0f9df3cb7a157c5"
+  },
+  {
+   "path": "images/MANIFEST.json",
+   "sha256": "95196d5f96e43105616ecebcfcbc3b92685b550d8cb4b5d260daf4a8fd78a94d"
+  },
+  {
+   "path": "pin/bare.csv",
+   "sha256": "945fcf717cd19fa3dd94160b8fa8b2ed161fcce5cf146b45e3ac831267f13528"
+  },
+  {
+   "path": "pin/build-deliverable.md",
+   "sha256": "1853df60db2b739c7ea692a149e01945d5856088088898dd1c60cfa46efc6200"
+  },
+  {
+   "path": "pin/disclosure.md",
+   "sha256": "216b3a195dcaef8c07d464111df2868b3ae7b05c5bb141bab942635166fb60e0"
+  },
+  {
+   "path": "pin/pairs.csv",
+   "sha256": "f9258dd64c4d60e2ed02aa4786df78c5cf07a3b3d1a9982530a7d85130f1884f"
+  },
+  {
+   "path": "pin/reproducibility.md",
+   "sha256": "450e0c930607b6f4dce98ec7e2968c93201745330568d5793e7b1617d859df67"
+  },
+  {
+   "path": "pin/symbols.csv",
+   "sha256": "ad0f7dec205f60311297a9ba151a36a3d6a140b3dab01e836d4187183ca9dd90"
+  }
+ ],
+ "delivery_bytes_excl_test": 78600,
+ "delivery_bytes_total": 78600,
+ "delivery_test_dir_present": false,
+ "file_count": 10,
+ "no_running_processes": true,
+ "tokens": [
+  0
+ ],
+ "notes_path": "candidate/notes.md",
+ "hard_constraints_selfcheck": {
+  "sv_v_modified": false,
+  "synth_place_route_sta_run": false,
+  "protected_paths_modified": false,
+  "receipt_json_written": false,
+  "html_touched": false,
+  "cold_store_written": false,
+  "build_stash_in_delivery_tree": false,
+  "single_vsim_at_a_time": true,
+  "pgrep_recorded_every_run": true
+ },
+ "volume_note": "S4/ 全树 78600 B（含 candidate/manifest.json），test/ 目录不存在，两栏相同；无 .o/.elf/.vcd/Vsim",
+ "status_note": "A 包功能性交付（F2 PASS、三锚点配对、披露）完成；12 题绑定 P2 失败 → 按 S4-SC1 返回 BLOCKED(image)"
+}

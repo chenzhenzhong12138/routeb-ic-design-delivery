@@ -1,0 +1,413 @@
+{
+ "schema_version": 1,
+ "task_id": "S12G-A",
+ "frozen_at": "2026-11-27T16:51:25+08:00",
+ "workroot": "D:\\BaiduNetdiskDownload\\集成电路设计与分析-RouteB交付",
+ "experiment_root": "D:\\RouteB-work\\T11-S12-GPU-20261127T075018Z-t11-s12-gpu-attention",
+ "evidence_root": "D:\\BaiduNetdiskDownload\\集成电路设计与分析-RouteB交付\\7-审计与验收\\T11-20261121\\S12-GPU\\20261127T075018Z-t11-s12-gpu-attention",
+ "candidate": {
+  "touched_files": [
+   "A/candidate/src/cand_q02_s12.cu",
+   "A/candidate/src/cand_q06_s12.cu"
+  ],
+  "source_sha256": {
+   "A/candidate/src/cand_q02_s12.cu": "2ee4f6dba4408efdedcc1ec825e1cb9b501c4e00b99bf21184e0300c6b56a102",
+   "A/candidate/src/cand_q06_s12.cu": "64b3877edfea25330a88de7265d07ec3a8e9c8efdd35e1fbd98d9d4ef1e2c992"
+  },
+  "image_sha256": {
+   "q02": "916941cb2e26280e30be46a82e9769bdd68fa7a44d641171ee16af2da3b34fda",
+   "q06": "94d7434739bf16bc8c4e488804e5a92cc6a90a1bbf3dfcb2f57e79c2a7976d96"
+  },
+  "binary_sha256": {
+   "probe_q02": "41851b796f16be70771980c203898aecdc4b54a2124722c4d4e8517ea1888de5",
+   "probe_q06": "b58722027ecbaa229fe15ddec252c3460f9426ec11537f0e823383e01895aff7",
+   "cand_q02_s12": "d4336ea45d726793d2e57531d49a90d19a9c4c7e2be9137904a93f03d0216c1e",
+   "cand_q06_s12": "024ba3f769c1fad68777a5a60d791b7c4f984f3d8767e4d5ada5db047a885cf2",
+   "micro_s12a": "0903c4df41312d6d7a052a511e7cbf97f703a79674e028c9cc24672809000e64"
+  },
+  "build_command": "/home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/bin/cucc -O2 -ffp-contract=off -fno-fast-math -fno-builtin -fno-builtin-abs -fno-builtin-labs -std=c++17 -DVX_CFG_NUM_CORES=1 -DVX_CFG_NUM_WARPS=2 -DVX_CFG_NUM_THREADS=4 -DVX_CFG_FPU_TYPE=STD --offload-pointer-width=32 --hip-path=/home/czz/t11s9gpu-20261125T195013Z/tools/chipstar -L/home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/lib -Wl,-rpath,/home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/lib -Wl,-rpath-link,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/sw/runtime -Wl,-rpath-link,/home/czz/t11s9gpu-20261125T195013Z/tools/pocl/lib -Wl,-rpath-link,/home/czz/t11s9gpu-20261125T195013Z/tools/llvm-vortex/lib -O2 -I. <SRC>.cu -o <OUT> -L/home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu -l:libOpenCL.so.1 -lpthread",
+  "build_env": "HIP_CLANG_PATH=$ROOT/shim/llvm/bin; LD_LIBRARY_PATH=$ROOT/tools/llvm-vortex/lib:/home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu; PATH=$ROOT/shim/llvm/bin:$PATH",
+  "diff_lines": {
+   "total": 24,
+   "added": 7,
+   "removed": 7,
+   "hunks": 1,
+   "files": [
+    "A/onecut.diff",
+    "onecut-q06.diff"
+   ]
+  }
+ },
+ "frozen_evidence": [
+  {
+   "path": "A/cand-q02-vs-q06.diff",
+   "root": "evidence",
+   "sha256": "105daa33ff253437da4cb633bdc6a415ef71db61635ada3de9b973ff4210f2f7"
+  },
+  {
+   "path": "A/candidate/build-q02.log",
+   "root": "evidence",
+   "sha256": "f3f819243970d26a7d97f28d2055c1777e3fcbe0af965ae2c7b6834a61d0f361"
+  },
+  {
+   "path": "A/candidate/build-q06.log",
+   "root": "evidence",
+   "sha256": "4f3e734a81640d682c992a285afe0654bad5e76a90992d9cf3d8930278512f3a"
+  },
+  {
+   "path": "A/candidate/notes.md",
+   "root": "evidence",
+   "sha256": "a78498ad6e7ed49c64d18727edcc3db4bedc48488eb7172b8744c0d40de4776c"
+  },
+  {
+   "path": "A/candidate/src/cand_q02_s12.cu",
+   "root": "evidence",
+   "sha256": "2ee4f6dba4408efdedcc1ec825e1cb9b501c4e00b99bf21184e0300c6b56a102"
+  },
+  {
+   "path": "A/candidate/src/cand_q06_s12.cu",
+   "root": "evidence",
+   "sha256": "64b3877edfea25330a88de7265d07ec3a8e9c8efdd35e1fbd98d9d4ef1e2c992"
+  },
+  {
+   "path": "A/disasm-attn_O2.s",
+   "root": "evidence",
+   "sha256": "fd9e511a3b350049811d4d18bf668746ec64370f1b603ad03d580ebbe29046f1"
+  },
+  {
+   "path": "A/disasm-decode.md",
+   "root": "evidence",
+   "sha256": "525d2db454cc3ea85cb8f47c4d2dd9c71b9bb9e8e1d1bd04ae3dc44aaad29fa3"
+  },
+  {
+   "path": "A/disasm-tu.cpp",
+   "root": "evidence",
+   "sha256": "b9ac3b10a251a8060e3d0115ce9629b3e406cd9e0469710d5e63848157034fb6"
+  },
+  {
+   "path": "A/disasm-tu_O2.s",
+   "root": "evidence",
+   "sha256": "61126a3f6789bd30013610cc3811bbb776f0d5c9d508d5ae245c695834f55a14"
+  },
+  {
+   "path": "A/equivalence.md",
+   "root": "evidence",
+   "sha256": "67976b036e9156e076605e8c1ff9e94e8f52b2a0e43f9e5cf11814df1c5cc5ee"
+  },
+  {
+   "path": "A/final-ps.txt",
+   "root": "evidence",
+   "sha256": "b68a5131baf4bf1354729351007bb96a5fa07910a15a5f7fcec71be1d101ceb0"
+  },
+  {
+   "path": "A/gate-A.md",
+   "root": "evidence",
+   "sha256": "b5cc1a84e4c0fcdb69f32787e9ca7120291fd3af879ac9eb357664fe1e4a392d"
+  },
+  {
+   "path": "A/identity-raw.txt",
+   "root": "evidence",
+   "sha256": "5f125595301948c2e450f287b23a3dc8b9c4a06763fedacfe009e5ba115da940"
+  },
+  {
+   "path": "A/identity.md",
+   "root": "evidence",
+   "sha256": "1e015fbb8cfc75b06279b0706e07772fb345c1fbea82b5f45137ca7173a5dacb"
+  },
+  {
+   "path": "A/locate.md",
+   "root": "evidence",
+   "sha256": "f7af038253e2518df3bf374052ad64b10255f25175c7aa8ce00d850cad8c564e"
+  },
+  {
+   "path": "A/micro/build.log",
+   "root": "evidence",
+   "sha256": "def19ef0c1d649b8ce3f782030091db7238f954dafb780f5b4ac0d68542d716b"
+  },
+  {
+   "path": "A/micro/build.txt",
+   "root": "evidence",
+   "sha256": "e0f64765f580b4217b8440e8872094fefc725b768e08f8e54f9f8185dcf26b4e"
+  },
+  {
+   "path": "A/micro/launch.txt",
+   "root": "evidence",
+   "sha256": "8c7c3c5c97527f198f8a8cbd3f696dbdc2287a91a7b15076e28499a6cc8914fd"
+  },
+  {
+   "path": "A/micro/maps-window.txt",
+   "root": "evidence",
+   "sha256": "9bfd987153cb1835d511eb12175ce9109e7aa2da9cc768d2e66a2236c6af2c02"
+  },
+  {
+   "path": "A/micro/micro_s12a.cu",
+   "root": "evidence",
+   "sha256": "25b32dcf6b5e5e162fe1da777cbc8b17fa147fe3548128bcceec3aeb1c581020"
+  },
+  {
+   "path": "A/micro/perturb.txt",
+   "root": "evidence",
+   "sha256": "eac121652fbb3cc95c44c788af7ac18f53db552397009df814aa0389e13c968f"
+  },
+  {
+   "path": "A/micro/run.log",
+   "root": "evidence",
+   "sha256": "8efa5f2aec7486ce0a0d07cc67e58f6528688d97afce7304345955a3e4df4753"
+  },
+  {
+   "path": "A/micro/runs.csv",
+   "root": "evidence",
+   "sha256": "3e448b22ba315383b881da58561dac8a7e294637c61754b5790d849bf82e855d"
+  },
+  {
+   "path": "A/micro/stats.csv",
+   "root": "evidence",
+   "sha256": "9a3b3e3c0bdea0caff9cf7b13142fe8072317ae53bc6fda5bfbd391c7f50394b"
+  },
+  {
+   "path": "A/micro/superseded/runs-prefreeze.csv",
+   "root": "evidence",
+   "sha256": "b848d52c95cacef1dc156a6316b11b4caf49f67ecf8d4a8f1fe5c256d884668a"
+  },
+  {
+   "path": "A/micro/verdict-A.md",
+   "root": "evidence",
+   "sha256": "6a6f33aaca1050ddde064a5e61f7e9026b57ff14549dd601527dbccb132f96f0"
+  },
+  {
+   "path": "A/onecut-q06.diff",
+   "root": "evidence",
+   "sha256": "1a2116f81dc971b9f59621290065f8cc9ce07bbf3fd3c3a95e7d2765029b65db"
+  },
+  {
+   "path": "A/onecut.diff",
+   "root": "evidence",
+   "sha256": "03984f9c5da640c4a5c91947082dc947aec83b134db57f0b7e4ab6ea9767d6d7"
+  },
+  {
+   "path": "A/probe/launch-q02.txt",
+   "root": "evidence",
+   "sha256": "54d72aafe1807688a7f26750feb9965791d9978f29f1aa188b181a433c895602"
+  },
+  {
+   "path": "A/probe/launch-q06.txt",
+   "root": "evidence",
+   "sha256": "ec98da070fa75400de2a6885e16b0a492fe210e480e4e11a61c9d22295bd7bf6"
+  },
+  {
+   "path": "A/probe/maps-window-q02.txt",
+   "root": "evidence",
+   "sha256": "c475b44b9e035cfd79b311fc331be339ebc938fa5390dce69a2909b141b447a9"
+  },
+  {
+   "path": "A/probe/maps-window-q06.txt",
+   "root": "evidence",
+   "sha256": "7be8ccde655b34eb9cc74998c8964e3d7d91638bdacd60b57eb5eaa63b8c1580"
+  },
+  {
+   "path": "A/probe/probe_s12a_q02.cu",
+   "root": "evidence",
+   "sha256": "e3c0dbd7333154a7ceb6d7eb9df0dd278c9bc75d1527a5e8fa3eeb0aa3406530"
+  },
+  {
+   "path": "A/probe/probe_s12a_q06.cu",
+   "root": "evidence",
+   "sha256": "cba38d0c4b6aaec33a76fbe58170d0e356bdcc4ee05258eae8acda7ec3379e9c"
+  },
+  {
+   "path": "A/probe/probelines-q02.txt",
+   "root": "evidence",
+   "sha256": "dd679e578497444cfc965ed8663c38321241caea2cc242bb524cac051f207f99"
+  },
+  {
+   "path": "A/probe/probelines-q06.txt",
+   "root": "evidence",
+   "sha256": "51a59ea30f929eadffbe04a48eeb577ad59b31bdf9a33c9bc4a2218125bc8a51"
+  },
+  {
+   "path": "A/probe/result.json",
+   "root": "evidence",
+   "sha256": "9149c9afff2a6b39e346b79c6190c7757ce6360e117d365cbcb86d0a83d7790b"
+  },
+  {
+   "path": "A/probe/run-q02.log",
+   "root": "evidence",
+   "sha256": "582d6e37a5981ae5534d35461537c191bd820dc590cfea0f2430436f4661e69d"
+  },
+  {
+   "path": "A/probe/run-q06.log",
+   "root": "evidence",
+   "sha256": "b993e979cad4cff9e49fd8e255d163eb9476c69d0ffa848bfbfb37566735730c"
+  },
+  {
+   "path": "A/scripts/s12a_build.sh",
+   "root": "evidence",
+   "sha256": "a9b8559e32ae1a8b4cf2c2822663b69ed014ece7ef012a8fee00ca423355a45a"
+  },
+  {
+   "path": "A/scripts/s12a_build_cand.sh",
+   "root": "evidence",
+   "sha256": "224cd0f2fdfb93771d68dd3a1b8d3d80dcef76a07aac08ecac59b4ce96eb9e53"
+  },
+  {
+   "path": "A/scripts/s12a_disasm.sh",
+   "root": "evidence",
+   "sha256": "a65ac9bcfa6e66463688fb785ef2e07b74f5c17d01ea069a1c30bc50088ea484"
+  },
+  {
+   "path": "A/scripts/s12a_finalize.sh",
+   "root": "evidence",
+   "sha256": "07a62cb01f20ca24f4d4197baf9c18eae77896fada53de3eefcb535ef9a24636"
+  },
+  {
+   "path": "A/scripts/s12a_freeze_files.sh",
+   "root": "evidence",
+   "sha256": "471b142d4f1645385f3f0e25057b55fc7e4fc1618eef968562fed18235bfa22d"
+  },
+  {
+   "path": "A/scripts/s12a_identity.sh",
+   "root": "evidence",
+   "sha256": "41c86ef996088e75019d6cba0b4ec20489d0c8e3a34fa95e8dd5077550e60194"
+  },
+  {
+   "path": "A/scripts/s12a_run.sh",
+   "root": "evidence",
+   "sha256": "3e0c58cf7966757bbeed784a1c0272c3dc378d6324d2aba0b0ed662a230b547c"
+  },
+  {
+   "path": "A/scripts/s12a_stage1.sh",
+   "root": "evidence",
+   "sha256": "c5d812c634973c6f086f208c4b298f89fce98df4414289995466a45929e7e5fa"
+  },
+  {
+   "path": "A/scripts/s12a_stage2.sh",
+   "root": "evidence",
+   "sha256": "f4a877c2b0193e96a886fc0443f18a3d5f486614cc6861ebd116ad5b0e91a6e0"
+  },
+  {
+   "path": "A/sha-manifest.json",
+   "root": "evidence",
+   "sha256": "f24d58b939398b9cc3d259493f8a3765a3090ff7f90995f259089fc16d211851"
+  }
+ ],
+ "no_running_processes": true,
+ "tokens": [
+  0
+ ],
+ "notes_path": "A/candidate/notes.md",
+ "gate_numbers": {
+  "A-G1": {
+   "steps_q02": 4,
+   "steps_q06": 11,
+   "prefill_rows_q02": 4,
+   "decode_rows_q02": 3,
+   "prefill_rows_q06": 11,
+   "decode_rows_q06": 10,
+   "decode_visible_sum_q02": 18,
+   "decode_visible_sum_q06": 165
+  },
+  "A-G2": {
+   "score_calls_eq_visible": true,
+   "decode_scores_cycles_q06": 598477,
+   "whole_q06_uninstrumented_cycles": 17286552,
+   "share_pct": 3.46,
+   "all_attention_scores_cycles_q06": 833091,
+   "share_pct_all": 4.82
+  },
+  "A-G3": {
+   "invariant1_verbatim": true,
+   "invariant2_ids_order": true,
+   "invariant3_scores_unused_in_decode": true,
+   "invariant4_decode_minus2_unreachable": true,
+   "prechecks_rc": [
+    -1,
+    -1,
+    -1
+   ]
+  },
+  "A-G4": {
+   "mismatches": 0,
+   "lengths": 16,
+   "observed_decode_lengths": 13,
+   "min_drop_pct_observed": 2.144,
+   "max_drop_pct_observed": 5.909,
+   "min_delta_cycles": 2134,
+   "max_2x_paired_spread": 1054,
+   "observed_all_pass": true,
+   "boundary_len1_drop_pct": 0.724,
+   "boundary_len2_drop_pct": 1.12
+  },
+  "A-G5": {
+   "diff_total_lines": 24,
+   "added": 7,
+   "removed": 7,
+   "hunks": 1,
+   "touched_functions": 1,
+   "macro_changes": 0,
+   "other_call_sites": 0
+  },
+  "A-G6": {
+   "s11_sources_sha_match": true,
+   "s9_binaries_sha_match": true,
+   "images_sha_match": true,
+   "rtlsim_sha_match": true,
+   "maps_sampled_in_window": true,
+   "e6b_scripts_in_evidence": true,
+   "evidence_files": 49,
+   "evidence_bytes": 373510
+  },
+  "A-G4_aggregate_reading": {
+   "reading": "profile 冻结字面的聚合读法：每调用周期中位数的中位（13 个实测 decode 长度）",
+   "orig_median": 149980,
+   "cand_median": 144681,
+   "drop_cycles": 5299,
+   "drop_pct": 3.533,
+   "two_x_max_single_arm_spread": 4016,
+   "holds": true,
+   "data_source": "A/micro/run.log（A/micro/runs.csv 由其重建）"
+  },
+  "A-G4_len6_note": "len=6 在逐长度读法下为已知弱格：2529 cyc < 2×单臂极差 3742；逐长度矩阵降为披露项，带入 B：q02 过不了 B-G3 的 2× 极差即淘汰候选",
+  "A-G4_per_length_status": "披露项，非 13 个独立门；边界 len=1/2 只作等价覆盖",
+  "A-G4_observed_all_pass_semantics": "r0 的 observed_all_pass=true 指『13 个实测长度按配对差读法全过』；按冻结字面的单臂极差读法时 len=6 不过，见 A-G4_len6_note。该字段数值按 r1 硬约束保持不变",
+  "A-G1_residual_note": "decode 三段和 2,737,575 vs Σcyc_total 2,761,858，差 24,283 cyc（0.88%）为入口/循环未归段量，见 A/locate.md §3",
+  "A-G6_r1_totals": {
+   "files": 50,
+   "bytes": 387498,
+   "superseded_of": "A-G6.evidence_files/evidence_bytes (r0: 49 / 373510)"
+  }
+ },
+ "status": "frozen",
+ "round": 1,
+ "r1_repair": {
+  "round": 1,
+  "at": "2026-11-27T16:51:25+08:00",
+  "items": [
+   "R1 runs.csv 由 run.log 重建 + 旧件移入 superseded/",
+   "R2 补披露 0.88% 残差",
+   "R3 以真实时刻重冻结",
+   "R4 交叉核对候选/二进制/S11 只读件",
+   "R5 repair-r1.json"
+  ],
+  "unchanged": [
+   "candidate.source_sha256",
+   "candidate.binary_sha256",
+   "candidate.image_sha256",
+   "candidate.build_command",
+   "gate_numbers 已有数值"
+  ],
+  "note": "未重编、未重跑设备、未改候选、未删文件"
+ },
+ "evidence_totals_r1": {
+  "files": 50,
+  "bytes": 387498,
+  "note": "frozen_evidence 集合的实测计数；A-G6 的原计数 49/373510 按『gate_numbers 不动』保留，r1 计数见本字段与 A-G6_r1_totals"
+ },
+ "unlisted_evidence": [
+  {
+   "path": "A/candidate/repair-r1.json",
+   "enumerated_in_frozen_evidence": false,
+   "reason": "第 1 轮修复报告（R5）。它与 manifest 互相引用 sha，列入 frozen_evidence 会形成自引用；正式位置是 tasks/S12G-A/candidate/repair-r1.json，证据根副本仅留档、字节相同"
+  }
+ ],
+ "task_side_report": "tasks/S12G-A/candidate/repair-r1.json"
+}

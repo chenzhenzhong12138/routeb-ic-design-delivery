@@ -1,0 +1,27 @@
+Package: ocl-icd-libopencl1
+Source: ocl-icd
+Priority: extra
+Section: libs
+Installed-Size: 140
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 2.3.2-1build1
+Replaces: amd-app, libopencl1, nvidia-libopencl1-dev
+Suggests: opencl-icd
+Provides: libopencl-1.1-1, libopencl-1.2-1, libopencl-2.0-1, libopencl-2.1-1, libopencl-2.2-1, libopencl-3.0-1, libopencl1
+Depends: libc6 (>= 2.34)
+Conflicts: amd-app, libopencl1, nvidia-libopencl1-dev
+Filename: pool/main/o/ocl-icd/ocl-icd-libopencl1_2.3.2-1build1_amd64.deb
+Size: 38530
+MD5sum: f77cac02a9cce384e1929e1fc52feebe
+SHA1: d3aa58461413c80c788075966a9f35dc6eca9b4f
+SHA256: 6d98029b06335bc23166834719ac5e697bcb4a136b40eebc263dfe481e05839b
+SHA512: f7652715779541bb781d267b7d29aa842fc21e13658208d5fb8a96faff8f399ca3ce957188400d83b452cff5f159ce6c9487633656bcc2a3e859ea5f98cc5fd5
+Homepage: https://github.com/OCL-dev/ocl-icd
+Description: Generic OpenCL ICD Loader
+Description-md5: 252e69db51366c895c699908fd2561ed
+Multi-Arch: same
+Original-Maintainer: Debian OpenCL Maintainers <pkg-opencl-devel@lists.alioth.debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Task: kubuntu-desktop, xubuntu-minimal, xubuntu-desktop, lubuntu-desktop, ubuntustudio-desktop-core, ubuntustudio-desktop, ubuntukylin-desktop, ubuntukylin-desktop-minimal, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop-minimal, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi, ubuntu-unity-desktop, edubuntu-desktop-gnome, edubuntu-desktop-gnome-raspi, ubuntucinnamon-desktop-minimal, ubuntucinnamon-desktop

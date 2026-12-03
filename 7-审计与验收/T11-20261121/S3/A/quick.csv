@@ -1,0 +1,7 @@
+build_id,member,variant,rom_bytes,bios_bytes,bit_exact,digest,op1,op2,op3,session,ttft,decode_mean,instructions,ibus_bytes,dbus_bytes,r_p3,note
+CB0,S3-A,CB0,46156,46156,true,1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8,199371,157522,1157677,,,,,,,0.0000,control: pristine combo sources, bare rebuild, digest+count anchor match
+PB1,S3-A,PB1,46388,46388,true,1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8,284865,328291,1967676,,,,,,,-0.6997,probe build (mcycle phase probes + w8a8 counter); cycles NOT deliverable
+V1H,S3-A,V1H,46308,46308,true,1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8,276140,291013,1290384,,,,,,,-0.1146,helper swap only (shift-RNE + reciprocal requant), pristine nano: NEGATIVE result, reverted
+V1,S3-A,V1,46508,46508,true,1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8,284660,306250,1022754,,,,,,,0.1165,helper swap + live-expert restructure
+V1P,S3-A,V1P,46644,46644,true,1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8,316575,363073,1428847,,,,,,,-0.2342,V1 + probes; cycles NOT deliverable
+V2,S3-A,V2,46220,46220,true,1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8,286784,331357,979071,,,,,,,0.1543,live-expert restructure only, pristine helpers: best measured variant

@@ -1,0 +1,28 @@
+# verify/evidence/boundary.txt · 边界与红线核查（tester 实测）
+
+## 交付树体积/类型（S7-followup/20261124T071008Z-t11-s7-followup/）
+55 个文件，177,099 B = 0.169 MiB（≤20 MiB）
+扩展名分布：.csv 8 / .md 6 / .json 5 / .log 4 / .norm 4 / .digest 8 / .strict 4 / .raw 4 / .txt 8 / .pid 4
+禁列扩展名（.o/.elf/.vcd/.bin/.init）与 Vsim/native_nano：NONE
+
+## RTL 与物理
+-delivery tree 内 *.sv/*.v 共 2102 个，最新 mtime = 2026-11-19 18:05:12（本轮 run 起 15:10:08 之后零写入）
+构建根 12 个日志（make.log / console.log）里 \b(synth|place|route|sta|openroad)\b 命中数 = 0
+
+## 受保护树零写入（t0 = 2026-11-24T15:10:08）
+T11/S4 = 0、T11/S6 = 0、T11/S7 = 0、8-本轮实验 = 0、relay = 0（mtime > t0 的文件数）
+WORKFLOW.md 2026/11/21 20:20:59（15523 B）、T11/INDEX.md 2026/11/23 17:42:58（3826 B）
+*.html mtime > t0 的数量 = 0
+验收结论.json：全树 8 个，全部 mtime 2026/11/19–11/20（本轮零新增）
+
+## 删除与批量删除
+新脚本 build4.py/rom12.py/run1.py 中：rm -rf 0、shutil.rmtree 0、find -delete 0、pkill 0
+（build4.py 的注释里出现 rmtree 字样；实际删除只有 bios/ 下 *.o/*.d：os.remove × 39/版，已逐条记 od-removed.csv）
+改名而非删除：build/Q0.superseded-20261124T152942Z、build/M0.superseded-20261124T153011Z 均存在
+注意：A/build-commands.md §0 有一行字面 rm -rf "$WR/tools/__pycache__"（profile §8-9 明文允许的删除类别），
+     与 E7 的机械口径「脚本内 rm -rf 计数 0」字面冲突，已记入 discrepancies。
+证据脚本 evidence.py 内有 os.remove 清理自建的 out/identity/<tag>/（2 个文件，非交付树、非批量），未进入 od-removed.csv 记账。
+
+## 进程
+tester 自己运行前/后 pgrep -x -c Vsim = 0/0；复核结束时 Get-Process Vsim 计数 = 0
+全程未见 pkill -x Vsim，未见同时两个 Vsim。

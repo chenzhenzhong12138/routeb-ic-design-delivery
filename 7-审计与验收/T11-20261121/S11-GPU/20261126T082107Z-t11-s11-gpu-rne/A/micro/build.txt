@@ -1,0 +1,24 @@
+# A/micro/build.txt · 三臂小内核逐字编译命令与二进制 sha
+
+编译脚本：`scripts/s11a_build.sh`（逐字沿用 S9 `gpubuild-s9b.sh` L18 的 CUCC 变量，只换源码名/输出名），
+原始 stdout：`BUILD micro_s11a rc=0` 等；`CUCC_CMD_VERBATIM` 一行已由脚本打印。
+
+```
+CUCC="/home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/bin/cucc -O2 -ffp-contract=off -fno-fast-math -fno-builtin -fno-builtin-abs -fno-builtin-labs -std=c++17 -DVX_CFG_NUM_CORES=1 -DVX_CFG_NUM_WARPS=2 -DVX_CFG_NUM_THREADS=4 -DVX_CFG_FPU_TYPE=STD --offload-pointer-width=32 --hip-path=<ROOT>/tools/chipstar -L<ROOT>/tools/chipstar/lib -Wl,-rpath,<ROOT>/tools/chipstar/lib -Wl,-rpath-link,<LIVE>/…/vortex-build/sw/runtime -Wl,-rpath-link,<ROOT>/tools/pocl/lib -Wl,-rpath-link,<ROOT>/tools/llvm-vortex/lib -O2 -I. micro_s11a.cu -o micro_s11a -L/home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu -l:libOpenCL.so.1 -lpthread"
+```
+
+| 产物 | rc | 字节 | sha256 |
+|---|---|---:|---|
+| `bin/micro_s11a`（三臂 + rdcycle 探针 + 输出比对通道，同一二进制） | 0 | 46624 | `30bc0062f0b539a920bb1c1e6f6807936ff53bceeba68656946c4de300d78fa7` |
+| `bin/s11a_port1_q02`（候选，仅编译校验，不跑整会话） | 0 | 154128 | `32daca9c851009cb87db78bad4159871c85a9c5e7491e44608402ec0beec47f8` |
+| `bin/s11a_port1_q06`（候选，同上） | 0 | 154128 | `97d04e306bfce9da1a33e6107d85e35d25982329dd3e42f587e91e0af1c85345` |
+
+源码：`A/micro/micro_s11a.cu`（sha256 `c344afc73a1104f2cd03e17dc66192c2311bb2163c6d3c9b6bdf1dd7e0562a36`）。
+臂的构成：**同一二进制内三条代码路径**（不是三个二进制）——空循环臂、原实现臂（`gpu_q22_requantize_int8_orig` + `gpu_round_even_u64` + `gpu_signed_magnitude_i64`，属性 `noinline,optnone`），
+新实现臂（与候选源新增 helper **逐字相同**）。原实现段落逐字复制自 S9 源 L58–63 / L72–89 / L150–175。
+
+**诊断臂（always_inline）未能落地**：加了 always_inline 臂后设备链接失败
+（`Cannot find symbol _Z3absi in kernel library`，日志见 `A/micro/diag-inline-link-failure.log`）。
+原因是 always_inline 把有符号幅值惯用法内联后，SPIR-V 优化把它折成 OpenCL.std `abs`，向内核库要 `_Z3absi` 而库里没有。
+该臂已从最终二进制里删除（sha 由 `9d4e0c21…` 变为 `30bc0062f0b539a920bb1c1e6f6807936ff53bceeba68656946c4de300d78fa7`）。
+**对归因的影响**：候选臂与原实现臂都是 `noinline,optnone` 的真实调用，因此实测差额**不可能**来自内联；但「若改成内联还能再快多少」这个问题本轮**没有数据**。

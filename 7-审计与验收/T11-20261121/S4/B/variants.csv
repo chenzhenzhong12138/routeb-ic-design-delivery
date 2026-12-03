@@ -1,0 +1,3 @@
+variant_id,src_sha256,patch,rom_bytes,insns_per_convert,bit_exact,digest,instr,ibus,dbus,session,paired_at,delta_measured_pp,delta_adjusted_pp,verdict
+V6,SRC_B0,patches/0001-v6-down-integer-rne.patch,46524,94,PASS,1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8,3623303,1331584,874466,5936571,never,T'=46228_comp_neg,NOT_MEASURED,void_size_E6_bare_46524_gt_T_46228
+v2,SRC_F1,patches/0002-v2-compact-integer-rne.patch,46340,61,PASS,1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8,3595627,2730976,865154,6771672,T'=46436_device_invalid,NOT_MEASURED,NOT_MEASURED,not_measured_tprime_guard_failed_delta_validate_4.0779_ne_4.6581

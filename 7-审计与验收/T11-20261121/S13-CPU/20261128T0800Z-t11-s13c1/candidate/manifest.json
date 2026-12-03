@@ -1,0 +1,1592 @@
+{
+ "schema_version": 1,
+ "task_id": "s13c1",
+ "round": 1,
+ "frozen_at": "2026-11-28T00:48:40Z",
+ "workroot": "D:/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付",
+ "candidate": {
+  "touched_files": [
+   "7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/src/candidate/student_mini_native_nano.c",
+   "7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/src/ctrl/student_mini_native_nano.c",
+   "D:/RouteB-work/T11-S13-CPU-20261128T0800Z/build/M0/course/software/student_mini_native_nano.c",
+   "D:/RouteB-work/T11-S13-CPU-20261128T0800Z/build/M0/software/include/generated/variables.mak"
+  ],
+  "source_sha256": {
+   "7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/src/candidate/student_mini_native_nano.c": "8054299774836b01e247a03e80a81ce82c21436d35414147cfc6890444ad1d7a",
+   "D:/RouteB-work/T11-S13-CPU-20261128T0800Z/build/M0/course/software/student_mini_native_nano.c": "8054299774836b01e247a03e80a81ce82c21436d35414147cfc6890444ad1d7a"
+  },
+  "image_sha256": "c47a4cf5d36f5c1f17d4ea4f0718f7d5ff390ec572d93ec14b9c430dfd3352a0",
+  "binary_sha256": "ebc7c05fd86595e70ccfe4ce1a8335ee5999294606df3695a00c29165442a472",
+  "build_command": "cd /mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/build/M0/software/bios && export COURSE_ROOT=/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/build/M0/course && make",
+  "diff_lines": 91
+ },
+ "frozen_evidence": [
+  {
+   "path": "C/runs/CAND/per-question.csv",
+   "sha256": "f9b6f405016564c15770991c3b8e7ba7d82c8ca0aaa68b791c8fcb3003a8cd49"
+  },
+  {
+   "path": "C/runs/CAND/rom/bind_CAND.json",
+   "sha256": "52c89c8bb4382833d1fdaf5c2971d459d2efc41b87bc21d4aee60a01eab11e4f"
+  },
+  {
+   "path": "C/runs/CAND/rom/q02.init",
+   "sha256": "c3792b084896736f8ef88a739f3e597ab50e0754b5ac41edc16ee8ef74b837c5"
+  },
+  {
+   "path": "C/runs/CAND/rom/q06.init",
+   "sha256": "a459a0a69f1a7564fec7284b3c4b28f17bfd3385025fcb338e0889b0fbf148e2"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q02/console.log",
+   "sha256": "3fdc3f2be5da1364bdb49b6a7735b5146d8d0c226f1fc2c7e58aa96340945443"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q02/console.norm.digest",
+   "sha256": "31d3ca47e889f994c6ba98af272a1c00877f6184c7bba4208d793aa35fe9f886"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q02/pgrep_after.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q02/pgrep_before.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q02/run.json",
+   "sha256": "7b8956b22a623bc04aeca53285b80202f7672ced58dc6093d57a5ba9b4cc382f"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q02/sim_mem.init",
+   "sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q02/sim_mem.init"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q02/sim_mem_1.init",
+   "sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q02/sim_mem_1.init"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q02/sim_mem_2.init",
+   "sha256": "98bfa7d0674d3cab1d24de49b50037ec76266f36b500107bf057461541d6eedd",
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q02/sim_mem_2.init"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q02/sim_mem_3.init",
+   "sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q02/sim_mem_3.init"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q02/sim_mem_4.init",
+   "sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q02/sim_mem_4.init"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q02/sim_rom.init",
+   "sha256": "c3792b084896736f8ef88a739f3e597ab50e0754b5ac41edc16ee8ef74b837c5",
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q02/sim_rom.init"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q02/sim_sram.init",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q02/sim_sram.init"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q06/console.log",
+   "sha256": "e11f2dedf3b41a2e24162bf146642b90a3549be4f8728b004ea62632e1a00c5e"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q06/console.norm.digest",
+   "sha256": "ec6f404db9154ff7d826fa9364cb8da7d6704034029daad238235b7db57a7f91"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q06/pgrep_after.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q06/pgrep_before.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q06/run.json",
+   "sha256": "85ad42b6b9fe9d8aa7f19d3f7a8ac27f707f8160f7724985156c3cb9a386e80c"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q06/sim_mem.init",
+   "sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q06/sim_mem.init"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q06/sim_mem_1.init",
+   "sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q06/sim_mem_1.init"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q06/sim_mem_2.init",
+   "sha256": "73ab7396337fbebb3036852219e7f6c5fb92520ae0232f1a0b33abf25fdaf6f2",
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q06/sim_mem_2.init"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q06/sim_mem_3.init",
+   "sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q06/sim_mem_3.init"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q06/sim_mem_4.init",
+   "sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q06/sim_mem_4.init"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q06/sim_rom.init",
+   "sha256": "a459a0a69f1a7564fec7284b3c4b28f17bfd3385025fcb338e0889b0fbf148e2",
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q06/sim_rom.init"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q06/sim_sram.init",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q06/sim_sram.init"
+  },
+  {
+   "path": "B/E4-volume.md",
+   "sha256": "275f68fa26d55e498c3cd050f9c3127f168640ed39e5e0a921a201545160a230"
+  },
+  {
+   "path": "B/package_delivery-r1.txt",
+   "sha256": "545a97713cf028e30d3396235191d79d255c34d7d9bdd31e3068e626ea9857aa"
+  },
+  {
+   "path": "C/summary.md",
+   "sha256": "977462141203a36c48c446bf8bad72725c4aa2b44906432c4f9870fe62321359"
+  },
+  {
+   "path": "candidate/notes.md",
+   "sha256": "5b1aae2c7f721e2cac104cafeaa726ebbfe288c407179a59371fb65a65aa8410"
+  },
+  {
+   "path": "B/bios-sha.csv",
+   "sha256": "bf74d19a307b7542cd54bb4f805b47ef8393015b872d33ebc491a55c799bf215"
+  }
+ ],
+ "no_running_processes": true,
+ "tokens": [
+  0
+ ],
+ "notes_path": "candidate/notes.md",
+ "parent": "M0",
+ "evidence_root": "7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1",
+ "run_dir": "7-审计与验收/relay-runs/20261127T235600Z-s13-cpu-r2",
+ "run_command": "bash 7-审计与验收/relay-runs/20261127T235600Z-s13-cpu-r2/tools/run_s13.sh <E>/pkg CAND 02,06 <E>/C/runs/CAND",
+ "hunks": [
+  "M1 kv/index 增量量化",
+  "M2 router 复用激活量化",
+  "M3 去 logits 二次 bf16",
+  "M4 norm 权重表"
+ ],
+ "hunks_dropped": [],
+ "runs": {
+  "M0": "C/runs/M0",
+  "CTRL": "C/runs/CTRL",
+  "CAND": "C/runs/CAND",
+  "CAND_rerun": "C/runs/CAND-rerun",
+  "probe": "D/probe/runs/PROBE/q02c"
+ },
+ "layers": {
+  "note": "run_s13.sh 自带一层 runs/<BID>/；实际路径 C/runs/<臂>/runs/<BID>/qXX/"
+ },
+ "build_note": "未跑 make clean；其余 19 个对象复用，只重编 student_mini_native_nano.o（先 mv 走旧 .o）+ 重链 + objcopy + crcfbigen + memusage",
+ "pgrep_at_freeze": "pgrep -x -c Vsim -> 0",
+ "moved_out_rebuildable": [
+  {
+   "path": "C/runs/CAND-rerun/runs/CAND/q02/CAND",
+   "sha256": null,
+   "bytes": 429788,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND-rerun/runs/CAND/q02/CAND",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND-rerun/runs/CAND/q02/CTRL",
+   "sha256": null,
+   "bytes": 424560,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND-rerun/runs/CAND/q02/CTRL",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND-rerun/runs/CAND/q02/PROBE",
+   "sha256": null,
+   "bytes": 436668,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND-rerun/runs/CAND/q02/PROBE",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND-rerun/runs/CAND/q02/Vsim",
+   "sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+   "bytes": 11848488,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND-rerun/runs/CAND/q02/Vsim",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND-rerun/runs/CAND/q02/console.raw",
+   "sha256": "e248ed6396d42a2173bb437c0b7172c71a4eb8b08cf928b81a698ad57496c1c0",
+   "bytes": 7600,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND-rerun/runs/CAND/q02/console.raw",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND-rerun/runs/CAND/q02/modules",
+   "sha256": null,
+   "bytes": 417752,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND-rerun/runs/CAND/q02/modules",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND-rerun/runs/CAND/q02/sim.v",
+   "sha256": "b3681c8512b3c9d1c1703d50c1bce40fae7e076a5e4d714b5a7d1790ba290d14",
+   "bytes": 622609,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND-rerun/runs/CAND/q02/sim.v",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND-rerun/runs/CAND/q02/sim.vcd",
+   "sha256": "b8ef404666e1be281d6ec2cb6a5998842949aa5bd71b4486d0e1e2e4e9bdd6d2",
+   "bytes": 208164,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND-rerun/runs/CAND/q02/sim.vcd",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND-rerun/runs/CAND/q02/sim_mem.init",
+   "sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+   "bytes": 51,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND-rerun/runs/CAND/q02/sim_mem.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND-rerun/runs/CAND/q02/sim_mem_1.init",
+   "sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+   "bytes": 557568,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND-rerun/runs/CAND/q02/sim_mem_1.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND-rerun/runs/CAND/q02/sim_mem_2.init",
+   "sha256": "98bfa7d0674d3cab1d24de49b50037ec76266f36b500107bf057461541d6eedd",
+   "bytes": 557568,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND-rerun/runs/CAND/q02/sim_mem_2.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND-rerun/runs/CAND/q02/sim_mem_3.init",
+   "sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+   "bytes": 544368,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND-rerun/runs/CAND/q02/sim_mem_3.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND-rerun/runs/CAND/q02/sim_mem_4.init",
+   "sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+   "bytes": 540672,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND-rerun/runs/CAND/q02/sim_mem_4.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND-rerun/runs/CAND/q02/sim_rom.init",
+   "sha256": "c3792b084896736f8ef88a739f3e597ab50e0754b5ac41edc16ee8ef74b837c5",
+   "bytes": 105759,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND-rerun/runs/CAND/q02/sim_rom.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND-rerun/runs/CAND/q02/sim_sram.init",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND-rerun/runs/CAND/q02/sim_sram.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q02/CAND",
+   "sha256": null,
+   "bytes": 429788,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q02/CAND",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q02/CTRL",
+   "sha256": null,
+   "bytes": 424560,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q02/CTRL",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q02/Vsim",
+   "sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+   "bytes": 11848488,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q02/Vsim",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q02/console.raw",
+   "sha256": "4247f1b3d191754b5a611032e4b0652312c9d87bd6724d36fd4ef04a4d3982c7",
+   "bytes": 7600,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q02/console.raw",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q02/modules",
+   "sha256": null,
+   "bytes": 417752,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q02/modules",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q02/sim.v",
+   "sha256": "b3681c8512b3c9d1c1703d50c1bce40fae7e076a5e4d714b5a7d1790ba290d14",
+   "bytes": 622609,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q02/sim.v",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q02/sim.vcd",
+   "sha256": "b8ef404666e1be281d6ec2cb6a5998842949aa5bd71b4486d0e1e2e4e9bdd6d2",
+   "bytes": 208164,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q02/sim.vcd",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q02/sim_mem.init",
+   "sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+   "bytes": 51,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q02/sim_mem.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q02/sim_mem_1.init",
+   "sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+   "bytes": 557568,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q02/sim_mem_1.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q02/sim_mem_2.init",
+   "sha256": "98bfa7d0674d3cab1d24de49b50037ec76266f36b500107bf057461541d6eedd",
+   "bytes": 557568,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q02/sim_mem_2.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q02/sim_mem_3.init",
+   "sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+   "bytes": 544368,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q02/sim_mem_3.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q02/sim_mem_4.init",
+   "sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+   "bytes": 540672,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q02/sim_mem_4.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q02/sim_rom.init",
+   "sha256": "c3792b084896736f8ef88a739f3e597ab50e0754b5ac41edc16ee8ef74b837c5",
+   "bytes": 105759,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q02/sim_rom.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q02/sim_sram.init",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q02/sim_sram.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q06/CAND",
+   "sha256": null,
+   "bytes": 429788,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q06/CAND",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q06/CTRL",
+   "sha256": null,
+   "bytes": 424560,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q06/CTRL",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q06/Vsim",
+   "sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+   "bytes": 11848488,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q06/Vsim",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q06/console.raw",
+   "sha256": "eca7b8422f3e96389501960b7a0bdb42e672283283b28d65fd8ba7ffbe464aae",
+   "bytes": 17660,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q06/console.raw",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q06/modules",
+   "sha256": null,
+   "bytes": 417752,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q06/modules",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q06/sim.v",
+   "sha256": "b3681c8512b3c9d1c1703d50c1bce40fae7e076a5e4d714b5a7d1790ba290d14",
+   "bytes": 622609,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q06/sim.v",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q06/sim.vcd",
+   "sha256": "b8ef404666e1be281d6ec2cb6a5998842949aa5bd71b4486d0e1e2e4e9bdd6d2",
+   "bytes": 208164,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q06/sim.vcd",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q06/sim_mem.init",
+   "sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+   "bytes": 51,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q06/sim_mem.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q06/sim_mem_1.init",
+   "sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+   "bytes": 557568,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q06/sim_mem_1.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q06/sim_mem_2.init",
+   "sha256": "73ab7396337fbebb3036852219e7f6c5fb92520ae0232f1a0b33abf25fdaf6f2",
+   "bytes": 557568,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q06/sim_mem_2.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q06/sim_mem_3.init",
+   "sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+   "bytes": 544368,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q06/sim_mem_3.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q06/sim_mem_4.init",
+   "sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+   "bytes": 540672,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q06/sim_mem_4.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q06/sim_rom.init",
+   "sha256": "a459a0a69f1a7564fec7284b3c4b28f17bfd3385025fcb338e0889b0fbf148e2",
+   "bytes": 105759,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q06/sim_rom.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CAND/runs/CAND/q06/sim_sram.init",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CAND/runs/CAND/q06/sim_sram.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q02/CTRL",
+   "sha256": null,
+   "bytes": 424560,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q02/CTRL",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q02/Vsim",
+   "sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+   "bytes": 11848488,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q02/Vsim",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q02/console.raw",
+   "sha256": "b20db66afa88dfbc1ba2f1179af53f7fce760f0625a8620bca2ceea42d3d9833",
+   "bytes": 7601,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q02/console.raw",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q02/modules",
+   "sha256": null,
+   "bytes": 417752,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q02/modules",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q02/sim.v",
+   "sha256": "b3681c8512b3c9d1c1703d50c1bce40fae7e076a5e4d714b5a7d1790ba290d14",
+   "bytes": 622609,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q02/sim.v",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q02/sim.vcd",
+   "sha256": "b8ef404666e1be281d6ec2cb6a5998842949aa5bd71b4486d0e1e2e4e9bdd6d2",
+   "bytes": 208164,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q02/sim.vcd",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q02/sim_mem.init",
+   "sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+   "bytes": 51,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q02/sim_mem.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q02/sim_mem_1.init",
+   "sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+   "bytes": 557568,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q02/sim_mem_1.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q02/sim_mem_2.init",
+   "sha256": "98bfa7d0674d3cab1d24de49b50037ec76266f36b500107bf057461541d6eedd",
+   "bytes": 557568,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q02/sim_mem_2.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q02/sim_mem_3.init",
+   "sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+   "bytes": 544368,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q02/sim_mem_3.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q02/sim_mem_4.init",
+   "sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+   "bytes": 540672,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q02/sim_mem_4.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q02/sim_rom.init",
+   "sha256": "44bd474df9e0aac3e0d7fa0d1ad24eb133ed16bc84c64e77e698e20ebb65b371",
+   "bytes": 104247,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q02/sim_rom.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q02/sim_sram.init",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q02/sim_sram.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q06/CTRL",
+   "sha256": null,
+   "bytes": 424560,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q06/CTRL",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q06/Vsim",
+   "sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+   "bytes": 11848488,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q06/Vsim",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q06/modules",
+   "sha256": null,
+   "bytes": 417752,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q06/modules",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q06/sim.v",
+   "sha256": "b3681c8512b3c9d1c1703d50c1bce40fae7e076a5e4d714b5a7d1790ba290d14",
+   "bytes": 622609,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q06/sim.v",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q06/sim.vcd",
+   "sha256": "b8ef404666e1be281d6ec2cb6a5998842949aa5bd71b4486d0e1e2e4e9bdd6d2",
+   "bytes": 208164,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q06/sim.vcd",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q06/sim_mem.init",
+   "sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+   "bytes": 51,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q06/sim_mem.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q06/sim_mem_1.init",
+   "sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+   "bytes": 557568,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q06/sim_mem_1.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q06/sim_mem_2.init",
+   "sha256": "73ab7396337fbebb3036852219e7f6c5fb92520ae0232f1a0b33abf25fdaf6f2",
+   "bytes": 557568,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q06/sim_mem_2.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q06/sim_mem_3.init",
+   "sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+   "bytes": 544368,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q06/sim_mem_3.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q06/sim_mem_4.init",
+   "sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+   "bytes": 540672,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q06/sim_mem_4.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q06/sim_rom.init",
+   "sha256": "4e64a3c56b8ab4b605414e96159e202a5458245aa079ce391748984987112299",
+   "bytes": 104247,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q06/sim_rom.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q06/sim_sram.init",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL.superseded-20261128T001415Z/runs/CTRL/q06/sim_sram.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL/runs/CTRL/q02/CTRL",
+   "sha256": null,
+   "bytes": 424560,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL/runs/CTRL/q02/CTRL",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL/runs/CTRL/q02/Vsim",
+   "sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+   "bytes": 11848488,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL/runs/CTRL/q02/Vsim",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL/runs/CTRL/q02/console.raw",
+   "sha256": "825c791bda369a48b3087124f3475aa9ad1bf12a71fe4742e340373cbd3b37d7",
+   "bytes": 7601,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL/runs/CTRL/q02/console.raw",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL/runs/CTRL/q02/modules",
+   "sha256": null,
+   "bytes": 417752,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL/runs/CTRL/q02/modules",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL/runs/CTRL/q02/sim.v",
+   "sha256": "b3681c8512b3c9d1c1703d50c1bce40fae7e076a5e4d714b5a7d1790ba290d14",
+   "bytes": 622609,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL/runs/CTRL/q02/sim.v",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL/runs/CTRL/q02/sim.vcd",
+   "sha256": "b8ef404666e1be281d6ec2cb6a5998842949aa5bd71b4486d0e1e2e4e9bdd6d2",
+   "bytes": 208164,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL/runs/CTRL/q02/sim.vcd",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL/runs/CTRL/q02/sim_mem.init",
+   "sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+   "bytes": 51,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL/runs/CTRL/q02/sim_mem.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL/runs/CTRL/q02/sim_mem_1.init",
+   "sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+   "bytes": 557568,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL/runs/CTRL/q02/sim_mem_1.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL/runs/CTRL/q02/sim_mem_2.init",
+   "sha256": "98bfa7d0674d3cab1d24de49b50037ec76266f36b500107bf057461541d6eedd",
+   "bytes": 557568,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL/runs/CTRL/q02/sim_mem_2.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL/runs/CTRL/q02/sim_mem_3.init",
+   "sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+   "bytes": 544368,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL/runs/CTRL/q02/sim_mem_3.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL/runs/CTRL/q02/sim_mem_4.init",
+   "sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+   "bytes": 540672,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL/runs/CTRL/q02/sim_mem_4.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL/runs/CTRL/q02/sim_rom.init",
+   "sha256": "44bd474df9e0aac3e0d7fa0d1ad24eb133ed16bc84c64e77e698e20ebb65b371",
+   "bytes": 104247,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL/runs/CTRL/q02/sim_rom.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL/runs/CTRL/q02/sim_sram.init",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL/runs/CTRL/q02/sim_sram.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL/runs/CTRL/q06/CTRL",
+   "sha256": null,
+   "bytes": 424560,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL/runs/CTRL/q06/CTRL",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL/runs/CTRL/q06/Vsim",
+   "sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+   "bytes": 11848488,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL/runs/CTRL/q06/Vsim",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL/runs/CTRL/q06/console.raw",
+   "sha256": "d6cc9cb02bd834ec6211834d4006e2c4eec559c1f5a42bc11bd50c634dc2a861",
+   "bytes": 17664,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL/runs/CTRL/q06/console.raw",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL/runs/CTRL/q06/modules",
+   "sha256": null,
+   "bytes": 417752,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL/runs/CTRL/q06/modules",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL/runs/CTRL/q06/sim.v",
+   "sha256": "b3681c8512b3c9d1c1703d50c1bce40fae7e076a5e4d714b5a7d1790ba290d14",
+   "bytes": 622609,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL/runs/CTRL/q06/sim.v",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL/runs/CTRL/q06/sim.vcd",
+   "sha256": "b8ef404666e1be281d6ec2cb6a5998842949aa5bd71b4486d0e1e2e4e9bdd6d2",
+   "bytes": 208164,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL/runs/CTRL/q06/sim.vcd",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL/runs/CTRL/q06/sim_mem.init",
+   "sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+   "bytes": 51,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL/runs/CTRL/q06/sim_mem.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL/runs/CTRL/q06/sim_mem_1.init",
+   "sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+   "bytes": 557568,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL/runs/CTRL/q06/sim_mem_1.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL/runs/CTRL/q06/sim_mem_2.init",
+   "sha256": "73ab7396337fbebb3036852219e7f6c5fb92520ae0232f1a0b33abf25fdaf6f2",
+   "bytes": 557568,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL/runs/CTRL/q06/sim_mem_2.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL/runs/CTRL/q06/sim_mem_3.init",
+   "sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+   "bytes": 544368,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL/runs/CTRL/q06/sim_mem_3.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL/runs/CTRL/q06/sim_mem_4.init",
+   "sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+   "bytes": 540672,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL/runs/CTRL/q06/sim_mem_4.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL/runs/CTRL/q06/sim_rom.init",
+   "sha256": "4e64a3c56b8ab4b605414e96159e202a5458245aa079ce391748984987112299",
+   "bytes": 104247,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL/runs/CTRL/q06/sim_rom.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/CTRL/runs/CTRL/q06/sim_sram.init",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/CTRL/runs/CTRL/q06/sim_sram.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/M0/runs/M0/q02/CTRL",
+   "sha256": null,
+   "bytes": 424560,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/M0/runs/M0/q02/CTRL",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/M0/runs/M0/q02/Vsim",
+   "sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+   "bytes": 11848488,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/M0/runs/M0/q02/Vsim",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/M0/runs/M0/q02/console.raw",
+   "sha256": "cda336aff38bfd48b8c876a0f6abbe94a8c85a287494852899dc1b4a932ec960",
+   "bytes": 7601,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/M0/runs/M0/q02/console.raw",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/M0/runs/M0/q02/modules",
+   "sha256": null,
+   "bytes": 417752,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/M0/runs/M0/q02/modules",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/M0/runs/M0/q02/sim.v",
+   "sha256": "b3681c8512b3c9d1c1703d50c1bce40fae7e076a5e4d714b5a7d1790ba290d14",
+   "bytes": 622609,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/M0/runs/M0/q02/sim.v",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/M0/runs/M0/q02/sim.vcd",
+   "sha256": "b8ef404666e1be281d6ec2cb6a5998842949aa5bd71b4486d0e1e2e4e9bdd6d2",
+   "bytes": 208164,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/M0/runs/M0/q02/sim.vcd",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/M0/runs/M0/q02/sim_mem.init",
+   "sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+   "bytes": 51,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/M0/runs/M0/q02/sim_mem.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/M0/runs/M0/q02/sim_mem_1.init",
+   "sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+   "bytes": 557568,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/M0/runs/M0/q02/sim_mem_1.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/M0/runs/M0/q02/sim_mem_2.init",
+   "sha256": "98bfa7d0674d3cab1d24de49b50037ec76266f36b500107bf057461541d6eedd",
+   "bytes": 557568,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/M0/runs/M0/q02/sim_mem_2.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/M0/runs/M0/q02/sim_mem_3.init",
+   "sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+   "bytes": 544368,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/M0/runs/M0/q02/sim_mem_3.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/M0/runs/M0/q02/sim_mem_4.init",
+   "sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+   "bytes": 540672,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/M0/runs/M0/q02/sim_mem_4.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/M0/runs/M0/q02/sim_rom.init",
+   "sha256": "44bd474df9e0aac3e0d7fa0d1ad24eb133ed16bc84c64e77e698e20ebb65b371",
+   "bytes": 104247,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/M0/runs/M0/q02/sim_rom.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/M0/runs/M0/q02/sim_sram.init",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/M0/runs/M0/q02/sim_sram.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/M0/runs/M0/q06/CTRL",
+   "sha256": null,
+   "bytes": 424560,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/M0/runs/M0/q06/CTRL",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/M0/runs/M0/q06/Vsim",
+   "sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+   "bytes": 11848488,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/M0/runs/M0/q06/Vsim",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/M0/runs/M0/q06/console.raw",
+   "sha256": "54518369644dc2e9439cdece104da63324bc02b8c75965421b1df1ed36bf235c",
+   "bytes": 17664,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/M0/runs/M0/q06/console.raw",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/M0/runs/M0/q06/modules",
+   "sha256": null,
+   "bytes": 417752,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/M0/runs/M0/q06/modules",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/M0/runs/M0/q06/sim.v",
+   "sha256": "b3681c8512b3c9d1c1703d50c1bce40fae7e076a5e4d714b5a7d1790ba290d14",
+   "bytes": 622609,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/M0/runs/M0/q06/sim.v",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/M0/runs/M0/q06/sim.vcd",
+   "sha256": "b8ef404666e1be281d6ec2cb6a5998842949aa5bd71b4486d0e1e2e4e9bdd6d2",
+   "bytes": 208164,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/M0/runs/M0/q06/sim.vcd",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "C/runs/M0/runs/M0/q06/sim_mem.init",
+   "sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+   "bytes": 51,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/M0/runs/M0/q06/sim_mem.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/M0/runs/M0/q06/sim_mem_1.init",
+   "sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+   "bytes": 557568,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/M0/runs/M0/q06/sim_mem_1.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/M0/runs/M0/q06/sim_mem_2.init",
+   "sha256": "73ab7396337fbebb3036852219e7f6c5fb92520ae0232f1a0b33abf25fdaf6f2",
+   "bytes": 557568,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/M0/runs/M0/q06/sim_mem_2.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/M0/runs/M0/q06/sim_mem_3.init",
+   "sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+   "bytes": 544368,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/M0/runs/M0/q06/sim_mem_3.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/M0/runs/M0/q06/sim_mem_4.init",
+   "sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+   "bytes": 540672,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/M0/runs/M0/q06/sim_mem_4.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/M0/runs/M0/q06/sim_rom.init",
+   "sha256": "4e64a3c56b8ab4b605414e96159e202a5458245aa079ce391748984987112299",
+   "bytes": 104247,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/M0/runs/M0/q06/sim_rom.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "C/runs/M0/runs/M0/q06/sim_sram.init",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/C/runs/M0/runs/M0/q06/sim_sram.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "D/probe/build",
+   "sha256": null,
+   "bytes": 288460365,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/build",
+   "why": "构建树（可重建）"
+  },
+  {
+   "path": "D/probe/rom",
+   "sha256": null,
+   "bytes": 108295,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/rom",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02.superseded-20261128T081912Z/CAND",
+   "sha256": null,
+   "bytes": 429788,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02.superseded-20261128T081912Z/CAND",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02.superseded-20261128T081912Z/CTRL",
+   "sha256": null,
+   "bytes": 424560,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02.superseded-20261128T081912Z/CTRL",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02.superseded-20261128T081912Z/PROBE",
+   "sha256": null,
+   "bytes": 436668,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02.superseded-20261128T081912Z/PROBE",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02.superseded-20261128T081912Z/Vsim",
+   "sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+   "bytes": 11848488,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02.superseded-20261128T081912Z/Vsim",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02.superseded-20261128T081912Z/console.raw",
+   "sha256": "650cb501e32b700eeac7bb9d40b0199f886a68aa61a37e0e12388b397835e994",
+   "bytes": 11343,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02.superseded-20261128T081912Z/console.raw",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02.superseded-20261128T081912Z/modules",
+   "sha256": null,
+   "bytes": 417752,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02.superseded-20261128T081912Z/modules",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02.superseded-20261128T081912Z/sim.v",
+   "sha256": "b3681c8512b3c9d1c1703d50c1bce40fae7e076a5e4d714b5a7d1790ba290d14",
+   "bytes": 622609,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02.superseded-20261128T081912Z/sim.v",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02.superseded-20261128T081912Z/sim.vcd",
+   "sha256": "b8ef404666e1be281d6ec2cb6a5998842949aa5bd71b4486d0e1e2e4e9bdd6d2",
+   "bytes": 208164,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02.superseded-20261128T081912Z/sim.vcd",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02.superseded-20261128T081912Z/sim_mem.init",
+   "sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+   "bytes": 51,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02.superseded-20261128T081912Z/sim_mem.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02.superseded-20261128T081912Z/sim_mem_1.init",
+   "sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+   "bytes": 557568,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02.superseded-20261128T081912Z/sim_mem_1.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02.superseded-20261128T081912Z/sim_mem_2.init",
+   "sha256": "98bfa7d0674d3cab1d24de49b50037ec76266f36b500107bf057461541d6eedd",
+   "bytes": 557568,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02.superseded-20261128T081912Z/sim_mem_2.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02.superseded-20261128T081912Z/sim_mem_3.init",
+   "sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+   "bytes": 544368,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02.superseded-20261128T081912Z/sim_mem_3.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02.superseded-20261128T081912Z/sim_mem_4.init",
+   "sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+   "bytes": 540672,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02.superseded-20261128T081912Z/sim_mem_4.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02.superseded-20261128T081912Z/sim_rom.init",
+   "sha256": "26f5cc6ebb3fbc9c0a2695ca598be2b455ddc547e1f706ca98a42c2c25a229bc",
+   "bytes": 108189,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02.superseded-20261128T081912Z/sim_rom.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02.superseded-20261128T081912Z/sim_sram.init",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02.superseded-20261128T081912Z/sim_sram.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02b/CAND",
+   "sha256": null,
+   "bytes": 429788,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02b/CAND",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02b/CTRL",
+   "sha256": null,
+   "bytes": 424560,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02b/CTRL",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02b/PROBE",
+   "sha256": null,
+   "bytes": 435576,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02b/PROBE",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02b/Vsim",
+   "sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+   "bytes": 11848488,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02b/Vsim",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02b/console.raw",
+   "sha256": "dd48409cde42237669d9f6dcc3ccb30e2661782eae39eda3c56eeaee6b38fc67",
+   "bytes": 11343,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02b/console.raw",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02b/modules",
+   "sha256": null,
+   "bytes": 417752,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02b/modules",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02b/sim.v",
+   "sha256": "b3681c8512b3c9d1c1703d50c1bce40fae7e076a5e4d714b5a7d1790ba290d14",
+   "bytes": 622609,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02b/sim.v",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02b/sim.vcd",
+   "sha256": "b8ef404666e1be281d6ec2cb6a5998842949aa5bd71b4486d0e1e2e4e9bdd6d2",
+   "bytes": 208164,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02b/sim.vcd",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02b/sim_mem.init",
+   "sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+   "bytes": 51,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02b/sim_mem.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02b/sim_mem_1.init",
+   "sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+   "bytes": 557568,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02b/sim_mem_1.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02b/sim_mem_2.init",
+   "sha256": "98bfa7d0674d3cab1d24de49b50037ec76266f36b500107bf057461541d6eedd",
+   "bytes": 557568,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02b/sim_mem_2.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02b/sim_mem_3.init",
+   "sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+   "bytes": 544368,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02b/sim_mem_3.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02b/sim_mem_4.init",
+   "sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+   "bytes": 540672,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02b/sim_mem_4.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02b/sim_rom.init",
+   "sha256": "26f5cc6ebb3fbc9c0a2695ca598be2b455ddc547e1f706ca98a42c2c25a229bc",
+   "bytes": 108189,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02b/sim_rom.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02b/sim_sram.init",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02b/sim_sram.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02c/CAND",
+   "sha256": null,
+   "bytes": 429788,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02c/CAND",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02c/CTRL",
+   "sha256": null,
+   "bytes": 424560,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02c/CTRL",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02c/PROBE",
+   "sha256": null,
+   "bytes": 435576,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02c/PROBE",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02c/Vsim",
+   "sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+   "bytes": 11848488,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02c/Vsim",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02c/console.raw",
+   "sha256": "18254c08aacd9cce14292ff3546b98032e3ee520cc1c8830092cdb0f0719813a",
+   "bytes": 11760,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02c/console.raw",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02c/modules",
+   "sha256": null,
+   "bytes": 417752,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02c/modules",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02c/sim.v",
+   "sha256": "b3681c8512b3c9d1c1703d50c1bce40fae7e076a5e4d714b5a7d1790ba290d14",
+   "bytes": 622609,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02c/sim.v",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02c/sim.vcd",
+   "sha256": "b8ef404666e1be281d6ec2cb6a5998842949aa5bd71b4486d0e1e2e4e9bdd6d2",
+   "bytes": 208164,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02c/sim.vcd",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02c/sim_mem.init",
+   "sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+   "bytes": 51,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02c/sim_mem.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02c/sim_mem_1.init",
+   "sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+   "bytes": 557568,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02c/sim_mem_1.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02c/sim_mem_2.init",
+   "sha256": "98bfa7d0674d3cab1d24de49b50037ec76266f36b500107bf057461541d6eedd",
+   "bytes": 557568,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02c/sim_mem_2.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02c/sim_mem_3.init",
+   "sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+   "bytes": 544368,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02c/sim_mem_3.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02c/sim_mem_4.init",
+   "sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+   "bytes": 540672,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02c/sim_mem_4.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02c/sim_rom.init",
+   "sha256": "0c59903e8100168f36fc6a22b73dd30620fbf07f77b7376acbe382e7cb263078",
+   "bytes": 107901,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02c/sim_rom.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "D/probe/runs/PROBE/q02c/sim_sram.init",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/D/probe/runs/PROBE/q02c/sim_sram.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "pkg/7-审计与验收",
+   "sha256": null,
+   "bytes": 16710146,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/pkg/7-审计与验收",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "pkg/bin/Vsim",
+   "sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+   "bytes": 11848488,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/pkg/bin/Vsim",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "pkg/bin/modules",
+   "sha256": null,
+   "bytes": 417752,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/pkg/bin/modules",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "pkg/bin/sim.v",
+   "sha256": "b3681c8512b3c9d1c1703d50c1bce40fae7e076a5e4d714b5a7d1790ba290d14",
+   "bytes": 622609,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/pkg/bin/sim.v",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "pkg/bin/sim_config.js",
+   "sha256": "e0e6119353e6ae983eec0ae56fdcec58a6ddc0236e6f16905618644481efa3b7",
+   "bytes": 380,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/pkg/bin/sim_config.js",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "pkg/bin/sim_header.h",
+   "sha256": "ad5b7fca0027a411d70737e73979572ac26177d1826679e79a9d8cbd65c9832c",
+   "bytes": 615,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/pkg/bin/sim_header.h",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "pkg/bin/sim_init.cpp",
+   "sha256": "41bc69b2295f02ceabf4db2706aeceeeec404c188ca6b2b408145a95f894ce28",
+   "bytes": 972,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/pkg/bin/sim_init.cpp",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "pkg/bin/sim_mem.init",
+   "sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+   "bytes": 51,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/pkg/bin/sim_mem.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "pkg/bin/sim_mem_1.init",
+   "sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+   "bytes": 557568,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/pkg/bin/sim_mem_1.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "pkg/bin/sim_mem_2.init",
+   "sha256": "2efa63fad2edd00ba1a16d00e37f4d95730e7162db2027cb982cb5628fe1ed3a",
+   "bytes": 557568,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/pkg/bin/sim_mem_2.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "pkg/bin/sim_mem_3.init",
+   "sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+   "bytes": 544368,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/pkg/bin/sim_mem_3.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "pkg/bin/sim_mem_4.init",
+   "sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+   "bytes": 540672,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/pkg/bin/sim_mem_4.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "pkg/bin/sim_rom.init",
+   "sha256": "495d1ebdc636a907d198147ce83072ba0a7e57c52eeaef2639b38bac0abfc9c1",
+   "bytes": 103545,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/pkg/bin/sim_rom.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "pkg/bin/sim_sram.init",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/pkg/bin/sim_sram.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "pkg/images",
+   "sha256": null,
+   "bytes": 27644616,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/pkg/images",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "test/s13c1/rerun/runs/CAND/q02/CAND",
+   "sha256": null,
+   "bytes": 429788,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/test/s13c1/rerun/runs/CAND/q02/CAND",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "test/s13c1/rerun/runs/CAND/q02/CTRL",
+   "sha256": null,
+   "bytes": 424560,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/test/s13c1/rerun/runs/CAND/q02/CTRL",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "test/s13c1/rerun/runs/CAND/q02/PROBE",
+   "sha256": null,
+   "bytes": 435576,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/test/s13c1/rerun/runs/CAND/q02/PROBE",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "test/s13c1/rerun/runs/CAND/q02/Vsim",
+   "sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+   "bytes": 11848488,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/test/s13c1/rerun/runs/CAND/q02/Vsim",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "test/s13c1/rerun/runs/CAND/q02/console.raw",
+   "sha256": "01eea6d9e96cbafabc5dc3f19bc2fb07f65d6c5268645bdfd625dbfe8a0232e4",
+   "bytes": 7600,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/test/s13c1/rerun/runs/CAND/q02/console.raw",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "test/s13c1/rerun/runs/CAND/q02/modules",
+   "sha256": null,
+   "bytes": 417752,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/test/s13c1/rerun/runs/CAND/q02/modules",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "test/s13c1/rerun/runs/CAND/q02/sim.v",
+   "sha256": "b3681c8512b3c9d1c1703d50c1bce40fae7e076a5e4d714b5a7d1790ba290d14",
+   "bytes": 622609,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/test/s13c1/rerun/runs/CAND/q02/sim.v",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "test/s13c1/rerun/runs/CAND/q02/sim.vcd",
+   "sha256": "b8ef404666e1be281d6ec2cb6a5998842949aa5bd71b4486d0e1e2e4e9bdd6d2",
+   "bytes": 208164,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/test/s13c1/rerun/runs/CAND/q02/sim.vcd",
+   "why": "运行产物副本（可重建）"
+  },
+  {
+   "path": "test/s13c1/rerun/runs/CAND/q02/sim_mem.init",
+   "sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+   "bytes": 51,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/test/s13c1/rerun/runs/CAND/q02/sim_mem.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "test/s13c1/rerun/runs/CAND/q02/sim_mem_1.init",
+   "sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+   "bytes": 557568,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/test/s13c1/rerun/runs/CAND/q02/sim_mem_1.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "test/s13c1/rerun/runs/CAND/q02/sim_mem_2.init",
+   "sha256": "98bfa7d0674d3cab1d24de49b50037ec76266f36b500107bf057461541d6eedd",
+   "bytes": 557568,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/test/s13c1/rerun/runs/CAND/q02/sim_mem_2.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "test/s13c1/rerun/runs/CAND/q02/sim_mem_3.init",
+   "sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+   "bytes": 544368,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/test/s13c1/rerun/runs/CAND/q02/sim_mem_3.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "test/s13c1/rerun/runs/CAND/q02/sim_mem_4.init",
+   "sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+   "bytes": 540672,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/test/s13c1/rerun/runs/CAND/q02/sim_mem_4.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "test/s13c1/rerun/runs/CAND/q02/sim_rom.init",
+   "sha256": "c3792b084896736f8ef88a739f3e597ab50e0754b5ac41edc16ee8ef74b837c5",
+   "bytes": 105759,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/test/s13c1/rerun/runs/CAND/q02/sim_rom.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  },
+  {
+   "path": "test/s13c1/rerun/runs/CAND/q02/sim_sram.init",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "moved_to": "/mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/test/s13c1/rerun/runs/CAND/q02/sim_sram.init",
+   "why": "运行期仿真器/镜像副本（可重建）"
+  }
+ ],
+ "volume": {
+  "e_bytes_after_offload": 5801117,
+  "e4_bytes": 1305197329,
+  "e4_threshold": 1288490188,
+  "e4_residual_over_threshold": 16707141,
+  "e4_pre_existing_open_gate": 1297166596,
+  "e4_net_increase_this_round": 8030733,
+  "offload_root": "D:/RouteB-work/T11-S13-CPU-20261128T0800Z/offloaded/",
+  "report": "B/E4-volume.md",
+  "e_bytes_note": "重写 manifest/E4-volume.md 之前的 du -sb 实测值；两文件合计 <40 KB"
+ },
+ "problem": null
+}

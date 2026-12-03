@@ -1,0 +1,442 @@
+{
+ "same_token_seq_groups": [
+  {
+   "tokens": "23|52|109|4",
+   "case_ids": [
+    "00",
+    "01",
+    "02"
+   ],
+   "metrics": {
+    "ttft_cycles": {
+     "values": [
+      2538186,
+      2527558,
+      1774218
+     ],
+     "all_equal": false,
+     "spread": 763968
+    },
+    "per_token_decode_x100": {
+     "values": [
+      69704067,
+      69653333,
+      65156367
+     ],
+     "all_equal": false,
+     "spread": 4547700
+    },
+    "session_cycles": {
+     "values": [
+      4629536,
+      4617386,
+      3729137
+     ],
+     "all_equal": false,
+     "spread": 900399
+    },
+    "op1_cycles": {
+     "values": [
+      127489,
+      124330,
+      75826
+     ],
+     "all_equal": false,
+     "spread": 51663
+    },
+    "op2_cycles": {
+     "values": [
+      100782,
+      100467,
+      85210
+     ],
+     "all_equal": false,
+     "spread": 15572
+    },
+    "op3_cycles": {
+     "values": [
+      805358,
+      804598,
+      626400
+     ],
+     "all_equal": false,
+     "spread": 178958
+    },
+    "sigma_op_cycles": {
+     "values": [
+      1033629,
+      1029395,
+      787436
+     ],
+     "all_equal": false,
+     "spread": 246193
+    },
+    "instructions": {
+     "values": [
+      2590568,
+      2583012,
+      2098584
+     ],
+     "all_equal": false,
+     "spread": 491984
+    },
+    "ibus_bytes": {
+     "values": [
+      1566272,
+      1562112,
+      1216736
+     ],
+     "all_equal": false,
+     "spread": 349536
+    },
+    "dbus_bytes": {
+     "values": [
+      677710,
+      678178,
+      553576
+     ],
+     "all_equal": false,
+     "spread": 124602
+    },
+    "dma_bytes": {
+     "values": [
+      0,
+      0,
+      0
+     ],
+     "all_equal": true,
+     "spread": 0
+    }
+   }
+  },
+  {
+   "tokens": "67|73|58|30|68|8|4",
+   "case_ids": [
+    "03",
+    "04",
+    "05"
+   ],
+   "metrics": {
+    "ttft_cycles": {
+     "values": [
+      2921362,
+      2917543,
+      2918017
+     ],
+     "all_equal": false,
+     "spread": 3819
+    },
+    "per_token_decode_x100": {
+     "values": [
+      74957250,
+      74984350,
+      74969083
+     ],
+     "all_equal": false,
+     "spread": 27100
+    },
+    "session_cycles": {
+     "values": [
+      7419025,
+      7416832,
+      7416390
+     ],
+     "all_equal": false,
+     "spread": 2635
+    },
+    "op1_cycles": {
+     "values": [
+      150228,
+      148627,
+      148267
+     ],
+     "all_equal": false,
+     "spread": 1961
+    },
+    "op2_cycles": {
+     "values": [
+      224959,
+      227134,
+      227144
+     ],
+     "all_equal": false,
+     "spread": 2185
+    },
+    "op3_cycles": {
+     "values": [
+      1160945,
+      1159538,
+      1158715
+     ],
+     "all_equal": false,
+     "spread": 2230
+    },
+    "sigma_op_cycles": {
+     "values": [
+      1536132,
+      1535299,
+      1534126
+     ],
+     "all_equal": false,
+     "spread": 2006
+    },
+    "instructions": {
+     "values": [
+      4130731,
+      4131458,
+      4131440
+     ],
+     "all_equal": false,
+     "spread": 727
+    },
+    "ibus_bytes": {
+     "values": [
+      2575936,
+      2576544,
+      2576096
+     ],
+     "all_equal": false,
+     "spread": 608
+    },
+    "dbus_bytes": {
+     "values": [
+      1059928,
+      1056676,
+      1057208
+     ],
+     "all_equal": false,
+     "spread": 3252
+    },
+    "dma_bytes": {
+     "values": [
+      0,
+      0,
+      0
+     ],
+     "all_equal": true,
+     "spread": 0
+    }
+   }
+  },
+  {
+   "tokens": "67|69|84|97|90|56|71|51|82|8|4",
+   "case_ids": [
+    "06",
+    "07",
+    "08"
+   ],
+   "metrics": {
+    "ttft_cycles": {
+     "values": [
+      4446863,
+      4058377,
+      3673790
+     ],
+     "all_equal": false,
+     "spread": 773073
+    },
+    "per_token_decode_x100": {
+     "values": [
+      87686800,
+      85520800,
+      83220770
+     ],
+     "all_equal": false,
+     "spread": 4466030
+    },
+    "session_cycles": {
+     "values": [
+      13215771,
+      12610685,
+      11996095
+     ],
+     "all_equal": false,
+     "spread": 1219676
+    },
+    "op1_cycles": {
+     "values": [
+      255003,
+      223459,
+      198446
+     ],
+     "all_equal": false,
+     "spread": 56557
+    },
+    "op2_cycles": {
+     "values": [
+      493350,
+      471289,
+      450531
+     ],
+     "all_equal": false,
+     "spread": 42819
+    },
+    "op3_cycles": {
+     "values": [
+      1869087,
+      1781491,
+      1691354
+     ],
+     "all_equal": false,
+     "spread": 177733
+    },
+    "sigma_op_cycles": {
+     "values": [
+      2617440,
+      2476239,
+      2340331
+     ],
+     "all_equal": false,
+     "spread": 277109
+    },
+    "instructions": {
+     "values": [
+      7293074,
+      6959120,
+      6639955
+     ],
+     "all_equal": false,
+     "spread": 653119
+    },
+    "ibus_bytes": {
+     "values": [
+      4829504,
+      4576800,
+      4300352
+     ],
+     "all_equal": false,
+     "spread": 529152
+    },
+    "dbus_bytes": {
+     "values": [
+      1821604,
+      1745134,
+      1667402
+     ],
+     "all_equal": false,
+     "spread": 154202
+    },
+    "dma_bytes": {
+     "values": [
+      0,
+      0,
+      0
+     ],
+     "all_equal": true,
+     "spread": 0
+    }
+   }
+  },
+  {
+   "tokens": "92|16|15|8|4",
+   "case_ids": [
+    "09",
+    "10",
+    "11"
+   ],
+   "metrics": {
+    "ttft_cycles": {
+     "values": [
+      4064743,
+      4053533,
+      2916162
+     ],
+     "all_equal": false,
+     "spread": 1148581
+    },
+    "per_token_decode_x100": {
+     "values": [
+      79344400,
+      79261325,
+      72638650
+     ],
+     "all_equal": false,
+     "spread": 6705750
+    },
+    "session_cycles": {
+     "values": [
+      7238747,
+      7224214,
+      5821936
+     ],
+     "all_equal": false,
+     "spread": 1416811
+    },
+    "op1_cycles": {
+     "values": [
+      227371,
+      228418,
+      149407
+     ],
+     "all_equal": false,
+     "spread": 79011
+    },
+    "op2_cycles": {
+     "values": [
+      164015,
+      165190,
+      137473
+     ],
+     "all_equal": false,
+     "spread": 27717
+    },
+    "op3_cycles": {
+     "values": [
+      1247837,
+      1243562,
+      982319
+     ],
+     "all_equal": false,
+     "spread": 265518
+    },
+    "sigma_op_cycles": {
+     "values": [
+      1639223,
+      1637170,
+      1269199
+     ],
+     "all_equal": false,
+     "spread": 370024
+    },
+    "instructions": {
+     "values": [
+      4017805,
+      4014603,
+      3246439
+     ],
+     "all_equal": false,
+     "spread": 771366
+    },
+    "ibus_bytes": {
+     "values": [
+      2563456,
+      2554912,
+      2006304
+     ],
+     "all_equal": false,
+     "spread": 557152
+    },
+    "dbus_bytes": {
+     "values": [
+      1037226,
+      1033502,
+      844324
+     ],
+     "all_equal": false,
+     "spread": 192902
+    },
+    "dma_bytes": {
+     "values": [
+      0,
+      0,
+      0
+     ],
+     "all_equal": true,
+     "spread": 0
+    }
+   }
+  }
+ ],
+ "same_question_groups": [],
+ "n_questions": 12
+}

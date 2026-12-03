@@ -1,0 +1,886 @@
+{
+ "schema_version": 1,
+ "copied_at": "2026-11-22T19:59:57.868914+08:00",
+ "cold_root": "D:/RouteB-cold/T11-20261121T0710Z/8-本轮实验/nano-fixedrom-frozen-combo-{0..11}-*",
+ "work_root_images": "D:/RouteB-work/T11-20261121-S4/images/q00..q11",
+ "delivery_policy": "镜像字节不进交付树（E4）：交付树内只有本 MANIFEST.json，72 个 .init 留在 work_root/images",
+ "n_questions": 12,
+ "files_per_question": 7,
+ "n_files_total": 84,
+ "all_copied_sha_match": true,
+ "q": [
+  {
+   "q": "q00",
+   "src_dir": "D:/RouteB-cold/T11-20261121T0710Z/8-本轮实验/nano-fixedrom-frozen-combo-0-1794286022081920850/soc/gateware",
+   "files": [
+    {
+     "name": "sim_mem.init",
+     "size": 51,
+     "sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-0-1794286022081920850\\soc\\gateware\\sim_mem.init",
+     "copied_sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+     "match": true
+    },
+    {
+     "name": "sim_mem_1.init",
+     "size": 557568,
+     "sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-0-1794286022081920850\\soc\\gateware\\sim_mem_1.init",
+     "copied_sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+     "match": true
+    },
+    {
+     "name": "sim_mem_2.init",
+     "size": 557568,
+     "sha256": "e078ee7c6d08ea1bda989b2691fad3fe97cdca7a1a591cf5e6966107c1ce973f",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-0-1794286022081920850\\soc\\gateware\\sim_mem_2.init",
+     "copied_sha256": "e078ee7c6d08ea1bda989b2691fad3fe97cdca7a1a591cf5e6966107c1ce973f",
+     "match": true
+    },
+    {
+     "name": "sim_mem_3.init",
+     "size": 544368,
+     "sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-0-1794286022081920850\\soc\\gateware\\sim_mem_3.init",
+     "copied_sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+     "match": true
+    },
+    {
+     "name": "sim_mem_4.init",
+     "size": 540672,
+     "sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-0-1794286022081920850\\soc\\gateware\\sim_mem_4.init",
+     "copied_sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+     "match": true
+    },
+    {
+     "name": "sim_sram.init",
+     "size": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-0-1794286022081920850\\soc\\gateware\\sim_sram.init",
+     "copied_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "match": true
+    },
+    {
+     "name": "sim_rom.init",
+     "size": 103491,
+     "sha256": "be9deb1db92559021fa60404849f5be588f2df1b8080623189a48a6be699d29e",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-0-1794286022081920850\\soc\\gateware\\sim_rom.init",
+     "copied_sha256": "be9deb1db92559021fa60404849f5be588f2df1b8080623189a48a6be699d29e",
+     "match": true
+    }
+   ],
+   "rom_decode": {
+    "lines": 11499,
+    "bytes": 45996,
+    "sha256": "ef8ed9ee2912a841f122f33efb811afcf1a47ad9f69888bf70ae289214787ee3"
+   }
+  },
+  {
+   "q": "q01",
+   "src_dir": "D:/RouteB-cold/T11-20261121T0710Z/8-本轮实验/nano-fixedrom-frozen-combo-1-1794286144483242763/soc/gateware",
+   "files": [
+    {
+     "name": "sim_mem.init",
+     "size": 51,
+     "sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-1-1794286144483242763\\soc\\gateware\\sim_mem.init",
+     "copied_sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+     "match": true
+    },
+    {
+     "name": "sim_mem_1.init",
+     "size": 557568,
+     "sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-1-1794286144483242763\\soc\\gateware\\sim_mem_1.init",
+     "copied_sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+     "match": true
+    },
+    {
+     "name": "sim_mem_2.init",
+     "size": 557568,
+     "sha256": "3e5b88cfde7cf5ff220a9ef0d2f5c750d2b23938dce00058ee809737a6921f9c",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-1-1794286144483242763\\soc\\gateware\\sim_mem_2.init",
+     "copied_sha256": "3e5b88cfde7cf5ff220a9ef0d2f5c750d2b23938dce00058ee809737a6921f9c",
+     "match": true
+    },
+    {
+     "name": "sim_mem_3.init",
+     "size": 544368,
+     "sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-1-1794286144483242763\\soc\\gateware\\sim_mem_3.init",
+     "copied_sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+     "match": true
+    },
+    {
+     "name": "sim_mem_4.init",
+     "size": 540672,
+     "sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-1-1794286144483242763\\soc\\gateware\\sim_mem_4.init",
+     "copied_sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+     "match": true
+    },
+    {
+     "name": "sim_sram.init",
+     "size": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-1-1794286144483242763\\soc\\gateware\\sim_sram.init",
+     "copied_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "match": true
+    },
+    {
+     "name": "sim_rom.init",
+     "size": 103491,
+     "sha256": "be9deb1db92559021fa60404849f5be588f2df1b8080623189a48a6be699d29e",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-1-1794286144483242763\\soc\\gateware\\sim_rom.init",
+     "copied_sha256": "be9deb1db92559021fa60404849f5be588f2df1b8080623189a48a6be699d29e",
+     "match": true
+    }
+   ],
+   "rom_decode": {
+    "lines": 11499,
+    "bytes": 45996,
+    "sha256": "ef8ed9ee2912a841f122f33efb811afcf1a47ad9f69888bf70ae289214787ee3"
+   }
+  },
+  {
+   "q": "q02",
+   "src_dir": "D:/RouteB-cold/T11-20261121T0710Z/8-本轮实验/nano-fixedrom-frozen-combo-2-1794286263120878014/soc/gateware",
+   "files": [
+    {
+     "name": "sim_mem.init",
+     "size": 51,
+     "sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-2-1794286263120878014\\soc\\gateware\\sim_mem.init",
+     "copied_sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+     "match": true
+    },
+    {
+     "name": "sim_mem_1.init",
+     "size": 557568,
+     "sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-2-1794286263120878014\\soc\\gateware\\sim_mem_1.init",
+     "copied_sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+     "match": true
+    },
+    {
+     "name": "sim_mem_2.init",
+     "size": 557568,
+     "sha256": "98bfa7d0674d3cab1d24de49b50037ec76266f36b500107bf057461541d6eedd",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-2-1794286263120878014\\soc\\gateware\\sim_mem_2.init",
+     "copied_sha256": "98bfa7d0674d3cab1d24de49b50037ec76266f36b500107bf057461541d6eedd",
+     "match": true
+    },
+    {
+     "name": "sim_mem_3.init",
+     "size": 544368,
+     "sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-2-1794286263120878014\\soc\\gateware\\sim_mem_3.init",
+     "copied_sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+     "match": true
+    },
+    {
+     "name": "sim_mem_4.init",
+     "size": 540672,
+     "sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-2-1794286263120878014\\soc\\gateware\\sim_mem_4.init",
+     "copied_sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+     "match": true
+    },
+    {
+     "name": "sim_sram.init",
+     "size": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-2-1794286263120878014\\soc\\gateware\\sim_sram.init",
+     "copied_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "match": true
+    },
+    {
+     "name": "sim_rom.init",
+     "size": 103491,
+     "sha256": "7f2486620297141b78d99f5f7924cf4bd0ae4d9450daa79405a50ee87793e220",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-2-1794286263120878014\\soc\\gateware\\sim_rom.init",
+     "copied_sha256": "7f2486620297141b78d99f5f7924cf4bd0ae4d9450daa79405a50ee87793e220",
+     "match": true
+    }
+   ],
+   "rom_decode": {
+    "lines": 11499,
+    "bytes": 45996,
+    "sha256": "61c78bfac2d38b4f187b005be9c2b8493c8adb6934ec9487440b930a6db9441c"
+   }
+  },
+  {
+   "q": "q03",
+   "src_dir": "D:/RouteB-cold/T11-20261121T0710Z/8-本轮实验/nano-fixedrom-frozen-combo-3-1794286383067554314/soc/gateware",
+   "files": [
+    {
+     "name": "sim_mem.init",
+     "size": 51,
+     "sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-3-1794286383067554314\\soc\\gateware\\sim_mem.init",
+     "copied_sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+     "match": true
+    },
+    {
+     "name": "sim_mem_1.init",
+     "size": 557568,
+     "sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-3-1794286383067554314\\soc\\gateware\\sim_mem_1.init",
+     "copied_sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+     "match": true
+    },
+    {
+     "name": "sim_mem_2.init",
+     "size": 557568,
+     "sha256": "47b0728b5f31760266deb7c37ba4345069f96dd7b19b5ab42cbb700577cf91a5",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-3-1794286383067554314\\soc\\gateware\\sim_mem_2.init",
+     "copied_sha256": "47b0728b5f31760266deb7c37ba4345069f96dd7b19b5ab42cbb700577cf91a5",
+     "match": true
+    },
+    {
+     "name": "sim_mem_3.init",
+     "size": 544368,
+     "sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-3-1794286383067554314\\soc\\gateware\\sim_mem_3.init",
+     "copied_sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+     "match": true
+    },
+    {
+     "name": "sim_mem_4.init",
+     "size": 540672,
+     "sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-3-1794286383067554314\\soc\\gateware\\sim_mem_4.init",
+     "copied_sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+     "match": true
+    },
+    {
+     "name": "sim_sram.init",
+     "size": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-3-1794286383067554314\\soc\\gateware\\sim_sram.init",
+     "copied_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "match": true
+    },
+    {
+     "name": "sim_rom.init",
+     "size": 103491,
+     "sha256": "afa4e428c1fa66cafb95a416db8acca86fd1eebf06d5ecc4c869f1c8625d6b7a",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-3-1794286383067554314\\soc\\gateware\\sim_rom.init",
+     "copied_sha256": "afa4e428c1fa66cafb95a416db8acca86fd1eebf06d5ecc4c869f1c8625d6b7a",
+     "match": true
+    }
+   ],
+   "rom_decode": {
+    "lines": 11499,
+    "bytes": 45996,
+    "sha256": "b5827fe0278462f0361f8b89daacfdd3a5f3ad4230be38e60026b89b8cd4b132"
+   }
+  },
+  {
+   "q": "q04",
+   "src_dir": "D:/RouteB-cold/T11-20261121T0710Z/8-本轮实验/nano-fixedrom-frozen-combo-4-1794286513395376469/soc/gateware",
+   "files": [
+    {
+     "name": "sim_mem.init",
+     "size": 51,
+     "sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-4-1794286513395376469\\soc\\gateware\\sim_mem.init",
+     "copied_sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+     "match": true
+    },
+    {
+     "name": "sim_mem_1.init",
+     "size": 557568,
+     "sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-4-1794286513395376469\\soc\\gateware\\sim_mem_1.init",
+     "copied_sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+     "match": true
+    },
+    {
+     "name": "sim_mem_2.init",
+     "size": 557568,
+     "sha256": "0077e64d19ec97d1eb1233fa5a15e1895ae18df2fc8faf80cd7007ea1117ab2e",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-4-1794286513395376469\\soc\\gateware\\sim_mem_2.init",
+     "copied_sha256": "0077e64d19ec97d1eb1233fa5a15e1895ae18df2fc8faf80cd7007ea1117ab2e",
+     "match": true
+    },
+    {
+     "name": "sim_mem_3.init",
+     "size": 544368,
+     "sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-4-1794286513395376469\\soc\\gateware\\sim_mem_3.init",
+     "copied_sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+     "match": true
+    },
+    {
+     "name": "sim_mem_4.init",
+     "size": 540672,
+     "sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-4-1794286513395376469\\soc\\gateware\\sim_mem_4.init",
+     "copied_sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+     "match": true
+    },
+    {
+     "name": "sim_sram.init",
+     "size": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-4-1794286513395376469\\soc\\gateware\\sim_sram.init",
+     "copied_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "match": true
+    },
+    {
+     "name": "sim_rom.init",
+     "size": 103491,
+     "sha256": "afa4e428c1fa66cafb95a416db8acca86fd1eebf06d5ecc4c869f1c8625d6b7a",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-4-1794286513395376469\\soc\\gateware\\sim_rom.init",
+     "copied_sha256": "afa4e428c1fa66cafb95a416db8acca86fd1eebf06d5ecc4c869f1c8625d6b7a",
+     "match": true
+    }
+   ],
+   "rom_decode": {
+    "lines": 11499,
+    "bytes": 45996,
+    "sha256": "b5827fe0278462f0361f8b89daacfdd3a5f3ad4230be38e60026b89b8cd4b132"
+   }
+  },
+  {
+   "q": "q05",
+   "src_dir": "D:/RouteB-cold/T11-20261121T0710Z/8-本轮实验/nano-fixedrom-frozen-combo-5-1794286637949240936/soc/gateware",
+   "files": [
+    {
+     "name": "sim_mem.init",
+     "size": 51,
+     "sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-5-1794286637949240936\\soc\\gateware\\sim_mem.init",
+     "copied_sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+     "match": true
+    },
+    {
+     "name": "sim_mem_1.init",
+     "size": 557568,
+     "sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-5-1794286637949240936\\soc\\gateware\\sim_mem_1.init",
+     "copied_sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+     "match": true
+    },
+    {
+     "name": "sim_mem_2.init",
+     "size": 557568,
+     "sha256": "3d146ac6bfc7056c87ff684202be0eef4732df5cbf5de0871694a80a019e2b62",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-5-1794286637949240936\\soc\\gateware\\sim_mem_2.init",
+     "copied_sha256": "3d146ac6bfc7056c87ff684202be0eef4732df5cbf5de0871694a80a019e2b62",
+     "match": true
+    },
+    {
+     "name": "sim_mem_3.init",
+     "size": 544368,
+     "sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-5-1794286637949240936\\soc\\gateware\\sim_mem_3.init",
+     "copied_sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+     "match": true
+    },
+    {
+     "name": "sim_mem_4.init",
+     "size": 540672,
+     "sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-5-1794286637949240936\\soc\\gateware\\sim_mem_4.init",
+     "copied_sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+     "match": true
+    },
+    {
+     "name": "sim_sram.init",
+     "size": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-5-1794286637949240936\\soc\\gateware\\sim_sram.init",
+     "copied_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "match": true
+    },
+    {
+     "name": "sim_rom.init",
+     "size": 103491,
+     "sha256": "afa4e428c1fa66cafb95a416db8acca86fd1eebf06d5ecc4c869f1c8625d6b7a",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-5-1794286637949240936\\soc\\gateware\\sim_rom.init",
+     "copied_sha256": "afa4e428c1fa66cafb95a416db8acca86fd1eebf06d5ecc4c869f1c8625d6b7a",
+     "match": true
+    }
+   ],
+   "rom_decode": {
+    "lines": 11499,
+    "bytes": 45996,
+    "sha256": "b5827fe0278462f0361f8b89daacfdd3a5f3ad4230be38e60026b89b8cd4b132"
+   }
+  },
+  {
+   "q": "q06",
+   "src_dir": "D:/RouteB-cold/T11-20261121T0710Z/8-本轮实验/nano-fixedrom-frozen-combo-6-1794286775460708154/soc/gateware",
+   "files": [
+    {
+     "name": "sim_mem.init",
+     "size": 51,
+     "sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-6-1794286775460708154\\soc\\gateware\\sim_mem.init",
+     "copied_sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+     "match": true
+    },
+    {
+     "name": "sim_mem_1.init",
+     "size": 557568,
+     "sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-6-1794286775460708154\\soc\\gateware\\sim_mem_1.init",
+     "copied_sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+     "match": true
+    },
+    {
+     "name": "sim_mem_2.init",
+     "size": 557568,
+     "sha256": "73ab7396337fbebb3036852219e7f6c5fb92520ae0232f1a0b33abf25fdaf6f2",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-6-1794286775460708154\\soc\\gateware\\sim_mem_2.init",
+     "copied_sha256": "73ab7396337fbebb3036852219e7f6c5fb92520ae0232f1a0b33abf25fdaf6f2",
+     "match": true
+    },
+    {
+     "name": "sim_mem_3.init",
+     "size": 544368,
+     "sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-6-1794286775460708154\\soc\\gateware\\sim_mem_3.init",
+     "copied_sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+     "match": true
+    },
+    {
+     "name": "sim_mem_4.init",
+     "size": 540672,
+     "sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-6-1794286775460708154\\soc\\gateware\\sim_mem_4.init",
+     "copied_sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+     "match": true
+    },
+    {
+     "name": "sim_sram.init",
+     "size": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-6-1794286775460708154\\soc\\gateware\\sim_sram.init",
+     "copied_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "match": true
+    },
+    {
+     "name": "sim_rom.init",
+     "size": 103491,
+     "sha256": "8826dec31bfc11ee03fe020537c05ac6507290cc1aaf652ecca6ee253104c770",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-6-1794286775460708154\\soc\\gateware\\sim_rom.init",
+     "copied_sha256": "8826dec31bfc11ee03fe020537c05ac6507290cc1aaf652ecca6ee253104c770",
+     "match": true
+    }
+   ],
+   "rom_decode": {
+    "lines": 11499,
+    "bytes": 45996,
+    "sha256": "2bef84831ecd5a507f924cf6fd2e5299de2b537fc643d42b39f11158f2ea1295"
+   }
+  },
+  {
+   "q": "q07",
+   "src_dir": "D:/RouteB-cold/T11-20261121T0710Z/8-本轮实验/nano-fixedrom-frozen-combo-7-1794286933343418219/soc/gateware",
+   "files": [
+    {
+     "name": "sim_mem.init",
+     "size": 51,
+     "sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-7-1794286933343418219\\soc\\gateware\\sim_mem.init",
+     "copied_sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+     "match": true
+    },
+    {
+     "name": "sim_mem_1.init",
+     "size": 557568,
+     "sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-7-1794286933343418219\\soc\\gateware\\sim_mem_1.init",
+     "copied_sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+     "match": true
+    },
+    {
+     "name": "sim_mem_2.init",
+     "size": 557568,
+     "sha256": "183bd22100adfadd65266b59cb1650954213914a7e9d22a107a54de6004edb1d",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-7-1794286933343418219\\soc\\gateware\\sim_mem_2.init",
+     "copied_sha256": "183bd22100adfadd65266b59cb1650954213914a7e9d22a107a54de6004edb1d",
+     "match": true
+    },
+    {
+     "name": "sim_mem_3.init",
+     "size": 544368,
+     "sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-7-1794286933343418219\\soc\\gateware\\sim_mem_3.init",
+     "copied_sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+     "match": true
+    },
+    {
+     "name": "sim_mem_4.init",
+     "size": 540672,
+     "sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-7-1794286933343418219\\soc\\gateware\\sim_mem_4.init",
+     "copied_sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+     "match": true
+    },
+    {
+     "name": "sim_sram.init",
+     "size": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-7-1794286933343418219\\soc\\gateware\\sim_sram.init",
+     "copied_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "match": true
+    },
+    {
+     "name": "sim_rom.init",
+     "size": 103491,
+     "sha256": "29b2ee6a8d652bdbae5a956a80f2b361c18d9510a960a91d206465112ed5a835",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-7-1794286933343418219\\soc\\gateware\\sim_rom.init",
+     "copied_sha256": "29b2ee6a8d652bdbae5a956a80f2b361c18d9510a960a91d206465112ed5a835",
+     "match": true
+    }
+   ],
+   "rom_decode": {
+    "lines": 11499,
+    "bytes": 45996,
+    "sha256": "b84ed70abbc3834eec5ba3c580a4813b0cf7f88e863c226dbb806a33014113b1"
+   }
+  },
+  {
+   "q": "q08",
+   "src_dir": "D:/RouteB-cold/T11-20261121T0710Z/8-本轮实验/nano-fixedrom-frozen-combo-8-1794287094120246911/soc/gateware",
+   "files": [
+    {
+     "name": "sim_mem.init",
+     "size": 51,
+     "sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-8-1794287094120246911\\soc\\gateware\\sim_mem.init",
+     "copied_sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+     "match": true
+    },
+    {
+     "name": "sim_mem_1.init",
+     "size": 557568,
+     "sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-8-1794287094120246911\\soc\\gateware\\sim_mem_1.init",
+     "copied_sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+     "match": true
+    },
+    {
+     "name": "sim_mem_2.init",
+     "size": 557568,
+     "sha256": "0fd6dd28616303dbf4388f9afe5d487a979c3bf5f8ce24096152e79689d73655",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-8-1794287094120246911\\soc\\gateware\\sim_mem_2.init",
+     "copied_sha256": "0fd6dd28616303dbf4388f9afe5d487a979c3bf5f8ce24096152e79689d73655",
+     "match": true
+    },
+    {
+     "name": "sim_mem_3.init",
+     "size": 544368,
+     "sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-8-1794287094120246911\\soc\\gateware\\sim_mem_3.init",
+     "copied_sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+     "match": true
+    },
+    {
+     "name": "sim_mem_4.init",
+     "size": 540672,
+     "sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-8-1794287094120246911\\soc\\gateware\\sim_mem_4.init",
+     "copied_sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+     "match": true
+    },
+    {
+     "name": "sim_sram.init",
+     "size": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-8-1794287094120246911\\soc\\gateware\\sim_sram.init",
+     "copied_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "match": true
+    },
+    {
+     "name": "sim_rom.init",
+     "size": 103491,
+     "sha256": "0deae0f18130690f2fa2db266c2038e515a97ea7b77c1ec1af094f974959ebbf",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-8-1794287094120246911\\soc\\gateware\\sim_rom.init",
+     "copied_sha256": "0deae0f18130690f2fa2db266c2038e515a97ea7b77c1ec1af094f974959ebbf",
+     "match": true
+    }
+   ],
+   "rom_decode": {
+    "lines": 11499,
+    "bytes": 45996,
+    "sha256": "026855f44d763dc68b8db1af2666a915f9da50cdc6d4427844bad39a1909f248"
+   }
+  },
+  {
+   "q": "q09",
+   "src_dir": "D:/RouteB-cold/T11-20261121T0710Z/8-本轮实验/nano-fixedrom-frozen-combo-9-1794287258786866224/soc/gateware",
+   "files": [
+    {
+     "name": "sim_mem.init",
+     "size": 51,
+     "sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-9-1794287258786866224\\soc\\gateware\\sim_mem.init",
+     "copied_sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+     "match": true
+    },
+    {
+     "name": "sim_mem_1.init",
+     "size": 557568,
+     "sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-9-1794287258786866224\\soc\\gateware\\sim_mem_1.init",
+     "copied_sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+     "match": true
+    },
+    {
+     "name": "sim_mem_2.init",
+     "size": 557568,
+     "sha256": "a47ef5de8a389282ba96b3a8cd9b506fb8c42a26ae99d5e6c6830c980d728d6b",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-9-1794287258786866224\\soc\\gateware\\sim_mem_2.init",
+     "copied_sha256": "a47ef5de8a389282ba96b3a8cd9b506fb8c42a26ae99d5e6c6830c980d728d6b",
+     "match": true
+    },
+    {
+     "name": "sim_mem_3.init",
+     "size": 544368,
+     "sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-9-1794287258786866224\\soc\\gateware\\sim_mem_3.init",
+     "copied_sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+     "match": true
+    },
+    {
+     "name": "sim_mem_4.init",
+     "size": 540672,
+     "sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-9-1794287258786866224\\soc\\gateware\\sim_mem_4.init",
+     "copied_sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+     "match": true
+    },
+    {
+     "name": "sim_sram.init",
+     "size": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-9-1794287258786866224\\soc\\gateware\\sim_sram.init",
+     "copied_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "match": true
+    },
+    {
+     "name": "sim_rom.init",
+     "size": 103491,
+     "sha256": "29b2ee6a8d652bdbae5a956a80f2b361c18d9510a960a91d206465112ed5a835",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-9-1794287258786866224\\soc\\gateware\\sim_rom.init",
+     "copied_sha256": "29b2ee6a8d652bdbae5a956a80f2b361c18d9510a960a91d206465112ed5a835",
+     "match": true
+    }
+   ],
+   "rom_decode": {
+    "lines": 11499,
+    "bytes": 45996,
+    "sha256": "b84ed70abbc3834eec5ba3c580a4813b0cf7f88e863c226dbb806a33014113b1"
+   }
+  },
+  {
+   "q": "q10",
+   "src_dir": "D:/RouteB-cold/T11-20261121T0710Z/8-本轮实验/nano-fixedrom-frozen-combo-10-1794287380863923517/soc/gateware",
+   "files": [
+    {
+     "name": "sim_mem.init",
+     "size": 51,
+     "sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-10-1794287380863923517\\soc\\gateware\\sim_mem.init",
+     "copied_sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+     "match": true
+    },
+    {
+     "name": "sim_mem_1.init",
+     "size": 557568,
+     "sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-10-1794287380863923517\\soc\\gateware\\sim_mem_1.init",
+     "copied_sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+     "match": true
+    },
+    {
+     "name": "sim_mem_2.init",
+     "size": 557568,
+     "sha256": "e01947b41514aff031e4837aaa2eac9a8839a89f4cb034b94129e31dc9f79042",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-10-1794287380863923517\\soc\\gateware\\sim_mem_2.init",
+     "copied_sha256": "e01947b41514aff031e4837aaa2eac9a8839a89f4cb034b94129e31dc9f79042",
+     "match": true
+    },
+    {
+     "name": "sim_mem_3.init",
+     "size": 544368,
+     "sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-10-1794287380863923517\\soc\\gateware\\sim_mem_3.init",
+     "copied_sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+     "match": true
+    },
+    {
+     "name": "sim_mem_4.init",
+     "size": 540672,
+     "sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-10-1794287380863923517\\soc\\gateware\\sim_mem_4.init",
+     "copied_sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+     "match": true
+    },
+    {
+     "name": "sim_sram.init",
+     "size": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-10-1794287380863923517\\soc\\gateware\\sim_sram.init",
+     "copied_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "match": true
+    },
+    {
+     "name": "sim_rom.init",
+     "size": 103491,
+     "sha256": "29b2ee6a8d652bdbae5a956a80f2b361c18d9510a960a91d206465112ed5a835",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-10-1794287380863923517\\soc\\gateware\\sim_rom.init",
+     "copied_sha256": "29b2ee6a8d652bdbae5a956a80f2b361c18d9510a960a91d206465112ed5a835",
+     "match": true
+    }
+   ],
+   "rom_decode": {
+    "lines": 11499,
+    "bytes": 45996,
+    "sha256": "b84ed70abbc3834eec5ba3c580a4813b0cf7f88e863c226dbb806a33014113b1"
+   }
+  },
+  {
+   "q": "q11",
+   "src_dir": "D:/RouteB-cold/T11-20261121T0710Z/8-本轮实验/nano-fixedrom-frozen-combo-11-1794291074672010244/soc/gateware",
+   "files": [
+    {
+     "name": "sim_mem.init",
+     "size": 51,
+     "sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-11-1794291074672010244\\soc\\gateware\\sim_mem.init",
+     "copied_sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+     "match": true
+    },
+    {
+     "name": "sim_mem_1.init",
+     "size": 557568,
+     "sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-11-1794291074672010244\\soc\\gateware\\sim_mem_1.init",
+     "copied_sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+     "match": true
+    },
+    {
+     "name": "sim_mem_2.init",
+     "size": 557568,
+     "sha256": "2118e2141399738b95a35227e9a63d542dad3bc892e4866189b0c6f272d8c577",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-11-1794291074672010244\\soc\\gateware\\sim_mem_2.init",
+     "copied_sha256": "2118e2141399738b95a35227e9a63d542dad3bc892e4866189b0c6f272d8c577",
+     "match": true
+    },
+    {
+     "name": "sim_mem_3.init",
+     "size": 544368,
+     "sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-11-1794291074672010244\\soc\\gateware\\sim_mem_3.init",
+     "copied_sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+     "match": true
+    },
+    {
+     "name": "sim_mem_4.init",
+     "size": 540672,
+     "sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-11-1794291074672010244\\soc\\gateware\\sim_mem_4.init",
+     "copied_sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+     "match": true
+    },
+    {
+     "name": "sim_sram.init",
+     "size": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-11-1794291074672010244\\soc\\gateware\\sim_sram.init",
+     "copied_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "match": true
+    },
+    {
+     "name": "sim_rom.init",
+     "size": 103491,
+     "sha256": "afa4e428c1fa66cafb95a416db8acca86fd1eebf06d5ecc4c869f1c8625d6b7a",
+     "src_path": "D:\\RouteB-cold\\T11-20261121T0710Z\\8-本轮实验\\nano-fixedrom-frozen-combo-11-1794291074672010244\\soc\\gateware\\sim_rom.init",
+     "copied_sha256": "afa4e428c1fa66cafb95a416db8acca86fd1eebf06d5ecc4c869f1c8625d6b7a",
+     "match": true
+    }
+   ],
+   "rom_decode": {
+    "lines": 11499,
+    "bytes": 45996,
+    "sha256": "b5827fe0278462f0361f8b89daacfdd3a5f3ad4230be38e60026b89b8cd4b132"
+   }
+  }
+ ],
+ "rom_decode": {
+  "lines": 11499,
+  "bytes": 45996,
+  "sha256_by_group": {
+   "ef8ed9ee2912a841f122f33efb811afcf1a47ad9f69888bf70ae289214787ee3": [
+    "q00",
+    "q01"
+   ],
+   "61c78bfac2d38b4f187b005be9c2b8493c8adb6934ec9487440b930a6db9441c": [
+    "q02"
+   ],
+   "b5827fe0278462f0361f8b89daacfdd3a5f3ad4230be38e60026b89b8cd4b132": [
+    "q03",
+    "q04",
+    "q05",
+    "q11"
+   ],
+   "2bef84831ecd5a507f924cf6fd2e5299de2b537fc643d42b39f11158f2ea1295": [
+    "q06"
+   ],
+   "b84ed70abbc3834eec5ba3c580a4813b0cf7f88e863c226dbb806a33014113b1": [
+    "q07",
+    "q09",
+    "q10"
+   ],
+   "026855f44d763dc68b8db1af2666a915f9da50cdc6d4427844bad39a1909f248": [
+    "q08"
+   ]
+  },
+  "note": "8 hex/行 → 小端 4 字节；11,499 行 × 4 = 45,996 B = 父版 bios.bin 大小"
+ },
+ "binding": {
+  "P1_image_sha256": {
+   "verdict": "not_reproducible_without_per_question_image",
+   "evidence": {
+    "baseline_image_bin_bytes": 1066432,
+    "baseline_image_bin_sha256": "96a3d5edba780ff4…",
+    "baseline_image_bin_sha_vs_any_archived_image_sha256": "neq",
+    "per_question_image_sha256_distinct": 1,
+    "image_bin_head_bytes_found_in_q00_mem": false,
+    "conclusion": "image.bin 未按题存档；image_sha256 逐题互不相同，无法从冷存 mem 镜像复算"
+   }
+  },
+  "P1b_bios_sha256": {
+   "verdict": "PASS_12_of_12",
+   "rule": "decode(sim_rom.init) 的 sha256 == 该题 case-status.json 的 bios_sha256",
+   "detail": {
+    "q00": true,
+    "q01": true,
+    "q02": true,
+    "q03": true,
+    "q04": true,
+    "q05": true,
+    "q06": true,
+    "q07": true,
+    "q08": true,
+    "q09": true,
+    "q10": true,
+    "q11": true
+   }
+  },
+  "P2_token_replay": {
+   "verdict": "measured_q00_q07",
+   "rule": "父版在 T=46,228 重建后的 CPU token 序列 == 归档 console.log 的 STUDENT_NATIVE_TOKEN 序列",
+   "q00_match": false,
+   "q07_match": false
+  }
+ },
+ "rom_question_independence": "PROVEN(noise_only) — 见 A/image-binding.md 第 5 节"
+}

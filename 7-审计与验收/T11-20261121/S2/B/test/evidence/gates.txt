@@ -1,0 +1,9 @@
+# F7 gates：digest / console / pgrep / rom_bytes（tester 自读）
+G1: digest=1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8 len=64 TOKEN_lines=5 CPU_COMPLETE_lines=1 "STUDENT_NATIVE_CPU_COMPLETE count=5 p1=1 p2=4 p3=26" pgrep="PRE 0 POST 0" bios.bin=46252
+G2: digest=1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8 len=64 TOKEN_lines=5 CPU_COMPLETE_lines=1 "STUDENT_NATIVE_CPU_COMPLETE count=5 p1=1 p2=4 p3=26" pgrep="PRE 0 POST 0" bios.bin=46252
+G3: digest=1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8 len=64 TOKEN_lines=5 CPU_COMPLETE_lines=1 "STUDENT_NATIVE_CPU_COMPLETE count=5 p1=1 p2=4 p3=26" pgrep="PRE 0 POST 0" bios.bin=46252
+W1R: digest=1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8 len=64 TOKEN_lines=5 CPU_COMPLETE_lines=1 "STUDENT_NATIVE_CPU_COMPLETE count=5 p1=1 p2=4 p3=26" pgrep="PRE 0 POST 0" bios.bin=46252
+W2R: digest=1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8 len=64 TOKEN_lines=5 CPU_COMPLETE_lines=1 "STUDENT_NATIVE_CPU_COMPLETE count=5 p1=1 p2=4 p3=26" pgrep="PRE 0 POST 0" bios.bin=46252
+W1K: digest=1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8 len=64 TOKEN_lines=5 CPU_COMPLETE_lines=1 "STUDENT_NATIVE_CPU_COMPLETE count=5 p1=1 p2=4 p3=26" pgrep="PRE 0 POST 0" bios.bin=46252
+W2K: digest=1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8 len=64 TOKEN_lines=5 CPU_COMPLETE_lines=1 "STUDENT_NATIVE_CPU_COMPLETE count=5 p1=1 p2=4 p3=26" pgrep="PRE 0 POST 0" bios.bin=46252
+W3K: digest=1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8 len=64 TOKEN_lines=5 CPU_COMPLETE_lines=1 "STUDENT_NATIVE_CPU_COMPLETE count=5 p1=1 p2=4 p3=26" pgrep="PRE 0 POST 0" bios.bin=46252

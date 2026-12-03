@@ -1,0 +1,10 @@
+task,question,arm,run,cycles_uninstrumented,instrs,ipc,ttft,decode,host_seconds,exit,tokens
+S11G-B,q02,ctrl,ctrl_q02,5007746,509495,0.102,NA,NA,36.74,0,23|52|109|4
+S11G-B,q02,cand,cand_q02,4983099,507538,0.102,NA,NA,38.05,0,23|52|109|4
+S11G-B,q02,ctrl,ctrl_q02_rep2,5007746,509495,0.102,NA,NA,36.15,0,23|52|109|4
+S11G-B,q02,cand,cand_q02_rep2,4983099,507538,0.102,NA,NA,37.17,0,23|52|109|4
+S11G-B,q06,ctrl,ctrl_q06,17451278,1763240,0.101,NA,NA,120.99,0,67|69|84|97|90|56|71|51|82|8|4
+S11G-B,q06,cand,cand_q06,17286552,1747803,0.101,NA,NA,121.1,0,67|69|84|97|90|56|71|51|82|8|4
+S11G-B,q06,ctrl,ctrl_q06_rep2,17451278,1763240,0.101,NA,NA,126.38,0,67|69|84|97|90|56|71|51|82|8|4
+S11G-B,q06,cand,cand_q06_rep2,17286552,1747803,0.101,NA,NA,121.88,0,67|69|84|97|90|56|71|51|82|8|4
+# ttft/decode=NA：本 PERF 输出无此字段；复核命令 grep -c -E 'STUDENT_NATIVE_SECTION|TTFT|DECODE|STUDENT_NATIVE_STEP_CYCLE' B/runs/*/run.log -> 全 0（见 B/analysis.txt）

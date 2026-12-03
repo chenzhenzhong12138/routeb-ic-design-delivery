@@ -1,0 +1,39 @@
+{
+  "status": "ARCHIVE_SIZE_AND_CRC_PASS",
+  "generated_at": "2026-12-01T11:23:45+08:00",
+  "archive": "RouteB-交付快照-20261201T032352Z.zip",
+  "archive_bytes": 197140474,
+  "entries": 11140,
+  "package_expanded_bytes": 1063341345,
+  "course_expanded_bytes": 1065313251,
+  "gates": {
+    "package_expanded": {
+      "bytes": 1063341345,
+      "limit": 1288490188,
+      "headroom": 225148843,
+      "pass": true
+    },
+    "course_expanded": {
+      "bytes": 1065313251,
+      "limit": 3221225472,
+      "headroom": 2155912221,
+      "pass": true
+    },
+    "course_zip": {
+      "bytes": 197140474,
+      "limit": 1073741824,
+      "headroom": 876601350,
+      "pass": true
+    }
+  },
+  "crc_ok": true,
+  "excluded": {
+    "relay_runs_files": 2343,
+    "relay_runs_bytes": 57803358,
+    "ruleB_files": 1176,
+    "ruleB_bytes": 257969803,
+    "retained_by_refs_files": 14,
+    "retained_by_refs_bytes": 40179973
+  },
+  "workspace_files_deleted": 0
+}

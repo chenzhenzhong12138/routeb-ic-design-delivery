@@ -1,0 +1,4 @@
+{"stage": "START", "tag": "cand-q00", "image": "/home/czz/t9/img/q00", "candidate": "/home/czz/t9/src/candidate.c"}
+{"stage": "BINDINGS", "count": 20}
+{"stage": "BUILD_DONE", "rc": 0, "seconds": 9.16}
+{"stage": "RUN_DONE", "complete": true, "seconds": 9.28}

@@ -1,0 +1,236 @@
+{
+ "A0": {
+  "syms": {
+   "mini_native_scalar_expert": {
+    "addr": "0x30d8",
+    "size": 684,
+    "insns": 171
+   },
+   "course_bf16_rne_bits": {
+    "addr": "0x4688",
+    "size": 52,
+    "insns": 13
+   },
+   "__mulsf3": {
+    "addr": "0x624c",
+    "size": 532,
+    "insns": 133
+   },
+   "__lshrdi3": {
+    "addr": "0x66a0",
+    "size": 60,
+    "insns": 15
+   },
+   "__ashldi3": {
+    "addr": "0x66dc",
+    "size": 60,
+    "insns": 15
+   },
+   "__floatsisf": {
+    "addr": "0x6a18",
+    "size": 188,
+    "insns": 47
+   },
+   "__udivdi3": {
+    "addr": "0x6cec",
+    "size": 8,
+    "insns": 2
+   }
+  },
+  "expert_static_insns": 171,
+  "expert_mnemonic": {
+   "addi": 23,
+   "lw": 22,
+   "mv": 21,
+   "li": 21,
+   "sw": 17,
+   "add": 16,
+   "jal": 13,
+   "lb": 8,
+   "mul": 7,
+   "bne": 5,
+   "slli": 4,
+   "j": 2,
+   "bnez": 2,
+   "lh": 2,
+   "sh": 2,
+   "bltu": 1,
+   "beq": 1,
+   "lui": 1,
+   "beqz": 1,
+   "ret": 1
+  },
+  "expert_jal_addrs": [
+   "0x3160",
+   "0x3174",
+   "0x3244",
+   "0x32b0",
+   "0x32bc",
+   "0x32d8",
+   "0x32fc",
+   "0x3348",
+   "0x3350",
+   "0x3354",
+   "0x3360",
+   "0x3368",
+   "0x336c"
+  ],
+  "elf_funcs": 140
+ },
+ "B0": {
+  "syms": {
+   "bf16_scaled.part.0": {
+    "addr": "0x3558",
+    "size": 368,
+    "insns": 92
+   },
+   "mini_native_scalar_expert": {
+    "addr": "0x36c8",
+    "size": 708,
+    "insns": 177
+   },
+   "course_bf16_rne_bits": {
+    "addr": "0x4810",
+    "size": 52,
+    "insns": 13
+   },
+   "__mulsf3": {
+    "addr": "0x63d4",
+    "size": 532,
+    "insns": 133
+   },
+   "__lshrdi3": {
+    "addr": "0x6828",
+    "size": 60,
+    "insns": 15
+   },
+   "__ashldi3": {
+    "addr": "0x6864",
+    "size": 60,
+    "insns": 15
+   },
+   "__floatsisf": {
+    "addr": "0x6ba0",
+    "size": 188,
+    "insns": 47
+   },
+   "__udivdi3": {
+    "addr": "0x6e74",
+    "size": 8,
+    "insns": 2
+   }
+  },
+  "expert_static_insns": 177,
+  "expert_mnemonic": {
+   "addi": 25,
+   "li": 23,
+   "lw": 22,
+   "mv": 21,
+   "sw": 17,
+   "add": 16,
+   "jal": 8,
+   "lb": 8,
+   "mul": 7,
+   "bne": 5,
+   "slli": 4,
+   "beqz": 3,
+   "lui": 2,
+   "j": 2,
+   "bnez": 2,
+   "lh": 2,
+   "sh": 2,
+   "bltu": 1,
+   "beq": 1,
+   "ret": 1
+  },
+  "expert_jal_addrs": [
+   "0x3750",
+   "0x3764",
+   "0x3834",
+   "0x38a0",
+   "0x38ac",
+   "0x38c8",
+   "0x3954",
+   "0x3974"
+  ],
+  "elf_funcs": 141
+ },
+ "TB0": {
+  "syms": {
+   "bf16_scaled.part.0": {
+    "addr": "0x3558",
+    "size": 368,
+    "insns": 92
+   },
+   "mini_native_scalar_expert": {
+    "addr": "0x36c8",
+    "size": 708,
+    "insns": 177
+   },
+   "course_bf16_rne_bits": {
+    "addr": "0x4810",
+    "size": 52,
+    "insns": 13
+   },
+   "__mulsf3": {
+    "addr": "0x63d4",
+    "size": 532,
+    "insns": 133
+   },
+   "__lshrdi3": {
+    "addr": "0x6828",
+    "size": 60,
+    "insns": 15
+   },
+   "__ashldi3": {
+    "addr": "0x6864",
+    "size": 60,
+    "insns": 15
+   },
+   "__floatsisf": {
+    "addr": "0x6ba0",
+    "size": 188,
+    "insns": 47
+   },
+   "__udivdi3": {
+    "addr": "0x6e74",
+    "size": 8,
+    "insns": 2
+   }
+  },
+  "expert_static_insns": 177,
+  "expert_mnemonic": {
+   "addi": 25,
+   "li": 23,
+   "lw": 22,
+   "mv": 21,
+   "sw": 17,
+   "add": 16,
+   "jal": 8,
+   "lb": 8,
+   "mul": 7,
+   "bne": 5,
+   "slli": 4,
+   "beqz": 3,
+   "lui": 2,
+   "j": 2,
+   "bnez": 2,
+   "lh": 2,
+   "sh": 2,
+   "bltu": 1,
+   "beq": 1,
+   "ret": 1
+  },
+  "expert_jal_addrs": [
+   "0x3750",
+   "0x3764",
+   "0x3834",
+   "0x38a0",
+   "0x38ac",
+   "0x38c8",
+   "0x3954",
+   "0x3974"
+  ],
+  "elf_funcs": 141
+ }
+}

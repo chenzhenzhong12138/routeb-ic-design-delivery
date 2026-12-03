@@ -1,0 +1,1617 @@
+{
+ "workroot": "D:\\BaiduNetdiskDownload\\集成电路设计与分析-RouteB交付",
+ "frozen_dir": "8-本轮实验\\CPU-Nano固定ROM-组合冻结12题-1794286018612642703",
+ "columns": [
+  "case_id",
+  "question",
+  "question_sha256",
+  "variant",
+  "candidate_sha256",
+  "tokens",
+  "n_tokens",
+  "ttft_cycles",
+  "per_token_decode_x100",
+  "session_cycles",
+  "decode_intervals",
+  "op1_cycles",
+  "op2_cycles",
+  "op3_cycles",
+  "sigma_op_cycles",
+  "instructions",
+  "ibus_bytes",
+  "dbus_bytes",
+  "dma_bytes",
+  "console_sha256_ok",
+  "formula_recheck_ok",
+  "notes"
+ ],
+ "cases": [
+  {
+   "case_id": "00",
+   "dir": "8-本轮实验\\CPU-Nano固定ROM-组合冻结12题-1794286018612642703\\00",
+   "question": "你好呀",
+   "question_sha256": "d2033138c3b3be1321ad29d0aff15a4b1b47934a2b91afcea6f59b96a9fed115",
+   "variant": "stride_rne15",
+   "requested_variant": "stride_rne15",
+   "candidate_sha256": "b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b",
+   "checkpoint_sha256": "809472c0b65cab930dbf05254f23bf6dd4a13f3b6b6ee76f08e4c086a9446b74",
+   "simulator_sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+   "runs0": {
+    "run": 0,
+    "complete": true,
+    "console_sha256": "06d47800043e1ba1f6d8da0a047709e60b672aba4009401edcf96ce7f8e644f3",
+    "tokens": [
+     23,
+     52,
+     109,
+     4
+    ],
+    "token_match": true,
+    "ttft_cycles": 2538186,
+    "per_token_decode_cycles": 697040.6666666666,
+    "decode_intervals_cycles": [
+     674898,
+     696995,
+     719229
+    ],
+    "session_cycles": 4629536,
+    "operator_cycles": {
+     "1": 127489,
+     "2": 100782,
+     "3": 805358
+    },
+    "token_hidden_logits_trace_sha256": "18fc2a922390e5fc9f4a71d3f98b042b39424e4b77dc8f4a8eaa63c99ec5c4d1",
+    "paired_token_hidden_logits_bit_identical": true,
+    "target_logical_counters": {
+     "instructions": 2590568,
+     "ibus_bytes": 1566272,
+     "dbus_bytes": 677710,
+     "dma_bytes": 0
+    }
+   },
+   "console_parse": {
+    "tokens": [
+     {
+      "step": 0,
+      "token": 23,
+      "elapsed_cycles": 2538186
+     },
+     {
+      "step": 1,
+      "token": 52,
+      "elapsed_cycles": 3213084
+     },
+     {
+      "step": 2,
+      "token": 109,
+      "elapsed_cycles": 3910079
+     },
+     {
+      "step": 3,
+      "token": 4,
+      "elapsed_cycles": 4629308
+     }
+    ],
+    "ops": {
+     "1": 127489,
+     "2": 100782,
+     "3": 805358
+    },
+    "cpu": {
+     "status": 0,
+     "count": 4,
+     "cycles": 4629536,
+     "instructions": 2590568,
+     "ibus_bytes": 1566272,
+     "dbus_bytes": 677710,
+     "dma_bytes": 0
+    },
+    "complete": {
+     "count": 4,
+     "p1": 1,
+     "p2": 3,
+     "p3": 18
+    },
+    "begin": {
+     "prompt_tokens": 6,
+     "max_tokens": 12
+    }
+   },
+   "checks": {
+    "console_sha256_file": "06d47800043e1ba1f6d8da0a047709e60b672aba4009401edcf96ce7f8e644f3",
+    "console_sha256_reported": "06d47800043e1ba1f6d8da0a047709e60b672aba4009401edcf96ce7f8e644f3",
+    "console_sha256_ok": true,
+    "tokens_match_console": true,
+    "ops_match_console": true,
+    "counters_match_console": true,
+    "cycles_eq_session": true,
+    "ttft_eq_step0": true,
+    "session_minus_last_elapsed": 228,
+    "formula_recheck": {
+     "ok": true,
+     "mean": 697040.6666666666,
+     "abs_error": 0.0,
+     "di_len_ok": true,
+     "x100_self_ok": true
+    },
+    "top_status_tokens_match": true,
+    "top_status_counts_match": true,
+    "top_status_console_match": true
+   }
+  },
+  {
+   "case_id": "01",
+   "dir": "8-本轮实验\\CPU-Nano固定ROM-组合冻结12题-1794286018612642703\\01",
+   "question": "早上好",
+   "question_sha256": "3cc2e31eb28e33773214184e9f0edee2403745e6ffe40762d771c6ed8194c8a5",
+   "variant": "stride_rne15",
+   "requested_variant": "stride_rne15",
+   "candidate_sha256": "b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b",
+   "checkpoint_sha256": "809472c0b65cab930dbf05254f23bf6dd4a13f3b6b6ee76f08e4c086a9446b74",
+   "simulator_sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+   "runs0": {
+    "run": 0,
+    "complete": true,
+    "console_sha256": "1cc027dd67e2c2acdbdf4191fb9396529a6fb24ae929fad7b7ccbcff9b97e0b3",
+    "tokens": [
+     23,
+     52,
+     109,
+     4
+    ],
+    "token_match": true,
+    "ttft_cycles": 2527558,
+    "per_token_decode_cycles": 696533.3333333334,
+    "decode_intervals_cycles": [
+     675229,
+     696733,
+     717638
+    ],
+    "session_cycles": 4617386,
+    "operator_cycles": {
+     "1": 124330,
+     "2": 100467,
+     "3": 804598
+    },
+    "token_hidden_logits_trace_sha256": "96af3ede2d85a20aa5bef1eff5d5a1685eb60a7d92a5295d0fa794526d3f9462",
+    "paired_token_hidden_logits_bit_identical": true,
+    "target_logical_counters": {
+     "instructions": 2583012,
+     "ibus_bytes": 1562112,
+     "dbus_bytes": 678178,
+     "dma_bytes": 0
+    }
+   },
+   "console_parse": {
+    "tokens": [
+     {
+      "step": 0,
+      "token": 23,
+      "elapsed_cycles": 2527558
+     },
+     {
+      "step": 1,
+      "token": 52,
+      "elapsed_cycles": 3202787
+     },
+     {
+      "step": 2,
+      "token": 109,
+      "elapsed_cycles": 3899520
+     },
+     {
+      "step": 3,
+      "token": 4,
+      "elapsed_cycles": 4617158
+     }
+    ],
+    "ops": {
+     "1": 124330,
+     "2": 100467,
+     "3": 804598
+    },
+    "cpu": {
+     "status": 0,
+     "count": 4,
+     "cycles": 4617386,
+     "instructions": 2583012,
+     "ibus_bytes": 1562112,
+     "dbus_bytes": 678178,
+     "dma_bytes": 0
+    },
+    "complete": {
+     "count": 4,
+     "p1": 1,
+     "p2": 3,
+     "p3": 18
+    },
+    "begin": {
+     "prompt_tokens": 6,
+     "max_tokens": 12
+    }
+   },
+   "checks": {
+    "console_sha256_file": "1cc027dd67e2c2acdbdf4191fb9396529a6fb24ae929fad7b7ccbcff9b97e0b3",
+    "console_sha256_reported": "1cc027dd67e2c2acdbdf4191fb9396529a6fb24ae929fad7b7ccbcff9b97e0b3",
+    "console_sha256_ok": true,
+    "tokens_match_console": true,
+    "ops_match_console": true,
+    "counters_match_console": true,
+    "cycles_eq_session": true,
+    "ttft_eq_step0": true,
+    "session_minus_last_elapsed": 228,
+    "formula_recheck": {
+     "ok": true,
+     "mean": 696533.3333333334,
+     "abs_error": 0.0,
+     "di_len_ok": true,
+     "x100_self_ok": true
+    },
+    "top_status_tokens_match": true,
+    "top_status_counts_match": true,
+    "top_status_console_match": true
+   }
+  },
+  {
+   "case_id": "02",
+   "dir": "8-本轮实验\\CPU-Nano固定ROM-组合冻结12题-1794286018612642703\\02",
+   "question": "嗨",
+   "question_sha256": "c2defdcad3028c95e4512ac22179c5edfd7dc268bec71c2e14082e7bb349c5d0",
+   "variant": "stride_rne15",
+   "requested_variant": "stride_rne15",
+   "candidate_sha256": "b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b",
+   "checkpoint_sha256": "809472c0b65cab930dbf05254f23bf6dd4a13f3b6b6ee76f08e4c086a9446b74",
+   "simulator_sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+   "runs0": {
+    "run": 0,
+    "complete": true,
+    "console_sha256": "9a62f51a98f71f73261a2db7e2a3ad1b494675ab2604e73ca00702459354d81a",
+    "tokens": [
+     23,
+     52,
+     109,
+     4
+    ],
+    "token_match": true,
+    "ttft_cycles": 1774218,
+    "per_token_decode_cycles": 651563.6666666666,
+    "decode_intervals_cycles": [
+     629863,
+     651271,
+     673557
+    ],
+    "session_cycles": 3729137,
+    "operator_cycles": {
+     "1": 75826,
+     "2": 85210,
+     "3": 626400
+    },
+    "token_hidden_logits_trace_sha256": "e8d76ff584589ac370399adf792a951f40e80d284ba935ea574b4d72a628c93e",
+    "paired_token_hidden_logits_bit_identical": true,
+    "target_logical_counters": {
+     "instructions": 2098584,
+     "ibus_bytes": 1216736,
+     "dbus_bytes": 553576,
+     "dma_bytes": 0
+    }
+   },
+   "console_parse": {
+    "tokens": [
+     {
+      "step": 0,
+      "token": 23,
+      "elapsed_cycles": 1774218
+     },
+     {
+      "step": 1,
+      "token": 52,
+      "elapsed_cycles": 2404081
+     },
+     {
+      "step": 2,
+      "token": 109,
+      "elapsed_cycles": 3055352
+     },
+     {
+      "step": 3,
+      "token": 4,
+      "elapsed_cycles": 3728909
+     }
+    ],
+    "ops": {
+     "1": 75826,
+     "2": 85210,
+     "3": 626400
+    },
+    "cpu": {
+     "status": 0,
+     "count": 4,
+     "cycles": 3729137,
+     "instructions": 2098584,
+     "ibus_bytes": 1216736,
+     "dbus_bytes": 553576,
+     "dma_bytes": 0
+    },
+    "complete": {
+     "count": 4,
+     "p1": 1,
+     "p2": 3,
+     "p3": 14
+    },
+    "begin": {
+     "prompt_tokens": 4,
+     "max_tokens": 12
+    }
+   },
+   "checks": {
+    "console_sha256_file": "9a62f51a98f71f73261a2db7e2a3ad1b494675ab2604e73ca00702459354d81a",
+    "console_sha256_reported": "9a62f51a98f71f73261a2db7e2a3ad1b494675ab2604e73ca00702459354d81a",
+    "console_sha256_ok": true,
+    "tokens_match_console": true,
+    "ops_match_console": true,
+    "counters_match_console": true,
+    "cycles_eq_session": true,
+    "ttft_eq_step0": true,
+    "session_minus_last_elapsed": 228,
+    "formula_recheck": {
+     "ok": true,
+     "mean": 651563.6666666666,
+     "abs_error": 0.0,
+     "di_len_ok": true,
+     "x100_self_ok": true
+    },
+    "top_status_tokens_match": true,
+    "top_status_counts_match": true,
+    "top_status_console_match": true
+   }
+  },
+  {
+   "case_id": "03",
+   "dir": "8-本轮实验\\CPU-Nano固定ROM-组合冻结12题-1794286018612642703\\03",
+   "question": "你叫什么",
+   "question_sha256": "5339b933265e50797805e4a6e2514273614e2d6edb8f27fd7561c3b1e58b90a5",
+   "variant": "stride_rne15",
+   "requested_variant": "stride_rne15",
+   "candidate_sha256": "b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b",
+   "checkpoint_sha256": "809472c0b65cab930dbf05254f23bf6dd4a13f3b6b6ee76f08e4c086a9446b74",
+   "simulator_sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+   "runs0": {
+    "run": 0,
+    "complete": true,
+    "console_sha256": "2e4f8b866f41f2655dfb751fc08ae0b03896569218051cb3a5ca112108f97bb7",
+    "tokens": [
+     67,
+     73,
+     58,
+     30,
+     68,
+     8,
+     4
+    ],
+    "token_match": true,
+    "ttft_cycles": 2921362,
+    "per_token_decode_cycles": 749572.5,
+    "decode_intervals_cycles": [
+     696136,
+     718657,
+     737778,
+     760268,
+     782051,
+     802545
+    ],
+    "session_cycles": 7419025,
+    "operator_cycles": {
+     "1": 150228,
+     "2": 224959,
+     "3": 1160945
+    },
+    "token_hidden_logits_trace_sha256": "5c3281e17251d76db9a1ee755655d1d4c169882594863dbd46206f82cd78a659",
+    "paired_token_hidden_logits_bit_identical": true,
+    "target_logical_counters": {
+     "instructions": 4130731,
+     "ibus_bytes": 2575936,
+     "dbus_bytes": 1059928,
+     "dma_bytes": 0
+    }
+   },
+   "console_parse": {
+    "tokens": [
+     {
+      "step": 0,
+      "token": 67,
+      "elapsed_cycles": 2921362
+     },
+     {
+      "step": 1,
+      "token": 73,
+      "elapsed_cycles": 3617498
+     },
+     {
+      "step": 2,
+      "token": 58,
+      "elapsed_cycles": 4336155
+     },
+     {
+      "step": 3,
+      "token": 30,
+      "elapsed_cycles": 5073933
+     },
+     {
+      "step": 4,
+      "token": 68,
+      "elapsed_cycles": 5834201
+     },
+     {
+      "step": 5,
+      "token": 8,
+      "elapsed_cycles": 6616252
+     },
+     {
+      "step": 6,
+      "token": 4,
+      "elapsed_cycles": 7418797
+     }
+    ],
+    "ops": {
+     "1": 150228,
+     "2": 224959,
+     "3": 1160945
+    },
+    "cpu": {
+     "status": 0,
+     "count": 7,
+     "cycles": 7419025,
+     "instructions": 4130731,
+     "ibus_bytes": 2575936,
+     "dbus_bytes": 1059928,
+     "dma_bytes": 0
+    },
+    "complete": {
+     "count": 7,
+     "p1": 1,
+     "p2": 6,
+     "p3": 26
+    },
+    "begin": {
+     "prompt_tokens": 7,
+     "max_tokens": 12
+    }
+   },
+   "checks": {
+    "console_sha256_file": "2e4f8b866f41f2655dfb751fc08ae0b03896569218051cb3a5ca112108f97bb7",
+    "console_sha256_reported": "2e4f8b866f41f2655dfb751fc08ae0b03896569218051cb3a5ca112108f97bb7",
+    "console_sha256_ok": true,
+    "tokens_match_console": true,
+    "ops_match_console": true,
+    "counters_match_console": true,
+    "cycles_eq_session": true,
+    "ttft_eq_step0": true,
+    "session_minus_last_elapsed": 228,
+    "formula_recheck": {
+     "ok": true,
+     "mean": 749572.5,
+     "abs_error": 0.0,
+     "di_len_ok": true,
+     "x100_self_ok": true
+    },
+    "top_status_tokens_match": true,
+    "top_status_counts_match": true,
+    "top_status_console_match": true
+   }
+  },
+  {
+   "case_id": "04",
+   "dir": "8-本轮实验\\CPU-Nano固定ROM-组合冻结12题-1794286018612642703\\04",
+   "question": "你是谁呀",
+   "question_sha256": "6602e2f89c24776ccb526eaf296579783bb2e6acd85b306e41f86dbb451b0c6e",
+   "variant": "stride_rne15",
+   "requested_variant": "stride_rne15",
+   "candidate_sha256": "b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b",
+   "checkpoint_sha256": "809472c0b65cab930dbf05254f23bf6dd4a13f3b6b6ee76f08e4c086a9446b74",
+   "simulator_sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+   "runs0": {
+    "run": 0,
+    "complete": true,
+    "console_sha256": "0217e002bc346bd340e0175d375204613d1f70f6e2e25a86fcc34a00319571b8",
+    "tokens": [
+     67,
+     73,
+     58,
+     30,
+     68,
+     8,
+     4
+    ],
+    "token_match": true,
+    "ttft_cycles": 2917543,
+    "per_token_decode_cycles": 749843.5,
+    "decode_intervals_cycles": [
+     695416,
+     717292,
+     738057,
+     761657,
+     783937,
+     802702
+    ],
+    "session_cycles": 7416832,
+    "operator_cycles": {
+     "1": 148627,
+     "2": 227134,
+     "3": 1159538
+    },
+    "token_hidden_logits_trace_sha256": "44d3dbcd0bd38edf4939e4baf8989ffb0c119b870040088d4591a13b5e7987db",
+    "paired_token_hidden_logits_bit_identical": true,
+    "target_logical_counters": {
+     "instructions": 4131458,
+     "ibus_bytes": 2576544,
+     "dbus_bytes": 1056676,
+     "dma_bytes": 0
+    }
+   },
+   "console_parse": {
+    "tokens": [
+     {
+      "step": 0,
+      "token": 67,
+      "elapsed_cycles": 2917543
+     },
+     {
+      "step": 1,
+      "token": 73,
+      "elapsed_cycles": 3612959
+     },
+     {
+      "step": 2,
+      "token": 58,
+      "elapsed_cycles": 4330251
+     },
+     {
+      "step": 3,
+      "token": 30,
+      "elapsed_cycles": 5068308
+     },
+     {
+      "step": 4,
+      "token": 68,
+      "elapsed_cycles": 5829965
+     },
+     {
+      "step": 5,
+      "token": 8,
+      "elapsed_cycles": 6613902
+     },
+     {
+      "step": 6,
+      "token": 4,
+      "elapsed_cycles": 7416604
+     }
+    ],
+    "ops": {
+     "1": 148627,
+     "2": 227134,
+     "3": 1159538
+    },
+    "cpu": {
+     "status": 0,
+     "count": 7,
+     "cycles": 7416832,
+     "instructions": 4131458,
+     "ibus_bytes": 2576544,
+     "dbus_bytes": 1056676,
+     "dma_bytes": 0
+    },
+    "complete": {
+     "count": 7,
+     "p1": 1,
+     "p2": 6,
+     "p3": 26
+    },
+    "begin": {
+     "prompt_tokens": 7,
+     "max_tokens": 12
+    }
+   },
+   "checks": {
+    "console_sha256_file": "0217e002bc346bd340e0175d375204613d1f70f6e2e25a86fcc34a00319571b8",
+    "console_sha256_reported": "0217e002bc346bd340e0175d375204613d1f70f6e2e25a86fcc34a00319571b8",
+    "console_sha256_ok": true,
+    "tokens_match_console": true,
+    "ops_match_console": true,
+    "counters_match_console": true,
+    "cycles_eq_session": true,
+    "ttft_eq_step0": true,
+    "session_minus_last_elapsed": 228,
+    "formula_recheck": {
+     "ok": true,
+     "mean": 749843.5,
+     "abs_error": 0.0,
+     "di_len_ok": true,
+     "x100_self_ok": true
+    },
+    "top_status_tokens_match": true,
+    "top_status_counts_match": true,
+    "top_status_console_match": true
+   }
+  },
+  {
+   "case_id": "05",
+   "dir": "8-本轮实验\\CPU-Nano固定ROM-组合冻结12题-1794286018612642703\\05",
+   "question": "介绍自己",
+   "question_sha256": "dc81cdf1483b7415466686e78cc467390e4fd91e7d78ea0cc4ac617476a21a1c",
+   "variant": "stride_rne15",
+   "requested_variant": "stride_rne15",
+   "candidate_sha256": "b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b",
+   "checkpoint_sha256": "809472c0b65cab930dbf05254f23bf6dd4a13f3b6b6ee76f08e4c086a9446b74",
+   "simulator_sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+   "runs0": {
+    "run": 0,
+    "complete": true,
+    "console_sha256": "5866b155efc946a6337ee7e747dd234e104c038dc554a1d7f00e4e5dd32fc4a7",
+    "tokens": [
+     67,
+     73,
+     58,
+     30,
+     68,
+     8,
+     4
+    ],
+    "token_match": true,
+    "ttft_cycles": 2918017,
+    "per_token_decode_cycles": 749690.8333333334,
+    "decode_intervals_cycles": [
+     693975,
+     718848,
+     737990,
+     760654,
+     783645,
+     803033
+    ],
+    "session_cycles": 7416390,
+    "operator_cycles": {
+     "1": 148267,
+     "2": 227144,
+     "3": 1158715
+    },
+    "token_hidden_logits_trace_sha256": "261390f7d0b64fc36f7ebb05523eb68d92854ac7e5b85bc001b830301e99df27",
+    "paired_token_hidden_logits_bit_identical": true,
+    "target_logical_counters": {
+     "instructions": 4131440,
+     "ibus_bytes": 2576096,
+     "dbus_bytes": 1057208,
+     "dma_bytes": 0
+    }
+   },
+   "console_parse": {
+    "tokens": [
+     {
+      "step": 0,
+      "token": 67,
+      "elapsed_cycles": 2918017
+     },
+     {
+      "step": 1,
+      "token": 73,
+      "elapsed_cycles": 3611992
+     },
+     {
+      "step": 2,
+      "token": 58,
+      "elapsed_cycles": 4330840
+     },
+     {
+      "step": 3,
+      "token": 30,
+      "elapsed_cycles": 5068830
+     },
+     {
+      "step": 4,
+      "token": 68,
+      "elapsed_cycles": 5829484
+     },
+     {
+      "step": 5,
+      "token": 8,
+      "elapsed_cycles": 6613129
+     },
+     {
+      "step": 6,
+      "token": 4,
+      "elapsed_cycles": 7416162
+     }
+    ],
+    "ops": {
+     "1": 148267,
+     "2": 227144,
+     "3": 1158715
+    },
+    "cpu": {
+     "status": 0,
+     "count": 7,
+     "cycles": 7416390,
+     "instructions": 4131440,
+     "ibus_bytes": 2576096,
+     "dbus_bytes": 1057208,
+     "dma_bytes": 0
+    },
+    "complete": {
+     "count": 7,
+     "p1": 1,
+     "p2": 6,
+     "p3": 26
+    },
+    "begin": {
+     "prompt_tokens": 7,
+     "max_tokens": 12
+    }
+   },
+   "checks": {
+    "console_sha256_file": "5866b155efc946a6337ee7e747dd234e104c038dc554a1d7f00e4e5dd32fc4a7",
+    "console_sha256_reported": "5866b155efc946a6337ee7e747dd234e104c038dc554a1d7f00e4e5dd32fc4a7",
+    "console_sha256_ok": true,
+    "tokens_match_console": true,
+    "ops_match_console": true,
+    "counters_match_console": true,
+    "cycles_eq_session": true,
+    "ttft_eq_step0": true,
+    "session_minus_last_elapsed": 228,
+    "formula_recheck": {
+     "ok": true,
+     "mean": 749690.8333333334,
+     "abs_error": 0.0,
+     "di_len_ok": true,
+     "x100_self_ok": true
+    },
+    "top_status_tokens_match": true,
+    "top_status_counts_match": true,
+    "top_status_console_match": true
+   }
+  },
+  {
+   "case_id": "06",
+   "dir": "8-本轮实验\\CPU-Nano固定ROM-组合冻结12题-1794286018612642703\\06",
+   "question": "今天天气怎么样？",
+   "question_sha256": "b275115781d4bf41acaa3817efbbb9067a164c732f440bcbb7d42a1c106b18d3",
+   "variant": "stride_rne15",
+   "requested_variant": "stride_rne15",
+   "candidate_sha256": "b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b",
+   "checkpoint_sha256": "809472c0b65cab930dbf05254f23bf6dd4a13f3b6b6ee76f08e4c086a9446b74",
+   "simulator_sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+   "runs0": {
+    "run": 0,
+    "complete": true,
+    "console_sha256": "292fa518ceb8d1b4dff3417ec76894b4f1f2fa1db5cea92a1b7e5b2ebee9ae66",
+    "tokens": [
+     67,
+     69,
+     84,
+     97,
+     90,
+     56,
+     71,
+     51,
+     82,
+     8,
+     4
+    ],
+    "token_match": true,
+    "ttft_cycles": 4446863,
+    "per_token_decode_cycles": 876868,
+    "decode_intervals_cycles": [
+     782820,
+     803975,
+     821013,
+     839636,
+     865965,
+     887440,
+     908641,
+     932941,
+     951812,
+     974437
+    ],
+    "session_cycles": 13215771,
+    "operator_cycles": {
+     "1": 255003,
+     "2": 493350,
+     "3": 1869087
+    },
+    "token_hidden_logits_trace_sha256": "eba484a6d41f8f031b55ffe10c83c68d69c1645d804d186c567ca6d658f7073a",
+    "paired_token_hidden_logits_bit_identical": true,
+    "target_logical_counters": {
+     "instructions": 7293074,
+     "ibus_bytes": 4829504,
+     "dbus_bytes": 1821604,
+     "dma_bytes": 0
+    }
+   },
+   "console_parse": {
+    "tokens": [
+     {
+      "step": 0,
+      "token": 67,
+      "elapsed_cycles": 4446863
+     },
+     {
+      "step": 1,
+      "token": 69,
+      "elapsed_cycles": 5229683
+     },
+     {
+      "step": 2,
+      "token": 84,
+      "elapsed_cycles": 6033658
+     },
+     {
+      "step": 3,
+      "token": 97,
+      "elapsed_cycles": 6854671
+     },
+     {
+      "step": 4,
+      "token": 90,
+      "elapsed_cycles": 7694307
+     },
+     {
+      "step": 5,
+      "token": 56,
+      "elapsed_cycles": 8560272
+     },
+     {
+      "step": 6,
+      "token": 71,
+      "elapsed_cycles": 9447712
+     },
+     {
+      "step": 7,
+      "token": 51,
+      "elapsed_cycles": 10356353
+     },
+     {
+      "step": 8,
+      "token": 82,
+      "elapsed_cycles": 11289294
+     },
+     {
+      "step": 9,
+      "token": 8,
+      "elapsed_cycles": 12241106
+     },
+     {
+      "step": 10,
+      "token": 4,
+      "elapsed_cycles": 13215543
+     }
+    ],
+    "ops": {
+     "1": 255003,
+     "2": 493350,
+     "3": 1869087
+    },
+    "cpu": {
+     "status": 0,
+     "count": 11,
+     "cycles": 13215771,
+     "instructions": 7293074,
+     "ibus_bytes": 4829504,
+     "dbus_bytes": 1821604,
+     "dma_bytes": 0
+    },
+    "complete": {
+     "count": 11,
+     "p1": 1,
+     "p2": 10,
+     "p3": 42
+    },
+    "begin": {
+     "prompt_tokens": 11,
+     "max_tokens": 12
+    }
+   },
+   "checks": {
+    "console_sha256_file": "292fa518ceb8d1b4dff3417ec76894b4f1f2fa1db5cea92a1b7e5b2ebee9ae66",
+    "console_sha256_reported": "292fa518ceb8d1b4dff3417ec76894b4f1f2fa1db5cea92a1b7e5b2ebee9ae66",
+    "console_sha256_ok": true,
+    "tokens_match_console": true,
+    "ops_match_console": true,
+    "counters_match_console": true,
+    "cycles_eq_session": true,
+    "ttft_eq_step0": true,
+    "session_minus_last_elapsed": 228,
+    "formula_recheck": {
+     "ok": true,
+     "mean": 876868,
+     "abs_error": 0,
+     "di_len_ok": true,
+     "x100_self_ok": true
+    },
+    "top_status_tokens_match": true,
+    "top_status_counts_match": true,
+    "top_status_console_match": true
+   }
+  },
+  {
+   "case_id": "07",
+   "dir": "8-本轮实验\\CPU-Nano固定ROM-组合冻结12题-1794286018612642703\\07",
+   "question": "今天会下雨吗？",
+   "question_sha256": "9189fe8938fa7c58dc30a7832352cb54d9a4ffe24db3c9cb754bf0fc158ea891",
+   "variant": "stride_rne15",
+   "requested_variant": "stride_rne15",
+   "candidate_sha256": "b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b",
+   "checkpoint_sha256": "809472c0b65cab930dbf05254f23bf6dd4a13f3b6b6ee76f08e4c086a9446b74",
+   "simulator_sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+   "runs0": {
+    "run": 0,
+    "complete": true,
+    "console_sha256": "6d436a0c8bd15179ed4f73a4974985ea211f2cfd48893aa1e71e223aa66a2df9",
+    "tokens": [
+     67,
+     69,
+     84,
+     97,
+     90,
+     56,
+     71,
+     51,
+     82,
+     8,
+     4
+    ],
+    "token_match": true,
+    "ttft_cycles": 4058377,
+    "per_token_decode_cycles": 855208,
+    "decode_intervals_cycles": [
+     759559,
+     780978,
+     800996,
+     817084,
+     843075,
+     864697,
+     889935,
+     909454,
+     931815,
+     954487
+    ],
+    "session_cycles": 12610685,
+    "operator_cycles": {
+     "1": 223459,
+     "2": 471289,
+     "3": 1781491
+    },
+    "token_hidden_logits_trace_sha256": "4d47d8b83fd3c19dbc36c830cb2b24abf314b8bdc9277441e917271acc7673e1",
+    "paired_token_hidden_logits_bit_identical": true,
+    "target_logical_counters": {
+     "instructions": 6959120,
+     "ibus_bytes": 4576800,
+     "dbus_bytes": 1745134,
+     "dma_bytes": 0
+    }
+   },
+   "console_parse": {
+    "tokens": [
+     {
+      "step": 0,
+      "token": 67,
+      "elapsed_cycles": 4058377
+     },
+     {
+      "step": 1,
+      "token": 69,
+      "elapsed_cycles": 4817936
+     },
+     {
+      "step": 2,
+      "token": 84,
+      "elapsed_cycles": 5598914
+     },
+     {
+      "step": 3,
+      "token": 97,
+      "elapsed_cycles": 6399910
+     },
+     {
+      "step": 4,
+      "token": 90,
+      "elapsed_cycles": 7216994
+     },
+     {
+      "step": 5,
+      "token": 56,
+      "elapsed_cycles": 8060069
+     },
+     {
+      "step": 6,
+      "token": 71,
+      "elapsed_cycles": 8924766
+     },
+     {
+      "step": 7,
+      "token": 51,
+      "elapsed_cycles": 9814701
+     },
+     {
+      "step": 8,
+      "token": 82,
+      "elapsed_cycles": 10724155
+     },
+     {
+      "step": 9,
+      "token": 8,
+      "elapsed_cycles": 11655970
+     },
+     {
+      "step": 10,
+      "token": 4,
+      "elapsed_cycles": 12610457
+     }
+    ],
+    "ops": {
+     "1": 223459,
+     "2": 471289,
+     "3": 1781491
+    },
+    "cpu": {
+     "status": 0,
+     "count": 11,
+     "cycles": 12610685,
+     "instructions": 6959120,
+     "ibus_bytes": 4576800,
+     "dbus_bytes": 1745134,
+     "dma_bytes": 0
+    },
+    "complete": {
+     "count": 11,
+     "p1": 1,
+     "p2": 10,
+     "p3": 40
+    },
+    "begin": {
+     "prompt_tokens": 10,
+     "max_tokens": 12
+    }
+   },
+   "checks": {
+    "console_sha256_file": "6d436a0c8bd15179ed4f73a4974985ea211f2cfd48893aa1e71e223aa66a2df9",
+    "console_sha256_reported": "6d436a0c8bd15179ed4f73a4974985ea211f2cfd48893aa1e71e223aa66a2df9",
+    "console_sha256_ok": true,
+    "tokens_match_console": true,
+    "ops_match_console": true,
+    "counters_match_console": true,
+    "cycles_eq_session": true,
+    "ttft_eq_step0": true,
+    "session_minus_last_elapsed": 228,
+    "formula_recheck": {
+     "ok": true,
+     "mean": 855208,
+     "abs_error": 0,
+     "di_len_ok": true,
+     "x100_self_ok": true
+    },
+    "top_status_tokens_match": true,
+    "top_status_counts_match": true,
+    "top_status_console_match": true
+   }
+  },
+  {
+   "case_id": "08",
+   "dir": "8-本轮实验\\CPU-Nano固定ROM-组合冻结12题-1794286018612642703\\08",
+   "question": "现在冷不冷？",
+   "question_sha256": "39f94664524354e9c1b9371a9b66de30a84ade049c32319a8c809ff7c7416990",
+   "variant": "stride_rne15",
+   "requested_variant": "stride_rne15",
+   "candidate_sha256": "b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b",
+   "checkpoint_sha256": "809472c0b65cab930dbf05254f23bf6dd4a13f3b6b6ee76f08e4c086a9446b74",
+   "simulator_sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+   "runs0": {
+    "run": 0,
+    "complete": true,
+    "console_sha256": "d4f7ad2d7716a71614808f18791f8dd3817f47b11bd61be0e4e2a3494b27aa4f",
+    "tokens": [
+     67,
+     69,
+     84,
+     97,
+     90,
+     56,
+     71,
+     51,
+     82,
+     8,
+     4
+    ],
+    "token_match": true,
+    "ttft_cycles": 3673790,
+    "per_token_decode_cycles": 832207.7,
+    "decode_intervals_cycles": [
+     738126,
+     756483,
+     776106,
+     794501,
+     821749,
+     841201,
+     867515,
+     888188,
+     908409,
+     929799
+    ],
+    "session_cycles": 11996095,
+    "operator_cycles": {
+     "1": 198446,
+     "2": 450531,
+     "3": 1691354
+    },
+    "token_hidden_logits_trace_sha256": "4b0e4d746105ecf85eecbeb6c767d990a0cfb81791ab1bcadef9e2ac6e0c64f8",
+    "paired_token_hidden_logits_bit_identical": true,
+    "target_logical_counters": {
+     "instructions": 6639955,
+     "ibus_bytes": 4300352,
+     "dbus_bytes": 1667402,
+     "dma_bytes": 0
+    }
+   },
+   "console_parse": {
+    "tokens": [
+     {
+      "step": 0,
+      "token": 67,
+      "elapsed_cycles": 3673790
+     },
+     {
+      "step": 1,
+      "token": 69,
+      "elapsed_cycles": 4411916
+     },
+     {
+      "step": 2,
+      "token": 84,
+      "elapsed_cycles": 5168399
+     },
+     {
+      "step": 3,
+      "token": 97,
+      "elapsed_cycles": 5944505
+     },
+     {
+      "step": 4,
+      "token": 90,
+      "elapsed_cycles": 6739006
+     },
+     {
+      "step": 5,
+      "token": 56,
+      "elapsed_cycles": 7560755
+     },
+     {
+      "step": 6,
+      "token": 71,
+      "elapsed_cycles": 8401956
+     },
+     {
+      "step": 7,
+      "token": 51,
+      "elapsed_cycles": 9269471
+     },
+     {
+      "step": 8,
+      "token": 82,
+      "elapsed_cycles": 10157659
+     },
+     {
+      "step": 9,
+      "token": 8,
+      "elapsed_cycles": 11066068
+     },
+     {
+      "step": 10,
+      "token": 4,
+      "elapsed_cycles": 11995867
+     }
+    ],
+    "ops": {
+     "1": 198446,
+     "2": 450531,
+     "3": 1691354
+    },
+    "cpu": {
+     "status": 0,
+     "count": 11,
+     "cycles": 11996095,
+     "instructions": 6639955,
+     "ibus_bytes": 4300352,
+     "dbus_bytes": 1667402,
+     "dma_bytes": 0
+    },
+    "complete": {
+     "count": 11,
+     "p1": 1,
+     "p2": 10,
+     "p3": 38
+    },
+    "begin": {
+     "prompt_tokens": 9,
+     "max_tokens": 12
+    }
+   },
+   "checks": {
+    "console_sha256_file": "d4f7ad2d7716a71614808f18791f8dd3817f47b11bd61be0e4e2a3494b27aa4f",
+    "console_sha256_reported": "d4f7ad2d7716a71614808f18791f8dd3817f47b11bd61be0e4e2a3494b27aa4f",
+    "console_sha256_ok": true,
+    "tokens_match_console": true,
+    "ops_match_console": true,
+    "counters_match_console": true,
+    "cycles_eq_session": true,
+    "ttft_eq_step0": true,
+    "session_minus_last_elapsed": 228,
+    "formula_recheck": {
+     "ok": true,
+     "mean": 832207.7,
+     "abs_error": 0.0,
+     "di_len_ok": true,
+     "x100_self_ok": true
+    },
+    "top_status_tokens_match": true,
+    "top_status_counts_match": true,
+    "top_status_console_match": true
+   }
+  },
+  {
+   "case_id": "09",
+   "dir": "8-本轮实验\\CPU-Nano固定ROM-组合冻结12题-1794286018612642703\\09",
+   "question": "一加一等于几？",
+   "question_sha256": "514a3cb3264c35503839ee9937442588502fde44a1a72869fb9cd13973074b2b",
+   "variant": "stride_rne15",
+   "requested_variant": "stride_rne15",
+   "candidate_sha256": "b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b",
+   "checkpoint_sha256": "809472c0b65cab930dbf05254f23bf6dd4a13f3b6b6ee76f08e4c086a9446b74",
+   "simulator_sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+   "runs0": {
+    "run": 0,
+    "complete": true,
+    "console_sha256": "7bcda264971be139ada901f469e01327a5fce247bf54e42bec7352011518dc0f",
+    "tokens": [
+     92,
+     16,
+     15,
+     8,
+     4
+    ],
+    "token_match": true,
+    "ttft_cycles": 4064743,
+    "per_token_decode_cycles": 793444,
+    "decode_intervals_cycles": [
+     760396,
+     784943,
+     804677,
+     823760
+    ],
+    "session_cycles": 7238747,
+    "operator_cycles": {
+     "1": 227371,
+     "2": 164015,
+     "3": 1247837
+    },
+    "token_hidden_logits_trace_sha256": "e1004ffa5c045ac2bb12ba6fab17925b1a716fce5967f8ff1d46864b21991139",
+    "paired_token_hidden_logits_bit_identical": true,
+    "target_logical_counters": {
+     "instructions": 4017805,
+     "ibus_bytes": 2563456,
+     "dbus_bytes": 1037226,
+     "dma_bytes": 0
+    }
+   },
+   "console_parse": {
+    "tokens": [
+     {
+      "step": 0,
+      "token": 92,
+      "elapsed_cycles": 4064743
+     },
+     {
+      "step": 1,
+      "token": 16,
+      "elapsed_cycles": 4825139
+     },
+     {
+      "step": 2,
+      "token": 15,
+      "elapsed_cycles": 5610082
+     },
+     {
+      "step": 3,
+      "token": 8,
+      "elapsed_cycles": 6414759
+     },
+     {
+      "step": 4,
+      "token": 4,
+      "elapsed_cycles": 7238519
+     }
+    ],
+    "ops": {
+     "1": 227371,
+     "2": 164015,
+     "3": 1247837
+    },
+    "cpu": {
+     "status": 0,
+     "count": 5,
+     "cycles": 7238747,
+     "instructions": 4017805,
+     "ibus_bytes": 2563456,
+     "dbus_bytes": 1037226,
+     "dma_bytes": 0
+    },
+    "complete": {
+     "count": 5,
+     "p1": 1,
+     "p2": 4,
+     "p3": 28
+    },
+    "begin": {
+     "prompt_tokens": 10,
+     "max_tokens": 12
+    }
+   },
+   "checks": {
+    "console_sha256_file": "7bcda264971be139ada901f469e01327a5fce247bf54e42bec7352011518dc0f",
+    "console_sha256_reported": "7bcda264971be139ada901f469e01327a5fce247bf54e42bec7352011518dc0f",
+    "console_sha256_ok": true,
+    "tokens_match_console": true,
+    "ops_match_console": true,
+    "counters_match_console": true,
+    "cycles_eq_session": true,
+    "ttft_eq_step0": true,
+    "session_minus_last_elapsed": 228,
+    "formula_recheck": {
+     "ok": true,
+     "mean": 793444,
+     "abs_error": 0,
+     "di_len_ok": true,
+     "x100_self_ok": true
+    },
+    "top_status_tokens_match": true,
+    "top_status_counts_match": true,
+    "top_status_console_match": true
+   }
+  },
+  {
+   "case_id": "10",
+   "dir": "8-本轮实验\\CPU-Nano固定ROM-组合冻结12题-1794286018612642703\\10",
+   "question": "1+1是多少？",
+   "question_sha256": "2eff4b2d7b2b80ea169e45ff7897fff9aa71f08140640a56b87e2a62a591012a",
+   "variant": "stride_rne15",
+   "requested_variant": "stride_rne15",
+   "candidate_sha256": "b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b",
+   "checkpoint_sha256": "809472c0b65cab930dbf05254f23bf6dd4a13f3b6b6ee76f08e4c086a9446b74",
+   "simulator_sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+   "runs0": {
+    "run": 0,
+    "complete": true,
+    "console_sha256": "a11198b063142a376b43ac5f1476d475239bffde2c73272cad7cd5ee3d37054c",
+    "tokens": [
+     92,
+     16,
+     15,
+     8,
+     4
+    ],
+    "token_match": true,
+    "ttft_cycles": 4053533,
+    "per_token_decode_cycles": 792613.25,
+    "decode_intervals_cycles": [
+     762116,
+     781160,
+     802064,
+     825113
+    ],
+    "session_cycles": 7224214,
+    "operator_cycles": {
+     "1": 228418,
+     "2": 165190,
+     "3": 1243562
+    },
+    "token_hidden_logits_trace_sha256": "8c32b3bef45e6e770cc66e837db325e48b53d3d83811483906ac328b5818d64f",
+    "paired_token_hidden_logits_bit_identical": true,
+    "target_logical_counters": {
+     "instructions": 4014603,
+     "ibus_bytes": 2554912,
+     "dbus_bytes": 1033502,
+     "dma_bytes": 0
+    }
+   },
+   "console_parse": {
+    "tokens": [
+     {
+      "step": 0,
+      "token": 92,
+      "elapsed_cycles": 4053533
+     },
+     {
+      "step": 1,
+      "token": 16,
+      "elapsed_cycles": 4815649
+     },
+     {
+      "step": 2,
+      "token": 15,
+      "elapsed_cycles": 5596809
+     },
+     {
+      "step": 3,
+      "token": 8,
+      "elapsed_cycles": 6398873
+     },
+     {
+      "step": 4,
+      "token": 4,
+      "elapsed_cycles": 7223986
+     }
+    ],
+    "ops": {
+     "1": 228418,
+     "2": 165190,
+     "3": 1243562
+    },
+    "cpu": {
+     "status": 0,
+     "count": 5,
+     "cycles": 7224214,
+     "instructions": 4014603,
+     "ibus_bytes": 2554912,
+     "dbus_bytes": 1033502,
+     "dma_bytes": 0
+    },
+    "complete": {
+     "count": 5,
+     "p1": 1,
+     "p2": 4,
+     "p3": 28
+    },
+    "begin": {
+     "prompt_tokens": 10,
+     "max_tokens": 12
+    }
+   },
+   "checks": {
+    "console_sha256_file": "a11198b063142a376b43ac5f1476d475239bffde2c73272cad7cd5ee3d37054c",
+    "console_sha256_reported": "a11198b063142a376b43ac5f1476d475239bffde2c73272cad7cd5ee3d37054c",
+    "console_sha256_ok": true,
+    "tokens_match_console": true,
+    "ops_match_console": true,
+    "counters_match_console": true,
+    "cycles_eq_session": true,
+    "ttft_eq_step0": true,
+    "session_minus_last_elapsed": 228,
+    "formula_recheck": {
+     "ok": true,
+     "mean": 792613.25,
+     "abs_error": 0.0,
+     "di_len_ok": true,
+     "x100_self_ok": true
+    },
+    "top_status_tokens_match": true,
+    "top_status_counts_match": true,
+    "top_status_console_match": true
+   }
+  },
+  {
+   "case_id": "11",
+   "dir": "8-本轮实验\\CPU-Nano固定ROM-组合冻结12题-1794286018612642703\\11",
+   "question": "一加一？",
+   "question_sha256": "64c56af818b0aba6948865fcd6b172e7919dfe27b6a635d72a19fa9dde59cffb",
+   "variant": "stride_rne15",
+   "requested_variant": "stride_rne15",
+   "candidate_sha256": "b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b",
+   "checkpoint_sha256": "809472c0b65cab930dbf05254f23bf6dd4a13f3b6b6ee76f08e4c086a9446b74",
+   "simulator_sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+   "runs0": {
+    "run": 0,
+    "complete": true,
+    "console_sha256": "14639768a121b44b93400ea800332969e54304380eac17be376bd1658caf9713",
+    "tokens": [
+     92,
+     16,
+     15,
+     8,
+     4
+    ],
+    "token_match": true,
+    "ttft_cycles": 2916162,
+    "per_token_decode_cycles": 726386.5,
+    "decode_intervals_cycles": [
+     692968,
+     715129,
+     738468,
+     758981
+    ],
+    "session_cycles": 5821936,
+    "operator_cycles": {
+     "1": 149407,
+     "2": 137473,
+     "3": 982319
+    },
+    "token_hidden_logits_trace_sha256": "1a63b356111c1c683ce0b631dc70bf583d3b1bf5cb6c9160da1e0d9d3e5c5af5",
+    "paired_token_hidden_logits_bit_identical": true,
+    "target_logical_counters": {
+     "instructions": 3246439,
+     "ibus_bytes": 2006304,
+     "dbus_bytes": 844324,
+     "dma_bytes": 0
+    }
+   },
+   "console_parse": {
+    "tokens": [
+     {
+      "step": 0,
+      "token": 92,
+      "elapsed_cycles": 2916162
+     },
+     {
+      "step": 1,
+      "token": 16,
+      "elapsed_cycles": 3609130
+     },
+     {
+      "step": 2,
+      "token": 15,
+      "elapsed_cycles": 4324259
+     },
+     {
+      "step": 3,
+      "token": 8,
+      "elapsed_cycles": 5062727
+     },
+     {
+      "step": 4,
+      "token": 4,
+      "elapsed_cycles": 5821708
+     }
+    ],
+    "ops": {
+     "1": 149407,
+     "2": 137473,
+     "3": 982319
+    },
+    "cpu": {
+     "status": 0,
+     "count": 5,
+     "cycles": 5821936,
+     "instructions": 3246439,
+     "ibus_bytes": 2006304,
+     "dbus_bytes": 844324,
+     "dma_bytes": 0
+    },
+    "complete": {
+     "count": 5,
+     "p1": 1,
+     "p2": 4,
+     "p3": 22
+    },
+    "begin": {
+     "prompt_tokens": 7,
+     "max_tokens": 12
+    }
+   },
+   "checks": {
+    "console_sha256_file": "14639768a121b44b93400ea800332969e54304380eac17be376bd1658caf9713",
+    "console_sha256_reported": "14639768a121b44b93400ea800332969e54304380eac17be376bd1658caf9713",
+    "console_sha256_ok": true,
+    "tokens_match_console": true,
+    "ops_match_console": true,
+    "counters_match_console": true,
+    "cycles_eq_session": true,
+    "ttft_eq_step0": true,
+    "session_minus_last_elapsed": 228,
+    "formula_recheck": {
+     "ok": true,
+     "mean": 726386.5,
+     "abs_error": 0.0,
+     "di_len_ok": true,
+     "x100_self_ok": true
+    },
+    "top_status_tokens_match": true,
+    "top_status_counts_match": true,
+    "top_status_console_match": true
+   }
+  }
+ ]
+}

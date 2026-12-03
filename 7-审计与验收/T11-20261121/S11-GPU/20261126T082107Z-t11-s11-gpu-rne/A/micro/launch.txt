@@ -1,0 +1,14 @@
+tag=micro_s11a
+bin=/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/micro_s11a
+bin_sha256=30bc0062f0b539a920bb1c1e6f6807936ff53bceeba68656946c4de300d78fa7
+start=2026-11-26T16:40:18+08:00
+=== ps-before:micro_s11a 2026-11-26T16:40:18+08:00 ===
+    525       0 bash -c bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11a_run.sh micro_s11a /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/micro_s11a 2>&1 | tail -50
+    526       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11a_run.sh micro_s11a /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/micro_s11a
+    536       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11a_run.sh micro_s11a /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/micro_s11a
+end=2026-11-26T16:40:59+08:00
+rc=0
+=== ps-after:micro_s11a 2026-11-26T16:40:59+08:00 ===
+    525      41 bash -c bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11a_run.sh micro_s11a /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/micro_s11a 2>&1 | tail -50
+    526      41 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11a_run.sh micro_s11a /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/micro_s11a
+    593       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11a_run.sh micro_s11a /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/micro_s11a

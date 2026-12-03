@@ -1,0 +1,2 @@
+attr2_q02 vs port_q02: EQUAL
+attr2p_q02 vs port_q02: EQUAL

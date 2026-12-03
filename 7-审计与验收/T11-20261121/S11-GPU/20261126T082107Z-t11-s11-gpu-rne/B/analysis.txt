@@ -1,0 +1,72 @@
+=== S11G-B 汇总 (2026-11-26) ===
+
+--- 逐位一致性（token/hidden/logits/步数，与 S9 冻结基线）---
+ctrl_q02       equal=True  bytes=5644   sha=b506fb8bf7bc tokens=[23, 52, 109, 4] status=STUDENT_NATIVE_GPU status=0 count=4 exit=0
+cand_q02       equal=True  bytes=5644   sha=b506fb8bf7bc tokens=[23, 52, 109, 4] status=STUDENT_NATIVE_GPU status=0 count=4 exit=0
+ctrl_q02_rep2  equal=True  bytes=5644   sha=b506fb8bf7bc tokens=[23, 52, 109, 4] status=STUDENT_NATIVE_GPU status=0 count=4 exit=0
+cand_q02_rep2  equal=True  bytes=5644   sha=b506fb8bf7bc tokens=[23, 52, 109, 4] status=STUDENT_NATIVE_GPU status=0 count=4 exit=0
+ctrl_q06       equal=True  bytes=15520  sha=e9f4b1041558 tokens=[67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4] status=STUDENT_NATIVE_GPU status=0 count=11 exit=0
+cand_q06       equal=True  bytes=15520  sha=e9f4b1041558 tokens=[67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4] status=STUDENT_NATIVE_GPU status=0 count=11 exit=0
+ctrl_q06_rep2  equal=True  bytes=15520  sha=e9f4b1041558 tokens=[67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4] status=STUDENT_NATIVE_GPU status=0 count=11 exit=0
+cand_q06_rep2  equal=True  bytes=15520  sha=e9f4b1041558 tokens=[67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4] status=STUDENT_NATIVE_GPU status=0 count=11 exit=0
+
+--- 周期 / 指令 / 宿主时间 ---
+ctrl_q02       cycles=5007746    instrs=509495    ipc=0.102    host=36.74  
+cand_q02       cycles=4983099    instrs=507538    ipc=0.102    host=38.05  
+ctrl_q02_rep2  cycles=5007746    instrs=509495    ipc=0.102    host=36.15  
+cand_q02_rep2  cycles=4983099    instrs=507538    ipc=0.102    host=37.17  
+ctrl_q06       cycles=17451278   instrs=1763240   ipc=0.101    host=120.99 
+cand_q06       cycles=17286552   instrs=1747803   ipc=0.101    host=121.1  
+ctrl_q06_rep2  cycles=17451278   instrs=1763240   ipc=0.101    host=126.38 
+cand_q06_rep2  cycles=17286552   instrs=1747803   ipc=0.101    host=121.88 
+
+--- 控制臂 vs S9 冻结基线（B-G1：token 逐位 + |Δcycles| ≤ 0.1%）---
+ctrl_q02       Δcycles=+0 (+0.000000%) Δinstrs=+0 (+0.000000%) 判据|Δ|≤0.1% -> PASS
+ctrl_q02_rep2  Δcycles=+0 (+0.000000%) Δinstrs=+0 (+0.000000%) 判据|Δ|≤0.1% -> PASS
+ctrl_q06       Δcycles=+0 (+0.000000%) Δinstrs=+0 (+0.000000%) 判据|Δ|≤0.1% -> PASS
+ctrl_q06_rep2  Δcycles=+0 (+0.000000%) Δinstrs=+0 (+0.000000%) 判据|Δ|≤0.1% -> PASS
+
+--- 候选臂 vs 控制臂（同题同轮配对）---
+q02 cand_q02       vs ctrl_q02   Δcycles=-24647 (-0.4922%) Δinstrs=-1957 (-0.3841%) Δhost=+1.31s (+3.57%)
+q02 cand_q02_rep2  vs ctrl_q02_rep2 Δcycles=-24647 (-0.4922%) Δinstrs=-1957 (-0.3841%) Δhost=+1.02s (+2.82%)
+q06 cand_q06       vs ctrl_q06   Δcycles=-164726 (-0.9439%) Δinstrs=-15437 (-0.8755%) Δhost=+0.11s (+0.09%)
+q06 cand_q06_rep2  vs ctrl_q06_rep2 Δcycles=-164726 (-0.9439%) Δinstrs=-15437 (-0.8755%) Δhost=-4.50s (-3.56%)
+
+--- 同题重复极差（2 次）---
+q02/ctrl               cycles 5007746 / 5007746 极差=0  2x极差=0  instrs 509495 / 509495 极差=0  完全一致=True
+q02/cand               cycles 4983099 / 4983099 极差=0  2x极差=0  instrs 507538 / 507538 极差=0  完全一致=True
+q06/ctrl               cycles 17451278 / 17451278 极差=0  2x极差=0  instrs 1763240 / 1763240 极差=0  完全一致=True
+q06/cand               cycles 17286552 / 17286552 极差=0  2x极差=0  instrs 1747803 / 1747803 极差=0  完全一致=True
+
+--- ramulator 流量对照 ---
+ctrl_q02       read=13688   write=2720   other=0  mem_cycles=5011446
+cand_q02       read=13640   write=2712   other=0  mem_cycles=4986796
+ctrl_q02_rep2  read=13688   write=2720   other=0  mem_cycles=5011446
+cand_q02_rep2  read=13640   write=2712   other=0  mem_cycles=4986796
+ctrl_q06       read=34296   write=5312   other=0  mem_cycles=17454968
+cand_q06       read=34088   write=5288   other=0  mem_cycles=17290240
+ctrl_q06_rep2  read=34296   write=5312   other=0  mem_cycles=17454968
+cand_q06_rep2  read=34088   write=5288   other=0  mem_cycles=17290240
+
+--- 收益 vs 波动（B-G3：|Δ| > 2 x 控制重复极差）---
+q02 r1 Δ=-24647  控制极差=0  2x极差=0  -> 成立
+q02 r2 Δ=-24647  控制极差=0  2x极差=0  -> 成立
+q06 r1 Δ=-164726  控制极差=0  2x极差=0  -> 成立
+q06 r2 Δ=-164726  控制极差=0  2x极差=0  -> 成立
+
+--- 三指标字段可得性（本 PERF 输出）---
+ctrl_q02       SECTION=0 TTFT=0 DECODE=0 STEP_CYCLE=0
+cand_q02       SECTION=0 TTFT=0 DECODE=0 STEP_CYCLE=0
+ctrl_q06       SECTION=0 TTFT=0 DECODE=0 STEP_CYCLE=0
+cand_q06       SECTION=0 TTFT=0 DECODE=0 STEP_CYCLE=0
+
+--- three-metrics.csv 行（session=无插桩设备周期）---
+task,question,arm,run,cycles_uninstrumented,instrs,ipc,ttft,decode,host_seconds,exit
+S11G-B,q02,ctrl,ctrl_q02,5007746,509495,0.102,NA(本输出无此字段),NA(本输出无此字段),36.74,0
+S11G-B,q02,cand,cand_q02,4983099,507538,0.102,NA(本输出无此字段),NA(本输出无此字段),38.05,0
+S11G-B,q02,ctrl,ctrl_q02_rep2,5007746,509495,0.102,NA(本输出无此字段),NA(本输出无此字段),36.15,0
+S11G-B,q02,cand,cand_q02_rep2,4983099,507538,0.102,NA(本输出无此字段),NA(本输出无此字段),37.17,0
+S11G-B,q06,ctrl,ctrl_q06,17451278,1763240,0.101,NA(本输出无此字段),NA(本输出无此字段),120.99,0
+S11G-B,q06,cand,cand_q06,17286552,1747803,0.101,NA(本输出无此字段),NA(本输出无此字段),121.1,0
+S11G-B,q06,ctrl,ctrl_q06_rep2,17451278,1763240,0.101,NA(本输出无此字段),NA(本输出无此字段),126.38,0
+S11G-B,q06,cand,cand_q06_rep2,17286552,1747803,0.101,NA(本输出无此字段),NA(本输出无此字段),121.88,0

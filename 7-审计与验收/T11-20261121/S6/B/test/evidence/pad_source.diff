@@ -1,0 +1,18 @@
+--- src/combo_nano.c	2026-11-22 18:32:30.839698600 +0800
++++ src/combo_nano_pad_h92_t40.c	2026-11-23 20:08:19.423757300 +0800
+@@ -136,6 +136,7 @@
+ 
+ int mini_native_scalar_expert(void *user, unsigned expert, const int8_t *x,
+     float input_scale, const mini_native_model *m, uint16_t *out) {
++    __asm__ __volatile__(".rept 92\n .word 0x00000013\n .endr");
+     (void)user;
+     if(expert>2) return -1;
+     unsigned gate=expert==2 ? MINI_SHARED_GATE : MINI_GATE;
+@@ -158,6 +159,7 @@
+         for(unsigned k=0;k<16;++k) acc+=(int32_t)intermediate[k]*m->weight[down][offset+k*16+j];
+         out[j]=course_bf16_rne_bits((float)acc*(0x1p-6f*m->scale[down]));
+     }
++    __asm__ __volatile__(".rept 40\n .word 0x00000013\n .endr");
+     return 0;
+ }
+ 

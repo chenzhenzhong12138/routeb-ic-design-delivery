@@ -1,0 +1,12 @@
+idx,claim_in_B_contract_check,rubric_location,verdict
+1,主指标 P1/P2/P3 未被课程指定 -> 待确认,rubric.json:166,quote_verbatim; 待确认成立
+2,三个指标仍需报告,rubric.json:166,quote_verbatim
+3,六个 baseline 等权平均,rubric.json:63,quote_verbatim_substring
+4,逐 case/seed 比值按冻结权重几何平均,rubric.json:192,quote_verbatim
+5,受约束指标回退超过 5% 不能有效晋升,rubric.json:195,quote_verbatim
+6,缺失/无效 0；HOLD 1；PROMOTE 2,rubric.json:152,quote_verbatim
+7,baseline 全文仅 63/196 两处,rubric.json:63,196,line_count=2 confirmed
+8,rubric 无 SHA 字段,rubric.json whole file,only line 75 mentions SHA as evidence text; no field
+9,token 一致性与开放表达分别检查,rubric.json:69,quote_verbatim
+10,真实性争议交教师人工复核,rubric.json:198,quote_verbatim
+11,3d45d0a4 是课程基线：合同未表述,rubric.json no SHA field,confirmed (internal claim S0/PARENT-CHAIN.md not re-read by tester)

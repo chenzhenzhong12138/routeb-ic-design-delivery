@@ -1,0 +1,564 @@
+{
+  "schema_version": 1,
+  "run_id": "20261201T092942Z-s2-anchor-fix",
+  "stage": "优化第二阶段",
+  "generated_at": "2026-12-01T09:51:22Z",
+  "workroot": "D:/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付",
+  "anchors": [
+    {
+      "id": "cpu-r2",
+      "platform": "cpu",
+      "label": "S17 R2",
+      "parent": {
+        "label": "S14 冻结候选 r1（candidate14，base 臂）",
+        "paths": [
+          "7-审计与验收/relay-runs/20261201T0045Z-t11-s17-gpu-pad2/tasks/s17-cpu/work/basis/src/candidate14/student_mini_native_nano.c",
+          "D:/RouteB-work/T11-S17-CPU-20261130T172000Z/arms/base/bios.bin"
+        ],
+        "external": [
+          "D:/RouteB-work/T11-S17-CPU-20261130T172000Z/arms/base/bios.bin"
+        ],
+        "sha256": {
+          "source": "21697dbdba50cd0fcb0c69608d391c9d5c470b28c19a8aa0b7ca8f0ac54f9b65",
+          "binary": "fc684ab95a19bb6da880885e97be89217aed800d39639d2b559f8f35d14b4c5c"
+        },
+        "bytes": {
+          "source": 16177,
+          "binary": 47028
+        }
+      },
+      "candidate": {
+        "label": "S17 R2（argmax 改 bf16 位型整数单调键）",
+        "paths": [
+          "7-审计与验收/relay-runs/20261201T0045Z-t11-s17-gpu-pad2/tasks/s17-cpu/work/patched/src/candidate14/student_mini_native_nano.c",
+          "7-审计与验收/relay-runs/20261201T0045Z-t11-s17-gpu-pad2/tasks/s17-cpu/work/verify/src/candidate14/student_mini_native_nano.c",
+          "D:/RouteB-work/T11-S17-CPU-20261130T172000Z/arms/r2/bios.bin",
+          "D:/RouteB-work/T11-S17-CPU-20261130T172000Z/arms/padmimic/bios.bin"
+        ],
+        "external": [
+          "D:/RouteB-work/T11-S17-CPU-20261130T172000Z/arms/r2/bios.bin",
+          "D:/RouteB-work/T11-S17-CPU-20261130T172000Z/arms/padmimic/bios.bin"
+        ],
+        "sha256": {
+          "source": "112b1dff26c7906322726d1d14176beb660a90e4e2458088b23af77a6f7612df",
+          "source_copy": "112b1dff26c7906322726d1d14176beb660a90e4e2458088b23af77a6f7612df",
+          "binary": "d8663444b3dea9107ae85b9ccfca96daa142e6acb9b9cbe48ddc1fafcc519b79",
+          "padmimic_binary": "2678c8a75cb3df8b8031b91062f25a193f77f60fe2ffe16b9b64f2b8aff243e1"
+        },
+        "bytes": {
+          "source": 17071,
+          "source_copy": 17071,
+          "binary": 47060,
+          "padmimic_binary": 47060
+        }
+      },
+      "build": {
+        "command": "bash 7-审计与验收/relay-runs/20261201T0045Z-t11-s17-gpu-pad2/tasks/s17-cpu/work/impl/build_arm17.sh r2 7-审计与验收/relay-runs/20261201T0045Z-t11-s17-gpu-pad2/tasks/s17-cpu/work/patched/src/candidate14/student_mini_native_nano.c",
+        "entry": "7-审计与验收/relay-runs/20261201T0045Z-t11-s17-gpu-pad2/tasks/s17-cpu/work/impl/build_arm17.sh",
+        "root": "D:/RouteB-work/T11-S17-CPU-20261130T172000Z",
+        "root_external": true,
+        "toolchain_sha256": null,
+        "toolchain_note": "CPU 侧未记录 riscv64-unknown-elf-size / 编译器版本；不臆造，留 null。构建根内的 make 日志与 arms/ 产物可复现。",
+        "patch": {
+          "path": "7-审计与验收/relay-runs/20261201T0045Z-t11-s17-gpu-pad2/tasks/s17-cpu/evidence/patch-draft.diff",
+          "sha256": "5fd723fd1f26b4ea1024bc1a4a176f4d1b219f2d4271824bc86892ca02860a4a",
+          "bytes": 2181
+        }
+      },
+      "inputs": {
+        "questions": [
+          "q00",
+          "q01",
+          "q02",
+          "q03",
+          "q04",
+          "q05",
+          "q06",
+          "q07",
+          "q08",
+          "q09",
+          "q10",
+          "q11"
+        ],
+        "question_count": 12,
+        "rom": "bios.bin（即候选产物本身）",
+        "image_sha256": null,
+        "note": "CPU 无外部镜像；输入是 q00–q11 的 prompt 集"
+      },
+      "coverage": {
+        "questions": [
+          "q00",
+          "q01",
+          "q02",
+          "q03",
+          "q04",
+          "q05",
+          "q06",
+          "q07",
+          "q08",
+          "q09",
+          "q10",
+          "q11"
+        ],
+        "tested": 12,
+        "total": 12,
+        "note": "12/12 题，36 腿（base/r2/padmimic 各 1 次），Vsim，无插桩计数；不外推"
+      },
+      "results": {
+        "unit": "session_cycles",
+        "per_question": [
+          {
+            "q": "q00",
+            "base": 3083065,
+            "candidate": 3068805,
+            "delta_cycles": 14260,
+            "b_cyc": 1170,
+            "delta_minus_b": 13090
+          },
+          {
+            "q": "q01",
+            "base": 3075649,
+            "candidate": 3061246,
+            "delta_cycles": 14403,
+            "b_cyc": 1306,
+            "delta_minus_b": 13097
+          },
+          {
+            "q": "q02",
+            "base": 2578455,
+            "candidate": 2571599,
+            "delta_cycles": 6856,
+            "b_cyc": 980,
+            "delta_minus_b": 5876
+          },
+          {
+            "q": "q03",
+            "base": 4899481,
+            "candidate": 4872881,
+            "delta_cycles": 26600,
+            "b_cyc": 1762,
+            "delta_minus_b": 24838
+          },
+          {
+            "q": "q04",
+            "base": 4738850,
+            "candidate": 4719317,
+            "delta_cycles": 19533,
+            "b_cyc": 1492,
+            "delta_minus_b": 18041
+          },
+          {
+            "q": "q05",
+            "base": 4823764,
+            "candidate": 4800367,
+            "delta_cycles": 23397,
+            "b_cyc": 1945,
+            "delta_minus_b": 21452
+          },
+          {
+            "q": "q06",
+            "base": 7652885,
+            "candidate": 7616090,
+            "delta_cycles": 36795,
+            "b_cyc": 2634,
+            "delta_minus_b": 34161
+          },
+          {
+            "q": "q07",
+            "base": 7371795,
+            "candidate": 7340680,
+            "delta_cycles": 31115,
+            "b_cyc": 2873,
+            "delta_minus_b": 28242
+          },
+          {
+            "q": "q08",
+            "base": 7101510,
+            "candidate": 7074186,
+            "delta_cycles": 27324,
+            "b_cyc": 2648,
+            "delta_minus_b": 24676
+          },
+          {
+            "q": "q09",
+            "base": 4791089,
+            "candidate": 4749973,
+            "delta_cycles": 41116,
+            "b_cyc": 1904,
+            "delta_minus_b": 39212
+          },
+          {
+            "q": "q10",
+            "base": 4787570,
+            "candidate": 4746390,
+            "delta_cycles": 41180,
+            "b_cyc": 1574,
+            "delta_minus_b": 39606
+          },
+          {
+            "q": "q11",
+            "base": 4006975,
+            "candidate": 3978867,
+            "delta_cycles": 28108,
+            "b_cyc": 1671,
+            "delta_minus_b": 26437
+          }
+        ],
+        "totals": {
+          "base_cycles": 58911088,
+          "candidate_cycles": 58600401,
+          "delta_cycles": 310687,
+          "b_cyc_sum": 21959,
+          "delta_minus_b_cycles": 288728,
+          "b_cyc_note": "b_cyc_sum = padmimic − base（等长填充臂，仅多 32 B 取指的布局代价）；delta_minus_b_cycles = delta_cycles − b_cyc_sum，是扣掉等长带后的差值，不是增益下限"
+        },
+        "instructions": {
+          "base": 34586342,
+          "candidate": 34210778,
+          "delta": 375564
+        },
+        "b_cyc_source": "7-审计与验收/relay-runs/20261201T0045Z-t11-s17-gpu-pad2/tasks/s17-cpu/evidence/runs-s17-13/per-question.csv 的 padmimic 臂：B_cyc = padmimic_cycles − base_cycles（等长填充臂，测「仅多 32 B 取指」的布局代价）",
+        "source_table": "7-审计与验收/relay-runs/20261201T0045Z-t11-s17-gpu-pad2/tasks/s17-cpu/evidence/runs-s17-13/per-question.csv"
+      },
+      "verdict": {
+        "status": "PASS",
+        "tester_report": "7-审计与验收/relay-runs/20261201T0045Z-t11-s17-gpu-pad2/tasks/s17-cpu/test/report-12.md",
+        "limits": [
+          "E1 BLOCKED：交付仓库根缺正式版本记录（无 .git）",
+          "机制判定「部分成立（带内不精确）」：padmimic 只给等长带；Δ−B 是扣掉等长带后的差值，不作增益下限",
+          "覆盖 12/12，不外推",
+          "功耗 / 能耗未测"
+        ]
+      },
+      "known_corrections": [
+        "S17 回执 mechanism.cycles_per_insn（q02 0.37 / q06 0.72 / q09 0.74）与 Δcycles/Δinstrs 复算不符（q09 = 1.773），不得引用",
+        "CPU 构建产物在交付树外 D:/RouteB-work/T11-S17-CPU-20261130T172000Z，交付树内只有源码、补丁与原始记录；按 build.command 可重建"
+      ],
+      "comparison": {
+        "historical_baseline": {
+          "label": "S14 冻结候选 r1（candidate14，base 臂）",
+          "used_for": "回顾既有收益（R2 ← S14 r1，12 题基准）",
+          "source": "7-审计与验收/relay-runs/20261201T0045Z-t11-s17-gpu-pad2/tasks/s17-cpu/work/basis/src/candidate14/student_mini_native_nano.c"
+        },
+        "next_cut_baseline": {
+          "label": "S17 R2（本 anchor 自身）",
+          "used_for": "本阶段第一次改动及之后各刀的对照起点",
+          "paths": [
+            "7-审计与验收/relay-runs/20261201T0045Z-t11-s17-gpu-pad2/tasks/s17-cpu/work/patched/src/candidate14/student_mini_native_nano.c",
+            "7-审计与验收/relay-runs/20261201T0045Z-t11-s17-gpu-pad2/tasks/s17-cpu/work/verify/src/candidate14/student_mini_native_nano.c",
+            "D:/RouteB-work/T11-S17-CPU-20261130T172000Z/arms/r2/bios.bin",
+            "D:/RouteB-work/T11-S17-CPU-20261130T172000Z/arms/padmimic/bios.bin"
+          ]
+        },
+        "course_original_c0": "只用于历史对账，不作日常对照"
+      }
+    },
+    {
+      "id": "gpu-p2b",
+      "platform": "gpu",
+      "label": "S18 P2-B",
+      "parent": {
+        "label": "S15 P2-A（S12 + 1 hunk）",
+        "paths": [
+          "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/work/parent/cand_q02_s12.cu",
+          "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/work/parent/cand_q06_s12.cu",
+          "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/work/bin/p2a_q02",
+          "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/work/bin/p2a_q06",
+          "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/work/blob/parent_q02.bin",
+          "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/work/blob/parent_q06.bin"
+        ],
+        "external": [],
+        "sha256": {
+          "source.q02": "55576c843fc1651c3b6db776a3dc46fc57d5e1cce144c80348f24760d6e3bd89",
+          "source.q06": "a15e89963141a2c3624b6ccd8cb3aeacab25c81be7cf569ef08e69cda812500e",
+          "binary.q02": "538b7516c239fa6bae139ad5182020a2c46868169ed037382cccdfe79b98bd75",
+          "binary.q06": "fa2b232cad6b2e2ea8a72b305f46a685824a85ada6b8dd144f40d53fc8892c2f",
+          "fatbin.q02": "162e2cbfba66ec08178a628be0eecf29c38ad013b069a27797adb14f46b19b22",
+          "fatbin.q06": "e45aec2a678f6bc36b3949bd1217407b4708b91ae9b238b23489a049ecf1a6f6"
+        },
+        "bytes": {
+          "source.q02": 32820,
+          "source.q06": 32822,
+          "binary.q02": 154128,
+          "binary.q06": 154128,
+          "fatbin.q02": 124476,
+          "fatbin.q06": 124476
+        }
+      },
+      "candidate": {
+        "label": "S18 P2-B（v1，已验收；2 hunk）",
+        "paths": [
+          "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/work/cand/cand_q02_s12.cu",
+          "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/work/cand/cand_q06_s12.cu",
+          "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/work/bin/cand_q02",
+          "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/work/bin/cand_q06",
+          "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/work/blob/cand_q02_fix.bin",
+          "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/work/blob/cand_q06_fix.bin",
+          "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/candidate/manifest.json"
+        ],
+        "external": [],
+        "sha256": {
+          "source.q02": "5108a38d2a2af36f3022db1cd1c6ce37db117a0c481f4b62516df3ca0ccd12e6",
+          "source.q06": "c9bcd03f784ea039f1cbf72faddc4aef8e7f7b2df74745afcd36dad92589cf6e",
+          "binary.q02": "8f564aa15a5c046d47378661188e3ffdaf746eb10d5fb2715640915a0df8c430",
+          "binary.q06": "b99bb1a0bf94cfe5378e8eade5159bfa34f7475b73d93f847525cec6a7075a2a",
+          "fatbin.q02": "2f98d7a55bd8aaa923fbb77d014edc84e6808c0d1416fea5354c338277cb87ef",
+          "fatbin.q06": "47e8f732618053fede114da7243c4d99879d4f9454baae46d293bcbb10c7f8fc"
+        },
+        "bytes": {
+          "source.q02": 33096,
+          "source.q06": 33098,
+          "binary.q02": 154128,
+          "binary.q06": 154128,
+          "fatbin.q02": 124200,
+          "fatbin.q06": 124200
+        }
+      },
+      "build": {
+        "command": "cucc 单行，逐字见 7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/evidence/build/notes.md（按题生成源码，q02/q06 各一件）",
+        "entry": "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/evidence/build/notes.md",
+        "root": "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b",
+        "toolchain_sha256": "f88916ae993a6b34261f84e27f0ad2242b902031e84c4d4ae9f91c1324784542",
+        "toolchain_path": "/home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/bin/cucc",
+        "toolchain_note": "cucc SHA 于本轮 2026-12-01 在 WSL 复算命中"
+      },
+      "inputs": {
+        "questions": [
+          "q02",
+          "q06"
+        ],
+        "question_count": 2,
+        "image_paths": {
+          "q02": "/home/czz/t10/img/q02/image.bin",
+          "q06": "/home/czz/t10/img/q06/image.bin"
+        },
+        "image_sha256": {
+          "q02": "916941cb2e26280e30be46a82e9769bdd68fa7a44d641171ee16af2da3b34fda",
+          "q06": "94d7434739bf16bc8c4e488804e5a92cc6a90a1bbf3dfcb2f57e79c2a7976d96"
+        },
+        "note": "镜像 SHA 于本轮在 WSL 复算命中，且与 result.json 的 image_sha256 一致"
+      },
+      "coverage": {
+        "questions": [
+          "q02",
+          "q06"
+        ],
+        "tested": 2,
+        "total": 12,
+        "note": "2/12，不外推；TTFT / decode 未测"
+      },
+      "results": {
+        "unit": "session_cycles",
+        "per_question": [
+          {
+            "q": "q02",
+            "parent_cycles": 4868825,
+            "candidate_cycles": 4861261,
+            "delta_cycles": 7564,
+            "parent_instrs": 495570,
+            "candidate_instrs": 494872,
+            "delta_instrs": 698,
+            "b_cyc": 652,
+            "delta_minus_b": 6912,
+            "reads_delta": 40,
+            "writes_delta": 16
+          },
+          {
+            "q": "q06",
+            "parent_cycles": 16130726,
+            "candidate_cycles": 16066412,
+            "delta_cycles": 64314,
+            "parent_instrs": 1626744,
+            "candidate_instrs": 1620013,
+            "delta_instrs": 6731,
+            "b_cyc": 3923,
+            "delta_minus_b": 60391,
+            "reads_delta": -176,
+            "writes_delta": 32
+          }
+        ],
+        "totals": {
+          "delta_cycles": 71878,
+          "delta_instrs": 7429,
+          "b_cyc_sum": 4575,
+          "delta_minus_b_cycles": 67303,
+          "b_cyc_note": "B 4,575 = 652 + 3,923，来自 S17 邻点等长带，非本尺寸点实测、位置维度未采样；delta_minus_b_cycles = 71,878 − 4,575 = 67,303 只是扣掉该波动参考值后的算术结果，不是通用保底值，也不能反推为增益下限"
+        },
+        "b_cyc_source": "S17 邻点等长带（652 / 3,923），非本尺寸点实测；位置维度未采样",
+        "source_table": "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/evidence/table.md",
+        "negative_source_table": "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/evidence/table-v2.md"
+      },
+      "verdict": {
+        "status": "PASS",
+        "tester_report": "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/test/report.md",
+        "limits": [
+          "E1 BLOCKED：交付仓库根缺正式版本记录（无 .git）",
+          "覆盖 2/12（q02、q06），不外推",
+          "B 参考值来自 S17 邻点等长带，非本尺寸点实测、位置维度未采样；扣 B 后的 67,303 不是增益下限",
+          "机制归因封顶为「端点差 + 内部一致性」",
+          "TTFT / decode 未测；功耗 / 能耗未测"
+        ]
+      },
+      "known_corrections": [
+        "父版腿实际在 evidence/runs/p2b-02b/；candidate/manifest.json 的 simulation.parent_legs 写成 p2b-02 是错的，以 p2b-02b 为准",
+        "evidence/static/equivalence.md、disasm-notes.md、build/notes.md 部分文字描述的是被取代的 124,064 B 版；当前身份以 candidate/manifest.json（124,200 B）为准",
+        "v2（N1+N3+N4，124,288 B）相对 v1 慢 33,806 / 38,566 周期，已拒，不得登记为增益",
+        "evidence/table.md 表头把父版 4 腿写成 evidence/runs/p2b-02/，实际在 evidence/runs/p2b-02b/；原文件不改，以本文件与 ANCHORS.md §3 为准"
+      ],
+      "comparison": {
+        "historical_baseline": {
+          "label": "S15 P2-A（S12 + 1 hunk）",
+          "used_for": "回顾既有收益（P2-B ← P2-A，2 题对照）",
+          "paths": [
+            "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/work/parent/cand_q02_s12.cu",
+            "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/work/parent/cand_q06_s12.cu",
+            "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/work/bin/p2a_q02",
+            "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/work/bin/p2a_q06",
+            "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/work/blob/parent_q02.bin",
+            "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/work/blob/parent_q06.bin"
+          ]
+        },
+        "next_cut_baseline": {
+          "label": "S18 P2-B（本 anchor 自身）",
+          "used_for": "本阶段第一次改动及之后各刀的对照起点",
+          "paths": [
+            "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/work/cand/cand_q02_s12.cu",
+            "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/work/cand/cand_q06_s12.cu",
+            "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/work/bin/cand_q02",
+            "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/work/bin/cand_q06",
+            "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/work/blob/cand_q02_fix.bin",
+            "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/work/blob/cand_q06_fix.bin",
+            "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/candidate/manifest.json"
+          ]
+        },
+        "course_original_c0": "只用于历史对账，不作日常对照"
+      },
+      "evidence_legs": {
+        "prefix": "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/evidence/runs/",
+        "candidate_positive": [
+          {
+            "q": "q02",
+            "rep": 1,
+            "path": "p2b-03/q02/candidate/rep1/",
+            "cycles": 4861261,
+            "instructions": 494872
+          },
+          {
+            "q": "q02",
+            "rep": 2,
+            "path": "p2b-03/q02/candidate/rep2/",
+            "cycles": 4861261,
+            "instructions": 494872
+          },
+          {
+            "q": "q06",
+            "rep": 1,
+            "path": "p2b-03/q06/candidate/rep1/",
+            "cycles": 16066412,
+            "instructions": 1620013
+          },
+          {
+            "q": "q06",
+            "rep": 2,
+            "path": "p2b-03/q06/candidate/rep2/",
+            "cycles": 16066412,
+            "instructions": 1620013
+          }
+        ],
+        "parent_reference": [
+          {
+            "q": "q02",
+            "rep": 1,
+            "path": "p2b-02b/q02/parent/rep1/",
+            "cycles": 4868825,
+            "instructions": 495570
+          },
+          {
+            "q": "q02",
+            "rep": 2,
+            "path": "p2b-02b/q02/parent/rep2/",
+            "cycles": 4868825,
+            "instructions": 495570
+          },
+          {
+            "q": "q06",
+            "rep": 1,
+            "path": "p2b-02b/q06/parent/rep1/",
+            "cycles": 16130726,
+            "instructions": 1626744
+          },
+          {
+            "q": "q06",
+            "rep": 2,
+            "path": "p2b-02b/q06/parent/rep2/",
+            "cycles": 16130726,
+            "instructions": 1626744
+          }
+        ],
+        "negative_v2": [
+          {
+            "q": "q02",
+            "rep": 1,
+            "path": "p2b-08/q02/candidate_v2/rep1/",
+            "cycles": 4895067
+          },
+          {
+            "q": "q02",
+            "rep": 2,
+            "path": "p2b-08/q02/candidate_v2/rep2/",
+            "cycles": 4895067
+          },
+          {
+            "q": "q06",
+            "rep": 1,
+            "path": "p2b-08/q06/candidate_v2/rep1/",
+            "cycles": null,
+            "note": "比 v1 慢 38,566"
+          },
+          {
+            "q": "q06",
+            "rep": 2,
+            "path": "p2b-08/q06/candidate_v2/rep2/",
+            "cycles": null
+          }
+        ],
+        "tables": {
+          "positive": "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/evidence/table.md",
+          "negative": "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/evidence/table-v2.md",
+          "negative_manifest": "7-审计与验收/relay-runs/20261201T023630Z-t11-opt-e4/tasks/p2b/candidate-v2/manifest.json"
+        },
+        "note": "正向只用 candidate_positive（4 腿）与 parent_reference（4 腿）；negative_v2 只在负结果里出现"
+      }
+    }
+  ],
+  "comparison_policy": {
+    "historical": "回顾既有收益：CPU R2 ← S14 冻结候选 r1（candidate14，base 臂）；GPU P2-B ← S15 P2-A",
+    "next_cut": "下一刀：CPU 对 s2r1（保留开发版本，.text 33,584）；GPU 对本轮 cand_q0{2,6}_s2r3（各 158,224 B，cb9493a9…/dbd7fb3a…）；之后每刀对实际采用的直接父版（任务书点名）",
+    "course_original_c0": "只用于历史对账，不作日常对照",
+    "representative_questions": "按实际覆盖登记（GPU 现 q02/q06）；扩到 12 题只在结论需要或正式验收要求时安排",
+    "b_cyc": "GPU 的 B 参考值 4,575 来自 S17 邻点等长带，非本尺寸点实测、位置维度未采样；67,303 = 71,878 − 4,575 只是扣掉该参考值后的算术结果，不得写成通用保底值，也不得反推为增益下限"
+  },
+  "status": {
+    "coverage": {
+      "cpu": "12/12",
+      "gpu": "2/12（q02、q06）",
+      "extrapolate": false
+    },
+    "gpu_instrumentation": "无插桩设备 session 周期与指令数；TTFT / decode 未测",
+    "power_energy": "未测",
+    "e1": {
+      "state": "BLOCKED",
+      "reason": "交付仓库根缺正式版本记录（无 .git）"
+    },
+    "e4": {
+      "state": "OVER",
+      "bytes": 1341390283,
+      "gate_1_2GiB_bytes": 1288490188,
+      "over_bytes": 52900095,
+      "note": "本轮不重测、不重打，不改打包与验收状态"
+    },
+    "promotion": "HOLD",
+    "receipts": 0,
+    "html_changes": 0
+  }
+}

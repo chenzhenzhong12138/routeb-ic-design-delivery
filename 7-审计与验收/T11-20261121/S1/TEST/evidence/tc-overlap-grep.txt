@@ -1,0 +1,6 @@
+# PROBE_OVERLAP count per build console (tester grep on T-C/gates/*/console.log)
+empty : 0
+passA : 0
+passB : 0
+# only PROBE_TC2 (counters), PROBE_TC4 (dump cost), PROBE_TC5 (c_read bench) lines exist
+# disjointness.md section 4 pastes the same command with output 0/0/0

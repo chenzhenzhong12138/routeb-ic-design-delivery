@@ -1,0 +1,49 @@
+--- a/nano.c
++++ b/nano.c
+@@ -164,20 +164,36 @@ int mini_native_scalar_expert(void *user, unsigned expert, const int8_t *x,
+     unsigned down=expert==2 ? MINI_SHARED_DOWN : MINI_DOWN;
+     unsigned offset=expert==2 ? 0 : expert*256;
+     int8_t intermediate[16];
+-    for(unsigned j=0;j<16;++j) {
+-        int32_t ga=0, ua=0; int16_t g,u;
++    int32_t gate_acc[16], up_acc[16];
++    const int8_t *wg=m->weight[gate]+offset, *wu=m->weight[up]+offset, *wd=m->weight[down]+offset;
++    const float gs=input_scale*m->scale[gate], us=input_scale*m->scale[up], ds=0x1p-6f*m->scale[down];
++    for(unsigned jb=0;jb<16;jb+=2) {
++        int32_t a0=0,a1=0,b0=0,b1=0;
++        const int8_t *pg=wg+jb, *pu=wu+jb;
+         for(unsigned k=0;k<16;++k) {
+-            ga+=(int32_t)x[k]*m->weight[gate][offset+k*16+j];
+-            ua+=(int32_t)x[k]*m->weight[up][offset+k*16+j];
++            int32_t xk=x[k];
++            a0+=xk*pg[0]; a1+=xk*pg[1];
++            b0+=xk*pu[0]; b1+=xk*pu[1];
++            pg+=16; pu+=16;
+         }
+-        if(course_int32_scale_to_q5_11(ga,input_scale*m->scale[gate],&g) ||
+-           course_int32_scale_to_q5_11(ua,input_scale*m->scale[up],&u) ||
+-           course_q22_requantize_int8((int64_t)course_silu_q11(g)*u,0x1p-6f,&intermediate[j])) return -2;
++        gate_acc[jb]=a0; gate_acc[jb+1]=a1; up_acc[jb]=b0; up_acc[jb+1]=b1;
+     }
+     for(unsigned j=0;j<16;++j) {
+-        int32_t acc=0;
+-        for(unsigned k=0;k<16;++k) acc+=(int32_t)intermediate[k]*m->weight[down][offset+k*16+j];
+-        out[j]=course_bf16_rne_bits((float)acc*(0x1p-6f*m->scale[down]));
++        int16_t g,u;
++        if(course_int32_scale_to_q5_11(gate_acc[j],gs,&g) ||
++           course_int32_scale_to_q5_11(up_acc[j],us,&u) ||
++           course_q22_requantize_int8((int64_t)course_silu_q11(g)*u,0x1p-6f,&intermediate[j])) return -2;
++    }
++    for(unsigned jb=0;jb<16;jb+=2) {
++        int32_t c0=0,c1=0;
++        const int8_t *pd=wd+jb;
++        for(unsigned k=0;k<16;++k) {
++            int32_t hk=intermediate[k];
++            c0+=hk*pd[0]; c1+=hk*pd[1];
++            pd+=16;
++        }
++        out[jb]=course_bf16_rne_bits((float)c0*ds);
++        out[jb+1]=course_bf16_rne_bits((float)c1*ds);
+     }
+     return 0;
+ }

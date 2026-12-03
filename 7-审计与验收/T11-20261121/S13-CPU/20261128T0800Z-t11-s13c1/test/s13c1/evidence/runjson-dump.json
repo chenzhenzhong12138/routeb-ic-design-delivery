@@ -1,0 +1,996 @@
+{
+ "anchor-q02": {
+  "bid": "M0",
+  "q": "q02",
+  "wall_s": 14.7,
+  "complete": true,
+  "timeout": false,
+  "pid": 2683,
+  "pgrep_before": "0",
+  "pgrep_after": "0",
+  "digest": "324c7cb8d628421f31f6c4598013b6684e4be400ffb39fa9c23f6dcd9899f7b0",
+  "steps": [
+   {
+    "step": 0,
+    "token": 23,
+    "elapsed": 1485680,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 1,
+    "token": 52,
+    "elapsed": 2052959,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 2,
+    "token": 109,
+    "elapsed": 2645260,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 3,
+    "token": 4,
+    "elapsed": 3260553,
+    "hidden_n": 16,
+    "logits_n": 256
+   }
+  ],
+  "ops": {
+   "1": 81289,
+   "2": 87644,
+   "3": 520358
+  },
+  "cpu_raw": "STUDENT_NATIVE_CPU status=0 count=4 cycles=0:3260783 instructions=0:1747453 ibus_bytes=0:1214336 dbus_bytes=0:457124 dma_bytes=0:0",
+  "cpu": {
+   "status": 0,
+   "count": 4,
+   "cycles": 3260783,
+   "instructions": 1747453,
+   "ibus_bytes": 1214336,
+   "dbus_bytes": 457124,
+   "dma_bytes": 0
+  },
+  "complete_line": "STUDENT_NATIVE_CPU_COMPLETE count=4 p1=1 p2=3 p3=14",
+  "n_token": 4,
+  "n_hidden": 64,
+  "n_logits": 1024,
+  "anomaly": [],
+  "tokens": [
+   23,
+   52,
+   109,
+   4
+  ],
+  "ttft": 1485680,
+  "decode": 591624.3333333334,
+  "nonempty_ok": true
+ },
+ "anchor-q06": {
+  "bid": "M0",
+  "q": "q06",
+  "wall_s": 34.9,
+  "complete": true,
+  "timeout": false,
+  "pid": 5431,
+  "pgrep_before": "0",
+  "pgrep_after": "0",
+  "digest": "88953f841b504d473bc17f6ce5648ef3d265a7e1e2c0abb02ad46230399428c0",
+  "steps": [
+   {
+    "step": 0,
+    "token": 67,
+    "elapsed": 3654347,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 1,
+    "token": 69,
+    "elapsed": 4384958,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 2,
+    "token": 84,
+    "elapsed": 5136825,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 3,
+    "token": 97,
+    "elapsed": 5907097,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 4,
+    "token": 90,
+    "elapsed": 6701332,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 5,
+    "token": 56,
+    "elapsed": 7518943,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 6,
+    "token": 71,
+    "elapsed": 8359410,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 7,
+    "token": 51,
+    "elapsed": 9222576,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 8,
+    "token": 82,
+    "elapsed": 10111026,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 9,
+    "token": 8,
+    "elapsed": 11018925,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 10,
+    "token": 4,
+    "elapsed": 11950950,
+    "hidden_n": 16,
+    "logits_n": 256
+   }
+  ],
+  "ops": {
+   "1": 274597,
+   "2": 477591,
+   "3": 1555164
+  },
+  "cpu_raw": "STUDENT_NATIVE_CPU status=0 count=11 cycles=0:11951180 instructions=0:6238699 ibus_bytes=0:5025568 dbus_bytes=0:1539824 dma_bytes=0:0",
+  "cpu": {
+   "status": 0,
+   "count": 11,
+   "cycles": 11951180,
+   "instructions": 6238699,
+   "ibus_bytes": 5025568,
+   "dbus_bytes": 1539824,
+   "dma_bytes": 0
+  },
+  "complete_line": "STUDENT_NATIVE_CPU_COMPLETE count=11 p1=1 p2=10 p3=42",
+  "n_token": 11,
+  "n_hidden": 176,
+  "n_logits": 2816,
+  "anomaly": [],
+  "tokens": [
+   67,
+   69,
+   84,
+   97,
+   90,
+   56,
+   71,
+   51,
+   82,
+   8,
+   4
+  ],
+  "ttft": 3654347,
+  "decode": 829660.3,
+  "nonempty_ok": true
+ },
+ "M0-q02": {
+  "bid": "M0",
+  "q": "q02",
+  "wall_s": 20.2,
+  "complete": true,
+  "timeout": false,
+  "pid": 599,
+  "pgrep_before": "0",
+  "pgrep_after": "0",
+  "digest": "324c7cb8d628421f31f6c4598013b6684e4be400ffb39fa9c23f6dcd9899f7b0",
+  "steps": [
+   {
+    "step": 0,
+    "token": 23,
+    "elapsed": 1485680,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 1,
+    "token": 52,
+    "elapsed": 2052959,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 2,
+    "token": 109,
+    "elapsed": 2645260,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 3,
+    "token": 4,
+    "elapsed": 3260553,
+    "hidden_n": 16,
+    "logits_n": 256
+   }
+  ],
+  "ops": {
+   "1": 81289,
+   "2": 87644,
+   "3": 520358
+  },
+  "cpu_raw": "STUDENT_NATIVE_CPU status=0 count=4 cycles=0:3260783 instructions=0:1747453 ibus_bytes=0:1214336 dbus_bytes=0:457124 dma_bytes=0:0",
+  "cpu": {
+   "status": 0,
+   "count": 4,
+   "cycles": 3260783,
+   "instructions": 1747453,
+   "ibus_bytes": 1214336,
+   "dbus_bytes": 457124,
+   "dma_bytes": 0
+  },
+  "complete_line": "STUDENT_NATIVE_CPU_COMPLETE count=4 p1=1 p2=3 p3=14",
+  "n_token": 4,
+  "n_hidden": 64,
+  "n_logits": 1024,
+  "anomaly": [],
+  "tokens": [
+   23,
+   52,
+   109,
+   4
+  ],
+  "ttft": 1485680,
+  "decode": 591624.3333333334,
+  "nonempty_ok": true
+ },
+ "M0-q06": {
+  "bid": "M0",
+  "q": "q06",
+  "wall_s": 51.5,
+  "complete": true,
+  "timeout": false,
+  "pid": 633,
+  "pgrep_before": "0",
+  "pgrep_after": "0",
+  "digest": "88953f841b504d473bc17f6ce5648ef3d265a7e1e2c0abb02ad46230399428c0",
+  "steps": [
+   {
+    "step": 0,
+    "token": 67,
+    "elapsed": 3654347,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 1,
+    "token": 69,
+    "elapsed": 4384958,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 2,
+    "token": 84,
+    "elapsed": 5136825,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 3,
+    "token": 97,
+    "elapsed": 5907097,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 4,
+    "token": 90,
+    "elapsed": 6701332,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 5,
+    "token": 56,
+    "elapsed": 7518943,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 6,
+    "token": 71,
+    "elapsed": 8359410,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 7,
+    "token": 51,
+    "elapsed": 9222576,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 8,
+    "token": 82,
+    "elapsed": 10111026,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 9,
+    "token": 8,
+    "elapsed": 11018925,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 10,
+    "token": 4,
+    "elapsed": 11950950,
+    "hidden_n": 16,
+    "logits_n": 256
+   }
+  ],
+  "ops": {
+   "1": 274597,
+   "2": 477591,
+   "3": 1555164
+  },
+  "cpu_raw": "STUDENT_NATIVE_CPU status=0 count=11 cycles=0:11951180 instructions=0:6238699 ibus_bytes=0:5025568 dbus_bytes=0:1539824 dma_bytes=0:0",
+  "cpu": {
+   "status": 0,
+   "count": 11,
+   "cycles": 11951180,
+   "instructions": 6238699,
+   "ibus_bytes": 5025568,
+   "dbus_bytes": 1539824,
+   "dma_bytes": 0
+  },
+  "complete_line": "STUDENT_NATIVE_CPU_COMPLETE count=11 p1=1 p2=10 p3=42",
+  "n_token": 11,
+  "n_hidden": 176,
+  "n_logits": 2816,
+  "anomaly": [],
+  "tokens": [
+   67,
+   69,
+   84,
+   97,
+   90,
+   56,
+   71,
+   51,
+   82,
+   8,
+   4
+  ],
+  "ttft": 3654347,
+  "decode": 829660.3,
+  "nonempty_ok": true
+ },
+ "CTRL-q02": {
+  "bid": "CTRL",
+  "q": "q02",
+  "wall_s": 30.6,
+  "complete": true,
+  "timeout": false,
+  "pid": 584,
+  "pgrep_before": "0",
+  "pgrep_after": "0",
+  "digest": "324c7cb8d628421f31f6c4598013b6684e4be400ffb39fa9c23f6dcd9899f7b0",
+  "steps": [
+   {
+    "step": 0,
+    "token": 23,
+    "elapsed": 1485680,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 1,
+    "token": 52,
+    "elapsed": 2052959,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 2,
+    "token": 109,
+    "elapsed": 2645260,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 3,
+    "token": 4,
+    "elapsed": 3260553,
+    "hidden_n": 16,
+    "logits_n": 256
+   }
+  ],
+  "ops": {
+   "1": 81289,
+   "2": 87644,
+   "3": 520358
+  },
+  "cpu_raw": "STUDENT_NATIVE_CPU status=0 count=4 cycles=0:3260783 instructions=0:1747453 ibus_bytes=0:1214336 dbus_bytes=0:457124 dma_bytes=0:0",
+  "cpu": {
+   "status": 0,
+   "count": 4,
+   "cycles": 3260783,
+   "instructions": 1747453,
+   "ibus_bytes": 1214336,
+   "dbus_bytes": 457124,
+   "dma_bytes": 0
+  },
+  "complete_line": "STUDENT_NATIVE_CPU_COMPLETE count=4 p1=1 p2=3 p3=14",
+  "n_token": 4,
+  "n_hidden": 64,
+  "n_logits": 1024,
+  "anomaly": [],
+  "tokens": [
+   23,
+   52,
+   109,
+   4
+  ],
+  "ttft": 1485680,
+  "decode": 591624.3333333334,
+  "nonempty_ok": true
+ },
+ "CTRL-q06": {
+  "bid": "CTRL",
+  "q": "q06",
+  "wall_s": 49.4,
+  "complete": true,
+  "timeout": false,
+  "pid": 618,
+  "pgrep_before": "0",
+  "pgrep_after": "0",
+  "digest": "88953f841b504d473bc17f6ce5648ef3d265a7e1e2c0abb02ad46230399428c0",
+  "steps": [
+   {
+    "step": 0,
+    "token": 67,
+    "elapsed": 3654347,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 1,
+    "token": 69,
+    "elapsed": 4384958,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 2,
+    "token": 84,
+    "elapsed": 5136825,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 3,
+    "token": 97,
+    "elapsed": 5907097,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 4,
+    "token": 90,
+    "elapsed": 6701332,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 5,
+    "token": 56,
+    "elapsed": 7518943,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 6,
+    "token": 71,
+    "elapsed": 8359410,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 7,
+    "token": 51,
+    "elapsed": 9222576,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 8,
+    "token": 82,
+    "elapsed": 10111026,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 9,
+    "token": 8,
+    "elapsed": 11018925,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 10,
+    "token": 4,
+    "elapsed": 11950950,
+    "hidden_n": 16,
+    "logits_n": 256
+   }
+  ],
+  "ops": {
+   "1": 274597,
+   "2": 477591,
+   "3": 1555164
+  },
+  "cpu_raw": "STUDENT_NATIVE_CPU status=0 count=11 cycles=0:11951180 instructions=0:6238699 ibus_bytes=0:5025568 dbus_bytes=0:1539824 dma_bytes=0:0",
+  "cpu": {
+   "status": 0,
+   "count": 11,
+   "cycles": 11951180,
+   "instructions": 6238699,
+   "ibus_bytes": 5025568,
+   "dbus_bytes": 1539824,
+   "dma_bytes": 0
+  },
+  "complete_line": "STUDENT_NATIVE_CPU_COMPLETE count=11 p1=1 p2=10 p3=42",
+  "n_token": 11,
+  "n_hidden": 176,
+  "n_logits": 2816,
+  "anomaly": [],
+  "tokens": [
+   67,
+   69,
+   84,
+   97,
+   90,
+   56,
+   71,
+   51,
+   82,
+   8,
+   4
+  ],
+  "ttft": 3654347,
+  "decode": 829660.3,
+  "nonempty_ok": true
+ },
+ "CAND-q02": {
+  "bid": "CAND",
+  "q": "q02",
+  "wall_s": 19.8,
+  "complete": true,
+  "timeout": false,
+  "pid": 505,
+  "pgrep_before": "0",
+  "pgrep_after": "0",
+  "digest": "324c7cb8d628421f31f6c4598013b6684e4be400ffb39fa9c23f6dcd9899f7b0",
+  "steps": [
+   {
+    "step": 0,
+    "token": 23,
+    "elapsed": 1311054,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 1,
+    "token": 52,
+    "elapsed": 1767647,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 2,
+    "token": 109,
+    "elapsed": 2227568,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 3,
+    "token": 4,
+    "elapsed": 2689498,
+    "hidden_n": 16,
+    "logits_n": 256
+   }
+  ],
+  "ops": {
+   "1": 78933,
+   "2": 87115,
+   "3": 495534
+  },
+  "cpu_raw": "STUDENT_NATIVE_CPU status=0 count=4 cycles=0:2689727 instructions=0:1544881 ibus_bytes=0:748608 dbus_bytes=0:419796 dma_bytes=0:0",
+  "cpu": {
+   "status": 0,
+   "count": 4,
+   "cycles": 2689727,
+   "instructions": 1544881,
+   "ibus_bytes": 748608,
+   "dbus_bytes": 419796,
+   "dma_bytes": 0
+  },
+  "complete_line": "STUDENT_NATIVE_CPU_COMPLETE count=4 p1=1 p2=3 p3=14",
+  "n_token": 4,
+  "n_hidden": 64,
+  "n_logits": 1024,
+  "anomaly": [],
+  "tokens": [
+   23,
+   52,
+   109,
+   4
+  ],
+  "ttft": 1311054,
+  "decode": 459481.3333333333,
+  "nonempty_ok": true
+ },
+ "CAND-q06": {
+  "bid": "CAND",
+  "q": "q06",
+  "wall_s": 41.3,
+  "complete": true,
+  "timeout": false,
+  "pid": 539,
+  "pgrep_before": "0",
+  "pgrep_after": "0",
+  "digest": "88953f841b504d473bc17f6ce5648ef3d265a7e1e2c0abb02ad46230399428c0",
+  "steps": [
+   {
+    "step": 0,
+    "token": 67,
+    "elapsed": 3096707,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 1,
+    "token": 69,
+    "elapsed": 3569964,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 2,
+    "token": 84,
+    "elapsed": 4043596,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 3,
+    "token": 97,
+    "elapsed": 4602233,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 4,
+    "token": 90,
+    "elapsed": 5078303,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 5,
+    "token": 56,
+    "elapsed": 5557029,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 6,
+    "token": 71,
+    "elapsed": 6038264,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 7,
+    "token": 51,
+    "elapsed": 6520753,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 8,
+    "token": 82,
+    "elapsed": 7007868,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 9,
+    "token": 8,
+    "elapsed": 7494606,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 10,
+    "token": 4,
+    "elapsed": 7984332,
+    "hidden_n": 16,
+    "logits_n": 256
+   }
+  ],
+  "ops": {
+   "1": 264941,
+   "2": 498348,
+   "3": 1480240
+  },
+  "cpu_raw": "STUDENT_NATIVE_CPU status=0 count=11 cycles=0:7984561 instructions=0:4570138 ibus_bytes=0:2294080 dbus_bytes=0:1237600 dma_bytes=0:0",
+  "cpu": {
+   "status": 0,
+   "count": 11,
+   "cycles": 7984561,
+   "instructions": 4570138,
+   "ibus_bytes": 2294080,
+   "dbus_bytes": 1237600,
+   "dma_bytes": 0
+  },
+  "complete_line": "STUDENT_NATIVE_CPU_COMPLETE count=11 p1=1 p2=10 p3=42",
+  "n_token": 11,
+  "n_hidden": 176,
+  "n_logits": 2816,
+  "anomaly": [],
+  "tokens": [
+   67,
+   69,
+   84,
+   97,
+   90,
+   56,
+   71,
+   51,
+   82,
+   8,
+   4
+  ],
+  "ttft": 3096707,
+  "decode": 488762.5,
+  "nonempty_ok": true
+ },
+ "CANDrerun-q02": {
+  "bid": "CAND",
+  "q": "q02",
+  "wall_s": 20.8,
+  "complete": true,
+  "timeout": false,
+  "pid": 432,
+  "pgrep_before": "0",
+  "pgrep_after": "0",
+  "digest": "324c7cb8d628421f31f6c4598013b6684e4be400ffb39fa9c23f6dcd9899f7b0",
+  "steps": [
+   {
+    "step": 0,
+    "token": 23,
+    "elapsed": 1311054,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 1,
+    "token": 52,
+    "elapsed": 1767647,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 2,
+    "token": 109,
+    "elapsed": 2227568,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 3,
+    "token": 4,
+    "elapsed": 2689498,
+    "hidden_n": 16,
+    "logits_n": 256
+   }
+  ],
+  "ops": {
+   "1": 78933,
+   "2": 87115,
+   "3": 495534
+  },
+  "cpu_raw": "STUDENT_NATIVE_CPU status=0 count=4 cycles=0:2689727 instructions=0:1544881 ibus_bytes=0:748608 dbus_bytes=0:419796 dma_bytes=0:0",
+  "cpu": {
+   "status": 0,
+   "count": 4,
+   "cycles": 2689727,
+   "instructions": 1544881,
+   "ibus_bytes": 748608,
+   "dbus_bytes": 419796,
+   "dma_bytes": 0
+  },
+  "complete_line": "STUDENT_NATIVE_CPU_COMPLETE count=4 p1=1 p2=3 p3=14",
+  "n_token": 4,
+  "n_hidden": 64,
+  "n_logits": 1024,
+  "anomaly": [],
+  "tokens": [
+   23,
+   52,
+   109,
+   4
+  ],
+  "ttft": 1311054,
+  "decode": 459481.3333333333,
+  "nonempty_ok": true
+ },
+ "PROBE-q02c": {
+  "bid": "PROBE",
+  "q": "q02",
+  "wall_s": 23.8,
+  "complete": true,
+  "timeout": false,
+  "pid": 509,
+  "pgrep_before": "0",
+  "pgrep_after": "0",
+  "digest": "324c7cb8d628421f31f6c4598013b6684e4be400ffb39fa9c23f6dcd9899f7b0",
+  "steps": [
+   {
+    "step": 0,
+    "token": 23,
+    "elapsed": 1277938,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 1,
+    "token": 52,
+    "elapsed": 1953060,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 2,
+    "token": 109,
+    "elapsed": 2652164,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 3,
+    "token": 4,
+    "elapsed": 3353856,
+    "hidden_n": 16,
+    "logits_n": 256
+   }
+  ],
+  "ops": {
+   "1": 75549,
+   "2": 84789,
+   "3": 493180
+  },
+  "cpu_raw": "STUDENT_NATIVE_CPU status=0 count=4 cycles=0:3612369 instructions=0:1887756 ibus_bytes=0:1055008 dbus_bytes=0:618403 dma_bytes=0:0",
+  "cpu": {
+   "status": 0,
+   "count": 4,
+   "cycles": 3612369,
+   "instructions": 1887756,
+   "ibus_bytes": 1055008,
+   "dbus_bytes": 618403,
+   "dma_bytes": 0
+  },
+  "complete_line": "STUDENT_NATIVE_CPU_COMPLETE count=4 p1=1 p2=3 p3=14",
+  "n_token": 4,
+  "n_hidden": 64,
+  "n_logits": 1024,
+  "anomaly": [],
+  "tokens": [
+   23,
+   52,
+   109,
+   4
+  ],
+  "ttft": 1277938,
+  "decode": 691972.6666666666,
+  "nonempty_ok": true
+ },
+ "PROBE-q02b": {
+  "bid": "PROBE",
+  "q": "q02",
+  "wall_s": 23,
+  "complete": true,
+  "timeout": false,
+  "pid": 458,
+  "pgrep_before": "0",
+  "pgrep_after": "0",
+  "digest": "324c7cb8d628421f31f6c4598013b6684e4be400ffb39fa9c23f6dcd9899f7b0",
+  "steps": [
+   {
+    "step": 0,
+    "token": 23,
+    "elapsed": 1201389,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 1,
+    "token": 52,
+    "elapsed": 1792448,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 2,
+    "token": 109,
+    "elapsed": 2403000,
+    "hidden_n": 16,
+    "logits_n": 256
+   },
+   {
+    "step": 3,
+    "token": 4,
+    "elapsed": 3015212,
+    "hidden_n": 16,
+    "logits_n": 256
+   }
+  ],
+  "ops": {
+   "1": 78701,
+   "2": 88572,
+   "3": 489844
+  },
+  "cpu_raw": "STUDENT_NATIVE_CPU status=0 count=4 cycles=0:3216125 instructions=0:1830269 ibus_bytes=0:655296 dbus_bytes=0:572959 dma_bytes=0:0",
+  "cpu": {
+   "status": 0,
+   "count": 4,
+   "cycles": 3216125,
+   "instructions": 1830269,
+   "ibus_bytes": 655296,
+   "dbus_bytes": 572959,
+   "dma_bytes": 0
+  },
+  "complete_line": "STUDENT_NATIVE_CPU_COMPLETE count=4 p1=1 p2=3 p3=14",
+  "n_token": 4,
+  "n_hidden": 64,
+  "n_logits": 1024,
+  "anomaly": [],
+  "tokens": [
+   23,
+   52,
+   109,
+   4
+  ],
+  "ttft": 1201389,
+  "decode": 604607.6666666666,
+  "nonempty_ok": true
+ }
+}

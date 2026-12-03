@@ -1,0 +1,8 @@
+tag=ctrl_q06 q=06 bin=/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/ctrl_q06
+img=/home/czz/t10/img/q06/image.bin
+img_sha256=94d7434739bf16bc8c4e488804e5a92cc6a90a1bbf3dfcb2f57e79c2a7976d96
+bin_sha256=2f1f7f8d0dfee40c4e6a2647d4e7332d19047c702dda81639e5df4243ce68db0
+start=2026-11-26T17:50:14+08:00
+end=2026-11-26T17:52:24+08:00
+rc=0
+samples=31

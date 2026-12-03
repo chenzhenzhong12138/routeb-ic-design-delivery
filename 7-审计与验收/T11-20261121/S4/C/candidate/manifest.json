@@ -1,0 +1,1178 @@
+{
+ "schema_version": 1,
+ "task_id": "S4-C",
+ "attempt": 2,
+ "frozen_at": "2026-11-22T23:30:53+0800",
+ "workroot": "D:/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付",
+ "work_root": "/mnt/d/RouteB-work/T11-20261121-S4",
+ "candidate": {
+  "touched_files": [],
+  "touched_files_note": "本包不改候选源码（touched_files=[]，diff_lines=0）；两个被测件都是 S3 冻结源码，本包只构建 + 运行 + 出数。",
+  "source_sha256": {
+   "src/combo_nano.c": "b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b",
+   "src/V5_nano.c": "1f8ade4eadbb6009c466a695760062801c0de76627d696b760fcc12423883512"
+  },
+  "image_sha256": "6577c9d31f0df9ae8b684537a7c41a1a93eceb265138e892abb2d69b674959e9",
+  "binary_sha256": "6577c9d31f0df9ae8b684537a7c41a1a93eceb265138e892abb2d69b674959e9",
+  "build_command": "wsl -d Ubuntu-24.04 -u root -- bash -lc \"cd /mnt/d/RouteB-work/T11-20261121-S4 && python3 tools/s4a_build.py --root /mnt/d/RouteB-work/T11-20261121-S4 --src src/V5_nano.c --bid A-T --anchor norm --comp-words 24\"",
+  "build_command_parent": "wsl -d Ubuntu-24.04 -u root -- bash -lc \"cd /mnt/d/RouteB-work/T11-20261121-S4 && python3 tools/s4a_build.py --root /mnt/d/RouteB-work/T11-20261121-S4 --src src/combo_nano.c --bid C-T --anchor norm --comp-words 58\"",
+  "diff_lines": 0,
+  "members": {
+   "C": {
+    "build_id": "C-T",
+    "src": "src/combo_nano.c",
+    "bare_bytes": 45996,
+    "comp_bytes": 232,
+    "bios_sha256": "5976ad616e975ffccb423b34f85f26be7352099367caca7e2e1a939835699388"
+   },
+   "A": {
+    "build_id": "A-T",
+    "src": "src/V5_nano.c",
+    "bare_bytes": 46132,
+    "comp_bytes": 96,
+    "bios_sha256": "6577c9d31f0df9ae8b684537a7c41a1a93eceb265138e892abb2d69b674959e9"
+   }
+  },
+  "rom_selfcheck": {
+   "bare_parent_vs_cold_store_rom": "12/12 byte-identical",
+   "patch": "2 addi (rd=11,12) immediates = len(prompt_tokens) inside student_mini_native_session, then crc32(prefix) into last 4 bytes LE"
+  }
+ },
+ "frozen_evidence": [
+  {
+   "path": "builds.csv",
+   "sha256": "bad07cff3ce01993a0e57745d7fcde4e7fa9966ffec3d524063b76b57a040696"
+  },
+  {
+   "path": "disclosure-layout.md",
+   "sha256": "649e111f6058ef46a7e38da2fb7d5c5d8140e0308aa464dd408b59ebf88af7f6"
+  },
+  {
+   "path": "mechanism.md",
+   "sha256": "87dc743f8ca101fe02e4ce25d88edecd9da433a920bb4cd98fc72b5abc0e3878"
+  },
+  {
+   "path": "per-question.csv",
+   "sha256": "8bec4aaae53b7cc21975d0f9a827992c29f020c54d27c6d64e8dc97fb307e7cf"
+  },
+  {
+   "path": "results.json",
+   "sha256": "a336addbad7699e3558533e55a2943831c02301486ae81e7b36aeaee2e45d765"
+  },
+  {
+   "path": "runlog.csv",
+   "sha256": "c974339b1a6a16f6ca8cb8741cc79a0ee96252e52efeee9a906b7a4d9722a364"
+  },
+  {
+   "path": "sensitivity.csv",
+   "sha256": "a98629466d5084b14e108803aa77b612d9013c77677760565ceda00465b45615"
+  },
+  {
+   "path": "side-effects.md",
+   "sha256": "8e0ebe5dec24bef354103ea6b68a802a30015e484f76100cff756a08ed96bdd7"
+  },
+  {
+   "path": "voided.csv",
+   "sha256": "f5f583839e35ea2fb2d707e5e5aaa5020e4175576c077a9865425ba2039f5b44"
+  },
+  {
+   "path": "candidate/notes.md",
+   "sha256": "e4971fd275b822dcbed92581214777f1c268b41f8f7cebe33d6a1cad5f36f7b2"
+  },
+  {
+   "path": "roms/q00/A/meta.json",
+   "sha256": "0188ae7c6bd3e9a4714ccfb7046e8f450b108496345b58fb853ea080b850d1bd"
+  },
+  {
+   "path": "roms/q00/A/sha256.txt",
+   "sha256": "a6647040ebe7b7a96ce752955fa5eb92f104046e55306055dbeb4ea5ade5fb01"
+  },
+  {
+   "path": "roms/q00/A/sim_rom.init",
+   "sha256": "ea22597b77ccf91b4b39285a1dc907520cb2a4b77947f54da69c625ee3995bfb"
+  },
+  {
+   "path": "roms/q00/C/meta.json",
+   "sha256": "4d16dad64d48ef13d9f9702bb4c5357974d4e3a8a5e560e03c657af20f331c27"
+  },
+  {
+   "path": "roms/q00/C/sha256.txt",
+   "sha256": "6281ead0fe9ab0558b46fc6f6502219e15abaa10a8e2eaa0f032984bea8ce3d3"
+  },
+  {
+   "path": "roms/q00/C/sim_rom.init",
+   "sha256": "0adec37073db7bbff9187c7d9bc7e637fa4bafb206a4e7435dce940440b8aca7"
+  },
+  {
+   "path": "roms/q01/A/meta.json",
+   "sha256": "5debeb409a01be0feb67ec7949bebf7fdec1ac42250a1eb0bc20825840b93da0"
+  },
+  {
+   "path": "roms/q01/A/sha256.txt",
+   "sha256": "a6647040ebe7b7a96ce752955fa5eb92f104046e55306055dbeb4ea5ade5fb01"
+  },
+  {
+   "path": "roms/q01/A/sim_rom.init",
+   "sha256": "ea22597b77ccf91b4b39285a1dc907520cb2a4b77947f54da69c625ee3995bfb"
+  },
+  {
+   "path": "roms/q01/C/meta.json",
+   "sha256": "dd0a82a12086b4a1238c059e6128bdf2e5a344f7020c04bd8f57156fd7d01c3c"
+  },
+  {
+   "path": "roms/q01/C/sha256.txt",
+   "sha256": "6281ead0fe9ab0558b46fc6f6502219e15abaa10a8e2eaa0f032984bea8ce3d3"
+  },
+  {
+   "path": "roms/q01/C/sim_rom.init",
+   "sha256": "0adec37073db7bbff9187c7d9bc7e637fa4bafb206a4e7435dce940440b8aca7"
+  },
+  {
+   "path": "roms/q02/A/meta.json",
+   "sha256": "ee5b6392fd7078d59c64c422d71f7d16cfd815b30db5e5ff10837bf5ba8fc8f0"
+  },
+  {
+   "path": "roms/q02/A/sha256.txt",
+   "sha256": "80585e8bac5e8d55d4a06af36e9d74230f3eebaf3182878acf8f7b7acc66f096"
+  },
+  {
+   "path": "roms/q02/A/sim_rom.init",
+   "sha256": "d69ecd85c8106d6fbe68d98ccb6a974b7f21eb2045a3a69cd94c571f49552f32"
+  },
+  {
+   "path": "roms/q02/C/meta.json",
+   "sha256": "b3aabfec74639ef69dae56105a83a6db39befdde748bdf545639bc5f87edcb8b"
+  },
+  {
+   "path": "roms/q02/C/sha256.txt",
+   "sha256": "d047cf92c8963dec218cd2cb94cf3f43e94aa4c68938f35b6c27481b1729bc96"
+  },
+  {
+   "path": "roms/q02/C/sim_rom.init",
+   "sha256": "2886f47ac4e9a5c7348237a668889db16997f768e1e8c8969885ccdcd4065d3d"
+  },
+  {
+   "path": "roms/q03/A/meta.json",
+   "sha256": "c73969acf7c4114841de47cf35419fc234f4e7b611af19eaaf0590fce5efde94"
+  },
+  {
+   "path": "roms/q03/A/sha256.txt",
+   "sha256": "3ad88b9b501a7b0ceee03aef1b9be3f564522a2cc837d155fda5db7bd41ee69b"
+  },
+  {
+   "path": "roms/q03/A/sim_rom.init",
+   "sha256": "3811718d8fd8269dd6967bd758a10023d3c540d14813c263292eb8d426ab7ed4"
+  },
+  {
+   "path": "roms/q03/A-T2/meta.json",
+   "sha256": "262e6cee9fca0cbc7ff5c4867565efdfe356fcd7d4835e8f6e79d8017ba95bbb"
+  },
+  {
+   "path": "roms/q03/A-T2/sha256.txt",
+   "sha256": "c2e7ca0fb255aa78125acbfb1c54b749496c6962f156b6e97ddc89b64beea51e"
+  },
+  {
+   "path": "roms/q03/A-T2/sim_rom.init",
+   "sha256": "0d1e80f3a2c757245b7db6189740e7b0cce46a131f811c5a1bdf171eeb722b6b"
+  },
+  {
+   "path": "roms/q03/C/meta.json",
+   "sha256": "978f8e6e0d5560decb59632298fa5f6b891bcd5ca8a1a0b7b932468f2a9d347c"
+  },
+  {
+   "path": "roms/q03/C/sha256.txt",
+   "sha256": "bdcb18593d75dd9cc54d164312e324b92702430cff4f3c76f98b25cfad426d91"
+  },
+  {
+   "path": "roms/q03/C/sim_rom.init",
+   "sha256": "784fdb6f4e22983a0a494dff07f69ba35a27ce18231449676cbb98258148d83c"
+  },
+  {
+   "path": "roms/q03/C-T2/meta.json",
+   "sha256": "3441235efaced6a69246f76a6a0b888aca25263175b2b11875a6a20367c22257"
+  },
+  {
+   "path": "roms/q03/C-T2/sha256.txt",
+   "sha256": "fc1949278e7acca1f0e42bdd8e0cd62eda1c32201c9284d7febacd31f7081264"
+  },
+  {
+   "path": "roms/q03/C-T2/sim_rom.init",
+   "sha256": "63ed0d1367ed234c826a578fb7218fb704fe3a7f31d4b635eb447eb4b9d8d2ec"
+  },
+  {
+   "path": "roms/q04/A/meta.json",
+   "sha256": "119341d8e849c20fb6537026e79e445d1c72263e245177a074fc0f0a46395031"
+  },
+  {
+   "path": "roms/q04/A/sha256.txt",
+   "sha256": "3ad88b9b501a7b0ceee03aef1b9be3f564522a2cc837d155fda5db7bd41ee69b"
+  },
+  {
+   "path": "roms/q04/A/sim_rom.init",
+   "sha256": "3811718d8fd8269dd6967bd758a10023d3c540d14813c263292eb8d426ab7ed4"
+  },
+  {
+   "path": "roms/q04/C/meta.json",
+   "sha256": "574ad9e2cb4dec4ef0f6a071158aebb683f033547402a9467d15859006f44383"
+  },
+  {
+   "path": "roms/q04/C/sha256.txt",
+   "sha256": "bdcb18593d75dd9cc54d164312e324b92702430cff4f3c76f98b25cfad426d91"
+  },
+  {
+   "path": "roms/q04/C/sim_rom.init",
+   "sha256": "784fdb6f4e22983a0a494dff07f69ba35a27ce18231449676cbb98258148d83c"
+  },
+  {
+   "path": "roms/q05/A/meta.json",
+   "sha256": "a86fa38084398ca82427f2c2227985ee0eecbd31add6f7aaf1e691a6ba7cb95f"
+  },
+  {
+   "path": "roms/q05/A/sha256.txt",
+   "sha256": "3ad88b9b501a7b0ceee03aef1b9be3f564522a2cc837d155fda5db7bd41ee69b"
+  },
+  {
+   "path": "roms/q05/A/sim_rom.init",
+   "sha256": "3811718d8fd8269dd6967bd758a10023d3c540d14813c263292eb8d426ab7ed4"
+  },
+  {
+   "path": "roms/q05/C/meta.json",
+   "sha256": "45b2db11ceabd7a0b983f35823d8327fabb860ead0cdf2f04c6f0c93bc828784"
+  },
+  {
+   "path": "roms/q05/C/sha256.txt",
+   "sha256": "bdcb18593d75dd9cc54d164312e324b92702430cff4f3c76f98b25cfad426d91"
+  },
+  {
+   "path": "roms/q05/C/sim_rom.init",
+   "sha256": "784fdb6f4e22983a0a494dff07f69ba35a27ce18231449676cbb98258148d83c"
+  },
+  {
+   "path": "roms/q06/A/meta.json",
+   "sha256": "2886dbb441d86277c274e9e8b9a4452aee532cfa252f4fcbc3486a94b68401f4"
+  },
+  {
+   "path": "roms/q06/A/sha256.txt",
+   "sha256": "bba808aee646d5cf55fc3b400c36c9d60273c45415342434bc24819d12791371"
+  },
+  {
+   "path": "roms/q06/A/sim_rom.init",
+   "sha256": "1e6c6e04e9ebf0403e62068be85068f39d802d4c9dbe4f569a1770674fe22fa4"
+  },
+  {
+   "path": "roms/q06/C/meta.json",
+   "sha256": "bf3360da1b11a6dec0b4a18de973ea07799d4c8584da805692c0aa953c390226"
+  },
+  {
+   "path": "roms/q06/C/sha256.txt",
+   "sha256": "0cdce046739799d60e8d9b78187da52d1d5e4f381775a479d208f2c26215d910"
+  },
+  {
+   "path": "roms/q06/C/sim_rom.init",
+   "sha256": "b65ad12763df1648f00fbdba4770cb2fe3d9297bc52f7eed4ab5a07bceeadc05"
+  },
+  {
+   "path": "roms/q07/A/meta.json",
+   "sha256": "0e56cdb900ac80de0cf191ffbcfced2cc17b19e3ef278fa3d7f3c17575cb58e8"
+  },
+  {
+   "path": "roms/q07/A/sha256.txt",
+   "sha256": "a2c2748e1268b1d803e6c632d49335eca0f049d6b56e88ebba9a7112a95400b4"
+  },
+  {
+   "path": "roms/q07/A/sim_rom.init",
+   "sha256": "666f3090446bf055df38ffcc5cd7811aa101b781029ea3e1659d3e39de326061"
+  },
+  {
+   "path": "roms/q07/C/meta.json",
+   "sha256": "12331d5b6fbf4a6a74554243f2dcb1912890ea4cb1a35d7d9bfd49021d16cfca"
+  },
+  {
+   "path": "roms/q07/C/sha256.txt",
+   "sha256": "4997ddb577dc1c0658e964209fa7e84281ab0cc1645e82c3fdc1d2f263c50fe9"
+  },
+  {
+   "path": "roms/q07/C/sim_rom.init",
+   "sha256": "16951044a6266dfce350146045c418f524dc89c02ff74666a49e3a02681d7a0c"
+  },
+  {
+   "path": "roms/q08/A/meta.json",
+   "sha256": "25ca8aa4844ebe258a7f03afcb64990937e6adb4ab16b0d536acd20dd9fe1c62"
+  },
+  {
+   "path": "roms/q08/A/sha256.txt",
+   "sha256": "c890c2ed18c283e97e8246833023580f352c46a61bfde3c80c2c8fede83e5f59"
+  },
+  {
+   "path": "roms/q08/A/sim_rom.init",
+   "sha256": "04b903f878d276f4c059592a0eb50c82ccd984617b676dc8325c34b594e2ec9e"
+  },
+  {
+   "path": "roms/q08/A-T2/meta.json",
+   "sha256": "31de6e1f64926cfa9da37d63a1cc289c5496c09c9bdb8c3a51739dd6aaf8c501"
+  },
+  {
+   "path": "roms/q08/A-T2/sha256.txt",
+   "sha256": "4ed62c32e90d6a19ac83d9771a5874e1701f82c9922b60a52d0415aaf3cae3a7"
+  },
+  {
+   "path": "roms/q08/A-T2/sim_rom.init",
+   "sha256": "47a7f2fb879e8a115a08c593ff5cd7b7300830c2d53cc4f1c3e921f6cc9c6e36"
+  },
+  {
+   "path": "roms/q08/C/meta.json",
+   "sha256": "ef940219aa6359f0e918381d7dcc97b0157631084b4a872bdf0dcc06d870d3bb"
+  },
+  {
+   "path": "roms/q08/C/sha256.txt",
+   "sha256": "67370e56f919b9f4d72432edceb75d0c47dcc9e93de304f7ddfed7134bcf3a0c"
+  },
+  {
+   "path": "roms/q08/C/sim_rom.init",
+   "sha256": "b42590db24a047d1e3b402bae07d340106a5e482697b51138d14ad02febff23f"
+  },
+  {
+   "path": "roms/q08/C-T2/meta.json",
+   "sha256": "d21cd868bf3fcf1bdd1c5c523b6a6adf18c342d661d5a609b2a51cbbf58f7e95"
+  },
+  {
+   "path": "roms/q08/C-T2/sha256.txt",
+   "sha256": "6329425b867154bf9296144306f66ab05370cb3b7953b1ff83449cd722b61e3c"
+  },
+  {
+   "path": "roms/q08/C-T2/sim_rom.init",
+   "sha256": "e66e0e6275937257ab4e83a1c094c4a45f0dfa7b36e6e82deb90e147b903a69c"
+  },
+  {
+   "path": "roms/q09/A/meta.json",
+   "sha256": "5c479b88f435811659fea9f83d70335e988e79d9ebd0dadd58a03a4d3d78af36"
+  },
+  {
+   "path": "roms/q09/A/sha256.txt",
+   "sha256": "a2c2748e1268b1d803e6c632d49335eca0f049d6b56e88ebba9a7112a95400b4"
+  },
+  {
+   "path": "roms/q09/A/sim_rom.init",
+   "sha256": "666f3090446bf055df38ffcc5cd7811aa101b781029ea3e1659d3e39de326061"
+  },
+  {
+   "path": "roms/q09/C/meta.json",
+   "sha256": "a5cb729daf722e898888d89a6f8f1f714f47bfdf86486697c6c8140eb0be30e2"
+  },
+  {
+   "path": "roms/q09/C/sha256.txt",
+   "sha256": "4997ddb577dc1c0658e964209fa7e84281ab0cc1645e82c3fdc1d2f263c50fe9"
+  },
+  {
+   "path": "roms/q09/C/sim_rom.init",
+   "sha256": "16951044a6266dfce350146045c418f524dc89c02ff74666a49e3a02681d7a0c"
+  },
+  {
+   "path": "roms/q10/A/meta.json",
+   "sha256": "1ffc73d3af95433904bfb4a6124ba315b30fbec0d0e5b6c83fd71b3440624e54"
+  },
+  {
+   "path": "roms/q10/A/sha256.txt",
+   "sha256": "a2c2748e1268b1d803e6c632d49335eca0f049d6b56e88ebba9a7112a95400b4"
+  },
+  {
+   "path": "roms/q10/A/sim_rom.init",
+   "sha256": "666f3090446bf055df38ffcc5cd7811aa101b781029ea3e1659d3e39de326061"
+  },
+  {
+   "path": "roms/q10/C/meta.json",
+   "sha256": "39e7a6d29d01f6ef5dd1c56291720306e693c14991741c91a9425399a0137855"
+  },
+  {
+   "path": "roms/q10/C/sha256.txt",
+   "sha256": "4997ddb577dc1c0658e964209fa7e84281ab0cc1645e82c3fdc1d2f263c50fe9"
+  },
+  {
+   "path": "roms/q10/C/sim_rom.init",
+   "sha256": "16951044a6266dfce350146045c418f524dc89c02ff74666a49e3a02681d7a0c"
+  },
+  {
+   "path": "roms/q11/A/meta.json",
+   "sha256": "1ea26e4760fb32e66177c8b1af93dd2d585a8770290de5f6d3ea633710e761da"
+  },
+  {
+   "path": "roms/q11/A/sha256.txt",
+   "sha256": "3ad88b9b501a7b0ceee03aef1b9be3f564522a2cc837d155fda5db7bd41ee69b"
+  },
+  {
+   "path": "roms/q11/A/sim_rom.init",
+   "sha256": "3811718d8fd8269dd6967bd758a10023d3c540d14813c263292eb8d426ab7ed4"
+  },
+  {
+   "path": "roms/q11/C/meta.json",
+   "sha256": "0bd3911a99203c85d8cccc1549aa0b14aa5954120fd10b528068dd6908af6b64"
+  },
+  {
+   "path": "roms/q11/C/sha256.txt",
+   "sha256": "bdcb18593d75dd9cc54d164312e324b92702430cff4f3c76f98b25cfad426d91"
+  },
+  {
+   "path": "roms/q11/C/sim_rom.init",
+   "sha256": "784fdb6f4e22983a0a494dff07f69ba35a27ce18231449676cbb98258148d83c"
+  },
+  {
+   "path": "runs/q00/A/console.log",
+   "sha256": "bd6f06bfb48fb1b04150e213f2540c7c7ecc113ceb1abdeb951938034ee66fd4"
+  },
+  {
+   "path": "runs/q00/A/console.norm",
+   "sha256": "b32cfaa817060a9f8135ce97cf63b9745d394ffd5f36ba5a0415ee263ba7a5b6"
+  },
+  {
+   "path": "runs/q00/A/console.norm.digest",
+   "sha256": "a7581fc3b3b199d9e856da7747882b9eb4c294210ca25d996586941bc22c6cb5"
+  },
+  {
+   "path": "runs/q00/A/pgrep_after.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q00/A/pgrep_before.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q00/A/run.json",
+   "sha256": "030e97fd311fb9da9f632d32ebd0f14174f2189aa5864d9880e99b27ba235f67"
+  },
+  {
+   "path": "runs/q00/C/console.log",
+   "sha256": "236b7f4755513778d0f9e6c118d578f56494a085cdf9e771db5f0306da4e376d"
+  },
+  {
+   "path": "runs/q00/C/console.norm",
+   "sha256": "b32cfaa817060a9f8135ce97cf63b9745d394ffd5f36ba5a0415ee263ba7a5b6"
+  },
+  {
+   "path": "runs/q00/C/console.norm.digest",
+   "sha256": "a7581fc3b3b199d9e856da7747882b9eb4c294210ca25d996586941bc22c6cb5"
+  },
+  {
+   "path": "runs/q00/C/pgrep_after.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q00/C/pgrep_before.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q00/C/run.json",
+   "sha256": "221664cd91451ab6c0e057eee0b7d8929ddbed2374d8b0c320804825f4669fe4"
+  },
+  {
+   "path": "runs/q01/A/console.log",
+   "sha256": "bd9d134c860d6b1f9198fd774a8ea0443fd9e8d993410e2a2bd191c3ca913b72"
+  },
+  {
+   "path": "runs/q01/A/console.norm",
+   "sha256": "faf7a43557be8fc0a4efd1240caa3f59547d6884f4c983f9804ef406501c860c"
+  },
+  {
+   "path": "runs/q01/A/console.norm.digest",
+   "sha256": "d96d6935c0893983f301f75e5844e6791a2ed3589f9b6eb9320ed48ed93fffce"
+  },
+  {
+   "path": "runs/q01/A/pgrep_after.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q01/A/pgrep_before.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q01/A/run.json",
+   "sha256": "ad8da06de15d6eeb3ab5d05bc5b9ee68599afadffebe32b69c705c7e5b5c3630"
+  },
+  {
+   "path": "runs/q01/C/console.log",
+   "sha256": "cc3c4923f64698ef2b02d1de5b47f41a8bab6484f0774a553e315ddb51035c7b"
+  },
+  {
+   "path": "runs/q01/C/console.norm",
+   "sha256": "faf7a43557be8fc0a4efd1240caa3f59547d6884f4c983f9804ef406501c860c"
+  },
+  {
+   "path": "runs/q01/C/console.norm.digest",
+   "sha256": "d96d6935c0893983f301f75e5844e6791a2ed3589f9b6eb9320ed48ed93fffce"
+  },
+  {
+   "path": "runs/q01/C/pgrep_after.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q01/C/pgrep_before.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q01/C/run.json",
+   "sha256": "71391ddc4f8769bd27e4a29746d4df53b2d75aa9eaba221cc3cae4259d3adee2"
+  },
+  {
+   "path": "runs/q02/A/console.log",
+   "sha256": "b8ee3914ec17af9bb1a1e3f9dd019fbc7cad73ad2a4dda92ceedb435f3802230"
+  },
+  {
+   "path": "runs/q02/A/console.norm",
+   "sha256": "324c7cb8d628421f31f6c4598013b6684e4be400ffb39fa9c23f6dcd9899f7b0"
+  },
+  {
+   "path": "runs/q02/A/console.norm.digest",
+   "sha256": "31d3ca47e889f994c6ba98af272a1c00877f6184c7bba4208d793aa35fe9f886"
+  },
+  {
+   "path": "runs/q02/A/pgrep_after.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q02/A/pgrep_before.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q02/A/run.json",
+   "sha256": "8cda7bb4a4e28d4420f8eb1d9389a857391508af24a8df114476c0a088ef2e8d"
+  },
+  {
+   "path": "runs/q02/C/console.log",
+   "sha256": "544d2cd8f205d5a32e1e5ed73cb1cb278c7a21bed5cb4310ab2e0aa988ab01c7"
+  },
+  {
+   "path": "runs/q02/C/console.norm",
+   "sha256": "324c7cb8d628421f31f6c4598013b6684e4be400ffb39fa9c23f6dcd9899f7b0"
+  },
+  {
+   "path": "runs/q02/C/console.norm.digest",
+   "sha256": "31d3ca47e889f994c6ba98af272a1c00877f6184c7bba4208d793aa35fe9f886"
+  },
+  {
+   "path": "runs/q02/C/pgrep_after.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q02/C/pgrep_before.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q02/C/run.json",
+   "sha256": "c15b99be3ef955ad54744aab0dffce14b3bf68dc339e4413f15f182a58ff5131"
+  },
+  {
+   "path": "runs/q03/A/console.log",
+   "sha256": "ca05f46b2f91cef808e4bc94353f9f46c70682c0a6812ecbce03bdd339523cee"
+  },
+  {
+   "path": "runs/q03/A/console.norm",
+   "sha256": "bb19729f2e93869f8f57056de133bf0478b0e035d32ca43911151c8a9a5796d5"
+  },
+  {
+   "path": "runs/q03/A/console.norm.digest",
+   "sha256": "1ef785dcbf180f2692b3f2d076f220a77a5d3963147ca375a20e6725e8797517"
+  },
+  {
+   "path": "runs/q03/A/pgrep_after.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q03/A/pgrep_before.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q03/A/run.json",
+   "sha256": "9440bf4539886a13207599c6cfbf88b4323da5a7ae332f6f79f023e4eb704cce"
+  },
+  {
+   "path": "runs/q03/A-T2/console.log",
+   "sha256": "32eea65bf63088e14cb0e3025fe06f4fb4f7fc86c91537a189c070b97b60c98d"
+  },
+  {
+   "path": "runs/q03/A-T2/console.norm",
+   "sha256": "bb19729f2e93869f8f57056de133bf0478b0e035d32ca43911151c8a9a5796d5"
+  },
+  {
+   "path": "runs/q03/A-T2/console.norm.digest",
+   "sha256": "1ef785dcbf180f2692b3f2d076f220a77a5d3963147ca375a20e6725e8797517"
+  },
+  {
+   "path": "runs/q03/A-T2/pgrep_after.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q03/A-T2/pgrep_before.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q03/A-T2/run.json",
+   "sha256": "88f374dc771f92aa00dd1b5d6189e0094b180c490c27bbb6fc7b0d1523fa9c1f"
+  },
+  {
+   "path": "runs/q03/C/console.log",
+   "sha256": "5de59f75f8dc9a936abdaa52d8bcf23656b20ac38a16aba4312e15dac4368911"
+  },
+  {
+   "path": "runs/q03/C/console.norm",
+   "sha256": "bb19729f2e93869f8f57056de133bf0478b0e035d32ca43911151c8a9a5796d5"
+  },
+  {
+   "path": "runs/q03/C/console.norm.digest",
+   "sha256": "1ef785dcbf180f2692b3f2d076f220a77a5d3963147ca375a20e6725e8797517"
+  },
+  {
+   "path": "runs/q03/C/pgrep_after.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q03/C/pgrep_before.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q03/C/run.json",
+   "sha256": "91a7872dd235548de6e4366c145e2e65ce58863933e68c32d388a2cf8e810c1a"
+  },
+  {
+   "path": "runs/q03/C-T2/console.log",
+   "sha256": "cdb744db5290eafc9428e34aeb29c3efc07b8dd39274229ea53cd6efe9cde24a"
+  },
+  {
+   "path": "runs/q03/C-T2/console.norm",
+   "sha256": "bb19729f2e93869f8f57056de133bf0478b0e035d32ca43911151c8a9a5796d5"
+  },
+  {
+   "path": "runs/q03/C-T2/console.norm.digest",
+   "sha256": "1ef785dcbf180f2692b3f2d076f220a77a5d3963147ca375a20e6725e8797517"
+  },
+  {
+   "path": "runs/q03/C-T2/pgrep_after.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q03/C-T2/pgrep_before.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q03/C-T2/run.json",
+   "sha256": "a7267522d6b375a6bd462b5c2b4a2c94df28f80c08d7dc439505e805296c4257"
+  },
+  {
+   "path": "runs/q04/A/console.log",
+   "sha256": "115ff5538ef939cfeef3b9e521ef66e72772bd50fb725627802f8fff4630f011"
+  },
+  {
+   "path": "runs/q04/A/console.norm",
+   "sha256": "1c1f52e5f0fc6bed5cc1562fc97ae4341039b2fd01bab7203ef71a58e5f061a3"
+  },
+  {
+   "path": "runs/q04/A/console.norm.digest",
+   "sha256": "9bcb061bb4b52163264614e1c18f85a0beacfb4a584818726826465c05d45924"
+  },
+  {
+   "path": "runs/q04/A/pgrep_after.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q04/A/pgrep_before.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q04/A/run.json",
+   "sha256": "11d6210e5019d28fa0ca3b25fd0321644193912ad8a1f56dabd4d85753f35230"
+  },
+  {
+   "path": "runs/q04/C/console.log",
+   "sha256": "4f0d1643fef3f4a6ab7c021f30cd8d4fd881923727fae621d070e895ac9e94c5"
+  },
+  {
+   "path": "runs/q04/C/console.norm",
+   "sha256": "1c1f52e5f0fc6bed5cc1562fc97ae4341039b2fd01bab7203ef71a58e5f061a3"
+  },
+  {
+   "path": "runs/q04/C/console.norm.digest",
+   "sha256": "9bcb061bb4b52163264614e1c18f85a0beacfb4a584818726826465c05d45924"
+  },
+  {
+   "path": "runs/q04/C/pgrep_after.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q04/C/pgrep_before.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q04/C/run.json",
+   "sha256": "5a05276449bcc0aff5c221809f3a8754569e998d284c868fb551144ce215cb5c"
+  },
+  {
+   "path": "runs/q05/A/console.log",
+   "sha256": "fa0c6fc36162c095cec5dcc06527108ba88dd930b5f0d97388fc4346b6e2362c"
+  },
+  {
+   "path": "runs/q05/A/console.norm",
+   "sha256": "0ca6d6f091244c4e74c83fba50d79acf2932494bd1b9aa50938f3957c70bfbac"
+  },
+  {
+   "path": "runs/q05/A/console.norm.digest",
+   "sha256": "40dd6888a2bcdfda28dbe73c7be225d8a289e976fb9b8e568391030589189921"
+  },
+  {
+   "path": "runs/q05/A/pgrep_after.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q05/A/pgrep_before.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q05/A/run.json",
+   "sha256": "2efe1137c97723effd6289178859364dbe4137eb2a84a9dec901b632ed5b79c7"
+  },
+  {
+   "path": "runs/q05/C/console.log",
+   "sha256": "e08f1b4d1482c98b2749ea1cc366479de521e3467b1190106f8f9ca32be693f7"
+  },
+  {
+   "path": "runs/q05/C/console.norm",
+   "sha256": "0ca6d6f091244c4e74c83fba50d79acf2932494bd1b9aa50938f3957c70bfbac"
+  },
+  {
+   "path": "runs/q05/C/console.norm.digest",
+   "sha256": "40dd6888a2bcdfda28dbe73c7be225d8a289e976fb9b8e568391030589189921"
+  },
+  {
+   "path": "runs/q05/C/pgrep_after.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q05/C/pgrep_before.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q05/C/run.json",
+   "sha256": "a072989bae0407a898d5768b0b4cb4742eb9dac167f70b694bf414d929be8c71"
+  },
+  {
+   "path": "runs/q06/A/console.log",
+   "sha256": "ab7109ff838710d6dccf362f0fa797c02872f8b5c9e639c9740c7e5c0af602d8"
+  },
+  {
+   "path": "runs/q06/A/console.norm",
+   "sha256": "88953f841b504d473bc17f6ce5648ef3d265a7e1e2c0abb02ad46230399428c0"
+  },
+  {
+   "path": "runs/q06/A/console.norm.digest",
+   "sha256": "ec6f404db9154ff7d826fa9364cb8da7d6704034029daad238235b7db57a7f91"
+  },
+  {
+   "path": "runs/q06/A/pgrep_after.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q06/A/pgrep_before.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q06/A/run.json",
+   "sha256": "649fee1c454233641af298debae6fbc6a57b99b62b35649db4be7883f48507e1"
+  },
+  {
+   "path": "runs/q06/C/console.log",
+   "sha256": "103f76ef18e088ec15d58b1de92084953e829025c4df61d6dd85b5d7123c913a"
+  },
+  {
+   "path": "runs/q06/C/console.norm",
+   "sha256": "88953f841b504d473bc17f6ce5648ef3d265a7e1e2c0abb02ad46230399428c0"
+  },
+  {
+   "path": "runs/q06/C/console.norm.digest",
+   "sha256": "ec6f404db9154ff7d826fa9364cb8da7d6704034029daad238235b7db57a7f91"
+  },
+  {
+   "path": "runs/q06/C/pgrep_after.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q06/C/pgrep_before.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q06/C/run.json",
+   "sha256": "19d7e44942789199ae2d99f7c80e2a75287e55d9578a73f0816a025a24cdeb88"
+  },
+  {
+   "path": "runs/q07/A/console.log",
+   "sha256": "893c9f9a137d4eb2e1e4156bcd3e50b9b900bdeb1b523e66d613d4f34a880b4a"
+  },
+  {
+   "path": "runs/q07/A/console.norm",
+   "sha256": "d9c3b34efe828ba50b4c1443bbfc638ff7220b4a92e7aa5c71120438e6023119"
+  },
+  {
+   "path": "runs/q07/A/console.norm.digest",
+   "sha256": "f4cff98961525eb604d373d00f34fb3e9610afb0b194e2f2ea912b68469f8b57"
+  },
+  {
+   "path": "runs/q07/A/pgrep_after.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q07/A/pgrep_before.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q07/A/run.json",
+   "sha256": "d8e9f65716ccc990ff89b130bdfc5d0f0007d9a46853184851b52eb196cc0926"
+  },
+  {
+   "path": "runs/q07/C/console.log",
+   "sha256": "1aae6b67c46938a362241ce91ac4c332822d6339de9b219b217160194710d1c2"
+  },
+  {
+   "path": "runs/q07/C/console.norm",
+   "sha256": "d9c3b34efe828ba50b4c1443bbfc638ff7220b4a92e7aa5c71120438e6023119"
+  },
+  {
+   "path": "runs/q07/C/console.norm.digest",
+   "sha256": "f4cff98961525eb604d373d00f34fb3e9610afb0b194e2f2ea912b68469f8b57"
+  },
+  {
+   "path": "runs/q07/C/pgrep_after.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q07/C/pgrep_before.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q07/C/run.json",
+   "sha256": "f3b7cb5f8f4ff52e0e652bcd3c919624b761f81a4dfdc4b98e45ec853c71fcae"
+  },
+  {
+   "path": "runs/q08/A/console.log",
+   "sha256": "c5cd0a2a33a95159f6d3134e02e14307ade96a84982ff7953dffc1e183a3aa49"
+  },
+  {
+   "path": "runs/q08/A/console.norm",
+   "sha256": "57d5ba63ff45789e354b95e33ac6a4f33319e4c295c2acadc828b131ece438e2"
+  },
+  {
+   "path": "runs/q08/A/console.norm.digest",
+   "sha256": "799c044773404516adec5558ff8cb42f8c98842edbe87aa0065a4a519fe72356"
+  },
+  {
+   "path": "runs/q08/A/pgrep_after.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q08/A/pgrep_before.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q08/A/run.json",
+   "sha256": "1d04557bf90102fd927d77dc16f6ff18e5609ad8f8393ad1efd334f63f86a6a3"
+  },
+  {
+   "path": "runs/q08/A-T2/console.log",
+   "sha256": "9a8189d36548d4be3c334404b279eaf64eecae75aa3661ce7db8191bacb5f7bd"
+  },
+  {
+   "path": "runs/q08/A-T2/console.norm",
+   "sha256": "57d5ba63ff45789e354b95e33ac6a4f33319e4c295c2acadc828b131ece438e2"
+  },
+  {
+   "path": "runs/q08/A-T2/console.norm.digest",
+   "sha256": "799c044773404516adec5558ff8cb42f8c98842edbe87aa0065a4a519fe72356"
+  },
+  {
+   "path": "runs/q08/A-T2/pgrep_after.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q08/A-T2/pgrep_before.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q08/A-T2/run.json",
+   "sha256": "6ad594227adf6d361c997cb095d5b0fbd97f0e521ce1688a20efc62cf38c1d13"
+  },
+  {
+   "path": "runs/q08/C/console.log",
+   "sha256": "2634710f5d994792189ba93491990fc2eb037139056f84da94d2f22a9ddb3171"
+  },
+  {
+   "path": "runs/q08/C/console.norm",
+   "sha256": "57d5ba63ff45789e354b95e33ac6a4f33319e4c295c2acadc828b131ece438e2"
+  },
+  {
+   "path": "runs/q08/C/console.norm.digest",
+   "sha256": "799c044773404516adec5558ff8cb42f8c98842edbe87aa0065a4a519fe72356"
+  },
+  {
+   "path": "runs/q08/C/pgrep_after.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q08/C/pgrep_before.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q08/C/run.json",
+   "sha256": "4c4dd45db3563e8431bbd28645d65ee632b2cc50aad677daaa83c77e7b349eae"
+  },
+  {
+   "path": "runs/q08/C-T2/console.log",
+   "sha256": "9af46e41c80149d1df55a3137e6de60fb637cf52c50712fdaf38f58239ca2d28"
+  },
+  {
+   "path": "runs/q08/C-T2/console.norm",
+   "sha256": "57d5ba63ff45789e354b95e33ac6a4f33319e4c295c2acadc828b131ece438e2"
+  },
+  {
+   "path": "runs/q08/C-T2/console.norm.digest",
+   "sha256": "799c044773404516adec5558ff8cb42f8c98842edbe87aa0065a4a519fe72356"
+  },
+  {
+   "path": "runs/q08/C-T2/pgrep_after.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q08/C-T2/pgrep_before.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q08/C-T2/run.json",
+   "sha256": "467d12ffbb803138f313568bc040985fe9d8a128a62e139d36fa9d26c5e67579"
+  },
+  {
+   "path": "runs/q09/A/console.log",
+   "sha256": "bdf51ec3fa4b3b5e8d6ff8491e81048abe6bc8ea4b22b1db3a50410346b953c4"
+  },
+  {
+   "path": "runs/q09/A/console.norm",
+   "sha256": "c66bd521e1df022495e362c47531f645fef881abad5f54cf77b62705a014318e"
+  },
+  {
+   "path": "runs/q09/A/console.norm.digest",
+   "sha256": "bef46fea74b989b57d020ff54dff8773cdfd24fea30eeedf713c2f5acb4e1210"
+  },
+  {
+   "path": "runs/q09/A/pgrep_after.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q09/A/pgrep_before.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q09/A/run.json",
+   "sha256": "230c441c18e53800a84464c834dae6962195a158de0b906fa01e9f01611f8f3a"
+  },
+  {
+   "path": "runs/q09/C/console.log",
+   "sha256": "5540140637ab1a7d7bdd3cdf6d3984371673148782fb45f4b5c7c6935217dda3"
+  },
+  {
+   "path": "runs/q09/C/console.norm",
+   "sha256": "c66bd521e1df022495e362c47531f645fef881abad5f54cf77b62705a014318e"
+  },
+  {
+   "path": "runs/q09/C/console.norm.digest",
+   "sha256": "bef46fea74b989b57d020ff54dff8773cdfd24fea30eeedf713c2f5acb4e1210"
+  },
+  {
+   "path": "runs/q09/C/pgrep_after.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q09/C/pgrep_before.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q09/C/run.json",
+   "sha256": "2c629db5db78166b4924ac19c570f8d80c38e2f28512fcc64ff86c3a363b842f"
+  },
+  {
+   "path": "runs/q10/A/console.log",
+   "sha256": "5ed189959096a8b9ca9526d83fd18fe63d5eb28459638459c7bf3f73f5ff2553"
+  },
+  {
+   "path": "runs/q10/A/console.norm",
+   "sha256": "80caa89102eb76f039b2fb15b10a6d99e0a032b2aa96a8ae97774978c9dc350c"
+  },
+  {
+   "path": "runs/q10/A/console.norm.digest",
+   "sha256": "ddac34168a55021e99d3e8f09db5a31ac4cdf80d2b8f2fe270109a6f07b03f52"
+  },
+  {
+   "path": "runs/q10/A/pgrep_after.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q10/A/pgrep_before.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q10/A/run.json",
+   "sha256": "9e2225ede23047bc55899c6013eb080225007d4a9ee154e2a0dc83fa0f1dce4a"
+  },
+  {
+   "path": "runs/q10/C/console.log",
+   "sha256": "4e65d0329699e380ef9044b52db55e674c2c41760b6d6586cf1f467e64001419"
+  },
+  {
+   "path": "runs/q10/C/console.norm",
+   "sha256": "80caa89102eb76f039b2fb15b10a6d99e0a032b2aa96a8ae97774978c9dc350c"
+  },
+  {
+   "path": "runs/q10/C/console.norm.digest",
+   "sha256": "ddac34168a55021e99d3e8f09db5a31ac4cdf80d2b8f2fe270109a6f07b03f52"
+  },
+  {
+   "path": "runs/q10/C/pgrep_after.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q10/C/pgrep_before.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q10/C/run.json",
+   "sha256": "e3c983fb63a35e849d538aea48a498eade09d4c7022240068f4e3a2aef341f22"
+  },
+  {
+   "path": "runs/q11/A/console.log",
+   "sha256": "84974a74308de202d568deee5f57b6efdf11ab6636963f42b22a57dd36d78288"
+  },
+  {
+   "path": "runs/q11/A/console.norm",
+   "sha256": "c6bc4e13ea0eb5d2c5192464bc30dfe57095f4c9aa4bd36b35d725629682b734"
+  },
+  {
+   "path": "runs/q11/A/console.norm.digest",
+   "sha256": "0b9f7af7d073bd94850077faf142f86d9f4a9b77f53584ec9fad51c6c90487ff"
+  },
+  {
+   "path": "runs/q11/A/pgrep_after.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q11/A/pgrep_before.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q11/A/run.json",
+   "sha256": "bd9c98a06d72156afa5fe6c227901d95db5b96b4689723845b91d0b066894aa5"
+  },
+  {
+   "path": "runs/q11/C/console.log",
+   "sha256": "14b6dfa8ee308f239d0d5fcafaf2747dcf69687656ae40d2df3a08dcfc396e84"
+  },
+  {
+   "path": "runs/q11/C/console.norm",
+   "sha256": "c6bc4e13ea0eb5d2c5192464bc30dfe57095f4c9aa4bd36b35d725629682b734"
+  },
+  {
+   "path": "runs/q11/C/console.norm.digest",
+   "sha256": "0b9f7af7d073bd94850077faf142f86d9f4a9b77f53584ec9fad51c6c90487ff"
+  },
+  {
+   "path": "runs/q11/C/pgrep_after.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q11/C/pgrep_before.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/q11/C/run.json",
+   "sha256": "585dcb713cce828e3b7304877d9fa56d0c1cdc03bea8d5decb953942e6fadd78"
+  },
+  {
+   "path": "runs/single/A/console.log",
+   "sha256": "5aa38f6c317fda730568cda35d237dedb46bd39de0b4610789ad37253e04c397"
+  },
+  {
+   "path": "runs/single/A/console.norm",
+   "sha256": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8"
+  },
+  {
+   "path": "runs/single/A/console.norm.digest",
+   "sha256": "0c0ebc2d811e4987401faee4cbdea665b2b29eece11a4bb6833ccf3aaaa89e11"
+  },
+  {
+   "path": "runs/single/A/pgrep_after.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/single/A/pgrep_before.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/single/A/run.json",
+   "sha256": "41b5f934ac4c0a2a5d512afba2fc8ac4cc1a39a6c3ae2101eeb47461985c9abe"
+  },
+  {
+   "path": "runs/single/C/console.log",
+   "sha256": "e24d4fd97f9ebf0839d921f466ef38096135e53db6fd47be0f55e1f7bfb86930"
+  },
+  {
+   "path": "runs/single/C/console.norm",
+   "sha256": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8"
+  },
+  {
+   "path": "runs/single/C/console.norm.digest",
+   "sha256": "0c0ebc2d811e4987401faee4cbdea665b2b29eece11a4bb6833ccf3aaaa89e11"
+  },
+  {
+   "path": "runs/single/C/pgrep_after.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/single/C/pgrep_before.txt",
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+   "path": "runs/single/C/run.json",
+   "sha256": "cd86cc4fa9114ceb285d0990e6ee4bdf29f3b4d7ce9ba2fa505410ab7250c5e6"
+  },
+  {
+   "path": "tools/docs12.py",
+   "sha256": "f4be026b1d429528b45d1fd36911963923a19b3ad3418da09640dc141de5c31c"
+  },
+  {
+   "path": "tools/finish12.py",
+   "sha256": "c35a5b5f16cbd97c30fc643cb0e5dc4339ff71695ceb4e3caa41d5d1506c48a7"
+  },
+  {
+   "path": "tools/report12.py",
+   "sha256": "aac67570cc85f066cededd136177ec1ba4cf4211e2dba6158824b58d5be2b52e"
+  },
+  {
+   "path": "tools/run12.log",
+   "sha256": "8c30285acd226cf99aedbeb054683e6654d41ac89232e8e80d2dea84973e2a30"
+  },
+  {
+   "path": "tools/run12.py",
+   "sha256": "7b6c6bc5a334744c9fac2f1f3397e0802db72832f60ea47dad43c42b1766c496"
+  },
+  {
+   "path": "tools/run12.sh",
+   "sha256": "41270f7bb0f103ff3b8d75fd7598cf9412ef47719877e3e6cbd451c371ddc363"
+  }
+ ],
+ "no_running_processes": true,
+ "tokens": [
+  0
+ ],
+ "notes_path": "candidate/notes.md",
+ "verdict": {
+  "value_pp": 9.101172688016751,
+  "basis": "lower_of_mean_median(disagree>=0.2)",
+  "result": "NOT_CROSSED",
+  "mean_pp": 9.302732628849014,
+  "median_pp": 9.101172688016751,
+  "disagree_pp": 0.20155994083226325,
+  "f1_all_ok": true,
+  "voided": 0
+ }
+}

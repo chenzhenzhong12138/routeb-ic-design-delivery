@@ -1,0 +1,11 @@
+# A4/A5 recompute — OLS session ~ ibus_bytes, 26 points (S2/C/ibus-points.csv, V0 excluded)
+n=26  mean_x=2463782.2  mean_y=7102720.81
+Sxx=5842675124263.4  Sxy=3463333743230.8  Syy=2117993437846.0
+slope b = 0.5927650724320239   -> reported 0.5928  delta -3.49e-5
+intercept a = 5642276.80   -> reported 5,642,276.80 (results.json intercept_cycles) / -19,737.99 (compact return)
+r2 = 0.9692868922437582   -> reported 0.969287  delta -1.08e-7
+pp/MB = b*1e6/7184546*100 = 8.2506   -> reported 8.2506
+max |resid| = A/A3 2675392 -> -102147.7   -> reported A/A3 -102,147.7
+sensitivity n=27 (V0 anchor re-included): b=0.5932 r2=0.969058  -> reported 0.5932 / 0.969058
+x-range: 943168 .. 2896832  V0 ibus 2556800 inside range
+VERDICT A4/A5: slope/r2/pp-per-MB reproduced; intercept 5,642,276.80 reproduced (X1: the -19,737.99 value is wrong).

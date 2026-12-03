@@ -1,0 +1,18 @@
+=== SAMPLE 2026-11-26T17:48:53+08:00 ===
+--- 正在跑的被测进程 ---
+    625      36 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q02 /home/czz/t10/img/q02/image.bin
+## /proc/625/maps 实际映射（rtlsim / ramulator / pocl / chipstar）
+/home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/lib/libCHIP.so
+/home/czz/t11s9gpu-20261125T195013Z/tools/pocl/lib/libpocl.so.2.14.0
+/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/librtlsim.so
+/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/libvortex-rtlsim.so
+/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/vortex/third_party/ramulator/libramulator.so
+## /proc/625/maps 中 librtlsim 的行数: 5
+--- ICD 注册表 ---
+/home/czz/t11s9gpu-20261125T195013Z/tools/pocl/lib/libpocl.so.2.14.0
+--- OCL_ICD_VENDORS ---
+/home/czz/t11s9gpu-20261125T195013Z/icd
+--- rtlsim 目录里两个 .so 的 sha ---
+81028debeff2b9cd2ec1158701f868c27b681cb682b65fc3e997fee38bdc0e8c  /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/librtlsim.so
+83114d4ca894d95510bda45b1da3d872923f0fde534cc3f6c5eadf0b293a11cf  /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/libvortex-rtlsim.so
+MAPS_DONE 2026-11-26T17:48:54+08:00

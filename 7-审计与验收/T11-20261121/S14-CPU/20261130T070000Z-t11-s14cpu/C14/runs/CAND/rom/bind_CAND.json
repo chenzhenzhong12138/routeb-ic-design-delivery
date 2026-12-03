@@ -1,0 +1,40 @@
+[
+ {
+  "q": "q02",
+  "member": "CAND",
+  "prompt_tokens": 4,
+  "rom_bytes": 47220,
+  "crc32": "1baa5e69",
+  "imm_hits": 2,
+  "selfcheck_imm": true,
+  "selfcheck_crc": true,
+  "arch_equal": false,
+  "init_sha256": "03b48e55f2ed3e7d9259521e20a8fb010db6ef9d8af012785f545ccb1a8f1e81",
+  "base_imm": 9,
+  "imm_offsets": [
+   10672,
+   10740
+  ],
+  "session_addr": 10024,
+  "session_size": 1448
+ },
+ {
+  "q": "q06",
+  "member": "CAND",
+  "prompt_tokens": 11,
+  "rom_bytes": 47220,
+  "crc32": "40590a2a",
+  "imm_hits": 2,
+  "selfcheck_imm": true,
+  "selfcheck_crc": true,
+  "arch_equal": false,
+  "init_sha256": "2f15f0780329bb18c92bb6e51a9608008fbdcc7ac47f3adf4b2f00627f05e3fd",
+  "base_imm": 9,
+  "imm_offsets": [
+   10672,
+   10740
+  ],
+  "session_addr": 10024,
+  "session_size": 1448
+ }
+]

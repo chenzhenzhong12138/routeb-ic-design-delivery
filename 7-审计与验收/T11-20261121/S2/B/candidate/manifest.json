@@ -1,0 +1,688 @@
+{
+ "schema_version": 1,
+ "task_id": "S2-T-B",
+ "round": 3,
+ "status": "frozen",
+ "frozen": true,
+ "frozen_at": "2026-11-22T03:26:34.414964+08:00",
+ "role": "implementer",
+ "runtime": "dsh",
+ "runtime_id": "impl-b",
+ "workroot": "D:\\BaiduNetdiskDownload\\集成电路设计与分析-RouteB交付",
+ "work_root": "D:\\RouteB-work\\T11-20261121-S2",
+ "deliverable_root": "7-审计与验收/T11-20261121/S2/B",
+ "supersedes": "round 1（原件在 S2/B/_r1_hotregion/）",
+ "toolchain": {
+  "gcc": "riscv64-unknown-elf-gcc 13.2.0",
+  "cflags_contract": "-ffp-contract=off -fno-fast-math",
+  "O_level": "unchanged"
+ },
+ "simulator": {
+  "Vsim_sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+  "rebuilt": false
+ },
+ "method": {
+  "name": "pair-equal-size-v3 + pin_common-v1（全等版）",
+  "T_bytes": 46252,
+  "T_derivation": {
+   "equation": "variant = base_v + (160 + K + m); control = 46020 + (108 + K + c_m) + 4",
+   "K_bytes": 96,
+   "tail_4B": ".. rodata 常量 s2_constpad[4]（写进函数尾会被 16B 对齐吸收，实测 +12）",
+   "attempts": 1,
+   "note": "T=46,252 首次即命中，8/8 build，未触发 +4 递增重试"
+  },
+  "pads": {
+   "G1": {
+    "wrapper_attention": 0,
+    "matmul": 120,
+    "constpad": 4
+   },
+   "G2": {
+    "wrapper_attention": 0,
+    "matmul": 24,
+    "norm": 96,
+    "constpad": 4
+   },
+   "G3": {
+    "wrapper_attention": 0,
+    "matmul": 24,
+    "rope": 96,
+    "constpad": 4
+   },
+   "W1R": {
+    "wrapper_attention": 160,
+    "matmul": 120
+   },
+   "W2R": {
+    "wrapper_attention": 160,
+    "matmul": 24,
+    "norm": 96
+   },
+   "W1K": {
+    "wrapper_attention": 160,
+    "matmul": 96
+   },
+   "W2K": {
+    "wrapper_attention": 160,
+    "norm": 96
+   },
+   "W3K": {
+    "wrapper_attention": 160,
+    "rope": 96
+   }
+  },
+  "excluded_symbols": [
+   {
+    "name": "rne_div",
+    "only_in": "control",
+    "addr_hex": "0x2e84"
+   },
+   {
+    "name": "rne15",
+    "only_in": "variant",
+    "addr_hex": "0x2e84"
+   }
+  ],
+  "pin_result": "pass 5/5 pairs, 144/144 common symbols equal"
+ },
+ "precision": {
+  "precision_paired_pp": 0.0066,
+  "source": "S2/A",
+  "sigma_th_rule": "max(spread, 0.0066)"
+ },
+ "builds": [
+  {
+   "build_id": "G1",
+   "role": "control",
+   "unit": "baseline",
+   "control": null,
+   "rom_bytes": 46252,
+   "source_sha256": "3d3ea03c2d9abd3bc65835a46bdf622377f37475cc618304dd84cc8aa0067dde",
+   "sim_rom_init_sha256": "14aa4855c993377fcf9dae2224eec114e086fa1787763e03a3225b490a32f26f",
+   "symvec_sha256": "df18870f9ae375f73ba935197b00df7e50f4a584460bc201523e28c4c04dfc75",
+   "bit_exact": true,
+   "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+   "instructions": 3991063,
+   "ibus_bytes": 2900448,
+   "dbus_bytes": 1041638,
+   "dma_bytes": 0,
+   "session_cycles": 7388623,
+   "ttft_cycles": 3960445,
+   "per_token_decode": 856987.75,
+   "pp_vs_V0": 2.8405,
+   "delta_instr": 0,
+   "pads": "none (control)",
+   "pin_common_v1": {
+    "n_common": 144,
+    "n_equal": 144,
+    "excluded": [
+     {
+      "name": "rne_div",
+      "only_in": "control",
+      "note": "变体侧该符号不存在（被 rne15 改写/内联）；地址 0x2e84"
+     },
+     {
+      "name": "rne15",
+      "only_in": "variant",
+      "addr_hex": "0x2f24",
+      "note": "裸建 0x2e84；冻结件 0x2f24（+160 B 补偿压在它首行）"
+     },
+     {
+      "name": "$x<arch>",
+      "only_in": "both",
+      "note": "RISC-V 汇编映射符号，随 rne15 边界移动（0x2e84 / 0x2f24），不可寻址"
+     },
+     {
+      "name": "$d",
+      "only_in": "both",
+      "note": "字面池映射符号，地址多重集随函数内常量布局移动"
+     },
+     {
+      "name": "$x",
+      "only_in": "both",
+      "note": "映射符号，随填充移动"
+     }
+    ],
+    "verdict": "n/a",
+    "caliber": "n_common 是本包 nm --defined-only 且 type in {T,t} 的口径；tester 全 symtab 口径为 唯名 287 / 真实 284，284/284 全等"
+   }
+  },
+  {
+   "build_id": "G2",
+   "role": "control",
+   "unit": "baseline",
+   "control": null,
+   "rom_bytes": 46252,
+   "source_sha256": "2c9ace06be8e5596bd58bc3899101663e0f382abcae39734a82ed449370558c8",
+   "sim_rom_init_sha256": "1c7d6c1610273edece2e4e7b4f217466d38d84dfeb6019022e0e20ef6cb52bef",
+   "symvec_sha256": "a9ae13a9863f172c8cb88dbc0580dca9616408260b22d32e411e4e8d97e05905",
+   "bit_exact": true,
+   "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+   "instructions": 3989191,
+   "ibus_bytes": 2900448,
+   "dbus_bytes": 1041638,
+   "dma_bytes": 0,
+   "session_cycles": 7386816,
+   "ttft_cycles": 3959107,
+   "per_token_decode": 856870.5,
+   "pp_vs_V0": 2.8153,
+   "delta_instr": 0,
+   "pads": "none (control)",
+   "pin_common_v1": {
+    "n_common": 144,
+    "n_equal": 144,
+    "excluded": [
+     {
+      "name": "rne_div",
+      "only_in": "control",
+      "note": "变体侧该符号不存在（被 rne15 改写/内联）；地址 0x2e84"
+     },
+     {
+      "name": "rne15",
+      "only_in": "variant",
+      "addr_hex": "0x2f24",
+      "note": "裸建 0x2e84；冻结件 0x2f24（+160 B 补偿压在它首行）"
+     },
+     {
+      "name": "$x<arch>",
+      "only_in": "both",
+      "note": "RISC-V 汇编映射符号，随 rne15 边界移动（0x2e84 / 0x2f24），不可寻址"
+     },
+     {
+      "name": "$d",
+      "only_in": "both",
+      "note": "字面池映射符号，地址多重集随函数内常量布局移动"
+     },
+     {
+      "name": "$x",
+      "only_in": "both",
+      "note": "映射符号，随填充移动"
+     }
+    ],
+    "verdict": "n/a",
+    "caliber": "n_common 是本包 nm --defined-only 且 type in {T,t} 的口径；tester 全 symtab 口径为 唯名 287 / 真实 284，284/284 全等"
+   }
+  },
+  {
+   "build_id": "G3",
+   "role": "control",
+   "unit": "baseline",
+   "control": null,
+   "rom_bytes": 46252,
+   "source_sha256": "6167568cee08a2ff743a68d3fbe85f08808c569dbb4e149bf39d260bd9e29a96",
+   "sim_rom_init_sha256": "f9394269a64e296807fe1992c98e3224ab8267f95cc859287b99e6c1cc752c61",
+   "symvec_sha256": "9fc083e8bca3f39263edb3a31e63e9eee18061c91e5994e142c93028f6830d7a",
+   "bit_exact": true,
+   "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+   "instructions": 3989071,
+   "ibus_bytes": 2808224,
+   "dbus_bytes": 1041638,
+   "dma_bytes": 0,
+   "session_cycles": 7328021,
+   "ttft_cycles": 3923436,
+   "per_token_decode": 851089.5,
+   "pp_vs_V0": 1.997,
+   "delta_instr": 0,
+   "pads": "none (control)",
+   "pin_common_v1": {
+    "n_common": 144,
+    "n_equal": 144,
+    "excluded": [
+     {
+      "name": "rne_div",
+      "only_in": "control",
+      "note": "变体侧该符号不存在（被 rne15 改写/内联）；地址 0x2e84"
+     },
+     {
+      "name": "rne15",
+      "only_in": "variant",
+      "addr_hex": "0x2f24",
+      "note": "裸建 0x2e84；冻结件 0x2f24（+160 B 补偿压在它首行）"
+     },
+     {
+      "name": "$x<arch>",
+      "only_in": "both",
+      "note": "RISC-V 汇编映射符号，随 rne15 边界移动（0x2e84 / 0x2f24），不可寻址"
+     },
+     {
+      "name": "$d",
+      "only_in": "both",
+      "note": "字面池映射符号，地址多重集随函数内常量布局移动"
+     },
+     {
+      "name": "$x",
+      "only_in": "both",
+      "note": "映射符号，随填充移动"
+     }
+    ],
+    "verdict": "n/a",
+    "caliber": "n_common 是本包 nm --defined-only 且 type in {T,t} 的口径；tester 全 symtab 口径为 唯名 287 / 真实 284，284/284 全等"
+   }
+  },
+  {
+   "build_id": "W1R",
+   "role": "variant",
+   "unit": "rne15",
+   "control": "G1",
+   "rom_bytes": 46252,
+   "source_sha256": "989d00ef7e7bc615f65251cd01c12a9b9e155c9fc92b6e817efcb80fb2bf3e42",
+   "sim_rom_init_sha256": "7ee8c8a950a7a81dead5a37f2b4b22789915cf0082577818675e2dadf60737fa",
+   "symvec_sha256": "0c43b2b1081803d606a37c39a9e093e9a5484a29f556b57b751b2b8c304b7e3f",
+   "bit_exact": true,
+   "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+   "instructions": 3885331,
+   "ibus_bytes": 2843488,
+   "dbus_bytes": 964822,
+   "dma_bytes": 0,
+   "session_cycles": 7187982,
+   "ttft_cycles": 3893810,
+   "per_token_decode": 823486.25,
+   "pp_vs_V0": 0.0478,
+   "delta_instr": -105732,
+   "pads": "session wrapper attention +160 B head",
+   "pin_common_v1": {
+    "n_common": 144,
+    "n_equal": 144,
+    "excluded": [
+     {
+      "name": "rne_div",
+      "only_in": "control",
+      "note": "变体侧该符号不存在（被 rne15 改写/内联）；地址 0x2e84"
+     },
+     {
+      "name": "rne15",
+      "only_in": "variant",
+      "addr_hex": "0x2f24",
+      "note": "裸建 0x2e84；冻结件 0x2f24（+160 B 补偿压在它首行）"
+     },
+     {
+      "name": "$x<arch>",
+      "only_in": "both",
+      "note": "RISC-V 汇编映射符号，随 rne15 边界移动（0x2e84 / 0x2f24），不可寻址"
+     },
+     {
+      "name": "$d",
+      "only_in": "both",
+      "note": "字面池映射符号，地址多重集随函数内常量布局移动"
+     },
+     {
+      "name": "$x",
+      "only_in": "both",
+      "note": "映射符号，随填充移动"
+     }
+    ],
+    "verdict": "pass",
+    "caliber": "n_common 是本包 nm --defined-only 且 type in {T,t} 的口径；tester 全 symtab 口径为 唯名 287 / 真实 284，284/284 全等"
+   }
+  },
+  {
+   "build_id": "W2R",
+   "role": "variant",
+   "unit": "rne15",
+   "control": "G2",
+   "rom_bytes": 46252,
+   "source_sha256": "54157c0fe44e3254fb044b9ede811984537bba7b9151cbef53b1244f175d35ef",
+   "sim_rom_init_sha256": "cd6b3c4aefbe206b88aa11bf7f9489a13e3f30a2959087fef8340beda1fe3d6c",
+   "symvec_sha256": "807b98b76bbd6bd4ef213e0d10d3dc87b61a488db9e4993d6e30d9e3215850a2",
+   "bit_exact": true,
+   "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+   "instructions": 3883459,
+   "ibus_bytes": 2843488,
+   "dbus_bytes": 964822,
+   "dma_bytes": 0,
+   "session_cycles": 7186085,
+   "ttft_cycles": 3892599,
+   "per_token_decode": 823314.75,
+   "pp_vs_V0": 0.0214,
+   "delta_instr": -105732,
+   "pads": "session wrapper attention +160 B head",
+   "pin_common_v1": {
+    "n_common": 144,
+    "n_equal": 144,
+    "excluded": [
+     {
+      "name": "rne_div",
+      "only_in": "control",
+      "note": "变体侧该符号不存在（被 rne15 改写/内联）；地址 0x2e84"
+     },
+     {
+      "name": "rne15",
+      "only_in": "variant",
+      "addr_hex": "0x2f24",
+      "note": "裸建 0x2e84；冻结件 0x2f24（+160 B 补偿压在它首行）"
+     },
+     {
+      "name": "$x<arch>",
+      "only_in": "both",
+      "note": "RISC-V 汇编映射符号，随 rne15 边界移动（0x2e84 / 0x2f24），不可寻址"
+     },
+     {
+      "name": "$d",
+      "only_in": "both",
+      "note": "字面池映射符号，地址多重集随函数内常量布局移动"
+     },
+     {
+      "name": "$x",
+      "only_in": "both",
+      "note": "映射符号，随填充移动"
+     }
+    ],
+    "verdict": "pass",
+    "caliber": "n_common 是本包 nm --defined-only 且 type in {T,t} 的口径；tester 全 symtab 口径为 唯名 287 / 真实 284，284/284 全等"
+   }
+  },
+  {
+   "build_id": "W1K",
+   "role": "variant",
+   "unit": "combo",
+   "control": "G1",
+   "rom_bytes": 46252,
+   "source_sha256": "ff55998b4c49da77fd5898f7b175a78e07704dc537fe7cd6c031ee48acc89dab",
+   "sim_rom_init_sha256": "9d224306eaade8df94c642dfff50550246b678775f4f558bf2fb3f8c95dc28e1",
+   "symvec_sha256": "0c43b2b1081803d606a37c39a9e093e9a5484a29f556b57b751b2b8c304b7e3f",
+   "bit_exact": true,
+   "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+   "instructions": 3763316,
+   "ibus_bytes": 2843488,
+   "dbus_bytes": 964586,
+   "dma_bytes": 0,
+   "session_cycles": 7063696,
+   "ttft_cycles": 3841993,
+   "per_token_decode": 805369.0,
+   "pp_vs_V0": -1.6821,
+   "delta_instr": -227747,
+   "pads": "session wrapper attention +160 B head",
+   "pin_common_v1": {
+    "n_common": 144,
+    "n_equal": 144,
+    "excluded": [
+     {
+      "name": "rne_div",
+      "only_in": "control",
+      "note": "变体侧该符号不存在（被 rne15 改写/内联）；地址 0x2e84"
+     },
+     {
+      "name": "rne15",
+      "only_in": "variant",
+      "addr_hex": "0x2f24",
+      "note": "裸建 0x2e84；冻结件 0x2f24（+160 B 补偿压在它首行）"
+     },
+     {
+      "name": "$x<arch>",
+      "only_in": "both",
+      "note": "RISC-V 汇编映射符号，随 rne15 边界移动（0x2e84 / 0x2f24），不可寻址"
+     },
+     {
+      "name": "$d",
+      "only_in": "both",
+      "note": "字面池映射符号，地址多重集随函数内常量布局移动"
+     },
+     {
+      "name": "$x",
+      "only_in": "both",
+      "note": "映射符号，随填充移动"
+     }
+    ],
+    "verdict": "pass",
+    "caliber": "n_common 是本包 nm --defined-only 且 type in {T,t} 的口径；tester 全 symtab 口径为 唯名 287 / 真实 284，284/284 全等"
+   }
+  },
+  {
+   "build_id": "W2K",
+   "role": "variant",
+   "unit": "combo",
+   "control": "G2",
+   "rom_bytes": 46252,
+   "source_sha256": "a4c40c4ac9343387d82628f46f804a41cfdec2179d0753e49ec5479ab0c756f4",
+   "sim_rom_init_sha256": "ccc739ee142c3915c0746a3e98f7780bfbe5762dba495a002fb2e47572ba1348",
+   "symvec_sha256": "807b98b76bbd6bd4ef213e0d10d3dc87b61a488db9e4993d6e30d9e3215850a2",
+   "bit_exact": true,
+   "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+   "instructions": 3761444,
+   "ibus_bytes": 2843488,
+   "dbus_bytes": 964586,
+   "dma_bytes": 0,
+   "session_cycles": 7061768,
+   "ttft_cycles": 3840644,
+   "per_token_decode": 805224.25,
+   "pp_vs_V0": -1.7089,
+   "delta_instr": -227747,
+   "pads": "session wrapper attention +160 B head",
+   "pin_common_v1": {
+    "n_common": 144,
+    "n_equal": 144,
+    "excluded": [
+     {
+      "name": "rne_div",
+      "only_in": "control",
+      "note": "变体侧该符号不存在（被 rne15 改写/内联）；地址 0x2e84"
+     },
+     {
+      "name": "rne15",
+      "only_in": "variant",
+      "addr_hex": "0x2f24",
+      "note": "裸建 0x2e84；冻结件 0x2f24（+160 B 补偿压在它首行）"
+     },
+     {
+      "name": "$x<arch>",
+      "only_in": "both",
+      "note": "RISC-V 汇编映射符号，随 rne15 边界移动（0x2e84 / 0x2f24），不可寻址"
+     },
+     {
+      "name": "$d",
+      "only_in": "both",
+      "note": "字面池映射符号，地址多重集随函数内常量布局移动"
+     },
+     {
+      "name": "$x",
+      "only_in": "both",
+      "note": "映射符号，随填充移动"
+     }
+    ],
+    "verdict": "pass",
+    "caliber": "n_common 是本包 nm --defined-only 且 type in {T,t} 的口径；tester 全 symtab 口径为 唯名 287 / 真实 284，284/284 全等"
+   }
+  },
+  {
+   "build_id": "W3K",
+   "role": "variant",
+   "unit": "combo",
+   "control": "G3",
+   "rom_bytes": 46252,
+   "source_sha256": "df7074fbcb83dc9c00b4dd2244e9d9000adbac83a90a1143e62c874d8fa4b1ba",
+   "sim_rom_init_sha256": "fedbc96b55951604cc3d9730bd9cdd1ab27699d60d609a68addc43823d0c07f1",
+   "symvec_sha256": "73cbe93970c3b7315c45e815953bb7c54c43f5c86164eb1197a6e796ab28585a",
+   "bit_exact": true,
+   "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+   "instructions": 3761324,
+   "ibus_bytes": 2751264,
+   "dbus_bytes": 964586,
+   "dma_bytes": 0,
+   "session_cycles": 7003029,
+   "ttft_cycles": 3804930,
+   "per_token_decode": 799468.0,
+   "pp_vs_V0": -2.5265,
+   "delta_instr": -227747,
+   "pads": "session wrapper attention +160 B head",
+   "pin_common_v1": {
+    "n_common": 144,
+    "n_equal": 144,
+    "excluded": [
+     {
+      "name": "rne_div",
+      "only_in": "control",
+      "note": "变体侧该符号不存在（被 rne15 改写/内联）；地址 0x2e84"
+     },
+     {
+      "name": "rne15",
+      "only_in": "variant",
+      "addr_hex": "0x2f24",
+      "note": "裸建 0x2e84；冻结件 0x2f24（+160 B 补偿压在它首行）"
+     },
+     {
+      "name": "$x<arch>",
+      "only_in": "both",
+      "note": "RISC-V 汇编映射符号，随 rne15 边界移动（0x2e84 / 0x2f24），不可寻址"
+     },
+     {
+      "name": "$d",
+      "only_in": "both",
+      "note": "字面池映射符号，地址多重集随函数内常量布局移动"
+     },
+     {
+      "name": "$x",
+      "only_in": "both",
+      "note": "映射符号，随填充移动"
+     }
+    ],
+    "verdict": "pass",
+    "caliber": "n_common 是本包 nm --defined-only 且 type in {T,t} 的口径；tester 全 symtab 口径为 唯名 287 / 真实 284，284/284 全等"
+   }
+  }
+ ],
+ "runs": {
+  "ids": [
+   "G1",
+   "G2",
+   "G3",
+   "W1R",
+   "W2R",
+   "W1K",
+   "W2K",
+   "W3K"
+  ],
+  "pgrep_pre": 0,
+  "pgrep_post": 0,
+  "readmem_missing": 0,
+  "wall_seconds": [
+   22,
+   20,
+   20,
+   22,
+   21,
+   20,
+   21,
+   21
+  ],
+  "single_instance": true
+ },
+ "pairs": {
+  "file": "S2/B/pairs.csv",
+  "rows": 19,
+  "a_rows": 11,
+  "control_rows": 3,
+  "new_rows": 5
+ },
+ "verdicts": {
+  "stride": {
+   "m_pp": 1.7335,
+   "spread_pp": 0.0066,
+   "sigma_th_pp": 0.0066,
+   "deltas": [
+    1.7295,
+    1.7335,
+    1.7345,
+    1.7361,
+    1.7317
+   ],
+   "delta_hist_pp": 2.47,
+   "verdict": "仍成立",
+   "magnitude": "量级改变"
+  },
+  "rne15": {
+   "m_pp": 2.7933,
+   "spread_pp": 0.0012,
+   "sigma_th_pp": 0.0066,
+   "deltas": [
+    2.7927,
+    2.7939
+   ],
+   "delta_hist_pp": 1.189,
+   "verdict": "仍成立",
+   "magnitude": "量级改变"
+  },
+  "combo": {
+   "m_pp": 4.5235,
+   "spread_pp": 0.0016,
+   "sigma_th_pp": 0.0066,
+   "deltas": [
+    4.5226,
+    4.5242,
+    4.5235
+   ],
+   "delta_hist_pp": 5.826,
+   "verdict": "仍成立",
+   "magnitude": "量级改变"
+  }
+ },
+ "algebra": {
+  "ub_arith_pp": 4.5308,
+  "ub_formula": "max_c Delta_gain(combo) + sigma_th(combo)",
+  "layout_size_part_pp": 1.3035,
+  "decomposition": "5.827 = 1.3035 (layout/size) + 4.5235 (arithmetic, <= UB 4.5308)",
+  "assumptions": [
+   "H1 等大+公共符号地址全等使布局在配对内抵消（r2 实测 144/144，无条件）",
+   "H2 三个锚点覆盖布局分布主体（未覆盖 A 的 C4/C5）",
+   "H3 算术改写不改数据流（bit-exact 8/8）",
+   "H4 算术效应可加（stride+rne15 = 4.5268 vs combo 4.5235，差 0.0033，cross-T 112B）"
+  ],
+  "refutation": "任一上下文 |Delta_gain(combo)-median| > 1.0 pp -> UB 失效改报区间；实测最大 0.0009 pp，未触发",
+  "rewrite_trigger": "median Delta_gain(combo) = 4.5235 >= 1.0 pp -> S1 的算术贡献=0.000% 不成立，4.486+1.341 整体重写",
+  "execution_offset_pp": 0.002
+ },
+ "family": {
+  "sd_base_pp_sameT": 0.4799,
+  "sd_cand_pp_sameT": 0.48,
+  "abs_diff_sameT": 0.0001,
+  "H_dist": "成立",
+  "sd_base_pp_crossT": 0.859,
+  "abs_diff_crossT": 0.379,
+  "pure_translation_max_dev_pp": 0.0009,
+  "pure_translation": "纯平移"
+ },
+ "footprint_bytes": {
+  "delivery_bytes_excl_test": 290862,
+  "delivery_bytes_total": 290862,
+  "files": 69,
+  "S2_total_bytes": 1104919,
+  "work_root_bytes": 11747059406,
+  "encoding": "bytes = sum of file sizes (os.path.getsize)；excl_test 与 total 两栏都写"
+ },
+ "does_not_claim": [
+  "本包不产生收益、不出候选、不写收据",
+  "UB_arith_pp 是上界不是已得收益",
+  "只测一个输入（V0 的 prompt/session）",
+  "stride 用 A 的 T=46,140 对（cross-T，差 112 B），未重跑",
+  "填充在被调用函数内会执行；残余偏移 65 条 ≈ 0.002 pp 已登记"
+ ],
+ "checks": {
+  "pin_common_v1_5_of_5": true,
+  "bit_exact_8_of_8": true,
+  "rom_bytes_46252_8_of_8": true,
+  "pgrep_before_after_zero": true,
+  "readmem_missing_zero": true,
+  "sha_before_after_identical": true,
+  "S2_under_20MiB": true,
+  "no_sv_v_change": true,
+  "single_instance": true
+ },
+ "doc_revision": {
+  "round": 3,
+  "supersedes_round": 2,
+  "why": "tester round-2 判 F8 / S2 两处 FAIL，均为解释/标签级；数值一个未改",
+  "changed_fields": [
+   "round",
+   "doc_revision",
+   "builds[].pin_common_v1.excluded",
+   "builds[].pin_common_v1.caliber"
+  ],
+  "measurements_unchanged": true,
+  "corrections": {
+   "F8": "r1 的 rne15 体内填充是 48 B / 12 nop（6,792 条，与 dInstr 差 -6,772 吻合），不是 160 B / 40 nop；1.4844 pp 跳变的主因是 r1 的 quantize 位移（-112/-136 B）而非填充；详见 verdicts.md §3",
+   "S2": "4.5235 改称「代码改写贡献（少执行指令 + 少取指字节）」；对内 Delta_ibus = -56,960 B x 8.2506 pp/MB = -0.4700 pp 取指分量；UB 4.5308 标签改为「代码改写贡献的上界」",
+   "D3": "公共符号计数：本包 T/t 过滤口径 144；tester 全 symtab 口径 唯名 287 / 真实 284，284/284 地址全等",
+   "D4": "rne15 地址 0x2e84 -> 0x2f24（= 0x2e84 + 160 B 填充）",
+   "D8": "补充 3 个 RISC-V 映射符号（$x<arch> / $d / $x）进排除集"
+  }
+ }
+}

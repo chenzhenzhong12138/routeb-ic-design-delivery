@@ -1,0 +1,173 @@
+{
+ "schema_version": 1,
+ "task_id": "S6-B",
+ "role": "implementer",
+ "run": "2026-11-23T111836Z-t11-s6",
+ "generated": "2026-11-23T20:22:00+08:00",
+ "status": "stopped",
+ "stop_code": "SC5_PIN_INFEASIBLE",
+ "workroot": "D:/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付",
+ "work_root": "D:/RouteB-work/T11-20261121-S6/b",
+ "T": 46524,
+ "T_changed": false,
+ "T_attempts": 0,
+ "builds": {
+  "C0": {
+   "member": "parent_bare",
+   "src": "src/combo_nano.c",
+   "src_sha256": "b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b",
+   "pad": null,
+   "rom_bytes": 45996,
+   "bios_sha256": "026855f44d763dc68b8db1af2666a915f9da50cdc6d4427844bad39a1909f248",
+   "init_sha256": "0deae0f18130690f2fa2db266c2038e515a97ea7b77c1ec1af094f974959ebbf",
+   "build_s": 20
+  },
+  "B0": {
+   "member": "v6_bare",
+   "src": "src/V6_nano.c",
+   "src_sha256": "e5ddcad12a7e65d202f375c694b83855054cd16ccb98b6f296993780fbc91fbb",
+   "pad": null,
+   "rom_bytes": 46524,
+   "bios_sha256": "56bf297210ab64a1ebdc3299d4661b089a44f29781bbdd1aef2999914f5ef2fd",
+   "init_sha256": "431eaf5ceeab3aa8822ee403760adf7fa5e2e1b1965255c4a689f4179f2cb983",
+   "build_s": 16.3
+  },
+  "Cp": {
+   "member": "parent_padded",
+   "src": "src/combo_nano_pad_h92_t40.c",
+   "src_sha256": "99535f5e60057c38d0031bf71242e976a5a3c4fb151f7c8151507bdd33c27920",
+   "pad": {
+    "head_words": 92,
+    "head_bytes": 368,
+    "tail_words": 40,
+    "tail_bytes": 160,
+    "tail_landing": "before final `return 0;` inside the function body (dead-code-safe; executed)"
+   },
+   "rom_bytes": 46524,
+   "bios_sha256": "27a42d83946cdc36627c074eb0c2e613b654f45a737f4371fdbab75cb8b88ba1",
+   "init_sha256": "58ea1acd51ea4fc5f1a06631d62ff462b73d80451cfbec8ba437346a32c364f7",
+   "build_s": 245.3
+  }
+ },
+ "padding_build_attempts": 1,
+ "padding_build_budget": 3,
+ "identity_check": {
+  "parent_bare_bytes": 45996,
+  "parent_expected": 45996,
+  "parent_bios_sha256": "026855f44d763dc68b8db1af2666a915f9da50cdc6d4427844bad39a1909f248",
+  "parent_expected_sha256_prefix": "026855f4",
+  "v6_bare_bytes": 46524,
+  "v6_expected": 46524,
+  "v6_bios_sha256": "56bf297210ab64a1ebdc3299d4661b089a44f29781bbdd1aef2999914f5ef2fd",
+  "v6_expected_sha256_prefix": "56bf2972",
+  "match": true
+ },
+ "pin": {
+  "verdict": "PIN_INFEASIBLE",
+  "pp": {
+   "P1.1": {
+    "expected": 46524,
+    "actual": 46524,
+    "verdict": "PASS"
+   },
+   "P1.2": {
+    "common_text_symbol_instances": 134,
+    "exclude_expert": 133,
+    "ok": 131,
+    "bad": [
+     "mini_native_scalar_attention.part.0(+1076)",
+     "mini_native_scalar_attention(+1076)"
+    ],
+    "verdict": "FAIL"
+   },
+   "P1.3a": {
+    "expected_addr": 14024,
+    "actual_addr": 12872,
+    "verdict": "FAIL"
+   },
+   "P1.3b": {
+    "expected_end": 14732,
+    "actual_end": 13580,
+    "verdict": "FAIL"
+   },
+   "P1.3c": {
+    "expected_size_delta": 368,
+    "actual_size_delta": 368,
+    "verdict": "PASS"
+   },
+   "P1.4a": {
+    "verdict": "FAIL",
+    "reason": "prologue (15 insns / 60 B) precedes the 92-word nop block; nops live at 0x3114..0x3284"
+   },
+   "P1.4b": {
+    "verdict": "FAIL",
+    "reason": "addr_cp+368 = 0x3248 falls inside the nop run (0x00000013), not the parent first instruction 0xf9010113"
+   },
+   "P1.5": {
+    "verdict": "NOT_RUN",
+    "reason": "SC5 stops before any Vsim run"
+   }
+  },
+  "required_head_pad_bytes": 1520,
+  "required_head_pad_words": 380,
+  "budget_bytes": 528,
+  "shortfall_bytes": 992,
+  "root_cause": "parent bare expert sits at 0x30d8 (not 0x3558 as the plan predicted); 0x3558 is V6's bf16_scaled.part.0. Function ORDER differs: parent = expert -> attention.part.0 -> attention; V6 = attention.part.0 -> attention -> bf16_scaled.part.0 -> expert.",
+  "infeasibility_proofs": [
+   "R1 budget: 1520 > 528, and 45996+1520+160=47676 != T",
+   "R2 order: attention.part.0 needs -548 while expert needs +1520; nop inserts can only push forward",
+   "R3 prologue: asm-in-body cannot precede the prologue, so [start,start+head_pad) can never be all nops",
+   "R4 tail already correct: 129 symbols from matmul onward are 0/0"
+  ]
+ },
+ "runs": {
+  "planned": 6,
+  "executed": 0,
+  "reasons": "SC5",
+  "pgrep_before": "n/a",
+  "pgrep_after": "n/a",
+  "roms_generated": 0
+ },
+ "deltas": {
+  "per_question": {
+   "q0": null,
+   "q03": null,
+   "q08": null
+  },
+  "delta_pp": null,
+  "known_offset_main_pp": {
+   "q0": 0.1433,
+   "q03": 0.1433,
+   "q08": 0.2095
+  },
+  "delta_adjusted_pp": null,
+  "cumulative_pp": null,
+  "F3a": null,
+  "F3b": null,
+  "crossed": null,
+  "note": "not measured: no paired run happened; known_offset_main is the pre-registered plan constant, not a measurement"
+ },
+ "metrics": {
+  "session": null,
+  "ttft": null,
+  "per_token_decode": null,
+  "note": "no console; 三指标 not computed"
+ },
+ "attribution": {
+  "verdict": "unlocated",
+  "reason": "no paired run, no console, no Δinstr/Δibus/Δdbus/Δop3; shape-vs-arithmetic cannot be separated without them"
+ },
+ "evidence": [
+  "bare.csv",
+  "pin.csv",
+  "symbols-diff.csv",
+  "pad-scheme.md",
+  "pairs.csv",
+  "per-question.csv",
+  "mechanism.md",
+  "side-effects.md",
+  "build-commands.md",
+  "candidate/manifest.json",
+  "candidate/notes.md"
+ ]
+}

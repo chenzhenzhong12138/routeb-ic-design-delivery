@@ -1,0 +1,18 @@
+item,my_value,expected_or_B_record,verdict
+baseline_src,3d45d0a4587ebcc0489f97835dd874781648d9c4561bbe0e044ad8e197cbd1e6/10684,identity.csv baseline 行,MATCH
+baseline_vsim,aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf/11848488,identity.csv baseline 行(11,848,488 B),MATCH
+C0_src,b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b/11195,identity.csv C0 行,MATCH
+V5_src,1f8ade4eadbb6009c466a695760062801c0de76627d696b760fcc12423883512/11721,identity.csv V5 行,MATCH
+q00_session,4629536,4629536,0
+q00_ttft,2538186,2538186,0
+q00_decode,697040.666667,697040.666667,0
+q03_session,7419025,7419025,0
+q03_ttft,2921362,2921362,0
+q03_decode,749572.500000,749572.500000,0
+q11_session,5821936,5821936,0
+q11_ttft,2916162,2916162,0
+q11_decode,726386.500000,726386.500000,0
+q00_console_log_sha,06d47800043e1ba1f6d8da0a047709e60b672aba4009401edcf96ce7f8e644f3,parent12.json cases[00].runs0.console_sha256+s1-recompute console_sha,MATCH
+q03_console_log_sha,2e4f8b866f41f2655dfb751fc08ae0b03896569218051cb3a5ca112108f97bb7,parent12.json+s1-recompute,MATCH
+q11_console_log_sha,14639768a121b44b93400ea800332969e54304380eac17be376bd1658caf9713,parent12.json+s1-recompute,MATCH
+phrase_scan,11 hits all historical-record or correction,none current-asserting missing Vsim/missing console channel,PASS

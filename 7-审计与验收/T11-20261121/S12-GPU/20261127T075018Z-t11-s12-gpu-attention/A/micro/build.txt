@@ -1,0 +1,9 @@
+S12G-A A/micro build.txt（2026-11-27T16:21:39+08:00）
+源码：A/micro/micro_s12a.cu  sha256 25b32dcf6b5e5e162fe1da777cbc8b17fa147fe3548128bcceec3aeb1c581020  25,958 B
+二进制：bin/micro_s12a  sha256 0903c4df41312d6d7a052a511e7cbf97f703a79674e028c9cc24672809000e64  80,024 B
+构建 rc=0（脚本 A/scripts/s12a_build.sh，日志 A/micro/build.log）
+命令逐字取 S11 B/build.csv 第 8 列（name=cand_q06），只换源码名/输出名：
+/home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/bin/cucc -O2 -ffp-contract=off -fno-fast-math -fno-builtin -fno-builtin-abs -fno-builtin-labs -std=c++17 -DVX_CFG_NUM_CORES=1 -DVX_CFG_NUM_WARPS=2 -DVX_CFG_NUM_THREADS=4 -DVX_CFG_FPU_TYPE=STD --offload-pointer-width=32 --hip-path=/home/czz/t11s9gpu-20261125T195013Z/tools/chipstar -L/home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/lib -Wl,-rpath,/home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/lib -Wl,-rpath-link,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/sw/runtime -Wl,-rpath-link,/home/czz/t11s9gpu-20261125T195013Z/tools/pocl/lib -Wl,-rpath-link,/home/czz/t11s9gpu-20261125T195013Z/tools/llvm-vortex/lib -O2 -I. micro_s12a.cu -o micro_s12a -L/home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu -l:libOpenCL.so.1 -lpthread
+环境：HIP_CLANG_PATH=$ROOT/shim/llvm/bin、LD_LIBRARY_PATH=$ROOT/tools/llvm-vortex/lib:$OCLDIR（逐字沿用 S11 B/scripts/s11b_build.sh L18–20）
+候选两件（本轮只编译、不跑整题）：cand_q02_s12 rc=0 sha d4336ea45d726793d2e57531d49a90d19a9c4c7e2be9137904a93f03d0216c1e 154,128 B；
+cand_q06_s12 rc=0 sha 024ba3f769c1fad68777a5a60d791b7c4f984f3d8767e4d5ada5db047a885cf2 154,128 B。

@@ -1,0 +1,16 @@
+arm=port1_q02_libs
+tag=port1_q02_libs
+q=02
+bin=/mnt/d/RouteB-work/T11-S10-GPU-20261126T025123Z-t11-s10-gpu/gpu/bin/port1_q02
+note=同一二进制（不重建），仅加 LD_DEBUG=libs
+img=/home/czz/t10/img/q02/image.bin
+start=2026-11-26T11:43:07+08:00
+pid=32638
+ps_cmd=ps -eo pid,etimes,args | grep -E '(^|/)(port1_q[0-9]+|port2_q[0-9]+|port_q[0-9]+|attr3_q[0-9]+|probe_[A-Za-z0-9_]+)( |$)|(^|/)native_nano( |$)' | grep -v grep
+--- ps-during 2026-11-26T11:43:11+08:00 ---
+  32638       4 /usr/bin/time -f %e -o hosttime.txt timeout 1800 /mnt/d/RouteB-work/T11-S10-GPU-20261126T025123Z-t11-s10-gpu/gpu/bin/port1_q02 /home/czz/t10/img/q02/image.bin
+  32639       3 timeout 1800 /mnt/d/RouteB-work/T11-S10-GPU-20261126T025123Z-t11-s10-gpu/gpu/bin/port1_q02 /home/czz/t10/img/q02/image.bin
+  32640       3 /mnt/d/RouteB-work/T11-S10-GPU-20261126T025123Z-t11-s10-gpu/gpu/bin/port1_q02 /home/czz/t10/img/q02/image.bin
+end=2026-11-26T11:43:56+08:00
+rc=0
+--- ps-after 2026-11-26T11:43:56+08:00 ---

@@ -1,0 +1,14 @@
+tag=micro_s12a
+bin=/mnt/d/RouteB-work/T11-S12-GPU-20261127T075018Z-t11-s12-gpu-attention/bin/micro_s12a
+img=-
+bin_sha256=0903c4df41312d6d7a052a511e7cbf97f703a79674e028c9cc24672809000e64
+start=2026-11-27T16:21:43+08:00
+=== ps-before:micro_s12a 2026-11-27T16:21:43+08:00 ===
+    314       7 bash /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S12-GPU/20261127T075018Z-t11-s12-gpu-attention/A/scripts/s12a_stage2.sh
+    478       0 bash /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S12-GPU/20261127T075018Z-t11-s12-gpu-attention/A/scripts/s12a_run.sh micro_s12a /mnt/d/RouteB-work/T11-S12-GPU-20261127T075018Z-t11-s12-gpu-attention/bin/micro_s12a -
+launcher_pid=492
+end=2026-11-27T16:25:49+08:00
+rc=0
+=== ps-after:micro_s12a 2026-11-27T16:25:49+08:00 ===
+    314     253 bash /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S12-GPU/20261127T075018Z-t11-s12-gpu-attention/A/scripts/s12a_stage2.sh
+    478     246 bash /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S12-GPU/20261127T075018Z-t11-s12-gpu-attention/A/scripts/s12a_run.sh micro_s12a /mnt/d/RouteB-work/T11-S12-GPU-20261127T075018Z-t11-s12-gpu-attention/bin/micro_s12a -

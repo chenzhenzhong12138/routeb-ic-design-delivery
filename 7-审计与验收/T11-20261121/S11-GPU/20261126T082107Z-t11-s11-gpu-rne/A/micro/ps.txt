@@ -1,0 +1,34 @@
+=== before:micro_s11a 2026-11-26T16:37:46+08:00 ===
+    311       1 bash -c bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11a_run.sh micro_s11a /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/micro_s11a 2>&1; echo RUN_EXIT=\True
+    395       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11a_run.sh micro_s11a /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/micro_s11a
+    409       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11a_run.sh micro_s11a /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/micro_s11a
+=== after:micro_s11a 2026-11-26T16:37:48+08:00 ===
+    311       3 bash -c bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11a_run.sh micro_s11a /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/micro_s11a 2>&1; echo RUN_EXIT=\True
+    395       2 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11a_run.sh micro_s11a /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/micro_s11a
+    435       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11a_run.sh micro_s11a /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/micro_s11a
+=== before:micro_s11a 2026-11-26T16:38:15+08:00 ===
+    535       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11a_run.sh micro_s11a /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/micro_s11a
+    550       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11a_run.sh micro_s11a /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/micro_s11a
+=== after:micro_s11a 2026-11-26T16:38:17+08:00 ===
+    535       2 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11a_run.sh micro_s11a /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/micro_s11a
+    576       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11a_run.sh micro_s11a /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/micro_s11a
+=== before:micro_s11a 2026-11-26T16:39:16+08:00 ===
+    470       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11a_run.sh micro_s11a /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/micro_s11a
+    485       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11a_run.sh micro_s11a /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/micro_s11a
+=== after:micro_s11a 2026-11-26T16:39:18+08:00 ===
+    470       2 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11a_run.sh micro_s11a /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/micro_s11a
+    511       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11a_run.sh micro_s11a /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/micro_s11a
+=== before:micro_s11a 2026-11-26T16:40:08+08:00 ===
+    476       0 bash scripts/s11a_run.sh micro_s11a D:BaiduNetdiskDownload集成电路设计与分析-RouteB交付/bin/micro_s11a
+    491       0 bash scripts/s11a_run.sh micro_s11a D:BaiduNetdiskDownload集成电路设计与分析-RouteB交付/bin/micro_s11a
+=== after:micro_s11a 2026-11-26T16:40:08+08:00 ===
+    476       1 bash scripts/s11a_run.sh micro_s11a D:BaiduNetdiskDownload集成电路设计与分析-RouteB交付/bin/micro_s11a
+    505       0 bash scripts/s11a_run.sh micro_s11a D:BaiduNetdiskDownload集成电路设计与分析-RouteB交付/bin/micro_s11a
+=== before:micro_s11a 2026-11-26T16:40:18+08:00 ===
+    525       0 bash -c bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11a_run.sh micro_s11a /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/micro_s11a 2>&1 | tail -50
+    526       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11a_run.sh micro_s11a /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/micro_s11a
+    541       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11a_run.sh micro_s11a /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/micro_s11a
+=== after:micro_s11a 2026-11-26T16:40:59+08:00 ===
+    525      41 bash -c bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11a_run.sh micro_s11a /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/micro_s11a 2>&1 | tail -50
+    526      41 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11a_run.sh micro_s11a /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/micro_s11a
+    598       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11a_run.sh micro_s11a /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/micro_s11a

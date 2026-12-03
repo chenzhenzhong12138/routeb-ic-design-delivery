@@ -1,0 +1,20 @@
+--- a/cand_q02_s12.cu
++++ b/cand_q02_s12.cu
+@@ -369,8 +369,15 @@
+             } else {
+                 int32_t next=maximum>score ? maximum : score;
+                 int32_t old=course_exp_neg_q15(maximum-next), added=course_exp_neg_q15(score-next);
+-                denominator=(int32_t)rne_div((int64_t)denominator*old,32768)+added;
+-                for(unsigned j=0;j<8;++j) numerator[j]=rne_div(numerator[j]*old,32768)+(int32_t)keys[token*12+j]*added;
++                if(old==32768) {
++                    // 定点合同：除数恰为 2^15 时 RNE 商恒等于被除数（余数恒 0，不进位），
++                    // 故本步两项重标整段省掉；added 与 keys*added 与原子式逐项同值。
++                    denominator+=added;
++                    for(unsigned j=0;j<8;++j) numerator[j]+=(int32_t)keys[token*12+j]*added;
++                } else {
++                    denominator=(int32_t)rne_div((int64_t)denominator*old,32768)+added;
++                    for(unsigned j=0;j<8;++j) numerator[j]=rne_div(numerator[j]*old,32768)+(int32_t)keys[token*12+j]*added;
++                }
+                 maximum=next;
+             }
+         }

@@ -1,0 +1,59 @@
+# S12G-B 8 次运行串行时间线（launch.txt 原文摘取）
+# lock: LOCK_ACQUIRED 2026-11-27T17:10:21+08:00 pid=511
+arm,start,end,bin_sha256,img_sha256,rc
+ctrl_q02,2026-11-27T17:10:22+08:00,2026-11-27T17:11:00+08:00,6ce0a79c12a7abaed7187a8f7d84b411446481fab2320a19e3958af3fccaf3e0,916941cb2e26280e30be46a82e9769bdd68fa7a44d641171ee16af2da3b34fda,0
+cand_q02,2026-11-27T17:11:01+08:00,2026-11-27T17:11:38+08:00,d4336ea45d726793d2e57531d49a90d19a9c4c7e2be9137904a93f03d0216c1e,916941cb2e26280e30be46a82e9769bdd68fa7a44d641171ee16af2da3b34fda,0
+ctrl_q02/rep2,2026-11-27T17:11:39+08:00,2026-11-27T17:12:17+08:00,6ce0a79c12a7abaed7187a8f7d84b411446481fab2320a19e3958af3fccaf3e0,916941cb2e26280e30be46a82e9769bdd68fa7a44d641171ee16af2da3b34fda,0
+cand_q02/rep2,2026-11-27T17:12:18+08:00,2026-11-27T17:12:56+08:00,d4336ea45d726793d2e57531d49a90d19a9c4c7e2be9137904a93f03d0216c1e,916941cb2e26280e30be46a82e9769bdd68fa7a44d641171ee16af2da3b34fda,0
+ctrl_q06,2026-11-27T17:12:57+08:00,2026-11-27T17:15:02+08:00,98645b03a63ff1ef719c0b5150de001e78177e825da3f74872f4367625b1aa47,94d7434739bf16bc8c4e488804e5a92cc6a90a1bbf3dfcb2f57e79c2a7976d96,0
+cand_q06,2026-11-27T17:15:03+08:00,2026-11-27T17:17:03+08:00,024ba3f769c1fad68777a5a60d791b7c4f984f3d8767e4d5ada5db047a885cf2,94d7434739bf16bc8c4e488804e5a92cc6a90a1bbf3dfcb2f57e79c2a7976d96,0
+ctrl_q06/rep2,2026-11-27T17:17:03+08:00,2026-11-27T17:19:10+08:00,98645b03a63ff1ef719c0b5150de001e78177e825da3f74872f4367625b1aa47,94d7434739bf16bc8c4e488804e5a92cc6a90a1bbf3dfcb2f57e79c2a7976d96,0
+cand_q06/rep2,2026-11-27T17:19:11+08:00,2026-11-27T17:21:11+08:00,024ba3f769c1fad68777a5a60d791b7c4f984f3d8767e4d5ada5db047a885cf2,94d7434739bf16bc8c4e488804e5a92cc6a90a1bbf3dfcb2f57e79c2a7976d96,0
+
+# 首条设备运行窗口内 maps 命中（E7）：
+-- ctrl_q02 --
+=== MAPS_HIT 2026-11-27T17:10:23+08:00 pid=533 etimes=1 ===
+7b2152f77000-7b2152fbd000 r--p 00000000 00:47 2814749767292707           /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/librtlsim.so
+7b2152fbd000-7b2153118000 r-xp 00046000 00:47 2814749767292707           /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/librtlsim.so
+-- cand_q02 --
+=== MAPS_HIT 2026-11-27T17:11:02+08:00 pid=621 etimes=1 ===
+7ef3b745f000-7ef3b74a5000 r--p 00000000 00:47 2814749767292707           /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/librtlsim.so
+7ef3b74a5000-7ef3b7600000 r-xp 00046000 00:47 2814749767292707           /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/librtlsim.so
+-- ctrl_q06 --
+=== MAPS_HIT 2026-11-27T17:12:58+08:00 pid=902 etimes=1 ===
+7b0d9c65f000-7b0d9c6a5000 r--p 00000000 00:47 2814749767292707           /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/librtlsim.so
+7b0d9c6a5000-7b0d9c800000 r-xp 00046000 00:47 2814749767292707           /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/librtlsim.so
+-- cand_q06 --
+=== MAPS_HIT 2026-11-27T17:15:04+08:00 pid=985 etimes=1 ===
+79f75e377000-79f75e3bd000 r--p 00000000 00:47 2814749767292707           /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/librtlsim.so
+79f75e3bd000-79f75e518000 r-xp 00046000 00:47 2814749767292707           /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/librtlsim.so
+
+# 每次运行首尾 ps 采样（PATS 命中行）
+-- ctrl_q02 --
+tag=ctrl_q02 q=02 bin=/mnt/d/RouteB-work/T11-S12-GPU-20261127T075018Z-t11-s12-gpu-attention/bin/b/ctrl_s12_q02
+=== ps-before:ctrl_q02 2026-11-27T17:10:22+08:00 ===
+=== ps-after:ctrl_q02 2026-11-27T17:11:00+08:00 ===
+-- cand_q02 --
+tag=cand_q02 q=02 bin=/mnt/d/RouteB-work/T11-S12-GPU-20261127T075018Z-t11-s12-gpu-attention/bin/b/cand_s12_q02
+=== ps-before:cand_q02 2026-11-27T17:11:01+08:00 ===
+=== ps-after:cand_q02 2026-11-27T17:11:38+08:00 ===
+-- ctrl_q06 --
+tag=ctrl_q06 q=06 bin=/mnt/d/RouteB-work/T11-S12-GPU-20261127T075018Z-t11-s12-gpu-attention/bin/b/ctrl_s12_q06
+=== ps-before:ctrl_q06 2026-11-27T17:12:57+08:00 ===
+=== ps-after:ctrl_q06 2026-11-27T17:15:02+08:00 ===
+-- cand_q06 --
+tag=cand_q06 q=06 bin=/mnt/d/RouteB-work/T11-S12-GPU-20261127T075018Z-t11-s12-gpu-attention/bin/b/cand_s12_q06
+=== ps-before:cand_q06 2026-11-27T17:15:03+08:00 ===
+=== ps-after:cand_q06 2026-11-27T17:17:03+08:00 ===
+# e6b: 脚本清单
+total 32
+-rwxrwxrwx 1 czz czz 8146 Nov 27 17:10 s12b_aggregate.py
+-rwxrwxrwx 1 czz czz  472 Nov 27 17:09 s12b_all.sh
+-rwxrwxrwx 1 czz czz 3473 Nov 27 17:11 s12b_build.sh
+-rwxrwxrwx 1 czz czz 2315 Nov 27 17:09 s12b_identity.sh
+-rwxrwxrwx 1 czz czz  788 Nov 27 17:24 s12b_postrun.sh
+-rwxrwxrwx 1 czz czz 6343 Nov 27 17:09 s12b_run.sh
+-rwxrwxrwx 1 czz czz 1592 Nov 27 17:25 s12b_timeline.sh
+# 证据文件数/字节
+77
+330585

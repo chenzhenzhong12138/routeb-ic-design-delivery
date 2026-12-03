@@ -1,0 +1,13 @@
+
+build/C0/software/bios/bios.elf:     file format elf32-littleriscv
+
+
+Disassembly of section .text:
+
+000030d8 <mini_native_scalar_expert>:
+    30d8:	f9010113          	addi	sp,sp,-112
+    30dc:	06912223          	sw	s1,100(sp)
+    30e0:	05312e23          	sw	s3,92(sp)
+    30e4:	06112623          	sw	ra,108(sp)
+    30e8:	00078993          	mv	s3,a5
+    30ec:	06812423          	sw	s0,104(sp)

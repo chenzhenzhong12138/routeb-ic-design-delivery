@@ -1,0 +1,47 @@
+--- a/src/V5_nano.c
++++ b/src/V6_nano.c
+@@ -30,6 +30,21 @@
+     if(r>0x4000u || (r==0x4000u && (q&1u))) ++q;
+     return n<0 ? -(int64_t)q : (int64_t)q;
+ }
++/* S4-B B1: down 段输出的整数 RNE 复算 (bf16 bits)。
++   值域: |acc| <= 16*127*127 = 258064 < 2^18, 故 int->fp32 精确;
++   现语义是 bf16_rne(fp32(acc*ds)), ds = C*2^E (C=24bit 有效位)。
++   本函数直接对精确乘积 acc*C 做 8 位有效位 RNE, 与上式逐位等价
++   (对本题镜像的两个 down scale 常量做全域穷举已验证, 见 equivalence-proof.md)。*/
++static uint16_t bf16_scaled(int32_t acc, uint32_t c, int e) {
++    if(!acc) return 0;
++    uint64_t u=(uint64_t)(acc<0 ? -(int64_t)acc : (int64_t)acc)*(uint64_t)c;
++    uint32_t uh=(uint32_t)(u>>32);
++    int d=(uh ? 64-__builtin_clz(uh) : 32-__builtin_clz((uint32_t)u))-8;
++    uint64_t q=u>>d, r=u&((UINT64_C(1)<<d)-1), h=UINT64_C(1)<<(d-1);
++    if(r>h || (r==h && (q&1))) ++q;
++    if(q==256) { q=128; ++d; }
++    return (uint16_t)((acc<0 ? 0x8000u : 0u) | ((uint32_t)(d+e+134)<<7) | (uint32_t)(q-128));
++}
+ static float quantize(const float *x, unsigned n, int8_t *out) {
+     float peak=0;
+     for(unsigned i=0;i<n;++i) { float a=x[i]<0 ? -x[i] : x[i]; if(a>peak) peak=a; }
+@@ -145,7 +160,10 @@
+     int8_t intermediate[16];
+     int32_t gate_acc[16], up_acc[16];
+     const int8_t *wg=m->weight[gate]+offset, *wu=m->weight[up]+offset, *wd=m->weight[down]+offset;
+-    const float gs=input_scale*m->scale[gate], us=input_scale*m->scale[up], ds=0x1p-6f*m->scale[down];
++    const float gs=input_scale*m->scale[gate], us=input_scale*m->scale[up];
++    union { float f; uint32_t u; } du; du.f=m->scale[down];
++    const uint32_t dc=0x800000u|(du.u&0x7fffffu);
++    const int de=(int)((du.u>>23)&0xffu)-156;   /* -127(偏置) -23(尾数) -6(0x1p-6f) */
+     for(unsigned jb=0;jb<16;jb+=2) {
+         int32_t a0=0,a1=0,b0=0,b1=0;
+         const int8_t *pg=wg+jb, *pu=wu+jb;
+@@ -171,8 +189,8 @@
+             c0+=hk*pd[0]; c1+=hk*pd[1];
+             pd+=16;
+         }
+-        out[jb]=course_bf16_rne_bits((float)c0*ds);
+-        out[jb+1]=course_bf16_rne_bits((float)c1*ds);
++        out[jb]=bf16_scaled(c0,dc,de);
++        out[jb+1]=bf16_scaled(c1,dc,de);
+     }
+     return 0;
+ }

@@ -1,0 +1,172 @@
+--- student-mini-v1-cpu-gpu/sources/software/student_mini_native_nano.c	2026-11-19 14:22:35.472608400 +0800
++++ "7-\345\256\241\350\256\241\344\270\216\351\252\214\346\224\266/T11-20261121/S1/T-C/instr/passB/student_mini_native_nano.c"	2026-11-21 18:00:22.036030800 +0800
+@@ -4,6 +4,7 @@
+ #include "include/student_mini_native_nano.h"
+ #include "include/operator_scalar.h"
+ #include <string.h>
++#include "tc_probe.h"
+ 
+ static float bf(uint16_t x) {
+     union { uint32_t u; float f; } v = {.u=(uint32_t)x << 16};
+@@ -24,6 +25,7 @@
+     return n<0 ? -(int64_t)q : (int64_t)q;
+ }
+ static float quantize(const float *x, unsigned n, int8_t *out) {
++    TC_E(14);
+     float peak=0;
+     for(unsigned i=0;i<n;++i) { float a=x[i]<0 ? -x[i] : x[i]; if(a>peak) peak=a; }
+     float s=peak ? clamp(peak/127.0f) : 1.0f;
+@@ -31,27 +33,33 @@
+         int32_t q=rne_float(x[i]/s);
+         out[i]=(int8_t)(q < -128 ? -128 : q > 127 ? 127 : q);
+     }
++    TC_X(14);
+     return s;
+ }
+ static void matmul(const mini_native_model *m, unsigned id, const float *x,
+                    unsigned in, unsigned out, unsigned transpose, float *y) {
+     int8_t a[16];
+     float s=quantize(x,in,a)*m->scale[id];
++    TC_E(tck_mm(id));
+     for(unsigned j=0;j<out;++j) {
+         int32_t acc=0;
+         for(unsigned k=0;k<in;++k)
+             acc+=(int32_t)a[k]*m->weight[id][transpose ? j*in+k : k*out+j];
+         y[j]=rounded((float)acc*s);
+     }
++    TC_X(tck_mm(id));
+ }
+ static void norm(const mini_native_model *m, unsigned id, const float *x, float *y) {
++    TC_E(12);
+     float sum=0;
+     for(unsigned j=0;j<16;++j) sum+=x[j]*x[j];
+     float target=sum/16.0f+0.000001f, root=target>1.0f ? target : 1.0f;
+     for(unsigned j=0;j<12;++j) root=0.5f*(root+target/root);
+     for(unsigned j=0;j<16;++j) y[j]=rounded((x[j]/root)*((float)m->weight[id][j]*m->scale[id]));
++    TC_X(12);
+ }
+ static void rope(float *x, unsigned position) {
++    TC_E(13);
+     for(unsigned pair=0;pair<2;++pair) {
+         float a=(float)position*(pair ? 0.01f : 1.0f);
+         while(a>3.14159265358979323846f) a-=6.28318530717958647692f;
+@@ -67,6 +75,7 @@
+         float even=x[2*pair], odd=x[2*pair+1];
+         x[2*pair]=rounded(even*c-odd*s); x[2*pair+1]=rounded(even*s+odd*c);
+     }
++    TC_X(13);
+ }
+ 
+ int mini_native_scalar_attention(void *user, unsigned prefill, unsigned rows,
+@@ -75,6 +84,7 @@
+     float value_scale, uint16_t *output) {
+     (void)user;
+     if(!rows || rows>length || length>32) return -1;
++    TC_E(prefill?18:19);
+     for(unsigned row=0;row<rows;++row) {
+         unsigned visible=length-rows+row+1, ids[32], count=visible;
+         int16_t scores[32];
+@@ -113,6 +123,7 @@
+             output[row*8+j]=course_bf16_rne_bits(((float)q/65536.0f)*value_scale);
+         }
+     }
++    TC_X(prefill?18:19);
+     return 0;
+ }
+ 
+@@ -120,6 +131,7 @@
+     float input_scale, const mini_native_model *m, uint16_t *out) {
+     (void)user;
+     if(expert>2) return -1;
++    TC_E(15+(int)expert);
+     unsigned gate=expert==2 ? MINI_SHARED_GATE : MINI_GATE;
+     unsigned up=expert==2 ? MINI_SHARED_UP : MINI_UP;
+     unsigned down=expert==2 ? MINI_SHARED_DOWN : MINI_DOWN;
+@@ -140,11 +152,13 @@
+         for(unsigned k=0;k<16;++k) acc+=(int32_t)intermediate[k]*m->weight[down][offset+k*16+j];
+         out[j]=course_bf16_rne_bits((float)acc*(0x1p-6f*m->scale[down]));
+     }
++    TC_X(15+(int)expert);
+     return 0;
+ }
+ 
+ int mini_native_generate(const mini_native_model *m, const uint32_t *prompt,
+     unsigned prompt_count, const mini_native_backend *backend, mini_native_result *result) {
++    TC_E(28);
+     if(!m || !prompt || !result || !prompt_count || prompt_count+12>32) return -1;
+     for(unsigned i=0;i<MINI_TENSOR_COUNT;++i)
+         if(!m->weight[i] || !(m->scale[i]>=0x1p-16f && m->scale[i]<=0x1p16f)) return -1;
+@@ -160,13 +174,21 @@
+     int8_t (*ki)[12]=result->workspace.ki, (*iki)[8]=result->workspace.iki;
+     int8_t (*qi)[12]=result->workspace.qi, (*iqi)[8]=result->workspace.iqi;
+     uint16_t (*attended)[8]=result->workspace.attended;
++    TC_X(28);
+     unsigned length=0;
++    TC_OUT_B();
+     for(unsigned step=0;step<12;++step) {
++        TC_E(20);
+         unsigned rows=step ? 1 : prompt_count, start=length;
+         length+=rows;
++        TC_X(20);
+         for(unsigned row=0;row<rows;++row) {
++            TC_E(20);
+             unsigned token=step ? result->tokens[step-1] : prompt[row];
++            TC_X(20);
++            TC_E(11);
+             for(unsigned j=0;j<16;++j) hidden[row][j]=rounded((float)m->weight[MINI_EMBEDDING][token*16+j]*m->scale[MINI_EMBEDDING]);
++            TC_X(11);
+             norm(m,MINI_ATTN_NORM,hidden[row],normalized[row]);
+             matmul(m,MINI_CKV,normalized[row],16,8,0,cache[start+row]);
+             matmul(m,MINI_KPE,normalized[row],16,4,0,cache[start+row]+8);
+@@ -181,25 +203,38 @@
+         float iks=quantize(&index_cache[0][0],length*8,&iki[0][0]);
+         float qs=quantize(&queries[0][0],rows*12,&qi[0][0]);
+         float iqs=quantize(&index_queries[0][0],rows*8,&iqi[0][0]);
++        TC_E(20);
+         float score=clamp((qs*ks)/3.4641016151377544f), index=clamp(iqs*iks);
++        TC_X(20);
+         if(attention(user,step==0,rows,length,&qi[0][0],&ki[0][0],&iqi[0][0],&iki[0][0],score,index,ks,&attended[0][0])) return -2;
++        TC_E(20);
+         if(step) ++result->p2_calls; else ++result->p1_calls;
++        TC_X(20);
+         for(unsigned row=0;row<rows;++row) {
+             float value[8], projected[16], router[2]; int8_t activation[16]; uint16_t routed[16], shared[16];
++            TC_E(20);
+             for(unsigned j=0;j<8;++j) value[j]=bf(attended[row][j]);
++            TC_X(20);
+             matmul(m,MINI_ATTN_OUT,value,8,16,0,projected);
++            TC_E(20);
+             for(unsigned j=0;j<16;++j) hidden[row][j]=rounded(hidden[row][j]+projected[j]);
++            TC_X(20);
+             norm(m,MINI_MOE_NORM,hidden[row],normalized[row]);
+             matmul(m,MINI_ROUTER,normalized[row],16,2,0,router);
++        TC_E(7);
+             unsigned expert=router[1]>router[0] ? 1 : 0;
++        TC_X(7);
+             float s=quantize(normalized[row],16,activation);
+             if(expert_fn(user,expert,activation,s,m,routed) || expert_fn(user,2,activation,s,m,shared)) return -3;
+             result->p3_calls+=2;
++            TC_E(20);
+             for(unsigned j=0;j<16;++j) hidden[row][j]=rounded(hidden[row][j]+(bf(routed[j])+bf(shared[j])));
++            TC_X(20);
+         }
+         float final[16], logits[256];
+         norm(m,MINI_FINAL_NORM,hidden[rows-1],final);
+         matmul(m,MINI_LM_HEAD,final,16,256,1,logits);
++        TC_E(10);
+         unsigned best=0;
+         for(unsigned j=0;j<16;++j) result->final_hidden[step][j]=course_bf16_rne_bits(final[j]);
+         for(unsigned j=0;j<256;++j) {
+@@ -207,8 +242,12 @@
+             if(logits[j]>logits[best]) best=j;
+         }
+         result->tokens[result->count++]=best;
++        TC_X(10);
++        TC_E(20);
+         if(backend && backend->step_complete) backend->step_complete(user,step,best);
++        TC_X(20);
+         if(best==4) break;
+     }
++    TC_OUT_E(); TC_E(27); tc_dump(); TC_X(27); printf("PROBE_TC4 dump=%lu outer=%lu\n",(unsigned long)tc_cnt[27],(unsigned long)tc_outer);
+     return 0;
+ }

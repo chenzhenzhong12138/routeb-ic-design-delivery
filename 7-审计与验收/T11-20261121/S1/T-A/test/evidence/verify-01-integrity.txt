@@ -1,0 +1,34 @@
+# S1-T-A tester · 证据 01 · 完整性与侧写（2026-11-21T16:35+08:00 实测）
+
+## A. 冻结清单三件 SHA-256（tester 自算 vs manifest）
+e4b761a5f10809c694a5cd72a113846b54f70f8edd8a0bdfc181910b53568fd0  24204  2026-11-21T16:33:56  7-审计与验收\T11-20261121\S1\T-A\COUNTER-AUDIT.md
+d9df719b12b92536cb2fb7a3480e5f53da1289d01ce64c406c5176fc3f337e04   1722  2026-11-21T16:32:07  7-审计与验收\T11-20261121\S1\T-A\counter-sites.csv
+8123112698aa7f2e26901eba9f965d5a0f2812dd4acd7eddccd8ff40f12eb73a   2916  2026-11-21T16:32:07  7-审计与验收\T11-20261121\S1\T-A\candidate\notes.md
+=> 3/3 与 manifest.frozen_evidence 逐字相同
+
+## B. 只读输入源 SHA-256（tester 自算 vs manifest.source_sha256）
+ba182e227fbacbbad8d71916c78e67191f954b925e010264e4d65d79b27518ce   4704  2026-11-19T16:15:03  sources/integration/litex/native_nano_bios/student_mini_native_session.c
+3d45d0a4587ebcc0489f97835dd874781648d9c4561bbe0e044ad8e197cbd1e6  10684  2026-11-19T14:22:35  sources/software/student_mini_native_nano.c
+7d11924ed6e0d317f851b4f6264ea1587e9501e8c44d3c93844f90f5ad1234da   7475  2026-11-19T14:22:27  sources/scripts/assemble_student_mini_native_session.py
+=> 3/3 与 manifest 相同；三者 LastWriteTime 均 = 2026-11-19，早于本 run（frozen_at 2026-11-21T16:33:56），故本 run 零写入
+
+## C. 封存副本与参考源同源（核对 audit 文首表）
+ba182e227fbacbbad8d71916c78e67191f954b925e010264e4d65d79b27518ce   4704  baseline/candidate-bios/student_mini_native_session.c
+3d45d0a4587ebcc0489f97835dd874781648d9c4561bbe0e044ad8e197cbd1e6  10684  baseline/student_mini_native_nano.c
+=> 与 B 中前两项逐字节相同（SHA 相等），audit 文首"0 行差异"成立
+
+## D. 进程 / 构建产物侧写
+Get-Process Vsim,native_nano -> count=0
+S1/work 目录存在？ False
+全仓 mtime > 2026-11-21T16:20 的文件（排除 S1/T-A、S1/_relay）：
+  2026-11-21T16:21:32  15303  WORKFLOW.md
+  2026-11-21T16:22:17   2228  relay/IMPLEMENTER-CARD.md
+  2026-11-21T16:22:17   3410  relay/MAIN-CARD.md
+  2026-11-21T16:22:17   3003  relay/TESTER-CARD.md
+=> 无 .o/.elf/.bin/.init 等任何新增可执行/构建产物；4 个 md 均由 planner/main 在 T-A 冻结前写入
+
+## E. 禁写产物
+7-审计与验收/T11-20261121/S1 下 验收结论.json 计数 = 0
+7-审计与验收 下 LastWriteTime > 2026-11-21T00:00 的 *.html/*.htm = 0
+T-A 树文件清单（共 4 个，无 evidence/、无 HTML、无二进制）：
+  COUNTER-AUDIT.md / counter-sites.csv / candidate/manifest.json / candidate/notes.md

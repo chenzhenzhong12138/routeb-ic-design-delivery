@@ -1,0 +1,118 @@
+{
+ "schema_version": 1,
+ "task_id": "S7F-B",
+ "round": 0,
+ "X0": 7184546,
+ "pairs": {
+  "P1": {
+   "ctrl": "C0",
+   "cand": "Q0",
+   "state": "REORDER_INFEASIBLE",
+   "measurable": false,
+   "p_pp": null,
+   "r_pct": null,
+   "reason": "matmul 与 mini_native_scalar_expert 落位次序互换（C0: expert 0x30d8→matmul 0x377c；Q0: matmul 0x34b0→expert 0x35c8）；nop 只能单调后移"
+  },
+  "P2": {
+   "ctrl": "C0",
+   "cand": "A0",
+   "state": "PIN_FUNC_ALIGNED",
+   "measurable": true,
+   "p_pp": {
+    "q02": 2.505,
+    "q06": 7.4791
+   },
+   "r_pct": {
+    "q02": 4.5215,
+    "q06": 3.7748
+   },
+   "mean_p_pp": 4.9921,
+   "mean_r_pct": 4.1481,
+   "pin_check": "C0p == S4 C-norm 5976ad61…df9c；A0p == S4 A-norm 6577c9d3…59e9；rom 均 46,228 B；钉住后 134 个公共代码符号 addr/size 全等（0 差异）"
+  },
+  "P3": {
+   "ctrl": "A0",
+   "cand": "M0",
+   "state": "REORDER_INFEASIBLE",
+   "measurable": false,
+   "p_pp": null,
+   "r_pct": null,
+   "reason": "同 P1（matmul→expert），另新增 rounded/matmul_q.constprop.0"
+  },
+  "P4": {
+   "ctrl": "A0",
+   "cand": "Q0",
+   "state": "REORDER_INFEASIBLE",
+   "measurable": false,
+   "p_pp": null,
+   "r_pct": null,
+   "reason": "次序互换 + expert −136 B；裸建差异大但不可归因（profile §5）"
+  }
+ },
+ "T1": {
+  "rom_bytes": 46228,
+  "ctrl_bios": "5976ad616e975ffccb423b34f85f26be7352099367caca7e2e1a939835699388",
+  "cand_bios": "6577c9d31f0df9ae8b684537a7c41a1a93eceb265138e892abb2d69b674959e9"
+ },
+ "T2": {
+  "rom_bytes": 46436,
+  "ctrl_bios": "ee925cf5de2484c56253eb4f387d62cb9987c7bd71c0b47c8f480f7957e12074",
+  "cand_bios": "6651c2d477a3fb748e03d9143cadc533e696df565a29919e62e750cd27f766be"
+ },
+ "drift_pp": 0.312,
+ "p_T2_q02": 2.1931,
+ "D": 0.58,
+ "method_uncertainty_pp": 0.58,
+ "drift_q": "q02（T2 只做 q02；两成员同时重建重跑）",
+ "rerun_noise": 0,
+ "alt_control": {
+  "metric": "Δinstructions%（整件层 bare，四对，q02+q06）",
+  "q02": {
+   "P1": 13.182,
+   "P2": 3.55,
+   "P3": 13.667,
+   "P4": 9.987
+  },
+  "q06": {
+   "P1": 11.384,
+   "P2": 3.074,
+   "P3": 11.745,
+   "P4": 8.574
+  },
+  "additivity": {
+   "q02": {
+    "q": "q02",
+    "instr_C0": 2098584,
+    "instr_Q0": 1821946,
+    "instr_A0": 2024091,
+    "instr_M0": 1747453,
+    "predicted_M0": 1757272.8,
+    "residual_pct": -0.5588,
+    "pass": true
+   },
+   "q06": {
+    "q": "q06",
+    "instr_C0": 7293074,
+    "instr_Q0": 6462853,
+    "instr_A0": 7068920,
+    "instr_M0": 6238699,
+    "predicted_M0": 6264216,
+    "residual_pct": -0.4073,
+    "pass": true
+   }
+  },
+  "tolerance_pct": 1,
+  "additivity_pass": true,
+  "boundary": "Δinstructions 不能换算成 session 收益、不给 pp、不作候选优劣依据（本平台取指受限，S1 已证）"
+ },
+ "shortlist": null,
+ "shortlist_candidate": null,
+ "verdict": "NO_GO(measurement)",
+ "verdict_class": "测量条件",
+ "verdict_reasons": [
+  "P1/P3/P4 收益项 NOT_MEASURED（REORDER_INFEASIBLE）⇒ 候选 Q0、M0 不满足 profile §7 第 1 条（4 个点同向为正）⇒ 无候选可入围",
+  "本轮没有「哪个新增候选优于 V5」的证据，也没有证据说它们不变好——是测不出，不是没有收益（profile §5 / implement.md §6）",
+  "P2 是 C0 vs A0（combo vs 现行 V5）的受控答案，不是候选入围对象（候选池只有 Q0/M0）"
+ ],
+ "b_state": "NO_GO(measurement)"
+}

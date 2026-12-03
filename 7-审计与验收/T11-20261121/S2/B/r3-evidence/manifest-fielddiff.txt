@@ -1,0 +1,357 @@
+# manifest.json 字段级 diff（_r2_docs/candidate__manifest.json -> candidate/manifest.json）
+# 变更字段数 = 118（全部为 round / doc_revision / 排除清单注释；测量字段 0 处变更）
+
+/builds/0/pin_common_v1/caliber
+    old: None
+    new: 'n_common 是本包 nm --defined-only 且 type in {T,t} 的口径；tester 全 symtab 口径为 唯名 287 / 真实 284，284/284 全等'
+/builds/0/pin_common_v1/excluded/0/note
+    old: None
+    new: '变体侧该符号不存在（被 rne15 改写/内联）；地址 0x2e84'
+/builds/0/pin_common_v1/excluded/1/addr_hex
+    old: None
+    new: '0x2f24'
+/builds/0/pin_common_v1/excluded/1/note
+    old: None
+    new: '裸建 0x2e84；冻结件 0x2f24（+160 B 补偿压在它首行）'
+/builds/0/pin_common_v1/excluded/2/name
+    old: None
+    new: '$x<arch>'
+/builds/0/pin_common_v1/excluded/2/note
+    old: None
+    new: 'RISC-V 汇编映射符号，随 rne15 边界移动（0x2e84 / 0x2f24），不可寻址'
+/builds/0/pin_common_v1/excluded/2/only_in
+    old: None
+    new: 'both'
+/builds/0/pin_common_v1/excluded/3/name
+    old: None
+    new: '$d'
+/builds/0/pin_common_v1/excluded/3/note
+    old: None
+    new: '字面池映射符号，地址多重集随函数内常量布局移动'
+/builds/0/pin_common_v1/excluded/3/only_in
+    old: None
+    new: 'both'
+/builds/0/pin_common_v1/excluded/4/name
+    old: None
+    new: '$x'
+/builds/0/pin_common_v1/excluded/4/note
+    old: None
+    new: '映射符号，随填充移动'
+/builds/0/pin_common_v1/excluded/4/only_in
+    old: None
+    new: 'both'
+/builds/1/pin_common_v1/caliber
+    old: None
+    new: 'n_common 是本包 nm --defined-only 且 type in {T,t} 的口径；tester 全 symtab 口径为 唯名 287 / 真实 284，284/284 全等'
+/builds/1/pin_common_v1/excluded/0/note
+    old: None
+    new: '变体侧该符号不存在（被 rne15 改写/内联）；地址 0x2e84'
+/builds/1/pin_common_v1/excluded/1/addr_hex
+    old: None
+    new: '0x2f24'
+/builds/1/pin_common_v1/excluded/1/note
+    old: None
+    new: '裸建 0x2e84；冻结件 0x2f24（+160 B 补偿压在它首行）'
+/builds/1/pin_common_v1/excluded/2/name
+    old: None
+    new: '$x<arch>'
+/builds/1/pin_common_v1/excluded/2/note
+    old: None
+    new: 'RISC-V 汇编映射符号，随 rne15 边界移动（0x2e84 / 0x2f24），不可寻址'
+/builds/1/pin_common_v1/excluded/2/only_in
+    old: None
+    new: 'both'
+/builds/1/pin_common_v1/excluded/3/name
+    old: None
+    new: '$d'
+/builds/1/pin_common_v1/excluded/3/note
+    old: None
+    new: '字面池映射符号，地址多重集随函数内常量布局移动'
+/builds/1/pin_common_v1/excluded/3/only_in
+    old: None
+    new: 'both'
+/builds/1/pin_common_v1/excluded/4/name
+    old: None
+    new: '$x'
+/builds/1/pin_common_v1/excluded/4/note
+    old: None
+    new: '映射符号，随填充移动'
+/builds/1/pin_common_v1/excluded/4/only_in
+    old: None
+    new: 'both'
+/builds/2/pin_common_v1/caliber
+    old: None
+    new: 'n_common 是本包 nm --defined-only 且 type in {T,t} 的口径；tester 全 symtab 口径为 唯名 287 / 真实 284，284/284 全等'
+/builds/2/pin_common_v1/excluded/0/note
+    old: None
+    new: '变体侧该符号不存在（被 rne15 改写/内联）；地址 0x2e84'
+/builds/2/pin_common_v1/excluded/1/addr_hex
+    old: None
+    new: '0x2f24'
+/builds/2/pin_common_v1/excluded/1/note
+    old: None
+    new: '裸建 0x2e84；冻结件 0x2f24（+160 B 补偿压在它首行）'
+/builds/2/pin_common_v1/excluded/2/name
+    old: None
+    new: '$x<arch>'
+/builds/2/pin_common_v1/excluded/2/note
+    old: None
+    new: 'RISC-V 汇编映射符号，随 rne15 边界移动（0x2e84 / 0x2f24），不可寻址'
+/builds/2/pin_common_v1/excluded/2/only_in
+    old: None
+    new: 'both'
+/builds/2/pin_common_v1/excluded/3/name
+    old: None
+    new: '$d'
+/builds/2/pin_common_v1/excluded/3/note
+    old: None
+    new: '字面池映射符号，地址多重集随函数内常量布局移动'
+/builds/2/pin_common_v1/excluded/3/only_in
+    old: None
+    new: 'both'
+/builds/2/pin_common_v1/excluded/4/name
+    old: None
+    new: '$x'
+/builds/2/pin_common_v1/excluded/4/note
+    old: None
+    new: '映射符号，随填充移动'
+/builds/2/pin_common_v1/excluded/4/only_in
+    old: None
+    new: 'both'
+/builds/3/pin_common_v1/caliber
+    old: None
+    new: 'n_common 是本包 nm --defined-only 且 type in {T,t} 的口径；tester 全 symtab 口径为 唯名 287 / 真实 284，284/284 全等'
+/builds/3/pin_common_v1/excluded/0/note
+    old: None
+    new: '变体侧该符号不存在（被 rne15 改写/内联）；地址 0x2e84'
+/builds/3/pin_common_v1/excluded/1/addr_hex
+    old: None
+    new: '0x2f24'
+/builds/3/pin_common_v1/excluded/1/note
+    old: None
+    new: '裸建 0x2e84；冻结件 0x2f24（+160 B 补偿压在它首行）'
+/builds/3/pin_common_v1/excluded/2/name
+    old: None
+    new: '$x<arch>'
+/builds/3/pin_common_v1/excluded/2/note
+    old: None
+    new: 'RISC-V 汇编映射符号，随 rne15 边界移动（0x2e84 / 0x2f24），不可寻址'
+/builds/3/pin_common_v1/excluded/2/only_in
+    old: None
+    new: 'both'
+/builds/3/pin_common_v1/excluded/3/name
+    old: None
+    new: '$d'
+/builds/3/pin_common_v1/excluded/3/note
+    old: None
+    new: '字面池映射符号，地址多重集随函数内常量布局移动'
+/builds/3/pin_common_v1/excluded/3/only_in
+    old: None
+    new: 'both'
+/builds/3/pin_common_v1/excluded/4/name
+    old: None
+    new: '$x'
+/builds/3/pin_common_v1/excluded/4/note
+    old: None
+    new: '映射符号，随填充移动'
+/builds/3/pin_common_v1/excluded/4/only_in
+    old: None
+    new: 'both'
+/builds/4/pin_common_v1/caliber
+    old: None
+    new: 'n_common 是本包 nm --defined-only 且 type in {T,t} 的口径；tester 全 symtab 口径为 唯名 287 / 真实 284，284/284 全等'
+/builds/4/pin_common_v1/excluded/0/note
+    old: None
+    new: '变体侧该符号不存在（被 rne15 改写/内联）；地址 0x2e84'
+/builds/4/pin_common_v1/excluded/1/addr_hex
+    old: None
+    new: '0x2f24'
+/builds/4/pin_common_v1/excluded/1/note
+    old: None
+    new: '裸建 0x2e84；冻结件 0x2f24（+160 B 补偿压在它首行）'
+/builds/4/pin_common_v1/excluded/2/name
+    old: None
+    new: '$x<arch>'
+/builds/4/pin_common_v1/excluded/2/note
+    old: None
+    new: 'RISC-V 汇编映射符号，随 rne15 边界移动（0x2e84 / 0x2f24），不可寻址'
+/builds/4/pin_common_v1/excluded/2/only_in
+    old: None
+    new: 'both'
+/builds/4/pin_common_v1/excluded/3/name
+    old: None
+    new: '$d'
+/builds/4/pin_common_v1/excluded/3/note
+    old: None
+    new: '字面池映射符号，地址多重集随函数内常量布局移动'
+/builds/4/pin_common_v1/excluded/3/only_in
+    old: None
+    new: 'both'
+/builds/4/pin_common_v1/excluded/4/name
+    old: None
+    new: '$x'
+/builds/4/pin_common_v1/excluded/4/note
+    old: None
+    new: '映射符号，随填充移动'
+/builds/4/pin_common_v1/excluded/4/only_in
+    old: None
+    new: 'both'
+/builds/5/pin_common_v1/caliber
+    old: None
+    new: 'n_common 是本包 nm --defined-only 且 type in {T,t} 的口径；tester 全 symtab 口径为 唯名 287 / 真实 284，284/284 全等'
+/builds/5/pin_common_v1/excluded/0/note
+    old: None
+    new: '变体侧该符号不存在（被 rne15 改写/内联）；地址 0x2e84'
+/builds/5/pin_common_v1/excluded/1/addr_hex
+    old: None
+    new: '0x2f24'
+/builds/5/pin_common_v1/excluded/1/note
+    old: None
+    new: '裸建 0x2e84；冻结件 0x2f24（+160 B 补偿压在它首行）'
+/builds/5/pin_common_v1/excluded/2/name
+    old: None
+    new: '$x<arch>'
+/builds/5/pin_common_v1/excluded/2/note
+    old: None
+    new: 'RISC-V 汇编映射符号，随 rne15 边界移动（0x2e84 / 0x2f24），不可寻址'
+/builds/5/pin_common_v1/excluded/2/only_in
+    old: None
+    new: 'both'
+/builds/5/pin_common_v1/excluded/3/name
+    old: None
+    new: '$d'
+/builds/5/pin_common_v1/excluded/3/note
+    old: None
+    new: '字面池映射符号，地址多重集随函数内常量布局移动'
+/builds/5/pin_common_v1/excluded/3/only_in
+    old: None
+    new: 'both'
+/builds/5/pin_common_v1/excluded/4/name
+    old: None
+    new: '$x'
+/builds/5/pin_common_v1/excluded/4/note
+    old: None
+    new: '映射符号，随填充移动'
+/builds/5/pin_common_v1/excluded/4/only_in
+    old: None
+    new: 'both'
+/builds/6/pin_common_v1/caliber
+    old: None
+    new: 'n_common 是本包 nm --defined-only 且 type in {T,t} 的口径；tester 全 symtab 口径为 唯名 287 / 真实 284，284/284 全等'
+/builds/6/pin_common_v1/excluded/0/note
+    old: None
+    new: '变体侧该符号不存在（被 rne15 改写/内联）；地址 0x2e84'
+/builds/6/pin_common_v1/excluded/1/addr_hex
+    old: None
+    new: '0x2f24'
+/builds/6/pin_common_v1/excluded/1/note
+    old: None
+    new: '裸建 0x2e84；冻结件 0x2f24（+160 B 补偿压在它首行）'
+/builds/6/pin_common_v1/excluded/2/name
+    old: None
+    new: '$x<arch>'
+/builds/6/pin_common_v1/excluded/2/note
+    old: None
+    new: 'RISC-V 汇编映射符号，随 rne15 边界移动（0x2e84 / 0x2f24），不可寻址'
+/builds/6/pin_common_v1/excluded/2/only_in
+    old: None
+    new: 'both'
+/builds/6/pin_common_v1/excluded/3/name
+    old: None
+    new: '$d'
+/builds/6/pin_common_v1/excluded/3/note
+    old: None
+    new: '字面池映射符号，地址多重集随函数内常量布局移动'
+/builds/6/pin_common_v1/excluded/3/only_in
+    old: None
+    new: 'both'
+/builds/6/pin_common_v1/excluded/4/name
+    old: None
+    new: '$x'
+/builds/6/pin_common_v1/excluded/4/note
+    old: None
+    new: '映射符号，随填充移动'
+/builds/6/pin_common_v1/excluded/4/only_in
+    old: None
+    new: 'both'
+/builds/7/pin_common_v1/caliber
+    old: None
+    new: 'n_common 是本包 nm --defined-only 且 type in {T,t} 的口径；tester 全 symtab 口径为 唯名 287 / 真实 284，284/284 全等'
+/builds/7/pin_common_v1/excluded/0/note
+    old: None
+    new: '变体侧该符号不存在（被 rne15 改写/内联）；地址 0x2e84'
+/builds/7/pin_common_v1/excluded/1/addr_hex
+    old: None
+    new: '0x2f24'
+/builds/7/pin_common_v1/excluded/1/note
+    old: None
+    new: '裸建 0x2e84；冻结件 0x2f24（+160 B 补偿压在它首行）'
+/builds/7/pin_common_v1/excluded/2/name
+    old: None
+    new: '$x<arch>'
+/builds/7/pin_common_v1/excluded/2/note
+    old: None
+    new: 'RISC-V 汇编映射符号，随 rne15 边界移动（0x2e84 / 0x2f24），不可寻址'
+/builds/7/pin_common_v1/excluded/2/only_in
+    old: None
+    new: 'both'
+/builds/7/pin_common_v1/excluded/3/name
+    old: None
+    new: '$d'
+/builds/7/pin_common_v1/excluded/3/note
+    old: None
+    new: '字面池映射符号，地址多重集随函数内常量布局移动'
+/builds/7/pin_common_v1/excluded/3/only_in
+    old: None
+    new: 'both'
+/builds/7/pin_common_v1/excluded/4/name
+    old: None
+    new: '$x'
+/builds/7/pin_common_v1/excluded/4/note
+    old: None
+    new: '映射符号，随填充移动'
+/builds/7/pin_common_v1/excluded/4/only_in
+    old: None
+    new: 'both'
+/doc_revision/changed_fields/0
+    old: None
+    new: 'round'
+/doc_revision/changed_fields/1
+    old: None
+    new: 'doc_revision'
+/doc_revision/changed_fields/2
+    old: None
+    new: 'builds[].pin_common_v1.excluded'
+/doc_revision/changed_fields/3
+    old: None
+    new: 'builds[].pin_common_v1.caliber'
+/doc_revision/corrections/D3
+    old: None
+    new: '公共符号计数：本包 T/t 过滤口径 144；tester 全 symtab 口径 唯名 287 / 真实 284，284/284 地址全等'
+/doc_revision/corrections/D4
+    old: None
+    new: 'rne15 地址 0x2e84 -> 0x2f24（= 0x2e84 + 160 B 填充）'
+/doc_revision/corrections/D8
+    old: None
+    new: '补充 3 个 RISC-V 映射符号（$x<arch> / $d / $x）进排除集'
+/doc_revision/corrections/F8
+    old: None
+    new: 'r1 的 rne15 体内填充是 48 B / 12 nop（6,792 条，与 dInstr 差 -6,772 吻合），不是 160 B / 40 nop；1.4844 pp 跳变的主因是 r1 的 quantize 位移（-112/-136 B）而非填充；详见 verdicts.md §3'
+/doc_revision/corrections/S2
+    old: None
+    new: '4.5235 改称「代码改写贡献（少执行指令 + 少取指字节）」；对内 Delta_ibus = -56,960 B x 8.2506 pp/MB = -0.4700 pp 取指分量；UB 4.5308 标签改为「代码改写贡献的上界」'
+/doc_revision/measurements_unchanged
+    old: None
+    new: True
+/doc_revision/round
+    old: None
+    new: 3
+/doc_revision/supersedes_round
+    old: None
+    new: 2
+/doc_revision/why
+    old: None
+    new: 'tester round-2 判 F8 / S2 两处 FAIL，均为解释/标签级；数值一个未改'
+/round
+    old: 2
+    new: 3

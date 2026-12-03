@@ -1,0 +1,129 @@
+       466:	find library=libctf-nobfd.so.0 [0]; searching
+       466:	 search path=/home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v4:/home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v3:/home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v2:/home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/glibc-hwcaps/x86-64-v4:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/glibc-hwcaps/x86-64-v3:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/glibc-hwcaps/x86-64-v2:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/vortex/third_party/ramulator/glibc-hwcaps/x86-64-v4:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/vortex/third_party/ramulator/glibc-hwcaps/x86-64-v3:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/vortex/third_party/ramulator/glibc-hwcaps/x86-64-v2:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/vortex/third_party/ramulator:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/chipstar/lib/glibc-hwcaps/x86-64-v4:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/chipstar/lib/glibc-hwcaps/x86-64-v3:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/chipstar/lib/glibc-hwcaps/x86-64-v2:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/chipstar/lib:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/pocl/lib/glibc-hwcaps/x86-64-v4:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/pocl/lib/glibc-hwcaps/x86-64-v3:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/pocl/lib/glibc-hwcaps/x86-64-v2:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/pocl/lib:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/sw/runtime/glibc-hwcaps/x86-64-v4:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/sw/runtime/glibc-hwcaps/x86-64-v3:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/sw/runtime/glibc-hwcaps/x86-64-v2:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/sw/runtime:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/glibc-hwcaps/x86-64-v4:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/glibc-hwcaps/x86-64-v3:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/glibc-hwcaps/x86-64-v2:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib		(LD_LIBRARY_PATH)
+       466:	  trying file=/home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v4/libctf-nobfd.so.0
+       466:	  trying file=/home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v3/libctf-nobfd.so.0
+       466:	  trying file=/home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v2/libctf-nobfd.so.0
+       466:	  trying file=/home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu/libctf-nobfd.so.0
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/glibc-hwcaps/x86-64-v4/libctf-nobfd.so.0
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/glibc-hwcaps/x86-64-v3/libctf-nobfd.so.0
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/glibc-hwcaps/x86-64-v2/libctf-nobfd.so.0
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/libctf-nobfd.so.0
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/vortex/third_party/ramulator/glibc-hwcaps/x86-64-v4/libctf-nobfd.so.0
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/vortex/third_party/ramulator/glibc-hwcaps/x86-64-v3/libctf-nobfd.so.0
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/vortex/third_party/ramulator/glibc-hwcaps/x86-64-v2/libctf-nobfd.so.0
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/vortex/third_party/ramulator/libctf-nobfd.so.0
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/chipstar/lib/glibc-hwcaps/x86-64-v4/libctf-nobfd.so.0
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/chipstar/lib/glibc-hwcaps/x86-64-v3/libctf-nobfd.so.0
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/chipstar/lib/glibc-hwcaps/x86-64-v2/libctf-nobfd.so.0
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/chipstar/lib/libctf-nobfd.so.0
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/pocl/lib/glibc-hwcaps/x86-64-v4/libctf-nobfd.so.0
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/pocl/lib/glibc-hwcaps/x86-64-v3/libctf-nobfd.so.0
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/pocl/lib/glibc-hwcaps/x86-64-v2/libctf-nobfd.so.0
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/pocl/lib/libctf-nobfd.so.0
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/sw/runtime/glibc-hwcaps/x86-64-v4/libctf-nobfd.so.0
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/sw/runtime/glibc-hwcaps/x86-64-v3/libctf-nobfd.so.0
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/sw/runtime/glibc-hwcaps/x86-64-v2/libctf-nobfd.so.0
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/sw/runtime/libctf-nobfd.so.0
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/glibc-hwcaps/x86-64-v4/libctf-nobfd.so.0
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/glibc-hwcaps/x86-64-v3/libctf-nobfd.so.0
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/glibc-hwcaps/x86-64-v2/libctf-nobfd.so.0
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libctf-nobfd.so.0
+       466:	 search path=/usr/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v4:/usr/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v3:/usr/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v2:/usr/lib/x86_64-linux-gnu		(system search path)
+       466:	  trying file=/usr/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v4/libctf-nobfd.so.0
+       466:	  trying file=/usr/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v3/libctf-nobfd.so.0
+       466:	  trying file=/usr/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v2/libctf-nobfd.so.0
+       466:	  trying file=/usr/lib/x86_64-linux-gnu/libctf-nobfd.so.0
+       466:	
+       466:	find library=libz.so.1 [0]; searching
+       466:	 search path=/home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/vortex/third_party/ramulator:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/chipstar/lib:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/pocl/lib:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/sw/runtime:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib		(LD_LIBRARY_PATH)
+       466:	  trying file=/home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu/libz.so.1
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/libz.so.1
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/vortex/third_party/ramulator/libz.so.1
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/chipstar/lib/libz.so.1
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/pocl/lib/libz.so.1
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/sw/runtime/libz.so.1
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libz.so.1
+       466:	 search path=/usr/lib/x86_64-linux-gnu		(system search path)
+       466:	  trying file=/usr/lib/x86_64-linux-gnu/libz.so.1
+       466:	
+       466:	find library=libzstd.so.1 [0]; searching
+       466:	 search path=/home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/vortex/third_party/ramulator:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/chipstar/lib:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/pocl/lib:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/sw/runtime:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib		(LD_LIBRARY_PATH)
+       466:	  trying file=/home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu/libzstd.so.1
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/libzstd.so.1
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/vortex/third_party/ramulator/libzstd.so.1
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/chipstar/lib/libzstd.so.1
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/pocl/lib/libzstd.so.1
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/sw/runtime/libzstd.so.1
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libzstd.so.1
+       466:	 search path=/usr/lib/x86_64-linux-gnu		(system search path)
+       466:	  trying file=/usr/lib/x86_64-linux-gnu/libzstd.so.1
+       466:	
+       466:	find library=libsframe.so.1 [0]; searching
+       466:	 search path=/home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/vortex/third_party/ramulator:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/chipstar/lib:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/pocl/lib:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/sw/runtime:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib		(LD_LIBRARY_PATH)
+       466:	  trying file=/home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu/libsframe.so.1
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/libsframe.so.1
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/vortex/third_party/ramulator/libsframe.so.1
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/chipstar/lib/libsframe.so.1
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/pocl/lib/libsframe.so.1
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/sw/runtime/libsframe.so.1
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libsframe.so.1
+       466:	 search path=/usr/lib/x86_64-linux-gnu		(system search path)
+       466:	  trying file=/usr/lib/x86_64-linux-gnu/libsframe.so.1
+       466:	
+       466:	find library=libc.so.6 [0]; searching
+       466:	 search path=/home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/vortex/third_party/ramulator:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/chipstar/lib:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/pocl/lib:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/sw/runtime:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib		(LD_LIBRARY_PATH)
+       466:	  trying file=/home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu/libc.so.6
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/libc.so.6
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/vortex/third_party/ramulator/libc.so.6
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/chipstar/lib/libc.so.6
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/pocl/lib/libc.so.6
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/sw/runtime/libc.so.6
+       466:	  trying file=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libc.so.6
+       466:	 search path=/usr/lib/x86_64-linux-gnu		(system search path)
+       466:	  trying file=/usr/lib/x86_64-linux-gnu/libc.so.6
+       466:	
+       466:	
+       466:	calling init: /lib64/ld-linux-x86-64.so.2
+       466:	
+       466:	
+       466:	calling init: /usr/lib/x86_64-linux-gnu/libc.so.6
+       466:	
+       466:	
+       466:	calling init: /usr/lib/x86_64-linux-gnu/libsframe.so.1
+       466:	
+       466:	
+       466:	calling init: /usr/lib/x86_64-linux-gnu/libzstd.so.1
+       466:	
+       466:	
+       466:	calling init: /usr/lib/x86_64-linux-gnu/libz.so.1
+       466:	
+       466:	
+       466:	calling init: /usr/lib/x86_64-linux-gnu/libctf-nobfd.so.0
+       466:	
+       466:	
+       466:	initialize program: readelf
+       466:	
+       466:	
+       466:	transferring control: readelf
+       466:	
+       466:	
+       466:	calling fini:  [0]
+       466:	
+       466:	
+       466:	calling fini: /usr/lib/x86_64-linux-gnu/libctf-nobfd.so.0 [0]
+       466:	
+       466:	
+       466:	calling fini: /usr/lib/x86_64-linux-gnu/libz.so.1 [0]
+       466:	
+       466:	
+       466:	calling fini: /usr/lib/x86_64-linux-gnu/libzstd.so.1 [0]
+       466:	
+       466:	
+       466:	calling fini: /usr/lib/x86_64-linux-gnu/libsframe.so.1 [0]
+       466:	
+       466:	
+       466:	calling fini: /usr/lib/x86_64-linux-gnu/libc.so.6 [0]
+       466:	
+       466:	
+       466:	calling fini: /lib64/ld-linux-x86-64.so.2 [0]
+       466:	

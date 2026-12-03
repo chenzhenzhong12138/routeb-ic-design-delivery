@@ -1,0 +1,116 @@
+{
+  "task": "T6 / P0 — GPU Nano q0 baseline single RTLSIM calibration run",
+  "date": "2026-11-20",
+  "status": "FAILED",
+  "failure_stage": "process_start",
+  "failure_class": "missing_system_library",
+  "failure_summary": "Frozen q0 executable exits 127 before any simulation: libCHIP.so needs libOpenCL.so.1 (ocl-icd ICD loader) which does not exist anywhere on this WSL Ubuntu-24.04 instance and cannot be fetched (no WSL egress). Simulation never started, so no cycles/tokens were produced.",
+  "variant": "baseline",
+  "question": "q0",
+  "primary_metric": null,
+  "measurements": {
+    "ttft": null,
+    "per_token": null,
+    "session": null,
+    "cycles": null,
+    "instructions": null,
+    "tokens": null
+  },
+  "expected_from_simx_same_binary": {
+    "source": "8-本轮实验/Nano冻结问题GPU目标-20261108/00/execute.log",
+    "student_native_gpu_status_line": "STUDENT_NATIVE_GPU status=0 count=4",
+    "tokens": [
+      23,
+      52,
+      109,
+      4
+    ],
+    "perf_line": "PERF: instrs=672329, cycles=6688203, IPC=0.101",
+    "operator_call_counts": "STUDENT_NATIVE_GPU_COMPLETE count=4 p1=1 p2=3 p3=18"
+  },
+  "process": {
+    "exit_code": 127,
+    "wall_seconds": 0,
+    "outer_timeout_seconds": 2700,
+    "timed_out": false,
+    "signal": null
+  },
+  "environment": {
+    "host": "WSL2 Linux 6.18.58.1-microsoft-standard-WSL2, Ubuntu 24.04.5 LTS, x86_64, 10 cores, 9 GiB",
+    "method": "make -n run-rtlsim env replay (T6-plan.md ?3.3 做法 A), VORTEX_BUILD overridden on the make command line, $(MAKE) neutralised with MAKE=/bin/true so nothing was rebuilt",
+    "cwd": "/tmp/t6-q0/out",
+    "overrides": {
+      "VORTEX_DRIVER": "rtlsim",
+      "VORTEX_PROFILING": "0",
+      "VORTEX_CP_POLL_TIMEOUT_S": "1800",
+      "OCL_ICD_VENDORS": "/tmp/t6-q0/icd (replacement vendor dir; shipped pocl.icd is stale)"
+    },
+    "ld_library_path": [
+      "9-GPU复现/rtlsim-optimization",
+      "9-GPU复现/vortex/third_party/ramulator",
+      "vortex-build/sw/runtime",
+      "tools/chipstar/lib",
+      "tools/pocl/lib",
+      "tools/llvm-vortex/lib",
+      "/usr/lib/x86_64-linux-gnu"
+    ]
+  },
+  "bindings": {
+    "librtlsim_sha256": "81028debeff2b9cd2ec1158701f868c27b681cb682b65fc3e997fee38bdc0e8c",
+    "librtlsim_sha_matches_plan": true,
+    "libvortex_rtlsim_sha256": "83114d4ca894d95510bda45b1da3d872923f0fde534cc3f6c5eadf0b293a11cf",
+    "libvortex_rtlsim_sha_matches_plan": true,
+    "binary_sha256": "d1fa240e466d31f5475b086107d0ce9e96ee57582217a92075babeb962f4090b",
+    "binary_identity": "equals status.json q0 executable_sha256 and the dcc892… work-dir copy (byte-identical)",
+    "image_sha256": "8f27d85e2e1c9abd62415c42e7e65bdac3d34589de6c91a33a3e7240dd8606c0",
+    "libpocl_sha256": "c9cbeaf7c92ab72757315d94d70f3217fc471439ff856e3b664167c6eea59814",
+    "pocl_icd_sha256": "dcf1af2225ad0f796ac7d86aa60c4d8787f0d6e1965f3c09f0accb1b7f4300d9",
+    "vortex_config": "-DVX_CFG_NUM_CORES=1 -DVX_CFG_NUM_WARPS=2 -DVX_CFG_NUM_THREADS=4 -DVX_CFG_FPU_TYPE=STD -DVX_CFG_TCU_TYPE_TFR -DNDEBUG -DPERF_ENABLE (VM_TRACE=0)",
+    "vortex_config_matches_nano": true
+  },
+  "blockers": [
+    {
+      "id": "B1",
+      "severity": "hard",
+      "title": "libOpenCL.so.1 (ocl-icd ICD loader) absent from the WSL image",
+      "evidence": [
+        "native_nano: error while loading shared libraries: libOpenCL.so.1: cannot open shared object file (exit 127)",
+        "readelf -d libCHIP.so => NEEDED libOpenCL.so.1, RUNPATH=/usr/lib/x86_64-linux-gnu",
+        "libpocl.so.2.14.0 exports only 8 POcl* symbols, no clGetPlatformIDs => cannot stand in for the loader",
+        "dpkg -l | grep -iE 'ocl-icd|opencl' => none; find / -xdev -name 'libOpenCL.so*' => none; ldconfig -p => none",
+        "apt-cache policy ocl-icd-libopencl1 => Candidate 2.3.2-1build1 (noble-updates/main), not installed"
+      ],
+      "remediation": "sudo apt-get install -y ocl-icd-libopencl1  (38,530 B deb). OUTSIDE my boundary ('do not install apt packages'), so not attempted.",
+      "remediation_blocked_by": "WSL egress is broken: curl https://archive.ubuntu.com => SSL_ERROR_SYSCALL; curl http://archive.ubuntu.com => HTTP 502; nameserver 10.255.255.254. Windows localhost proxy is not mirrored into WSL ('未镜像到 WSL')."
+    },
+    {
+      "id": "B2",
+      "severity": "workaround_ready",
+      "title": "Shipped pocl.icd still points at the dead /mnt/c/Users/Camellia root",
+      "evidence": [
+        "pocl.icd (116 B, one line) = /mnt/c/Users/Camellia/Desktop/集成电路设计与分析-RouteB交付/9-GPU复现/tools/pocl/lib/libpocl.so.2.14.0",
+        "its sha256 equals environment-check.json relocations[0].after, i.e. the recorded relocation did not actually rewrite the path",
+        "/mnt/c/Users/Camellia does not exist on this machine"
+      ],
+      "remediation": "Already handled without touching the delivery: /tmp/t6-q0/icd/pocl.icd created pointing at the real libpocl.so.2.14.0, and OCL_ICD_VENDORS set to that dir."
+    }
+  ],
+  "retries_used": 1,
+  "retries_allowed": 2,
+  "promotable": false,
+  "formal_score_eligible": false,
+  "evidence_dir": "7-审计与验收/T6-20261120",
+  "evidence_files": [
+    "P0-attempt1-run.log",
+    "P0-ldd.txt",
+    "P0-env.txt",
+    "P0-make-n-run-rtlsim.txt",
+    "P0-status.json",
+    "P0-REPORT.md"
+  ],
+  "next_steps": [
+    "Parent approves installing ocl-icd-libopencl1 (and fixing WSL proxy/mirroring) — the single hard blocker.",
+    "Re-run the identical command; the env, ICD workaround, library chain and CONFIGS are already verified and staged in /tmp/t6-q0.",
+    "Only if B1 is closed does the 2.3–24 min/run uncertainty become measurable; cycles/tokens are still unknown for RTLSIM."
+  ]
+}

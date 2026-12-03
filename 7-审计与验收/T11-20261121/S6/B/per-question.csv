@@ -1,0 +1,8 @@
+q,prompt_tokens,p3,parent_session,cand_session,delta_pp,known_offset_main_pp,known_offset_strict_pp,delta_adjusted_pp,cumulative_pp,ttft_parent,ttft_cand,decode_parent,decode_cand,regress_pct,verdict,count_parent,count_cand,tokens,f1,delta_instr,delta_ibus,delta_dbus
+q0,7,n/a,n/a,n/a,n/a,0.1433,n/a,n/a,n/a,n/a,n/a,n/a,n/a,n/a,NOT_RUN_SC5,n/a,n/a,n/a,n/a,n/a,n/a,n/a
+q03,7,n/a,n/a,n/a,n/a,0.1433,n/a,n/a,n/a,n/a,n/a,n/a,n/a,n/a,NOT_RUN_SC5,n/a,n/a,n/a,n/a,n/a,n/a,n/a
+q08,9,n/a,n/a,n/a,n/a,0.2095,n/a,n/a,n/a,n/a,n/a,n/a,n/a,n/a,NOT_RUN_SC5,n/a,n/a,n/a,n/a,n/a,n/a,n/a
+# 本包 0 次运行：P1 判据不过 → 任务书 §8-1 停（SC5），配对运行未启动，故 session/TTFT/decode/三指标/对账全部 n/a
+# known_offset_main_pp 只有这一列有值，且它是 hard_decisions 预登记的计划常数（100*3*132*p3/X0，p3=26→0.1433、p3=38→0.2095），不是本包实测
+# prompt_tokens 取归档 manifest（q0=7/q03=7/q08=9，同 binding-recipe §2），未经运行验证；q0 是 preflight 单会话口径，不是 12 题之一
+# 没有任何 Δ 被写出来：裸建对裸建的 −? （C0 45996 与 B0 46524 同 T 但落位顺序不同）不得当 Δ 报（任务书 §6-2）

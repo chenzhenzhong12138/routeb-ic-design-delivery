@@ -1,0 +1,84 @@
+{
+ "round": "T10-20261121",
+ "stages": {
+  "A": {
+   "name": "CPU 六路投影共用一次量化",
+   "verdict": "PASS",
+   "candidate_retained": true,
+   "evidence": {
+    "questions": 12,
+    "steps": 81,
+    "bit_identical": true,
+    "parent_eq_frozen_console": true,
+    "ttft_gain_pct_mean": 14.384,
+    "decode_gain_pct_mean": 5.811,
+    "session_gain_pct_mean": 9.561,
+    "total_session_parent": 93333018,
+    "total_session_candidate": 84800819,
+    "repeat_identical": true
+   }
+  },
+  "B": {
+   "name": "GPU 归因 + 移植",
+   "verdict": "PASS",
+   "candidate_retained": true,
+   "evidence": {
+    "control_cycles_match_T8": true,
+    "port": {
+     "q0": "-5.28%",
+     "q3": "-5.03%",
+     "q9": "-5.45%"
+    },
+    "attribution_coverage": {
+     "q0": 0.983,
+     "q3": 0.989
+    },
+    "tokens_identical": true,
+    "control_q9_rebuilt": {
+     "cycles": 10474240,
+     "instrs": 1050872,
+     "equals_T8": true
+    }
+   }
+  },
+  "C": {
+   "name": "GPU P2 去索引打分",
+   "verdict": "HOLD",
+   "candidate_retained": false,
+   "evidence": {
+    "p1_delta_cycles": "+0.14%",
+    "p2_02_delta_instrs": "-0.51%",
+    "p2_02_delta_cycles": "-0.30%",
+    "p2_30_fault_status": "6 (一致)",
+    "outputs_identical": true
+   }
+  }
+ },
+ "notes": [
+  "阶段 2 的控制组用同一 cucc 命令重建，q0/q3 与 T8 基线逐位相同，排除编译器漂移",
+  "GPU 收益(5.3%)小于 CPU(14.4%)：GPU decode 段 expert/LM head 占比更高",
+  "阶段 3 的 P2-30 属故障路径，进循环前返回，故不变"
+ ],
+ "evidence_dir": "7-审计与验收/T10-20261121",
+ "acceptance": {
+  "by": "independent acceptor subagent",
+  "file": "ACCEPTANCE.md",
+  "verdict": "ACCEPT_WITH_NOTES",
+  "repro_check": {
+   "question": "q03 re-run by acceptor",
+   "parent_ttft": 2921362,
+   "cand_ttft": 2501471,
+   "identical": true
+  },
+  "notes": [
+   "阶段3的收益与噪声同量级(P1对照+0.14%, P2-30在instrs不变时+0.81%)，HOLD 正确",
+   "归因覆盖按插桩运行自身的 PERF 计（1.1–1.7% 残差），不是控制组",
+   "attr 版 q0 的 PERF 比 ctrl 低 0.78%，说明插桩改变了代码生成，故整段对照仍用未插桩版"
+  ]
+ },
+ "post_acceptance_fixes": [
+  "q9 控制组补跑重建版，与 T8 逐位相同（10,474,240 / 1,050,872）",
+  "Vsim SHA 不可跨构建复现（内嵌题目 ROM 与路径/时间戳），等价证据改用 cycles + console 逐位",
+  "batch.txt 漏记 T10-p00-1 首跑，其证据已单独保留"
+ ]
+}

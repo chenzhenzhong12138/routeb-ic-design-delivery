@@ -1,0 +1,628 @@
+{
+ "xcheck": [
+  {
+   "q": "q00",
+   "m": "A0",
+   "console_cpu_line": true,
+   "status": 0,
+   "console_cycles": 4549606,
+   "json_cycles": 4549606,
+   "match": true
+  },
+  {
+   "q": "q00",
+   "m": "M0",
+   "console_cpu_line": true,
+   "status": 0,
+   "console_cycles": 4019696,
+   "json_cycles": 4019696,
+   "match": true
+  },
+  {
+   "q": "q01",
+   "m": "A0",
+   "console_cpu_line": true,
+   "status": 0,
+   "console_cycles": 4539069,
+   "json_cycles": 4539069,
+   "match": true
+  },
+  {
+   "q": "q01",
+   "m": "M0",
+   "console_cpu_line": true,
+   "status": 0,
+   "console_cycles": 4012519,
+   "json_cycles": 4012519,
+   "match": true
+  },
+  {
+   "q": "q02",
+   "m": "A0",
+   "console_cpu_line": true,
+   "status": 0,
+   "console_cycles": 3667981,
+   "json_cycles": 3667981,
+   "match": true
+  },
+  {
+   "q": "q02",
+   "m": "M0",
+   "console_cpu_line": true,
+   "status": 0,
+   "console_cycles": 3260783,
+   "json_cycles": 3260783,
+   "match": true
+  },
+  {
+   "q": "q03",
+   "m": "A0",
+   "console_cpu_line": true,
+   "status": 0,
+   "console_cycles": 7331556,
+   "json_cycles": 7331556,
+   "match": true
+  },
+  {
+   "q": "q03",
+   "m": "M0",
+   "console_cpu_line": true,
+   "status": 0,
+   "console_cycles": 6577412,
+   "json_cycles": 6577412,
+   "match": true
+  },
+  {
+   "q": "q04",
+   "m": "A0",
+   "console_cpu_line": true,
+   "status": 0,
+   "console_cycles": 7330218,
+   "json_cycles": 7330218,
+   "match": true
+  },
+  {
+   "q": "q04",
+   "m": "M0",
+   "console_cpu_line": true,
+   "status": 0,
+   "console_cycles": 6573226,
+   "json_cycles": 6573226,
+   "match": true
+  },
+  {
+   "q": "q05",
+   "m": "A0",
+   "console_cpu_line": true,
+   "status": 0,
+   "console_cycles": 7331046,
+   "json_cycles": 7331046,
+   "match": true
+  },
+  {
+   "q": "q05",
+   "m": "M0",
+   "console_cpu_line": true,
+   "status": 0,
+   "console_cycles": 6575065,
+   "json_cycles": 6575065,
+   "match": true
+  },
+  {
+   "q": "q06",
+   "m": "A0",
+   "console_cpu_line": true,
+   "status": 0,
+   "console_cycles": 13142249,
+   "json_cycles": 13142249,
+   "match": true
+  },
+  {
+   "q": "q06",
+   "m": "M0",
+   "console_cpu_line": true,
+   "status": 0,
+   "console_cycles": 11951180,
+   "json_cycles": 11951180,
+   "match": true
+  },
+  {
+   "q": "q07",
+   "m": "A0",
+   "console_cpu_line": true,
+   "status": 0,
+   "console_cycles": 12538926,
+   "json_cycles": 12538926,
+   "match": true
+  },
+  {
+   "q": "q07",
+   "m": "M0",
+   "console_cpu_line": true,
+   "status": 0,
+   "console_cycles": 11406346,
+   "json_cycles": 11406346,
+   "match": true
+  },
+  {
+   "q": "q08",
+   "m": "A0",
+   "console_cpu_line": true,
+   "status": 0,
+   "console_cycles": 11945185,
+   "json_cycles": 11945185,
+   "match": true
+  },
+  {
+   "q": "q08",
+   "m": "M0",
+   "console_cpu_line": true,
+   "status": 0,
+   "console_cycles": 10868518,
+   "json_cycles": 10868518,
+   "match": true
+  },
+  {
+   "q": "q09",
+   "m": "A0",
+   "console_cpu_line": true,
+   "status": 0,
+   "console_cycles": 7126919,
+   "json_cycles": 7126919,
+   "match": true
+  },
+  {
+   "q": "q09",
+   "m": "M0",
+   "console_cpu_line": true,
+   "status": 0,
+   "console_cycles": 6306442,
+   "json_cycles": 6306442,
+   "match": true
+  },
+  {
+   "q": "q10",
+   "m": "A0",
+   "console_cpu_line": true,
+   "status": 0,
+   "console_cycles": 7117768,
+   "json_cycles": 7117768,
+   "match": true
+  },
+  {
+   "q": "q10",
+   "m": "M0",
+   "console_cpu_line": true,
+   "status": 0,
+   "console_cycles": 6299830,
+   "json_cycles": 6299830,
+   "match": true
+  },
+  {
+   "q": "q11",
+   "m": "A0",
+   "console_cpu_line": true,
+   "status": 0,
+   "console_cycles": 5735256,
+   "json_cycles": 5735256,
+   "match": true
+  },
+  {
+   "q": "q11",
+   "m": "M0",
+   "console_cpu_line": true,
+   "status": 0,
+   "console_cycles": 5089604,
+   "json_cycles": 5089604,
+   "match": true
+  }
+ ],
+ "reuse": [
+  {
+   "q": "q02",
+   "m": "A0",
+   "dir": "D:/RouteB-work/T11-S7-followup-20261124T071008Z-t11-s7-followup/runs/A0-q02",
+   "norm_sha": "324c7cb8d628421f31f6c4598013b6684e4be400ffb39fa9c23f6dcd9899f7b0",
+   "digest_file": "324c7cb8d628421f31f6c4598013b6684e4be400ffb39fa9c23f6dcd9899f7b0",
+   "json_digest": "324c7cb8d628421f31f6c4598013b6684e4be400ffb39fa9c23f6dcd9899f7b0",
+   "frozen_bind_rom": "fd24bea73b6f4b8bc4cabb7b65601b945358e1dc83677a4ddb73f457db6cb2a3",
+   "old_rom_sha": "fd24bea73b6f4b8bc4cabb7b65601b945358e1dc83677a4ddb73f457db6cb2a3",
+   "my_rom_sha": "fd24bea73b6f4b8bc4cabb7b65601b945358e1dc83677a4ddb73f457db6cb2a3",
+   "old_vsim_sha": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+   "old_runjson_sha": "35b9fa27855433f60478cd9b502c9c452fccf810ad969b12a90032e1e44cacf7",
+   "copied_runjson_sha": "35b9fa27855433f60478cd9b502c9c452fccf810ad969b12a90032e1e44cacf7",
+   "copied_rom_sha": "fd24bea73b6f4b8bc4cabb7b65601b945358e1dc83677a4ddb73f457db6cb2a3",
+   "session": 3667981,
+   "ttft": 1729266,
+   "decode": 646162.6666666666,
+   "complete": true,
+   "timeout": false,
+   "n_token": 4,
+   "n_hidden": 64,
+   "n_logits": 1024,
+   "status": 0,
+   "tokens": [
+    23,
+    52,
+    109,
+    4
+   ],
+   "pid": 2663,
+   "pgrep_before": "0",
+   "pgrep_after": "0",
+   "ok": true
+  },
+  {
+   "q": "q02",
+   "m": "M0",
+   "dir": "D:/RouteB-work/T11-S7-followup-20261124T071008Z-t11-s7-followup/runs/M0-q02",
+   "norm_sha": "324c7cb8d628421f31f6c4598013b6684e4be400ffb39fa9c23f6dcd9899f7b0",
+   "digest_file": "324c7cb8d628421f31f6c4598013b6684e4be400ffb39fa9c23f6dcd9899f7b0",
+   "json_digest": "324c7cb8d628421f31f6c4598013b6684e4be400ffb39fa9c23f6dcd9899f7b0",
+   "frozen_bind_rom": "44bd474df9e0aac3e0d7fa0d1ad24eb133ed16bc84c64e77e698e20ebb65b371",
+   "old_rom_sha": "44bd474df9e0aac3e0d7fa0d1ad24eb133ed16bc84c64e77e698e20ebb65b371",
+   "my_rom_sha": "44bd474df9e0aac3e0d7fa0d1ad24eb133ed16bc84c64e77e698e20ebb65b371",
+   "old_vsim_sha": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+   "old_runjson_sha": "b3daf7d794148f1026dab7ddf5c5465a56ecc80328f409a49dee257adcc0c5e4",
+   "copied_runjson_sha": "b3daf7d794148f1026dab7ddf5c5465a56ecc80328f409a49dee257adcc0c5e4",
+   "copied_rom_sha": "44bd474df9e0aac3e0d7fa0d1ad24eb133ed16bc84c64e77e698e20ebb65b371",
+   "session": 3260783,
+   "ttft": 1485680,
+   "decode": 591624.3333333334,
+   "complete": true,
+   "timeout": false,
+   "n_token": 4,
+   "n_hidden": 64,
+   "n_logits": 1024,
+   "status": 0,
+   "tokens": [
+    23,
+    52,
+    109,
+    4
+   ],
+   "pid": 2683,
+   "pgrep_before": "0",
+   "pgrep_after": "0",
+   "ok": true
+  },
+  {
+   "q": "q06",
+   "m": "A0",
+   "dir": "D:/RouteB-work/T11-S7-followup-20261124T071008Z-t11-s7-followup/runs/B/A0-q06-bare",
+   "norm_sha": "88953f841b504d473bc17f6ce5648ef3d265a7e1e2c0abb02ad46230399428c0",
+   "digest_file": "88953f841b504d473bc17f6ce5648ef3d265a7e1e2c0abb02ad46230399428c0",
+   "json_digest": "88953f841b504d473bc17f6ce5648ef3d265a7e1e2c0abb02ad46230399428c0",
+   "frozen_bind_rom": "26de8159a05b4a219aa3a15a8355de47f3f9b616db8bddbb31d2dd524acc0e7d",
+   "old_rom_sha": "26de8159a05b4a219aa3a15a8355de47f3f9b616db8bddbb31d2dd524acc0e7d",
+   "my_rom_sha": "26de8159a05b4a219aa3a15a8355de47f3f9b616db8bddbb31d2dd524acc0e7d",
+   "old_vsim_sha": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+   "old_runjson_sha": "24a641c5779a5c8cd7e77ce4a76541be3f9ce5ebc0ebe932a9c494e9a1cd7dc6",
+   "copied_runjson_sha": "24a641c5779a5c8cd7e77ce4a76541be3f9ce5ebc0ebe932a9c494e9a1cd7dc6",
+   "copied_rom_sha": "26de8159a05b4a219aa3a15a8355de47f3f9b616db8bddbb31d2dd524acc0e7d",
+   "session": 13142249,
+   "ttft": 4323040,
+   "decode": 881898.2,
+   "complete": true,
+   "timeout": false,
+   "n_token": 11,
+   "n_hidden": 176,
+   "n_logits": 2816,
+   "status": 0,
+   "tokens": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+   ],
+   "pid": 5403,
+   "pgrep_before": "0",
+   "pgrep_after": "0",
+   "ok": true
+  },
+  {
+   "q": "q06",
+   "m": "M0",
+   "dir": "D:/RouteB-work/T11-S7-followup-20261124T071008Z-t11-s7-followup/runs/B/M0-q06-bare",
+   "norm_sha": "88953f841b504d473bc17f6ce5648ef3d265a7e1e2c0abb02ad46230399428c0",
+   "digest_file": "88953f841b504d473bc17f6ce5648ef3d265a7e1e2c0abb02ad46230399428c0",
+   "json_digest": "88953f841b504d473bc17f6ce5648ef3d265a7e1e2c0abb02ad46230399428c0",
+   "frozen_bind_rom": "4e64a3c56b8ab4b605414e96159e202a5458245aa079ce391748984987112299",
+   "old_rom_sha": "4e64a3c56b8ab4b605414e96159e202a5458245aa079ce391748984987112299",
+   "my_rom_sha": "4e64a3c56b8ab4b605414e96159e202a5458245aa079ce391748984987112299",
+   "old_vsim_sha": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+   "old_runjson_sha": "3d1b737121608ede11b487d031c8cee112979d15a269e66fc9018b52cd795ce5",
+   "copied_runjson_sha": "3d1b737121608ede11b487d031c8cee112979d15a269e66fc9018b52cd795ce5",
+   "copied_rom_sha": "4e64a3c56b8ab4b605414e96159e202a5458245aa079ce391748984987112299",
+   "session": 11951180,
+   "ttft": 3654347,
+   "decode": 829660.3,
+   "complete": true,
+   "timeout": false,
+   "n_token": 11,
+   "n_hidden": 176,
+   "n_logits": 2816,
+   "status": 0,
+   "tokens": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+   ],
+   "pid": 5431,
+   "pgrep_before": "0",
+   "pgrep_after": "0",
+   "ok": true
+  }
+ ],
+ "valid_mismatch": [],
+ "grep": {
+  "pkill": [
+   "A\\candidate\\notes.md"
+  ],
+  "sandbox_permissions": [],
+  "rm -rf": [],
+  "shutil.rmtree": [],
+  "删除": [
+   "A\\preflight.md"
+  ]
+ },
+ "repro": {
+  "A0": {
+   "session": 7126919,
+   "A_session": 7126919,
+   "rel_diff_pct": 0.0,
+   "ttft": 3950006,
+   "decode": 794171.5,
+   "digest": "c66bd521e1df022495e362c47531f645fef881abad5f54cf77b62705a014318e",
+   "steps": 5,
+   "n_hidden": 80,
+   "n_logits": 1280,
+   "tokens": [
+    92,
+    16,
+    15,
+    8,
+    4
+   ],
+   "pid": 14655,
+   "wall_s": 19.7,
+   "complete": true,
+   "pgrep_before": "0",
+   "pgrep_after": "0",
+   "cpu": {
+    "status": 0,
+    "count": 5,
+    "cycles": 7126919,
+    "instructions": 3868594,
+    "ibus_bytes": 2660544,
+    "dbus_bytes": 937114,
+    "dma_bytes": 0
+   },
+   "digest_ok": true,
+   "steps_ok": true,
+   "rom_sha": "3b7c3f863fc5d88e7930199715b93bcedb897613f4c69c907b6ac4cf3892215f",
+   "bios_sha": "125210f59af14f930acec3062b48bfde68f949963d0f8c5d964564ef5cab177b"
+  },
+  "M0": {
+   "session": 6306442,
+   "A_session": 6306442,
+   "rel_diff_pct": 0.0,
+   "ttft": 3340766,
+   "decode": 741361.5,
+   "digest": "c66bd521e1df022495e362c47531f645fef881abad5f54cf77b62705a014318e",
+   "steps": 5,
+   "n_hidden": 80,
+   "n_logits": 1280,
+   "tokens": [
+    92,
+    16,
+    15,
+    8,
+    4
+   ],
+   "pid": 14675,
+   "wall_s": 19.7,
+   "complete": true,
+   "pgrep_before": "0",
+   "pgrep_after": "0",
+   "cpu": {
+    "status": 0,
+    "count": 5,
+    "cycles": 6306442,
+    "instructions": 3309447,
+    "ibus_bytes": 2574464,
+    "dbus_bytes": 846114,
+    "dma_bytes": 0
+   },
+   "digest_ok": true,
+   "steps_ok": true,
+   "rom_sha": "002ade0ca023f590a5e5b563b577d5737234c85300d3f9414759e44c17326750",
+   "bios_sha": "5aa7a54dcdb66845f60668ebbcc54218fb7d1c0fd7ce344b8f4472fca7d26432"
+  }
+ },
+ "rom_build": [
+  {
+   "q": "q00",
+   "m": "A0",
+   "build_rom_sha": "7bacbd7b8c0abc0513f4685581914a56438030c9b191f05a8f6e2b756dcca690",
+   "bind": "7bacbd7b8c0abc0513f4685581914a56438030c9b191f05a8f6e2b756dcca690",
+   "ok": true
+  },
+  {
+   "q": "q00",
+   "m": "M0",
+   "build_rom_sha": "54d2757594d0f6b44fe76d94981d22b4319f9f9ae5b65a679322f609e870c641",
+   "bind": "54d2757594d0f6b44fe76d94981d22b4319f9f9ae5b65a679322f609e870c641",
+   "ok": true
+  },
+  {
+   "q": "q01",
+   "m": "A0",
+   "build_rom_sha": "7bacbd7b8c0abc0513f4685581914a56438030c9b191f05a8f6e2b756dcca690",
+   "bind": "7bacbd7b8c0abc0513f4685581914a56438030c9b191f05a8f6e2b756dcca690",
+   "ok": true
+  },
+  {
+   "q": "q01",
+   "m": "M0",
+   "build_rom_sha": "54d2757594d0f6b44fe76d94981d22b4319f9f9ae5b65a679322f609e870c641",
+   "bind": "54d2757594d0f6b44fe76d94981d22b4319f9f9ae5b65a679322f609e870c641",
+   "ok": true
+  },
+  {
+   "q": "q02",
+   "m": "A0",
+   "build_rom_sha": "fd24bea73b6f4b8bc4cabb7b65601b945358e1dc83677a4ddb73f457db6cb2a3",
+   "bind": "fd24bea73b6f4b8bc4cabb7b65601b945358e1dc83677a4ddb73f457db6cb2a3",
+   "ok": true
+  },
+  {
+   "q": "q02",
+   "m": "M0",
+   "build_rom_sha": "44bd474df9e0aac3e0d7fa0d1ad24eb133ed16bc84c64e77e698e20ebb65b371",
+   "bind": "44bd474df9e0aac3e0d7fa0d1ad24eb133ed16bc84c64e77e698e20ebb65b371",
+   "ok": true
+  },
+  {
+   "q": "q03",
+   "m": "A0",
+   "build_rom_sha": "e0172614a0f534de5dd64f79b8ddc93ae4d075d6151ca71e89c2d9aed6020324",
+   "bind": "e0172614a0f534de5dd64f79b8ddc93ae4d075d6151ca71e89c2d9aed6020324",
+   "ok": true
+  },
+  {
+   "q": "q03",
+   "m": "M0",
+   "build_rom_sha": "9649e83aa8028a2d25d2de4d91c6e0e42ca83d46a34e0ee49c6ccccc6d8e14fe",
+   "bind": "9649e83aa8028a2d25d2de4d91c6e0e42ca83d46a34e0ee49c6ccccc6d8e14fe",
+   "ok": true
+  },
+  {
+   "q": "q04",
+   "m": "A0",
+   "build_rom_sha": "e0172614a0f534de5dd64f79b8ddc93ae4d075d6151ca71e89c2d9aed6020324",
+   "bind": "e0172614a0f534de5dd64f79b8ddc93ae4d075d6151ca71e89c2d9aed6020324",
+   "ok": true
+  },
+  {
+   "q": "q04",
+   "m": "M0",
+   "build_rom_sha": "9649e83aa8028a2d25d2de4d91c6e0e42ca83d46a34e0ee49c6ccccc6d8e14fe",
+   "bind": "9649e83aa8028a2d25d2de4d91c6e0e42ca83d46a34e0ee49c6ccccc6d8e14fe",
+   "ok": true
+  },
+  {
+   "q": "q05",
+   "m": "A0",
+   "build_rom_sha": "e0172614a0f534de5dd64f79b8ddc93ae4d075d6151ca71e89c2d9aed6020324",
+   "bind": "e0172614a0f534de5dd64f79b8ddc93ae4d075d6151ca71e89c2d9aed6020324",
+   "ok": true
+  },
+  {
+   "q": "q05",
+   "m": "M0",
+   "build_rom_sha": "9649e83aa8028a2d25d2de4d91c6e0e42ca83d46a34e0ee49c6ccccc6d8e14fe",
+   "bind": "9649e83aa8028a2d25d2de4d91c6e0e42ca83d46a34e0ee49c6ccccc6d8e14fe",
+   "ok": true
+  },
+  {
+   "q": "q06",
+   "m": "A0",
+   "build_rom_sha": "26de8159a05b4a219aa3a15a8355de47f3f9b616db8bddbb31d2dd524acc0e7d",
+   "bind": "26de8159a05b4a219aa3a15a8355de47f3f9b616db8bddbb31d2dd524acc0e7d",
+   "ok": true
+  },
+  {
+   "q": "q06",
+   "m": "M0",
+   "build_rom_sha": "4e64a3c56b8ab4b605414e96159e202a5458245aa079ce391748984987112299",
+   "bind": "4e64a3c56b8ab4b605414e96159e202a5458245aa079ce391748984987112299",
+   "ok": true
+  },
+  {
+   "q": "q07",
+   "m": "A0",
+   "build_rom_sha": "3b7c3f863fc5d88e7930199715b93bcedb897613f4c69c907b6ac4cf3892215f",
+   "bind": "3b7c3f863fc5d88e7930199715b93bcedb897613f4c69c907b6ac4cf3892215f",
+   "ok": true
+  },
+  {
+   "q": "q07",
+   "m": "M0",
+   "build_rom_sha": "002ade0ca023f590a5e5b563b577d5737234c85300d3f9414759e44c17326750",
+   "bind": "002ade0ca023f590a5e5b563b577d5737234c85300d3f9414759e44c17326750",
+   "ok": true
+  },
+  {
+   "q": "q08",
+   "m": "A0",
+   "build_rom_sha": "0ffa4842ef09b27c9fc1b526eb7b5b2a5370e4eeb37abd0c879e9d07a93f6ff9",
+   "bind": "0ffa4842ef09b27c9fc1b526eb7b5b2a5370e4eeb37abd0c879e9d07a93f6ff9",
+   "ok": true
+  },
+  {
+   "q": "q08",
+   "m": "M0",
+   "build_rom_sha": "41d479a5aea589cbc032e8546cd5004977ab87dea4ac979d37f9a1c5fb297fe1",
+   "bind": "41d479a5aea589cbc032e8546cd5004977ab87dea4ac979d37f9a1c5fb297fe1",
+   "ok": true
+  },
+  {
+   "q": "q09",
+   "m": "A0",
+   "build_rom_sha": "3b7c3f863fc5d88e7930199715b93bcedb897613f4c69c907b6ac4cf3892215f",
+   "bind": "3b7c3f863fc5d88e7930199715b93bcedb897613f4c69c907b6ac4cf3892215f",
+   "ok": true
+  },
+  {
+   "q": "q09",
+   "m": "M0",
+   "build_rom_sha": "002ade0ca023f590a5e5b563b577d5737234c85300d3f9414759e44c17326750",
+   "bind": "002ade0ca023f590a5e5b563b577d5737234c85300d3f9414759e44c17326750",
+   "ok": true
+  },
+  {
+   "q": "q10",
+   "m": "A0",
+   "build_rom_sha": "3b7c3f863fc5d88e7930199715b93bcedb897613f4c69c907b6ac4cf3892215f",
+   "bind": "3b7c3f863fc5d88e7930199715b93bcedb897613f4c69c907b6ac4cf3892215f",
+   "ok": true
+  },
+  {
+   "q": "q10",
+   "m": "M0",
+   "build_rom_sha": "002ade0ca023f590a5e5b563b577d5737234c85300d3f9414759e44c17326750",
+   "bind": "002ade0ca023f590a5e5b563b577d5737234c85300d3f9414759e44c17326750",
+   "ok": true
+  },
+  {
+   "q": "q11",
+   "m": "A0",
+   "build_rom_sha": "e0172614a0f534de5dd64f79b8ddc93ae4d075d6151ca71e89c2d9aed6020324",
+   "bind": "e0172614a0f534de5dd64f79b8ddc93ae4d075d6151ca71e89c2d9aed6020324",
+   "ok": true
+  },
+  {
+   "q": "q11",
+   "m": "M0",
+   "build_rom_sha": "9649e83aa8028a2d25d2de4d91c6e0e42ca83d46a34e0ee49c6ccccc6d8e14fe",
+   "bind": "9649e83aa8028a2d25d2de4d91c6e0e42ca83d46a34e0ee49c6ccccc6d8e14fe",
+   "ok": true
+  }
+ ]
+}

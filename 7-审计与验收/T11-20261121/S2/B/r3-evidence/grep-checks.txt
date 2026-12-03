@@ -1,0 +1,19 @@
+# r3 grep 自检（每个 FAIL 项对应的禁用/必备措辞）
+
+全包（verdicts/algebra/notes/family/pairs）中 22,640 出现次数       = 0    OK
+全包中 0.57-0.95 / 0.57 / 0.95 出现次数                           = 0    OK
+全包中 40 nop 出现次数                                            = 0    OK
+verdicts §3（r1→r2 段）中 22,640 / 40 nop / 160 B / 0.57 / 0.95 出现次数 = 0    OK
+全包中「算术贡献 = 4.5235」出现次数                                     = 0    OK
+全包中「4.5235（算术」出现次数                                         = 0    OK
+verdicts 含「代码改写」次数                                         = 4    
+algebra 含「代码改写」次数                                          = 7    
+notes 含「代码改写」次数                                            = 1    
+verdicts 含 56,960 次数                                       = 2    
+verdicts 含 0.4700 次数                                       = 2    
+algebra 含 56,960 次数                                        = 1    
+notes 含 56,960 次数                                          = 2    
+verdicts 含 284/284 次数                                      = 8    
+verdicts 含 0x2f24 次数                                       = 8    
+verdicts 含 $x<arch> 次数                                     = 3    
+全包含 144/144 次数（应只作为口径说明残留）                                 = 0    

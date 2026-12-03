@@ -1,0 +1,24 @@
+{
+ "tag": "ctrl_q06",
+ "exit": 0,
+ "tokens": [
+  67,
+  69,
+  84,
+  97,
+  90,
+  56,
+  71,
+  51,
+  82,
+  8,
+  4
+ ],
+ "steps": 11,
+ "instrs": 1849833,
+ "cycles": 18484680,
+ "ipc": 0.1,
+ "status_line": "STUDENT_NATIVE_GPU status=0 count=11",
+ "host_seconds": 133.22,
+ "status_line_source": "run.log 中 ^STUDENT_NATIVE_GPU status= 整行（round 1 重解析；round 0 误抓 [VXDRV] … CP_STATUS 警告行）"
+}

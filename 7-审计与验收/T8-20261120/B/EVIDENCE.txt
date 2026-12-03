@@ -1,0 +1,64 @@
+# T8-B 证据摘录（原始输出，只读命令；时间 2026-11-20 21:20-21:40 +08:00）
+# 生成方式：wsl -d Ubuntu-24.04 -- bash ...; Get-FileHash; Select-String。未修改任何既有文件。
+
+## E1 Verilator（实测 --version / sha256sum）
+Verilator 5.040 2025-08-30 rev UNKNOWN.REV      <- 9-GPU复现/tools/verilator-5.040/bin/verilator
+Verilator 5.050 2026-07-01 rev v5.050          <- 9-GPU复现/tools/verilator/bin/verilator
+491c95e1a949a3df1f370c9d39318e159d08b246edf4363fb42d05ea88f74dbe  verilator-5.040/bin/verilator
+2b21379faf14b4557cb074d0f979cdfcdff96defad3440ef7bf8bbd649d94951  verilator-5.040/bin/verilator_bin
+fb2cc573b1055cf096c90e1efc9966fe56bdb4b265c83590cf2a49f7a0defcdf  verilator/bin/verilator
+40a25f2221a514b53ccf4f1ca459f3b9f3060cb0bafd1d8b8f41016664c90586  verilator/bin/verilator_bin
+#define VERILATOR_VERSION "5.050 2026-07-01"     <- tools/verilator/share/verilator/include/verilated_config.h
+ls: cannot access '/tmp/routeb-verilator': No such file or directory
+
+## E2 课程快照原文（docs/routeb/课程要求快照.html，按关键字抽取）
+版本依据: "CPU/加速器 5.040（已核对 commit 51cdf52…）；GPU 专用 5.050。见下方按用途实测表，不混用"
+工具表:   "GPU RTLSIM / source export | Verilator 5.050 2026-07-01 rev v5.050 | ... verilator fb2cc573… | verilator_bin 40a25f22…"
+B 路线:   "B 使用独立 Verilator 5.050"
+rubric:   "GPU 计分数据来自 RTLSIM，不用 SimX 墙钟、主机 CPU 速度或本机 GPU 替代。"
+rubric:   "正确性、合同、物理或来源绑定失败的候选，其算子与 Nano 收益不计分。"
+ocl-icd:  "ocl-icd-libopencl1 | 2.3.2-1build1 | 官方精确 .deb · 38,530 B · 6d98029b06335bc23166834719ac5e697bcb4a136b40eebc263dfe481e05839b"
+哈希命中计数: c9cbeaf7=2 1ecdc073=1 81028deb=0 83114d4c=0 77f35070=4 6d98029b=2 40a25f22=2 fb2cc573=2 4c836512=3 b8c5a243=6
+
+## E3 RTLSIM 产物
+librtlsim.so        2,138,824 B  81028debeff2b9cd2ec1158701f868c27b681cb682b65fc3e997fee38bdc0e8c
+libvortex-rtlsim.so   107,528 B  83114d4ca894d95510bda45b1da3d872923f0fde534cc3f6c5eadf0b293a11cf
+（两者与 9-GPU复现/rtlsim-optimization/status.json artifacts 逐字符相同）
+build.log:4  /tmp/routeb-verilator/bin/verilator --build --exe ... -DNDEBUG -DPERF_ENABLE
+build.log:7  ... -DVM_TRACE=0 ... -Os -c -o dpi_float.o
+status.json: {"status":"BUILT","verilator":"Verilator 5.050 2026-07-01 rev v5.050","formal_eligible":false,
+              "reason":"development RTL simulator; tool version differs from course lock; mapped physical/protocol qualification not yet established"}
+
+## E4 Vortex / 工具链
+git -C 9-GPU复现/vortex rev-parse HEAD -> b8c5a24336026d9d029a67197160eee6b017f262 (2026-09-30)
+VERSION: VORTEX_VERSION=3.0
+clang version 20.1.8 (https://github.com/vortexgpgpu/llvm.git 4c836512a60c0b965bb298104e084cd0f07ca962)
+riscv32-unknown-elf-gcc (g2ee5e430018-dirty) 12.2.0
+riscv64-unknown-elf-gcc (13.2.0-11ubuntu1+12) 13.2.0   <- 系统另一套，本链路未用
+chipStar: CHIPSTAR_VERSION "1.1.00"（include/chipStarConfig.hh:30），HIP 7.2
+pocl: libpocl.so.2.14.0  c9cbeaf7c92ab72757315d94d70f3217fc471439ff856e3b664167c6eea59814；pocl.pc Version: 7.0
+
+## E5 模型 / 12 题输入
+ptq.npz 15,483 B 809472c0b65cab930dbf05254f23bf6dd4a13f3b6b6ee76f08e4c086a9446b74（3 份副本同值）
+12 题 image.bin 与 completion.json 比对：ok=12 bad=0 missing=0
+completion.json: records=12 sum(target_steps)=81 total_compared_steps=81
+
+## E6 缺件本机实况
+device_compat.o     1,176 B  4a063537f0364b313d41353444d0bce5dbd63bb18e6940cd29f0da92d1afdee1
+  8-本轮实验/GPU同硬件全1000-20261108/replay-source-and-binary/device_compat.o（工作区同名共 23 个）
+6_final.spef.gz    73,728,085 B  7980ad95721eee973e53aced54e6eec2cf7e626e0637e49040446b9fe629506f
+  6-源码引用/原始参考包/physical/gpu/vortex_physical_top_q0/6_final.spef.gz
+gatesim.cpp        23,381 B  40875f50d818024f22535672c8ec7f2e07d9ad37e5341f7efb09283b7d950b27
+  6-源码引用/原始参考包/sources/tools/gatesim/gatesim.cpp
+RouteB-复现验收冻结快照-20261114.zip: 工作区内 *.zip >100MB = 0 个；4 个候选位置 Test-Path 均 MISSING
+7-审计与验收/GPU全量复跑与冻结封包-20261114            MISSING
+7-审计与验收/ZIP洁净目录CPU全12题-20261114             MISSING
+7-审计与验收/GPU洁净安装与平台输入迁移-v2-20261114     MISSING
+7-审计与验收/ZIP洁净目录GPU全量-20261114               EXISTS
+
+## E7 本机 vs 固定提交 28b520b 的审计代码
+clone(local WSL) 7-审计与验收/report_evidence.py 19,858 B  md5 0ec4a5c7492f16ac8080b75f4b66899e；含 def load_frozen_delivery(root) 与 archive = root / "RouteB-复现验收冻结快照-20261114.zip"（第 68 行）
+本机             7-审计与验收/report_evidence.py 17,511 B  md5 74b86b2f2f8070cb6f8af9ce124b7f25；无 frozen/zip 相关代码
+clone audit_delivery.py 2,938 B md5 cef8e66f211543bf5270c6a9b2f95696；本机 2,879 B md5 030cfce17a00d9bd2433f0e9fe698d5b
+
+# 注：以上均为只读命令输出；完整命令清单见 AUDIT.md §4 与本次会话记录。

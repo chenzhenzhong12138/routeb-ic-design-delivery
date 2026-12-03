@@ -1,0 +1,15 @@
+tag=ctrl_q06 q=06 bin=/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/ctrl_q06
+img=/home/czz/t10/img/q06/image.bin
+img_sha256=94d7434739bf16bc8c4e488804e5a92cc6a90a1bbf3dfcb2f57e79c2a7976d96
+bin_sha256=2f1f7f8d0dfee40c4e6a2647d4e7332d19047c702dda81639e5df4243ce68db0
+start=2026-11-26T17:22:39+08:00
+=== ps-before:ctrl_q06 2026-11-26T17:22:40+08:00 ===
+    308     152 bash -lc bash '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh' 2>&1 | tee '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/logs/run-console.txt'
+    406     151 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+    757       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+end=2026-11-26T17:24:41+08:00
+rc=0
+=== ps-after:ctrl_q06 2026-11-26T17:24:41+08:00 ===
+    308     270 bash -lc bash '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh' 2>&1 | tee '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/logs/run-console.txt'
+    406     270 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+    817       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh

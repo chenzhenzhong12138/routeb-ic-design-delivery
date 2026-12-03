@@ -1,0 +1,8 @@
+member,build_id,rom_bytes,comp_bytes,T,anchor,sym_checked,sym_addr_diff,sym_size_diff,bit_exact,digest,session,op3,instr,ibus,dbus,run_cmd_sha256,status
+V6,B0,46524,-296,46228,n/a,n/a,n/a,n/a,PASS,1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8,5936571,n/a,3623303,1331584,874466,UNPAIRED_NOT_RUN,void_size_no_pair
+v2,F1,46340,-112,46228,n/a,n/a,n/a,n/a,PASS,1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8,6771672,n/a,3595627,2730976,865154,UNPAIRED_NOT_RUN,NOT_MEASURED_comp_negative_no_pair
+C,Cp,46436,440,46436,norm,134,0,0,PASS,1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8,6730260,1216117,3763480,2271424,964714,UNPAIRED_NOT_RUN,validation_pair_member
+V,Vp,46436,304,46436,norm,134,0,0,PASS,1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8,6437282,923033,3623909,2132480,875586,UNPAIRED_NOT_RUN,validation_pair_member
+X,Xp,46436,96,46436,norm,134,3,1,NOT_RUN,NOT_RUN,NOT_RUN,n/a,NOT_RUN,NOT_RUN,NOT_RUN,UNPAIRED_NOT_RUN,NOT_RUN_BY_GUARD
+# Δ_validate = pp(C)-pp(V) = 4.0779 pp，要求 4.6581±0.0066 → 偏差 -0.5802 pp（88σ）⇒ T′=46,436 装置不成立，见 tprime-device.md
+# (V,X) 未运行：guard 触发；且 X 的 134 公共符号已有 3 处地址差/1 处尺寸差 + 多一个 bf16_q.part.0，本身也不满足等大符号判据

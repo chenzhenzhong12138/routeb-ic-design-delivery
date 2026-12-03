@@ -1,0 +1,6 @@
+build_id,variant,rom_bytes,bit_exact,digest,instructions,delta_instr,session,op1,op2,op3,nm_expert_bytes,note
+C3,control,45996,true,1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8,3760500,0,6765949,199470,157297,1160018,548,control: Q2 link set -> 45,996 B, op3 1,160,018, session 6,765,949
+C3P,probe,46268,true,1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8,3936040,175540,7835402,194481,148028,1809111,788,instruction probe build (minstret); layout differs, numbers NOT deliverable
+V3,V3,46292,true,1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8,3603925,-156575,7110551,195557,150104,869000,844,4-row blocks + register accumulators; G2 short, G3 +296 B
+V5,V5,46132,true,1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8,3621813,-138687,6661785,196422,152446,880489,684,BEST: 2-row blocks + register accumulators; Delta instr -138,687, session -104,164
+V4,V4,46348,true,1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8,3627901,-132599,6689198,200608,155922,939528,844,V3 + power-of-two RNE shift in scale helper: instr +24,276 vs V3 -> reverted

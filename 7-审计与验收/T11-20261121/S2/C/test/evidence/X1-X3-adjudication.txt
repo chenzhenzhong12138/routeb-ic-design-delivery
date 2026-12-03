@@ -1,0 +1,22 @@
+# X1-X3 independent adjudication
+
+## X1 intercept
+my OLS intercept = 5642276.80
+ibus-fit.md 2   = 5,642,276.80  -> matches tester within 0.001
+results.json ibus.intercept_cycles = 5642276.8 -> matches
+compact return = -19,737.99 -> NOT reproducible by any n=26 OLS on ibus-points.csv; string "-19,737"/"19737" does not occur anywhere in S2/C (grep).
+cross-check: predicted session at V0 ibus = 5642276.80 + 0.5927650724320239*2556800 = 7157858.54; actual V0 = 7,184,546 -> residual +26687.5, matching the 26,687.5 residual tabled for V1/V2/... (same ibus) in ibus-fit.md 1.
+ADJUDICATION: md + results.json are right; the compact-return value is wrong. No deliverable defect.
+
+## X2 dInstr in ibus-fit.md 4
+pairs.csv A1 = 3868913, C1 = 3990928 -> C1 - A1 = 122015  (all five pairs identical: 122,015)
+ibus-fit.md 4 says "122,171" -> off by 156 = |delta|/4 * calls(matmul) = 6*26 (plan 9.2 padding execution)
+=> the sentence reports measured counter delta + padding instructions as if both were counter-measured. Measured value is 122,015.
+substance holds: ibus identical inside pairs (verified), gap -1.73pp = 124293 cycles ~ (-122,015 x~1 cycle) -> the "not ifetch" conclusion is unaffected; only the literal number is wrong.
+
+## X3 rom_bytes 'no variation'
+ibus-points.csv: rom_bytes blank for all 16 S1 points; 46140 for the 10 A points. So the second regressor is MISSING for 16 of 26 rows, not invariant.
+verifiable rom_bytes values in this run: V0 46,020 (A/pairs.csv); C1..A5 46,140 (A/pairs.csv); S1-T-C reference build 48,644 (S1/T-C/results.json s1_reference.rom note); profile 5 lists variant bios 46,044 / 45,972 / 45,996. At least 5 distinct values -> rom_bytes is NOT constant across the fitted set.
+the row "session ~ ibus + rom_bytes | 26 | 0.969287 | 0.5928" can only be produced by imputing a constant for the 16 missing values; adding a constant regressor leaves r2/slope unchanged by construction, so "r2 identical to 6 digits" is an artifact of the degenerate design, not evidence of no variation.
+the same row already says "第二变量不可识别" -> that phrase is correct and must be the only reading; "在可识别子集内无变异" must be scoped to the 10 A points, not to n=26.
+ADJUDICATION: wording/scope defect in ibus-fit.md 3 only (control fit explicitly "不参与判定"); does not touch r2=0.969287, b=0.5928 or any gate.

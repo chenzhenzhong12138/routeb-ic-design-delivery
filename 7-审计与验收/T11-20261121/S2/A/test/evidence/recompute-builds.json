@@ -1,0 +1,332 @@
+{
+ "V0": {
+  "console_sha": "e4dc6020d0137bc10fa067d4406c11bc811c98b2b4ed6ece71415d57cb0345c8",
+  "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "strict": "33a185c719232da10322c9ba50bb4f7df3b261c4372797bbe55d1f79091116b4",
+  "gate_digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "digest_ok": true,
+  "gate_ok": true,
+  "gate_console_norm_sha": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "my_norm_sha": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "norm_file_equal": true,
+  "n_token": 5,
+  "hidden_widths": [
+   16
+  ],
+  "logits_widths": [
+   256
+  ],
+  "bad_width": [],
+  "complete": [
+   "5",
+   "1",
+   "4",
+   "26"
+  ],
+  "session": 7184546,
+  "instructions": 3987658,
+  "ibus": 2556800,
+  "dbus": 1045926,
+  "dma": 0
+ },
+ "C1": {
+  "console_sha": "7279aa3e3a9f9bd664b98b531403cd72542955d9ce62a28f0ededbda9a6142c8",
+  "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "strict": "3c7a358305dd7b8d9bdd30050893caa3dca4ed198808b4ccf7c255f04319c8c0",
+  "gate_digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "digest_ok": true,
+  "gate_ok": true,
+  "gate_console_norm_sha": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "my_norm_sha": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "norm_file_equal": true,
+  "n_token": 5,
+  "hidden_widths": [
+   16
+  ],
+  "logits_widths": [
+   256
+  ],
+  "bad_width": [],
+  "complete": [
+   "5",
+   "1",
+   "4",
+   "26"
+  ],
+  "session": 7294137,
+  "instructions": 3990928,
+  "ibus": 2737856,
+  "dbus": 1039238,
+  "dma": 0
+ },
+ "A1": {
+  "console_sha": "d9a9a6ac1ba335a14fe5fd2f7e67a98534634bc58d4d90f2a4bb6f56ddc64d42",
+  "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "strict": "2675fae2ad6c36d5f19c3e336000c8536c349eda74915a0b524c6f22a7984c31",
+  "gate_digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "digest_ok": true,
+  "gate_ok": true,
+  "gate_console_norm_sha": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "my_norm_sha": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "norm_file_equal": true,
+  "n_token": 5,
+  "hidden_widths": [
+   16
+  ],
+  "logits_widths": [
+   256
+  ],
+  "bad_width": [],
+  "complete": [
+   "5",
+   "1",
+   "4",
+   "26"
+  ],
+  "session": 7169881,
+  "instructions": 3868913,
+  "ibus": 2737856,
+  "dbus": 1039002,
+  "dma": 0
+ },
+ "C2": {
+  "console_sha": "61473bd881ce268c85a7c7299d0a396922f2ad7b50002f36916ea27a44b78366",
+  "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "strict": "e433d94845b6c1cb1635d744d0a9a378e193fb6730b0c899ce1d1aeb782b417d",
+  "gate_digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "digest_ok": true,
+  "gate_ok": true,
+  "gate_console_norm_sha": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "my_norm_sha": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "norm_file_equal": true,
+  "n_token": 5,
+  "hidden_widths": [
+   16
+  ],
+  "logits_widths": [
+   256
+  ],
+  "bad_width": [],
+  "complete": [
+   "5",
+   "1",
+   "4",
+   "26"
+  ],
+  "session": 7292221,
+  "instructions": 3989056,
+  "ibus": 2737856,
+  "dbus": 1039238,
+  "dma": 0
+ },
+ "A2": {
+  "console_sha": "0bb3419272a1bc717e29b6573579c5bcaf19f0ac4cfbed4cefeb73f3c0f01ae3",
+  "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "strict": "0b739c7ba6c2f3da2ab54760d3574ff1b9fdb77f9607010fc30195c666c3fe0f",
+  "gate_digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "digest_ok": true,
+  "gate_ok": true,
+  "gate_console_norm_sha": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "my_norm_sha": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "norm_file_equal": true,
+  "n_token": 5,
+  "hidden_widths": [
+   16
+  ],
+  "logits_widths": [
+   256
+  ],
+  "bad_width": [],
+  "complete": [
+   "5",
+   "1",
+   "4",
+   "26"
+  ],
+  "session": 7167680,
+  "instructions": 3867041,
+  "ibus": 2737856,
+  "dbus": 1039002,
+  "dma": 0
+ },
+ "C3": {
+  "console_sha": "87884f7698ec6097a04ec70b97dbceb60f7e63829aa97a316c6be6fc5057354d",
+  "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "strict": "32c9f68a77d20877cfd8edcc3caefa6a06de36505c5bed10f9af88b5e741d9da",
+  "gate_digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "digest_ok": true,
+  "gate_ok": true,
+  "gate_console_norm_sha": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "my_norm_sha": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "norm_file_equal": true,
+  "n_token": 5,
+  "hidden_widths": [
+   16
+  ],
+  "logits_widths": [
+   256
+  ],
+  "bad_width": [],
+  "complete": [
+   "5",
+   "1",
+   "4",
+   "26"
+  ],
+  "session": 7250624,
+  "instructions": 3988936,
+  "ibus": 2675392,
+  "dbus": 1039238,
+  "dma": 0
+ },
+ "A3": {
+  "console_sha": "a1c495996ae32bd0825569324b35fab152b93556d74df0e6720a93af5610141c",
+  "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "strict": "4d279d1711450d9585138e1a32d13930c5b405464946a54cff5218bb13f666ce",
+  "gate_digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "digest_ok": true,
+  "gate_ok": true,
+  "gate_console_norm_sha": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "my_norm_sha": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "norm_file_equal": true,
+  "n_token": 5,
+  "hidden_widths": [
+   16
+  ],
+  "logits_widths": [
+   256
+  ],
+  "bad_width": [],
+  "complete": [
+   "5",
+   "1",
+   "4",
+   "26"
+  ],
+  "session": 7126008,
+  "instructions": 3866921,
+  "ibus": 2675392,
+  "dbus": 1039002,
+  "dma": 0
+ },
+ "C4": {
+  "console_sha": "bfdc9419bad0f31c608641898918b2288b9e537ad2746761abfbd019f9396736",
+  "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "strict": "233c4bcd5bfb5613410716cd2a929e3e424263a4ed7260209d06be9c4facdb56",
+  "gate_digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "digest_ok": true,
+  "gate_ok": true,
+  "gate_console_norm_sha": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "my_norm_sha": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "norm_file_equal": true,
+  "n_token": 5,
+  "hidden_widths": [
+   16
+  ],
+  "logits_widths": [
+   256
+  ],
+  "bad_width": [],
+  "complete": [
+   "5",
+   "1",
+   "4",
+   "26"
+  ],
+  "session": 7247213,
+  "instructions": 3988335,
+  "ibus": 2665760,
+  "dbus": 1039238,
+  "dma": 0
+ },
+ "A4": {
+  "console_sha": "5db664a4bf5747781dbb799cfcd3bdd898cde49a9919a2aaf8a9e7849d576699",
+  "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "strict": "3cfbdca8b9ff9f6e7b6facf7630d85ac6d09cf7124cf6eb493ca2d1dd8baaa08",
+  "gate_digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "digest_ok": true,
+  "gate_ok": true,
+  "gate_console_norm_sha": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "my_norm_sha": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "norm_file_equal": true,
+  "n_token": 5,
+  "hidden_widths": [
+   16
+  ],
+  "logits_widths": [
+   256
+  ],
+  "bad_width": [],
+  "complete": [
+   "5",
+   "1",
+   "4",
+   "26"
+  ],
+  "session": 7122477,
+  "instructions": 3866320,
+  "ibus": 2665760,
+  "dbus": 1039002,
+  "dma": 0
+ },
+ "C5": {
+  "console_sha": "f82d788b3dcea3839d3a595a952bf8438eb1e39ff42eb3b01334bcba8139c9e1",
+  "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "strict": "3cfd9df01d691500a2aaee3b64d5829f948a8ee044e0d0a4c38b750e133fc14a",
+  "gate_digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "digest_ok": true,
+  "gate_ok": true,
+  "gate_console_norm_sha": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "my_norm_sha": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "norm_file_equal": true,
+  "n_token": 5,
+  "hidden_widths": [
+   16
+  ],
+  "logits_widths": [
+   256
+  ],
+  "bad_width": [],
+  "complete": [
+   "5",
+   "1",
+   "4",
+   "26"
+  ],
+  "session": 7399823,
+  "instructions": 3988936,
+  "ibus": 2896832,
+  "dbus": 1039238,
+  "dma": 0
+ },
+ "A5": {
+  "console_sha": "24c036a43f1c3f3c5b52b7d6521799ce827068f68034e1f9f3684db8851c3a98",
+  "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "strict": "39d70299e07df607b88304313328e3c351691fe0926c1e0519da868a726f19ce",
+  "gate_digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "digest_ok": true,
+  "gate_ok": true,
+  "gate_console_norm_sha": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "my_norm_sha": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "norm_file_equal": true,
+  "n_token": 5,
+  "hidden_widths": [
+   16
+  ],
+  "logits_widths": [
+   256
+  ],
+  "bad_width": [],
+  "complete": [
+   "5",
+   "1",
+   "4",
+   "26"
+  ],
+  "session": 7275409,
+  "instructions": 3866921,
+  "ibus": 2896832,
+  "dbus": 1039002,
+  "dma": 0
+ }
+}

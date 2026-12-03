@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "run_id": "20261121T0820Z-s1-measure",
+  "issued_at": "2026-11-21T18:24:00+08:00",
+  "issued_by": "planner",
+  "single_next_action": true,
+  "operation": "relay_to_user",
+  "status": "S1_COMPLETE_WITH_SC3",
+  "stage": "T11-S1\uff08\u6d4b\u91cf\u9636\u6bb5\uff09",
+  "verdict": {
+    "S1-T-A": "PASS \u2014 \u53e3\u5f84\u6b63\u786e\uff0cEVIDENCE \u00a73 \u6b8b\u5dee\u8868\u53ef\u76f4\u63a5\u5f15\u7528",
+    "S1-T-B": "PASS \u2014 \u03c3_core = 5.7484 pp\uff08n_layout=8\uff09> 2.0\uff0c\u89e6\u53d1 SC3",
+    "S1-T-C": "PASS\uff08\u5355\u8d9f passB \u95f8\u95e8\uff09\u2014 closure 0.998379/0.997395\uff0c\u6700\u5927\u5757 quantize 34.25%",
+    "S1-T-D": "PASS \u2014 12/12 \u9f50\u5907\uff0c\u53ea\u91c7\u96c6"
+  },
+  "user_lines": [
+    "\u8ba1\u6570\u53e3\u5f84\u6ca1\u95ee\u9898\uff1a\u6b8b\u5dee = session \u2212 \u03a3op \u662f\u4ee3\u6570\u6052\u7b49\uff0cEVIDENCE \u00a73 \u7684\u6b8b\u5dee\u8868\u53ef\u4ee5\u76f4\u63a5\u5f15\u7528\uff0c\u4e0d\u7528\u91cd\u7b97\u3002",
+    "\u843d\u4f4d\u566a\u58f0\u5f88\u5927\uff1a\u03c3_core = 5.7484 pp\uff08>2pp \u6863\uff09\u3002\u540c\u4e00\u4efd\u6307\u4ee4\u6d41\u3001\u53ea\u6362\u843d\u4f4d\uff0csession \u5c31\u5728 6.17M\u20137.38M \u4e4b\u95f4\u6f02\uff0c\u6240\u4ee5\u8fc7\u53bb\u7684\u6240\u6709\u5355\u53d8\u91cf\u7ed3\u8bba\u90fd\u8981\u91cd\u6d4b\u3002",
+    "\u6700\u5927\u7684\u5355\u70b9\u4e0d\u662f P3\uff0c\u662f quantize\uff1a2,228,145 cycles / 34.25% / 142 \u6b21 / \u6bcf\u6b21 15,691.2 cycles\uff0c\u662f P3 \u4efd\u989d\u7684 1.95 \u500d\u3002",
+    "\u7236\u7248 12 \u9898\u53f0\u8d26\u9f50\u4e86\uff0812/12 \u4e09\u65b9\u4e00\u81f4\uff09\uff0c\u4f46 G4 \u53ea\u80fd\u540c\u9898\u914d\u5bf9\u6bd4\u8f83\uff0c\u4e0d\u80fd\u8de8\u9898\u6bd4\u3001\u4e5f\u4e0d\u80fd\u5bf9 12 \u9898\u53d6\u5e73\u5747\u3002"
+  ],
+  "artifacts": [
+    "7-\u5ba1\u8ba1\u4e0e\u9a8c\u6536/T11-20261121/S1/S1-REPORT.md",
+    "7-\u5ba1\u8ba1\u4e0e\u9a8c\u6536/T11-20261121/S1/S1-HANDOFF.md",
+    "7-\u5ba1\u8ba1\u4e0e\u9a8c\u6536/T11-20261121/S1/_relay/profile.md",
+    "7-\u5ba1\u8ba1\u4e0e\u9a8c\u6536/T11-20261121/S1/T-A/COUNTER-AUDIT.md",
+    "7-\u5ba1\u8ba1\u4e0e\u9a8c\u6536/T11-20261121/S1/T-B/results.csv",
+    "7-\u5ba1\u8ba1\u4e0e\u9a8c\u6536/T11-20261121/S1/T-B/noise-floor.md",
+    "7-\u5ba1\u8ba1\u4e0e\u9a8c\u6536/T11-20261121/S1/T-B/affected-conclusions.md",
+    "7-\u5ba1\u8ba1\u4e0e\u9a8c\u6536/T11-20261121/S1/T-C/results.json",
+    "7-\u5ba1\u8ba1\u4e0e\u9a8c\u6536/T11-20261121/S1/T-C/decomposition.md",
+    "7-\u5ba1\u8ba1\u4e0e\u9a8c\u6536/T11-20261121/S1/T-D/parent-12.csv"
+  ],
+  "stopped_by": {
+    "code": "SC3",
+    "rule": "\u03c3_core > 2.0 pp \u2192 \u505c\u6b62\u540e\u7eed\u4f18\u5316\u5305\uff0c\u5217\u53d7\u5f71\u54cd\u7684\u5386\u53f2\u7ed3\u8bba",
+    "measured": "\u03c3_core = 5.7484 pp",
+    "consequence": "S1 \u6536\u53e3\uff1bS2 \u7684\u7b2c\u4e00\u4e2a\u52a8\u4f5c\u662f\u5148\u7b54\u300e\u600e\u4e48\u628a\u843d\u4f4d\u56fa\u5b9a\u4f4f\u300f\u4e0e\u300e\u7ee7\u7eed P3 \u8fd8\u662f\u6539\u6253 quantize\u300f"
+  },
+  "profile_changes": [
+    "T-C \u95f8\u95e8\u6539\u4e3a\u5355\u8d9f passB\uff08passA \u964d\u7ea7\u4e3a\u5bf9\u7167\uff0c\u5176\u6570\u5b57\u4e0d\u5f97\u7528\u4e8e S2 \u51b3\u7b56\uff09\uff1b\u9608\u503c 0.98/2.0/0.5 \u672a\u6539",
+    "\u03c3 \u547d\u540d\u7edf\u4e00\uff1a\u5224\u5b9a\u53e3\u5f84 \u03c3_core = 5.7484 pp\uff1b\u03c3_trim5 = 1.6768 pp \u4ec5\u654f\u611f\u6027\uff1b\u6570\u503c\u672a\u53d8"
+  ],
+  "pending_for_main": [
+    "\u66f4\u65b0 7-\u5ba1\u8ba1\u4e0e\u9a8c\u6536/T11-20261121/INDEX.md \u9876\u90e8\u8fdb\u5ea6\u884c\uff08\u4e0d\u5728\u672c run \u5141\u8bb8\u6539\u52a8\u8303\u56f4\uff0cplanner \u672a\u89e6\u78b0\uff09"
+  ],
+  "next_dispatch_path": "7-\u5ba1\u8ba1\u4e0e\u9a8c\u6536/T11-20261121/S1/_relay/dispatch.json",
+  "handoff_path": "7-\u5ba1\u8ba1\u4e0e\u9a8c\u6536/T11-20261121/S1/S1-HANDOFF.md"
+}

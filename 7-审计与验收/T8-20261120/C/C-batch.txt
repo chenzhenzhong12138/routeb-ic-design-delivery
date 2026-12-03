@@ -1,0 +1,28 @@
+start 01 2026-11-20T21:25:19+08:00
+{"question": "01", "exit": 0, "timed_out": false, "wall_s": 52.547, "tokens": [23, 52, 109, 4], "cycles": 6678083, "instrs": 671069, "cache_hit": true}
+rc=0 01 2026-11-20T21:26:12+08:00
+start 02 2026-11-20T21:26:12+08:00
+{"question": "02", "exit": 0, "timed_out": false, "wall_s": 43.028, "tokens": [23, 52, 109, 4], "cycles": 5370739, "instrs": 540238, "cache_hit": false}
+rc=0 02 2026-11-20T21:26:55+08:00
+start 04 2026-11-20T21:26:55+08:00
+{"question": "04", "exit": 0, "timed_out": false, "wall_s": 76.719, "tokens": [67, 73, 58, 30, 68, 8, 4], "cycles": 10550332, "instrs": 1058758, "cache_hit": true}
+rc=0 04 2026-11-20T21:28:12+08:00
+start 05 2026-11-20T21:28:12+08:00
+{"question": "05", "exit": 0, "timed_out": false, "wall_s": 76.065, "tokens": [67, 73, 58, 30, 68, 8, 4], "cycles": 10554498, "instrs": 1059161, "cache_hit": true}
+rc=0 05 2026-11-20T21:29:28+08:00
+start 07 2026-11-20T21:29:28+08:00
+{"question": "07", "exit": 0, "timed_out": false, "wall_s": 123.59, "tokens": [67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4], "cycles": 17609044, "instrs": 1763410, "cache_hit": false}
+rc=0 07 2026-11-20T21:31:32+08:00
+start 08 2026-11-20T21:31:32+08:00
+{"question": "08", "exit": 0, "timed_out": false, "wall_s": 120.589, "tokens": [67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4], "cycles": 16792560, "instrs": 1681833, "cache_hit": false}
+rc=0 08 2026-11-20T21:33:32+08:00
+start 09 2026-11-20T21:33:32+08:00
+{"question": "09", "exit": 0, "timed_out": false, "wall_s": 80.201, "tokens": [92, 16, 15, 8, 4], "cycles": 10474240, "instrs": 1050872, "cache_hit": true}
+rc=0 09 2026-11-20T21:34:53+08:00
+start 10 2026-11-20T21:34:53+08:00
+{"question": "10", "exit": 0, "timed_out": false, "wall_s": 77.295, "tokens": [92, 16, 15, 8, 4], "cycles": 10494628, "instrs": 1052998, "cache_hit": true}
+rc=0 10 2026-11-20T21:36:10+08:00
+start 11 2026-11-20T21:36:10+08:00
+{"question": "11", "exit": 0, "timed_out": false, "wall_s": 61.88, "tokens": [92, 16, 15, 8, 4], "cycles": 8388052, "instrs": 842200, "cache_hit": true}
+rc=0 11 2026-11-20T21:37:12+08:00
+BATCH_DONE 2026-11-20T21:37:12+08:00

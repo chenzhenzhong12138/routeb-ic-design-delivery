@@ -1,0 +1,13 @@
+q,arm,instrumented,source_file,ttft,decode,session,steps,note
+q02,port1_q02,no,gpu/runs/q02_port1_r1/run.log PERF 行,NA,NA,5007746,4,无插桩件：TTFT/decode 不产于该件（无 STEP_CYCLE 行）→ NA；session=该件自己的 PERF cycles
+q02,port1_q02,no,gpu/runs/q02_port1_r2/run.log PERF 行,NA,NA,5007746,4,无插桩件：TTFT/decode 不产于该件（无 STEP_CYCLE 行）→ NA；session=该件自己的 PERF cycles
+q02,port1_q02_libs,no,gpu/runs/port1_q02_libs/run.log PERF 行,NA,NA,5007746,4,无插桩件：TTFT/decode 不产于该件（无 STEP_CYCLE 行）→ NA；session=该件自己的 PERF cycles
+q02,port_q02,no,gpu/runs/q02_port_r1/run.log PERF 行,NA,NA,5096153,4,无插桩件：TTFT/decode 不产于该件（无 STEP_CYCLE 行）→ NA；session=该件自己的 PERF cycles
+q06,port1_q06,no,gpu/runs/q06_port1_r1/run.log PERF 行,NA,NA,17451278,11,无插桩件：TTFT/decode 不产于该件（无 STEP_CYCLE 行）→ NA；session=该件自己的 PERF cycles
+q06,port_q06,no,gpu/runs/q06_port_r1/run.log PERF 行,NA,NA,17630449,11,无插桩件：TTFT/decode 不产于该件（无 STEP_CYCLE 行）→ NA；session=该件自己的 PERF cycles
+q02,attr3_q02,yes,gpu/runs/q02_attr3/run.log STEP_CYCLE 行（4 步）,2473905,918371.7,5229020,4,插桩件：session=最后一步 STEP_CYCLE(5229020)；整会话 PERF cycles=5335625 另用于 perturb
+q06,attr3_q06,yes,gpu/runs/q06_attr3/run.log STEP_CYCLE 行（11 步）,6606131,1168298.3,18289114,11,插桩件：session=最后一步 STEP_CYCLE(18289114)；整会话 PERF cycles=18395821 另用于 perturb
+q02,S9-q02_port1,yes,S9 manifest three_metrics_ttft_decode_session[q02_port1]（S9 侧该值为插桩件 attr2*/attr2p* 的最后一步 STEP_CYCLE）,2283179,870016,4893229,4,对照组：S9 引用值，插桩件口径；不参与本轮 perturb，不与本轮无插桩件的 PERF cycles 拼接
+q02,S9-q02_port,yes,S9 manifest three_metrics_ttft_decode_session[q02_port]（S9 侧该值为插桩件 attr2*/attr2p* 的最后一步 STEP_CYCLE）,2332573,882822,4981040,4,对照组：S9 引用值，插桩件口径；不参与本轮 perturb，不与本轮无插桩件的 PERF cycles 拼接
+q06,S9-q06_port1,yes,S9 manifest three_metrics_ttft_decode_session[q06_port1]（S9 侧该值为插桩件 attr2*/attr2p* 的最后一步 STEP_CYCLE）,6117972,1123525,17353231,11,对照组：S9 引用值，插桩件口径；不参与本轮 perturb，不与本轮无插桩件的 PERF cycles 拼接
+q06,S9-q06_port,yes,S9 manifest three_metrics_ttft_decode_session[q06_port]（S9 侧该值为插桩件 attr2*/attr2p* 的最后一步 STEP_CYCLE）,6171937,1128603,17457970,11,对照组：S9 引用值，插桩件口径；不参与本轮 perturb，不与本轮无插桩件的 PERF cycles 拼接

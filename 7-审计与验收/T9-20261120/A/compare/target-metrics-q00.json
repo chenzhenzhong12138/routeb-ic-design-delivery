@@ -1,0 +1,54 @@
+{
+  "/home/czz/t9/out/A-parent-q00/console.log": {
+    "log": "/home/czz/t9/out/A-parent-q00/console.log",
+    "status": 0,
+    "tokens": [
+      23,
+      52,
+      109,
+      4
+    ],
+    "steps": 4,
+    "session_cycles": 4887716,
+    "instructions": 2741457,
+    "ttft_cycles": 2654030,
+    "decode_deltas": [
+      718601,
+      744733,
+      770123
+    ],
+    "per_token_decode_cycles": 744485.6666666666,
+    "token_elapsed_cycles": [
+      2654030,
+      3372631,
+      4117364,
+      4887487
+    ]
+  },
+  "/home/czz/t9/out/A-cand-q00/console.log": {
+    "log": "/home/czz/t9/out/A-cand-q00/console.log",
+    "status": 0,
+    "tokens": [
+      23,
+      52,
+      109,
+      4
+    ],
+    "steps": 4,
+    "session_cycles": 4887716,
+    "instructions": 2741457,
+    "ttft_cycles": 2654030,
+    "decode_deltas": [
+      718601,
+      744733,
+      770123
+    ],
+    "per_token_decode_cycles": 744485.6666666666,
+    "token_elapsed_cycles": [
+      2654030,
+      3372631,
+      4117364,
+      4887487
+    ]
+  }
+}

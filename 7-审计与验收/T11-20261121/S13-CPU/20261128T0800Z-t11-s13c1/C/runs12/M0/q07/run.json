@@ -1,0 +1,126 @@
+{
+ "bid": "M0",
+ "q": "q07",
+ "wall_s": 38.3,
+ "complete": true,
+ "timeout": false,
+ "pid": 1690,
+ "pgrep_before": "0",
+ "pgrep_after": "0",
+ "digest": "d9c3b34efe828ba50b4c1443bbfc638ff7220b4a92e7aa5c71120438e6023119",
+ "steps": [
+  {
+   "step": 0,
+   "token": 67,
+   "elapsed": 3336835,
+   "hidden_n": 16,
+   "logits_n": 256
+  },
+  {
+   "step": 1,
+   "token": 69,
+   "elapsed": 4042068,
+   "hidden_n": 16,
+   "logits_n": 256
+  },
+  {
+   "step": 2,
+   "token": 84,
+   "elapsed": 4768984,
+   "hidden_n": 16,
+   "logits_n": 256
+  },
+  {
+   "step": 3,
+   "token": 97,
+   "elapsed": 5518314,
+   "hidden_n": 16,
+   "logits_n": 256
+  },
+  {
+   "step": 4,
+   "token": 90,
+   "elapsed": 6289495,
+   "hidden_n": 16,
+   "logits_n": 256
+  },
+  {
+   "step": 5,
+   "token": 56,
+   "elapsed": 7083689,
+   "hidden_n": 16,
+   "logits_n": 256
+  },
+  {
+   "step": 6,
+   "token": 71,
+   "elapsed": 7900340,
+   "hidden_n": 16,
+   "logits_n": 256
+  },
+  {
+   "step": 7,
+   "token": 51,
+   "elapsed": 8743559,
+   "hidden_n": 16,
+   "logits_n": 256
+  },
+  {
+   "step": 8,
+   "token": 82,
+   "elapsed": 9608084,
+   "hidden_n": 16,
+   "logits_n": 256
+  },
+  {
+   "step": 9,
+   "token": 8,
+   "elapsed": 10494984,
+   "hidden_n": 16,
+   "logits_n": 256
+  },
+  {
+   "step": 10,
+   "token": 4,
+   "elapsed": 11406116,
+   "hidden_n": 16,
+   "logits_n": 256
+  }
+ ],
+ "ops": {
+  "1": 239738,
+  "2": 458248,
+  "3": 1481976
+ },
+ "cpu_raw": "STUDENT_NATIVE_CPU status=0 count=11 cycles=0:11406346 instructions=0:5957502 ibus_bytes=0:4761504 dbus_bytes=0:1474030 dma_bytes=0:0",
+ "cpu": {
+  "status": 0,
+  "count": 11,
+  "cycles": 11406346,
+  "instructions": 5957502,
+  "ibus_bytes": 4761504,
+  "dbus_bytes": 1474030,
+  "dma_bytes": 0
+ },
+ "complete_line": "STUDENT_NATIVE_CPU_COMPLETE count=11 p1=1 p2=10 p3=40",
+ "n_token": 11,
+ "n_hidden": 176,
+ "n_logits": 2816,
+ "anomaly": [],
+ "tokens": [
+  67,
+  69,
+  84,
+  97,
+  90,
+  56,
+  71,
+  51,
+  82,
+  8,
+  4
+ ],
+ "ttft": 3336835,
+ "decode": 806928.1,
+ "nonempty_ok": true
+}

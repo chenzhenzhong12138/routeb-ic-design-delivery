@@ -1,0 +1,11 @@
+# X3/F8：r1→r2 执行偏移账（tester 自算）
+rne15: r1 R1 instr=3891968 (ctl C1 3990928, dInstr -98960)
+        r2 W1R instr=3885331 (ctl G1 3991063, dInstr -105732)
+        ΔdInstr(r2-r1) = -6772 ；r2 variant 总指令比 r1 少 6637
+r1 实际填充（_r1_hotregion/candidate/notes.md 表）：R1 = rne15 体内 48 B(12 nop) + quantize 体内 4 B(1 nop) + matmul 116 B(29 nop)
+r1 manifest method.delta_bytes = {rne15:72(=24+48), combo:48(=24+24)}；T_bytes=46140
+r2 实际填充（candidate/manifest.json pads）：W1R = attention 首行 160 B(40 nop) + matmul 120 B；G1 = matmul 120 B + constpad 4 B
+执行量估算：r1 variant = 12*566 + 1*142 + 29*26 = 7688；r2 variant = 40*5 + 30*26 = 980；净值 6708 vs Δinstr 账 -6772
+若按报告口径 40 nop * 566 = 22640 条：与 Δinstr 账相差 15868 条，且 r1 冻结件里 rne15 体内填充只有 48 B
+pp 影响（6,792 条）：1 CPI 0.0945 pp；CPI1.85 0.1749 pp；CPI2.2 0.2080 pp
+跳变总量（rne15 m: r1 1.3089 -> r2 2.793301）= 1.4844 pp；填充只占 ~0.175 pp（CPI1.85），其余 ~1.310 pp 必须归给 quantize 位移(-112 B) 布局项

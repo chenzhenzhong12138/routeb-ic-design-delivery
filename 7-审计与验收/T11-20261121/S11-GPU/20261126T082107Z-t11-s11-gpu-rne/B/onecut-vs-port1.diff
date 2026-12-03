@@ -1,0 +1,40 @@
+--- ctrl_q02.cu	2026-11-26 17:18:40.485169600 +0800
++++ cand_q02.cu	2026-11-26 17:18:40.515645700 +0800
+@@ -174,6 +174,28 @@
+     return 0;
+ }
+ 
++// ---- S11-GPU 唯一候选：expert 内固定 scale 0x1p-6 的重新量化直接路径 ----
++// 原 course_gpu_q22_requantize_int8 对 2 的幂 significand 走 gpu_round_even_u64 的
++// 23 次 probe>>=1 移位探测快路；scale 已知为常量时代数可以写死：
++// RNE(mag*2^7 / 2^23) = RNE(mag / 2^16)。
++// 链接属性必须与 gpu_round_even_u64 一致（noinline, optnone），否则加速会归因于内联。
++__host__ __device__ COURSE_GPU_FIXED_ATTR static int32_t
++gpu_requantize_silu_q11_times_int16_scale_2m6(int16_t silu_q11, int16_t operand_q5_11,
++                                              int8_t *result) {
++    if (!result) return -1;
++    // 0x1p-6f 的指数域 = 121、significand = 0x800000，原函数三项 scale 检查恒定通过。
++    int32_t product = (int32_t)silu_q11 * (int32_t)operand_q5_11;
++    // |silu| <= 32768 且 |operand| <= 32768 => |product| <= 2^30 < 2^31，32 位域内无溢出。
++    uint32_t magnitude = product < 0 ? (uint32_t)(-product) : (uint32_t)product;
++    uint32_t quotient = magnitude >> 16;
++    uint32_t remainder = magnitude & 0xffffu;
++    // 与 gpu_round_even_u64(., 2^23) 同构：恰好一半取偶；2^16 为偶数，故 remainder==half 时看奇偶。
++    if (remainder > 0x8000u || (remainder == 0x8000u && (quotient & 1u))) ++quotient;
++    // 符号与饱和逐步同构，正负阈值不对称（负 128 / 正 127），原样保留。
++    if (product < 0) *result = quotient >= 128u ? INT8_MIN : (int8_t)-(int32_t)quotient;
++    else *result = quotient >= 127u ? INT8_MAX : (int8_t)quotient;
++    return 0;
++}
+ #define course_bf16_rne_bits course_gpu_bf16_rne_bits
+ #define course_exp_neg_q15 course_gpu_exp_neg_q15
+ #define course_silu_q11 course_gpu_silu_q11
+@@ -377,7 +399,7 @@
+         }
+         if(course_int32_scale_to_q5_11(ga,input_scale*m->scale[gate],&g) ||
+            course_int32_scale_to_q5_11(ua,input_scale*m->scale[up],&u) ||
+-           course_q22_requantize_int8((int64_t)course_silu_q11(g)*u,0x1p-6f,&intermediate[j])) return -2;
++           gpu_requantize_silu_q11_times_int16_scale_2m6(course_silu_q11(g),u,&intermediate[j])) return -2;
+     }
+     for(unsigned j=0;j<16;++j) {
+         int32_t acc=0;

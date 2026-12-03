@@ -1,0 +1,5 @@
+q,member,prompt_tokens,rom_bytes,crc32,imm_hits,selfcheck_imm,selfcheck_crc,init_sha256
+q00,Q0,6,46196,295efff1,2,True,True,346de765faca54dd6e261687c1f0c6146b499fb3baa238ad3cf5f5b17a1c87e3
+q03,Q0,7,46196,f99215e1,2,True,True,a469923d06b75bda8157d767e48c386d44f5efdeffab5c6267bf40450ab117a7
+q08,Q0,9,46196,46792c87,2,True,True,4e63bf41967cb98bebdde1b3132dd78ec38035e796814ae06634b106c67a63f3
+q09,Q0,10,46196,ec5d14f6,2,True,True,3f21e629684e522b12af77a012275ce523e91f60ddb60e47b0d0332fbe8dcffc

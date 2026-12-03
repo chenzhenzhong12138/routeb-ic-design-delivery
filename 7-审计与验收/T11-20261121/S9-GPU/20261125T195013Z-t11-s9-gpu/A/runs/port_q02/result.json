@@ -1,0 +1,17 @@
+{
+ "tag": "port_q02",
+ "exit": 0,
+ "tokens": [
+  23,
+  52,
+  109,
+  4
+ ],
+ "steps": 4,
+ "instrs": 517419,
+ "cycles": 5096153,
+ "ipc": 0.102,
+ "status_line": "STUDENT_NATIVE_GPU status=0 count=4",
+ "host_seconds": 42.09,
+ "status_line_source": "run.log 中 ^STUDENT_NATIVE_GPU status= 整行（round 1 重解析；round 0 误抓 [VXDRV] … CP_STATUS 警告行）"
+}

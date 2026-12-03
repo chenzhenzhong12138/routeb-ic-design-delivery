@@ -1,0 +1,29 @@
+{
+ "tag": "g-attr-q9",
+ "exit": 0,
+ "tokens": [
+  92,
+  16,
+  15,
+  8,
+  4
+ ],
+ "steps": 5,
+ "instrs": 1050806,
+ "cycles": 10471848,
+ "sections": {
+  "prefill_attn": "2336621",
+  "prefill_expert": "3459676",
+  "prefill_lm": "255642",
+  "decode_attn": "1886641",
+  "decode_expert": "1397174",
+  "decode_lm": "1022611"
+ },
+ "step_cycles": [
+  6054024,
+  7092552,
+  8161532,
+  9249185,
+  10365470
+ ]
+}

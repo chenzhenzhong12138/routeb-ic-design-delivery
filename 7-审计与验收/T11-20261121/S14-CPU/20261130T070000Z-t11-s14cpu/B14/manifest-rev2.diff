@@ -1,0 +1,81 @@
+--- candidate/manifest.json.rev1
++++ candidate/manifest.json.rev2
+@@ -1,5 +1,7 @@
+ {
+   "schema_version": 1,
++  "manifest_rev": 2,
++  "manifest_rev_note": "rev2 只补登对照臂 SHA；候选本体字段（source_sha256 / image_sha256 / binary_sha256）与 rev1 逐字相同，未重编、未改源。",
+   "task_id": "s14c2",
+   "frozen_at": "2026-11-30T15:54:00+08:00",
+   "round": 1,
+@@ -41,6 +43,61 @@
+       "bios_bin_sha256": "0f4c6a981dbce4a4220d71f2d09fca3e06aa899d111ad6227cfe8d76940798b8",
+       "text_bytes": 33476,
+       "note": "父版源 + 6 条 NOP 的未执行块（N=3）；.text 比 CAND 大 4 B"
++    },
++    "pad_v1": {
++      "name": "pad_v1",
++      "member": "PAD",
++      "bios_elf_sha256": "2079c8384993379c19d5aa9cacad7736f7d554705b1b3eb857ed3dc3d6854a03",
++      "bios_bin_sha256": "55d74c4be86c1c7ed72f66a9e71b50d5b60790aecde9c28e6a4cfa105838191e",
++      "bios_elf_bytes": 382832,
++      "bios_bin_bytes": 47012,
++      "text_bytes": 33456,
++      "text_delta_vs_parent": 8,
++      "purpose": "落位噪声样本 v1：父版源 + 文件作用域 2 条 NOP（插在最后一个 #include 之后 ⇒ 全部函数后移 8 B），不改数值路径，digest = PARENT"
++    },
++    "pad_v2": {
++      "name": "pad_v2",
++      "member": "PAD",
++      "bios_elf_sha256": "a9d1166af99b5c34063152a41161ff2fcb92688d4941cd9d50eb372ef83a7b41",
++      "bios_bin_sha256": "1d0b58ee61d710ce84b30af10019cd06bc89352fba1770ed8d39b77039562739",
++      "bios_elf_bytes": 382856,
++      "bios_bin_bytes": 47036,
++      "text_bytes": 33480,
++      "text_delta_vs_parent": 32,
++      "purpose": "落位噪声样本 v2：父版源 + 8 条 NOP（插在 mini_native_generate 定义之前 ⇒ 只后移 generate 及其后函数），digest = PARENT"
++    },
++    "pad_v3": {
++      "name": "pad_v3",
++      "member": "PAD",
++      "bios_elf_sha256": "5605bb3eb6c707629cdc50052ad626ae2b1fdf5320aafcb997949cd89f86c1f3",
++      "bios_bin_sha256": "f83090356466128b51193bde3a5d0fdbfc7af7550d03f3afde54a68704b42600",
++      "bios_elf_bytes": 382924,
++      "bios_bin_bytes": 47100,
++      "text_bytes": 33544,
++      "text_delta_vs_parent": 96,
++      "purpose": "落位噪声样本 v3：父版源 + 24 条 NOP（插在 #include 之后 ⇒ 全部函数后移 96 B），digest = PARENT"
++    },
++    "pad_v4": {
++      "name": "pad_v4",
++      "member": "PAD",
++      "bios_elf_sha256": "3d860f5f428e8985de83b2c00af0fc7f172f79746d9cf3acc476839792f2eb23",
++      "bios_bin_sha256": "36a4f27c4c1924c7d29b5ab04fcbb19c839e7de2ad9e4a69b540eb86ce691ffb",
++      "bios_elf_bytes": 383020,
++      "bios_bin_bytes": 47196,
++      "text_bytes": 33640,
++      "text_delta_vs_parent": 192,
++      "purpose": "落位噪声样本 v4：父版源 + 48 条 NOP（插在 mini_native_generate 定义之前 ⇒ 后移 192 B），digest = PARENT"
++    },
++    "ABL": {
++      "name": "ABL",
++      "member": "ABL",
++      "bios_elf_sha256": "94ef7b922db651efd0e0e14cd6892be1f929b7618c7de6ff2bbb627bc585937a",
++      "bios_bin_sha256": "7536785808adec3c5173c2e226888c0591f6f91445eb930e11201b037b238b18",
++      "bios_elf_bytes": 383484,
++      "bios_bin_bytes": 47196,
++      "text_bytes": 33636,
++      "text_delta_vs_parent": 188,
++      "purpose": "仅 H1（lm_head 256 列满展开）的消融臂，用于把 H1 与 H2 分开归因；实测净负（相对 PARENT 慢 39,879/90,935 周期、多取 223,968/586,976 B），已从候选删除"
+     }
+   },
+   "frozen_evidence": [
+@@ -62,7 +119,7 @@
+     },
+     {
+       "path": "candidate/notes.md",
+-      "sha256": "0fc51a5bd3a5f89aed807f5c9562d9da9a2ae5873666c2200902b7a673970960"
++      "sha256": "91df3886d01aa8c30f3fe6ac0e4e9d6858755e44d769b0d2cbb38f0e2e2da866"
+     },
+     {
+       "path": "candidate/bin/bios.bin",

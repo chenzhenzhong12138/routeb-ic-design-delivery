@@ -1,0 +1,154 @@
+{
+ "definition": "per_token_decode = mean(decode_intervals_cycles); tolerance 0.005",
+ "sealed_variants": [
+  {
+   "variant": "baseline",
+   "archive": "nano-fixedrom-baseline-1794284177187099883",
+   "variant_field": "baseline",
+   "candidate_sha256": "3d45d0a4587ebcc0489f97835dd874781648d9c4561bbe0e044ad8e197cbd1e6",
+   "tokens": [
+    92,
+    16,
+    15,
+    8,
+    4
+   ],
+   "decode_intervals_cycles": [
+    791788,
+    819346,
+    845367,
+    868501
+   ],
+   "per_token_decode_cycles_reported": 831250.5,
+   "per_token_decode_cycles_recomputed": 831250.5,
+   "abs_error": 0.0,
+   "ok": true,
+   "ttft_cycles": 3859315,
+   "session_cycles": 7184546,
+   "operator_cycles": {
+    "1": 293328,
+    "2": 342286,
+    "3": 1264956
+   },
+   "console_side_checks": {
+    "console_file": "8-本轮实验\\nano-fixedrom-baseline-1794284177187099883\\console-000.log",
+    "ttft_eq_step0": true,
+    "session_eq_last_elapsed": false,
+    "tail_cycles": 229,
+    "ops_match": true
+   }
+  },
+  {
+   "variant": "stride",
+   "archive": "nano-fixedrom-stride-1794284999705911797",
+   "variant_field": "stride",
+   "candidate_sha256": "1b604eaf9d17240301c0dbe76e8343cae50147f88eb60b2e537f189dc66a8305",
+   "tokens": [
+    92,
+    16,
+    15,
+    8,
+    4
+   ],
+   "decode_intervals_cycles": [
+    766790,
+    793713,
+    818972,
+    841701
+   ],
+   "per_token_decode_cycles_reported": 805294,
+   "per_token_decode_cycles_recomputed": 805294,
+   "abs_error": 0,
+   "ok": true,
+   "ttft_cycles": 3785717,
+   "session_cycles": 7007122,
+   "operator_cycles": {
+    "1": 282716,
+    "2": 322164,
+    "3": 1271758
+   },
+   "console_side_checks": {
+    "console_file": "8-本轮实验\\nano-fixedrom-stride-1794284999705911797\\console-000.log",
+    "ttft_eq_step0": true,
+    "session_eq_last_elapsed": false,
+    "tail_cycles": 229,
+    "ops_match": true
+   }
+  },
+  {
+   "variant": "rne15",
+   "archive": "nano-fixedrom-final-rne15-1794285416597010558",
+   "variant_field": "rne15",
+   "candidate_sha256": "4118bad108b87377676f012de5393e601634dfc1f6ee9f21fa7505d698ea255e",
+   "tokens": [
+    92,
+    16,
+    15,
+    8,
+    4
+   ],
+   "decode_intervals_cycles": [
+    776743,
+    801360,
+    824603,
+    844615
+   ],
+   "per_token_decode_cycles_reported": 811830.25,
+   "per_token_decode_cycles_recomputed": 811830.25,
+   "abs_error": 0.0,
+   "ok": true,
+   "ttft_cycles": 3851571,
+   "session_cycles": 7099120,
+   "operator_cycles": {
+    "1": 197977,
+    "2": 156299,
+    "3": 1234348
+   },
+   "console_side_checks": {
+    "console_file": "8-本轮实验\\nano-fixedrom-final-rne15-1794285416597010558\\console-000.log",
+    "ttft_eq_step0": true,
+    "session_eq_last_elapsed": false,
+    "tail_cycles": 228,
+    "ops_match": true
+   }
+  },
+  {
+   "variant": "stride_rne15",
+   "archive": "nano-fixedrom-final-stride_rne15-1794285560216420872",
+   "variant_field": "stride_rne15",
+   "candidate_sha256": "b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b",
+   "tokens": [
+    92,
+    16,
+    15,
+    8,
+    4
+   ],
+   "decode_intervals_cycles": [
+    737176,
+    760965,
+    783551,
+    802515
+   ],
+   "per_token_decode_cycles_reported": 771051.75,
+   "per_token_decode_cycles_recomputed": 771051.75,
+   "abs_error": 0.0,
+   "ok": true,
+   "ttft_cycles": 3681514,
+   "session_cycles": 6765949,
+   "operator_cycles": {
+    "1": 199470,
+    "2": 157297,
+    "3": 1160018
+   },
+   "console_side_checks": {
+    "console_file": "8-本轮实验\\nano-fixedrom-final-stride_rne15-1794285560216420872\\console-000.log",
+    "ttft_eq_step0": true,
+    "session_eq_last_elapsed": false,
+    "tail_cycles": 228,
+    "ops_match": true
+   }
+  }
+ ],
+ "sealed_all_ok": true
+}

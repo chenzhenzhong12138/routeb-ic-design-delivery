@@ -1,0 +1,12 @@
+arm=port_q06
+tag=q06_port_r1
+q=06
+bin=/mnt/d/RouteB-work/T11-S10-GPU-20261126T025123Z-t11-s10-gpu/gpu/bin/port_q06
+img=/home/czz/t10/img/q06/image.bin
+start=2026-11-26T11:12:59+08:00
+pid=32132
+ps_cmd=ps -eo pid,etimes,args | grep -E '(^|/)(port1_q[0-9]+|port2_q[0-9]+|attr3_q[0-9]+|probe_[A-Za-z0-9_]+)( |$)|(^|/)native_nano( |$)' | grep -v grep
+--- ps-during 2026-11-26T11:13:03+08:00 ---
+end=2026-11-26T11:15:18+08:00
+rc=0
+--- ps-after 2026-11-26T11:15:19+08:00 ---

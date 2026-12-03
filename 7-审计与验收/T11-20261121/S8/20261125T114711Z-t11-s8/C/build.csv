@@ -1,0 +1,5 @@
+name,q,member,src,src_sha256,rc,bin_bytes,bin_sha256,cucc_cmd,note
+ctrl_q02,02,ctrl,gpu/src/ctrl_q02.cu,6bbf015f018d84669af54a9de9d118da8b99558d1737e83daca740979c062846,NA,,,,diff vs ctrl_00.cu = 6 lines (3 macros),NOT_BUILT: cucc missing (ls rc=2)
+port_q02,02,port,gpu/src/port_q02.cu,f21112fdc2eb660ff0e7113fff4eef886ee3b41f592e9f43b3233ce4c35ad042,NA,,,,diff vs port_00.cu = 6 lines (3 macros),NOT_BUILT: cucc missing (ls rc=2)
+ctrl_q06,06,ctrl,gpu/src/ctrl_q06.cu,1b6d412e4042fdc0975c5f307c8467b5868091fd98e3757a6d2c7789a0ed015c,NA,,,,diff vs ctrl_00.cu = 6 lines (3 macros),NOT_BUILT: cucc missing (ls rc=2)
+port_q06,06,port,gpu/src/port_q06.cu,14e294a490576c5b87fcbfd91c323741def86e9eaa86ba5a47db017049c87d2d,NA,,,,diff vs port_00.cu = 6 lines (3 macros),NOT_BUILT: cucc missing (ls rc=2)

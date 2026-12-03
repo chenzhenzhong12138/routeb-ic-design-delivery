@@ -1,0 +1,3 @@
+env: LD_LIBRARY_PATH + OCL_ICD_VENDORS as in runs/q0-20261120T1802/meta.txt
+loader= /home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu/libOpenCL.so.1.0.0
+clGetPlatformIDs rc=0 num_platforms=1

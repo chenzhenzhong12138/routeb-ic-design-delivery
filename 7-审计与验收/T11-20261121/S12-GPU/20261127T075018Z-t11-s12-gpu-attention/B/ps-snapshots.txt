@@ -1,0 +1,6 @@
+=== B-GLOBAL-before-all 2026-11-27T17:10:21+08:00 ===
+    317      10 bash /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S12-GPU/20261127T075018Z-t11-s12-gpu-attention/B/scripts/s12b_all.sh
+    511       0 bash /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S12-GPU/20261127T075018Z-t11-s12-gpu-attention/B/scripts/s12b_run.sh
+=== B-GLOBAL-after-all 2026-11-27T17:21:12+08:00 ===
+    317     660 bash /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S12-GPU/20261127T075018Z-t11-s12-gpu-attention/B/scripts/s12b_all.sh
+    511     650 bash /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S12-GPU/20261127T075018Z-t11-s12-gpu-attention/B/scripts/s12b_run.sh

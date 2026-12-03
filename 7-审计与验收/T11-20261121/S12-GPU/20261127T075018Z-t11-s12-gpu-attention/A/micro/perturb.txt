@@ -1,0 +1,11 @@
+S12G-A A/micro perturb.txt · 计时框与扰动（2026-11-27T16:25+08:00）
+1) rdcycle 单价：S12_MICRO_RDPROBE reads=256 cyc=21094 → 82.4 cyc/次（csrr 双读防撕裂实现在 rtlsim 上的实测）。
+   S11 在整题上下文中测得 323–344 cyc/次；两种都披露，小内核口径取本轮的 82.4。
+2) 每调用计时框开销：2 次 rdcycle ≈ 165 cyc = 最小调用（74,220 cyc）的 0.22%、length=14 调用（150,241 cyc）的 0.11%。
+3) 空框基线：本小内核没有单独跑「空函数」框；等价信息由 rdprobe 单价 + 第 2 条占比给出（不虚报空框数值）。
+4) 重复波动：每臂每长度 5 次重复完整列在 runs.csv（未剔除任何点）；极差与配对极差见 stats.csv / verdict-A.md。
+   波动集中在 rep0（冷启动）；rep1–4 在 16 个长度中的 15 个上逐位重复相同。
+5) 探针（仅定位）扰动：q02 +0.203% cycles / +0.167% instrs；q06 +0.158% cycles / +0.152% instrs（见 A/locate.md §4）。
+   探针周期不参与任何收益判定。
+6) 单实例：三次设备运行（probe_q02 / probe_q06 / micro_s12a）全部经 flock 串行；首尾 ps 与窗口内 maps 落在
+   A/probe/maps-window-q02.txt、A/probe/maps-window-q06.txt、A/micro/maps-window.txt、A/micro/launch.txt。

@@ -1,0 +1,18 @@
+# A7/F6 nm 公共符号逐对比（tester 自解析 ELF32 .symtab；等价 nm -n 的符号表部分）
+# 口径：按符号名分组比地址多重集（RISC-V 的 $x/$d 映射符号会重名，不能用 Map 折叠）
+# 结论：每个 pair 唯名公共符号 287，其中 284 个真实符号地址全等；只有 $x<arch>/$d/$x 三个汇编映射符号的地址集合不同
+W1R vs G1: uniqueNames=288 common=287 real=284 realDiff=0 mappingDiff=$xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0,$d,$x
+  quantize C=0x2f98 V=0x2f98 EQ; matmul C=0x381c V=0x381c EQ; norm C=0x3998 V=0x3998 EQ; rope C=0x3af8 V=0x3af8 EQ
+  onlyV=rne15@0x2f24 onlyC=rne_div@0x2e84
+W2R vs G2: uniqueNames=288 common=287 real=284 realDiff=0 mappingDiff=$xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0,$d,$x
+  quantize C=0x2f98 V=0x2f98 EQ; matmul C=0x381c V=0x381c EQ; norm C=0x3938 V=0x3938 EQ; rope C=0x3af8 V=0x3af8 EQ
+  onlyV=rne15@0x2f24 onlyC=rne_div@0x2e84
+W1K vs G1: uniqueNames=288 common=287 real=284 realDiff=0 mappingDiff=$xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0,$d,$x
+  quantize C=0x2f98 V=0x2f98 EQ; matmul C=0x381c V=0x381c EQ; norm C=0x3998 V=0x3998 EQ; rope C=0x3af8 V=0x3af8 EQ
+  onlyV=rne15@0x2f24 onlyC=rne_div@0x2e84
+W2K vs G2: uniqueNames=288 common=287 real=284 realDiff=0 mappingDiff=$xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0,$d,$x
+  quantize C=0x2f98 V=0x2f98 EQ; matmul C=0x381c V=0x381c EQ; norm C=0x3938 V=0x3938 EQ; rope C=0x3af8 V=0x3af8 EQ
+  onlyV=rne15@0x2f24 onlyC=rne_div@0x2e84
+W3K vs G3: uniqueNames=288 common=287 real=284 realDiff=0 mappingDiff=$xrv32i2p0_m2p0_zicsr2p0_zifencei2p0_zmmul1p0,$d,$x
+  quantize C=0x2f98 V=0x2f98 EQ; matmul C=0x381c V=0x381c EQ; norm C=0x3938 V=0x3938 EQ; rope C=0x3a98 V=0x3a98 EQ
+  onlyV=rne15@0x2f24 onlyC=rne_div@0x2e84

@@ -1,0 +1,26 @@
+# verify/evidence/run-q02-mine.txt · tester 自己起的一次 q02（自己 PID，只杀自己）
+
+根：/mnt/d/RouteB-work/T11-S7-followup-20261124T071008Z-t11-s7-followup/tc/runs/C0-q02-mine
+ROM：用 tester 自己重建的 bios 生成（tc/build/C0/rom/q02.init），与归档 images/q02/sim_rom.init 逐字节相同
+启动：setsid ./Vsim > console.log（不调用 run1.py，进程组/PID 全由 tester 自己管理）
+
+== 实测输出 ==
+{"q": "q02", "member": "C0", "prompt_tokens": 4, "rom_bytes": 45996, "crc32": "e760b16c", "imm_hits": 2,
+ "selfcheck_imm": true, "selfcheck_crc": true, "arch_equal": true,
+ "init_sha256": "7f2486620297141b78d99f5f7924cf4bd0ae4d9450daa79405a50ee87793e220",
+ "base_imm": 9, "imm_offsets": [10672, 10740], "session_addr": 10024, "session_size": 1448}
+ROM_EQ_ARCHIVE=yes
+== pgrep before == 0
+MY_PID=3066
+COMPLETE_AT_S=13
+== still alive? == GONE
+pgrep_after=0
+NORM_RC=0
+324c7cb8d628421f31f6c4598013b6684e4be400ffb39fa9c23f6dcd9899f7b0
+== token lines == 4
+STUDENT_NATIVE_TOKEN step=0 token=23 / step=1 token=52 / step=2 token=109 / step=3 token=4
+STUDENT_NATIVE_CPU status=0 count=4 cycles=0:3729137 instructions=0:2098584 ibus_bytes=0:1216736 dbus_bytes=0:553576 dma_bytes=0:0
+STUDENT_NATIVE_CPU_COMPLETE count=4 p1=1 p2=3 p3=14
+
+结论：digest 与归档/实现者一致；cycles/instr/ibus/dbus 与实现者 C0 完全同值（跑次噪声 0）；
+单实例串行成立（before/after 均 0，只 kill 自己 PID 3066）。

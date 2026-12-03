@@ -1,0 +1,73 @@
+{
+ "tag": "q06_attr3",
+ "exit": 0,
+ "tokens": [
+  67,
+  69,
+  84,
+  97,
+  90,
+  56,
+  71,
+  51,
+  82,
+  8,
+  4
+ ],
+ "steps": 11,
+ "instrs": 1858739,
+ "cycles": 18395821,
+ "ipc": 0.101,
+ "status": 0,
+ "status_count": 11,
+ "complete_count": 11,
+ "status_line": "STUDENT_NATIVE_GPU status=0 count=11",
+ "complete_line": "STUDENT_NATIVE_GPU_COMPLETE count=11",
+ "sections": {
+  "prefill_proj_q": "575325",
+  "prefill_attn": "1569387",
+  "prefill_expert": "4203315",
+  "prefill_lm": "255742",
+  "decode_proj_q": "553598",
+  "decode_attn": "4693777",
+  "decode_expert": "3862660",
+  "decode_lm": "2557571"
+ },
+ "gen_cycle": 18289666,
+ "step_cycles": [
+  6606131,
+  7667791,
+  8756487,
+  9863183,
+  10993707,
+  12150317,
+  13330699,
+  14533889,
+  15765042,
+  17013541,
+  18289114
+ ],
+ "sub": [
+  {
+   "phase": "prefill",
+   "rows": 11,
+   "s1": 262778,
+   "s2": 617754,
+   "s3": 2768188,
+   "s4": 260283,
+   "outer_call": 3736419,
+   "outer_row": 4198481
+  },
+  {
+   "phase": "decode",
+   "rows": 10,
+   "s1": 247750,
+   "s2": 565098,
+   "s3": 2529968,
+   "s4": 239097,
+   "outer_call": 3417303,
+   "outer_row": 3854815
+  }
+ ],
+ "host_seconds": 164.23
+}

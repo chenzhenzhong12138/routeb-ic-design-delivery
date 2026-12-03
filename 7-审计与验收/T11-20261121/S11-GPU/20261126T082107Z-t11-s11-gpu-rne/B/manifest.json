@@ -1,0 +1,1193 @@
+{
+ "schema_version": 1,
+ "task_id": "S11G-B",
+ "batch_id": null,
+ "round": 1,
+ "status": "frozen",
+ "frozen_at": "2026-11-26T18:05:00+08:00",
+ "workroot": "D:\\BaiduNetdiskDownload\\集成电路设计与分析-RouteB交付",
+ "experiment_root": "D:\\RouteB-work\\T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne",
+ "evidence_root": "D:\\BaiduNetdiskDownload\\集成电路设计与分析-RouteB交付\\7-审计与验收\\T11-20261121\\S11-GPU\\20261126T082107Z-t11-s11-gpu-rne\\B",
+ "run_dir": "D:\\BaiduNetdiskDownload\\集成电路设计与分析-RouteB交付\\7-审计与验收\\relay-runs\\20261126T082107Z-t11-s11-gpu-rne",
+ "candidate": {
+  "candidate_id": "s11gpu-b-onecut-backport",
+  "summary": "只把 A 那一刀接回：expert 内固定 scale 0x1p-6 重新量化的等价取整饱和路径；控制臂=S9 父版未改重建",
+  "touched_files": [
+   {
+    "root": "evidence",
+    "path": "src/ctrl_q02.cu",
+    "type": ".cu",
+    "role": "控制臂源（S9 父版原样）",
+    "sha256": "549e7da10b547ebb078055fc53b3e07162b9483c4a4eb67a48900fa8c5cd0d1a"
+   },
+   {
+    "root": "evidence",
+    "path": "src/ctrl_q06.cu",
+    "type": ".cu",
+    "role": "控制臂源（S9 父版原样）",
+    "sha256": "56c2dba2eb02b101bc24eb3d827d07765f9effabe73d206ca57200293d0f8f79"
+   },
+   {
+    "root": "evidence",
+    "path": "src/cand_q02.cu",
+    "type": ".cu",
+    "role": "候选源（A 冻结原样，未编辑）",
+    "sha256": "e9af7a4eacc9bbf2af687d145903475e96648ba8d784c2d4f68b33a0e577c356"
+   },
+   {
+    "root": "evidence",
+    "path": "src/cand_q06.cu",
+    "type": ".cu",
+    "role": "候选源（A 冻结原样，未编辑）",
+    "sha256": "35de4ced3e9c31ca044e3033cd270187bba8feb3475e4c178a91b221a3299601"
+   },
+   {
+    "root": "evidence",
+    "path": "scripts/s11b_build.sh",
+    "type": ".sh",
+    "role": "编译脚本（S9 CUCC 逐字参数）",
+    "sha256": "1ae72afadb305312aac438321b68280ea817df76b784c63960dddf14d4fde371"
+   },
+   {
+    "root": "evidence",
+    "path": "scripts/s11b_run.sh",
+    "type": ".sh",
+    "role": "运行脚本（S9 环境变量逐字 + 单实例 flock）",
+    "sha256": "63b30b45ff0ea8b9afad2a06265bc955acbea2eecda18089f92226f00bbbf240"
+   },
+   {
+    "root": "evidence",
+    "path": "scripts/s11b_analyze.py",
+    "type": ".py",
+    "role": "汇总/逐位比对脚本",
+    "sha256": "14e38394a0a51f43199eae91937977352c22442f66ef4f338f5202a1edd78219"
+   }
+  ],
+  "diff_lines": 23,
+  "diff_file": "onecut-vs-port1.diff",
+  "diff_scope": "仅 1 行调用点替换 + 22 行新增 helper；q02/q06 两份候选除 3 行宏外同构（cand_q02 vs cand_q06 的 diff 仅 3 行宏）",
+  "parent_source_sha256": {
+   "ctrl_q02.cu": "549e7da10b547ebb078055fc53b3e07162b9483c4a4eb67a48900fa8c5cd0d1a",
+   "ctrl_q06.cu": "56c2dba2eb02b101bc24eb3d827d07765f9effabe73d206ca57200293d0f8f79"
+  },
+  "source_sha256": {
+   "cand_q02.cu": "e9af7a4eacc9bbf2af687d145903475e96648ba8d784c2d4f68b33a0e577c356",
+   "cand_q06.cu": "35de4ced3e9c31ca044e3033cd270187bba8feb3475e4c178a91b221a3299601"
+  },
+  "binary_sha256": {
+   "ctrl_q02": "d625c2a1c66222610b69390c3db26430fd381dfcd59cd69a5d7bf8cab6b27473",
+   "ctrl_q06": "2f1f7f8d0dfee40c4e6a2647d4e7332d19047c702dda81639e5df4243ce68db0",
+   "cand_q02": "3d1cb2ea4afd1607c257403171782196d94bfd47b5d84bb75845e5b0a058b7cf",
+   "cand_q06": "33625e8c10d6fa8aac7f1049b82b8fbc4c8131c8b8832524bc95452668c101ee"
+  },
+  "binary_bytes": {
+   "ctrl_q02": 154120,
+   "ctrl_q06": 154128,
+   "cand_q02": 154128,
+   "cand_q06": 154128
+  },
+  "build_command": {
+   "ctrl_q02": "/home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/bin/cucc -O2 -ffp-contract=off -fno-fast-math -fno-builtin -fno-builtin-abs -fno-builtin-labs -std=c++17 -DVX_CFG_NUM_CORES=1 -DVX_CFG_NUM_WARPS=2 -DVX_CFG_NUM_THREADS=4 -DVX_CFG_FPU_TYPE=STD --offload-pointer-width=32 --hip-path=/home/czz/t11s9gpu-20261125T195013Z/tools/chipstar -L/home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/lib -Wl,-rpath,/home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/lib -Wl,-rpath-link,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/sw/runtime -Wl,-rpath-link,/home/czz/t11s9gpu-20261125T195013Z/tools/pocl/lib -Wl,-rpath-link,/home/czz/t11s9gpu-20261125T195013Z/tools/llvm-vortex/lib -O2 -I. ctrl_q02.cu -o ctrl_q02 -L/home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu -l:libOpenCL.so.1 -lpthread",
+   "ctrl_q06": "/home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/bin/cucc -O2 -ffp-contract=off -fno-fast-math -fno-builtin -fno-builtin-abs -fno-builtin-labs -std=c++17 -DVX_CFG_NUM_CORES=1 -DVX_CFG_NUM_WARPS=2 -DVX_CFG_NUM_THREADS=4 -DVX_CFG_FPU_TYPE=STD --offload-pointer-width=32 --hip-path=/home/czz/t11s9gpu-20261125T195013Z/tools/chipstar -L/home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/lib -Wl,-rpath,/home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/lib -Wl,-rpath-link,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/sw/runtime -Wl,-rpath-link,/home/czz/t11s9gpu-20261125T195013Z/tools/pocl/lib -Wl,-rpath-link,/home/czz/t11s9gpu-20261125T195013Z/tools/llvm-vortex/lib -O2 -I. ctrl_q06.cu -o ctrl_q06 -L/home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu -l:libOpenCL.so.1 -lpthread",
+   "cand_q02": "/home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/bin/cucc -O2 -ffp-contract=off -fno-fast-math -fno-builtin -fno-builtin-abs -fno-builtin-labs -std=c++17 -DVX_CFG_NUM_CORES=1 -DVX_CFG_NUM_WARPS=2 -DVX_CFG_NUM_THREADS=4 -DVX_CFG_FPU_TYPE=STD --offload-pointer-width=32 --hip-path=/home/czz/t11s9gpu-20261125T195013Z/tools/chipstar -L/home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/lib -Wl,-rpath,/home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/lib -Wl,-rpath-link,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/sw/runtime -Wl,-rpath-link,/home/czz/t11s9gpu-20261125T195013Z/tools/pocl/lib -Wl,-rpath-link,/home/czz/t11s9gpu-20261125T195013Z/tools/llvm-vortex/lib -O2 -I. cand_q02.cu -o cand_q02 -L/home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu -l:libOpenCL.so.1 -lpthread",
+   "cand_q06": "/home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/bin/cucc -O2 -ffp-contract=off -fno-fast-math -fno-builtin -fno-builtin-abs -fno-builtin-labs -std=c++17 -DVX_CFG_NUM_CORES=1 -DVX_CFG_NUM_WARPS=2 -DVX_CFG_NUM_THREADS=4 -DVX_CFG_FPU_TYPE=STD --offload-pointer-width=32 --hip-path=/home/czz/t11s9gpu-20261125T195013Z/tools/chipstar -L/home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/lib -Wl,-rpath,/home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/lib -Wl,-rpath-link,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/sw/runtime -Wl,-rpath-link,/home/czz/t11s9gpu-20261125T195013Z/tools/pocl/lib -Wl,-rpath-link,/home/czz/t11s9gpu-20261125T195013Z/tools/llvm-vortex/lib -O2 -I. cand_q06.cu -o cand_q06 -L/home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu -l:libOpenCL.so.1 -lpthread"
+  },
+  "control_arm_binary_differs_from_frozen": {
+   "ctrl_q02": {
+    "rebuilt": "651040bc6583dc0f970d96070deab47734ff39a5fb9cddb19c7560d3b5d969b5",
+    "measured": "d625c2a1c66222610b69390c3db26430fd381dfcd59cd69a5d7bf8cab6b27473"
+   },
+   "ctrl_q06": {
+    "frozen": "086b9b5235d4723f7a412bf6ad3c31ad6b144b9c5241dc1e4af1e4928daab290",
+    "measured": "2f1f7f8d0dfee40c4e6a2647d4e7332d19047c702dda81639e5df4243ce68db0"
+   },
+   "verdict": "已知现象（S9 SC2 同类）：工具链/参数/镜像未变，差异为嵌入路径与时间戳等非语义字节；控制臂按行为等价判定（B-G1）"
+  }
+ },
+ "gate_numbers": {
+  "B-G1": {
+   "ctrl_q02_cycles": [
+    5007746,
+    5007746
+   ],
+   "baseline_q02_cycles": 5007746,
+   "delta_pct": 0.0,
+   "ctrl_q06_cycles": [
+    17451278,
+    17451278
+   ],
+   "baseline_q06_cycles": 17451278,
+   "delta_pct_user_q06": 0.0,
+   "ctrl_instrs": [
+    509495,
+    1763240
+   ],
+   "baseline_instrs": [
+    509495,
+    1763240
+   ],
+   "threshold_pct": 0.1,
+   "pass": true
+  },
+  "B-G2": {
+   "tokenlines_bytes_equal_baseline": true,
+   "runs_checked": 8,
+   "q02_tokens": [
+    23,
+    52,
+    109,
+    4
+   ],
+   "q06_tokens": [
+    67,
+    69,
+    84,
+    97,
+    90,
+    56,
+    71,
+    51,
+    82,
+    8,
+    4
+   ],
+   "hidden_per_step": 16,
+   "logits_per_step": 256,
+   "q02_tokenlines_sha256": "b506fb8bf7bc79c781eb4bccb4bc4691b6dcf2e585c1a7dbb4509a23dbaac56b",
+   "q06_tokenlines_sha256": "e9f4b10415585928cf1ebd8ce7f331edcdff1a4c6b0aa2e3199331ebd44f9055",
+   "diff_set_empty": true,
+   "pass": true
+  },
+  "B-G3": {
+   "q02": {
+    "ctrl": 5007746,
+    "cand": 4983099,
+    "delta_cycles": -24647,
+    "delta_pct": -0.4921,
+    "ctrl_rep_range": 0,
+    "twice_range": 0,
+    "pass": true
+   },
+   "q06": {
+    "ctrl": 17451278,
+    "cand": 17286552,
+    "delta_cycles": -164726,
+    "delta_pct": -0.9439,
+    "ctrl_rep_range": 0,
+    "twice_range": 0,
+    "pass": true
+   },
+   "cand_rep_range": {
+    "q02": 0,
+    "q06": 0
+   }
+  },
+  "B-G4": {
+   "instrs": {
+    "q02": {
+     "ctrl": 509495,
+     "cand": 507538,
+     "delta_pct": -0.384
+    },
+    "q06": {
+     "ctrl": 1763240,
+     "cand": 1747803,
+     "delta_pct": -0.8755
+    }
+   },
+   "traffic_read": {
+    "q02": {
+     "ctrl": 13688,
+     "cand": 13640,
+     "delta_pct": -0.3507
+    },
+    "q06": {
+     "ctrl": 34296,
+     "cand": 34088,
+     "delta_pct": -0.6064
+    }
+   },
+   "traffic_write": {
+    "q02": {
+     "ctrl": 2720,
+     "cand": 2712,
+     "delta_pct": -0.2941
+    },
+    "q06": {
+     "ctrl": 5312,
+     "cand": 5288,
+     "delta_pct": -0.4518
+    }
+   },
+   "hosttime_pct": {
+    "q02_r1": 3.57,
+    "q02_r2": 2.82,
+    "q06_r1": 0.09,
+    "q06_r2": -3.56
+   },
+   "threshold_pct_regression": 5,
+   "regression_any": false,
+   "pass": true
+  },
+  "B-G5": {
+   "session_reported": true,
+   "ttft_decode": "本输出无此字段",
+   "recheck_cmd": "grep -c -E 'STUDENT_NATIVE_SECTION|TTFT|DECODE|STUDENT_NATIVE_STEP_CYCLE' B/runs/*/run.log",
+   "recheck_result": "全 0（8 次运行）",
+   "pass": true
+  },
+  "extrapolation_vs_measured": {
+   "A_extrapolated_q02_cycles": 19500,
+   "A_extrapolated_q02_pct": 0.39,
+   "A_extrapolated_q06_cycles": 53700,
+   "A_extrapolated_q06_pct": 0.31,
+   "measured_q02_cycles": -24647,
+   "measured_q02_pct": -0.4921,
+   "measured_q06_cycles": -164726,
+   "measured_q06_pct": -0.9439,
+   "ratio": {
+    "q02": 1.26,
+    "q06": 3.07
+   }
+  }
+ },
+ "identity": {
+  "images": {
+   "q02": "916941cb2e26280e30be46a82e9769bdd68fa7a44d641171ee16af2da3b34fda",
+   "q06": "94d7434739bf16bc8c4e488804e5a92cc6a90a1bbf3dfcb2f57e79c2a7976d96"
+  },
+  "images_match_s9": true,
+  "rtlsim": {
+   "librtlsim_sha256": "81028debeff2b9cd2ec1158701f868c27b681cb682b65fc3e997fee38bdc0e8c",
+   "libvortex_rtlsim_sha256": "83114d4ca894d95510bda45b1da3d872923f0fde534cc3f6c5eadf0b293a11cf"
+  },
+  "upstream_readonly_unchanged": true,
+  "hardware_changes": 0,
+  "sv_v_changes": 0,
+  "workroot_git": {
+   "rev_parse": "fatal: not a git repository",
+   "note": "E1 替代口径②，与 A 包一致"
+  }
+ },
+ "no_running_processes": true,
+ "single_instance_evidence": "single-instance.md + ps-snapshots.txt",
+ "runs": {
+  "ctrl_q02": {
+   "dir": "runs/ctrl_q02",
+   "cycles": 5007746,
+   "instrs": 509495,
+   "host_seconds": 36.74,
+   "exit": 0,
+   "tokenlines_sha256": "b506fb8bf7bc79c781eb4bccb4bc4691b6dcf2e585c1a7dbb4509a23dbaac56b"
+  },
+  "cand_q02": {
+   "dir": "runs/cand_q02",
+   "cycles": 4983099,
+   "instrs": 507538,
+   "host_seconds": 38.05,
+   "exit": 0,
+   "tokenlines_sha256": "b506fb8bf7bc79c781eb4bccb4bc4691b6dcf2e585c1a7dbb4509a23dbaac56b"
+  },
+  "ctrl_q02_rep2": {
+   "dir": "runs/ctrl_q02_rep2",
+   "cycles": 5007746,
+   "instrs": 509495,
+   "host_seconds": 36.15,
+   "exit": 0,
+   "tokenlines_sha256": "b506fb8bf7bc79c781eb4bccb4bc4691b6dcf2e585c1a7dbb4509a23dbaac56b"
+  },
+  "cand_q02_rep2": {
+   "dir": "runs/cand_q02_rep2",
+   "cycles": 4983099,
+   "instrs": 507538,
+   "host_seconds": 37.17,
+   "exit": 0,
+   "tokenlines_sha256": "b506fb8bf7bc79c781eb4bccb4bc4691b6dcf2e585c1a7dbb4509a23dbaac56b"
+  },
+  "ctrl_q06": {
+   "dir": "runs/ctrl_q06",
+   "cycles": 17451278,
+   "instrs": 1763240,
+   "host_seconds": 120.99,
+   "exit": 0,
+   "tokenlines_sha256": "e9f4b10415585928cf1ebd8ce7f331edcdff1a4c6b0aa2e3199331ebd44f9055"
+  },
+  "cand_q06": {
+   "dir": "runs/cand_q06",
+   "cycles": 17286552,
+   "instrs": 1747803,
+   "host_seconds": 121.1,
+   "exit": 0,
+   "tokenlines_sha256": "e9f4b10415585928cf1ebd8ce7f331edcdff1a4c6b0aa2e3199331ebd44f9055"
+  },
+  "ctrl_q06_rep2": {
+   "dir": "runs/ctrl_q06_rep2",
+   "cycles": 17451278,
+   "instrs": 1763240,
+   "host_seconds": 126.38,
+   "exit": 0,
+   "tokenlines_sha256": "e9f4b10415585928cf1ebd8ce7f331edcdff1a4c6b0aa2e3199331ebd44f9055"
+  },
+  "cand_q06_rep2": {
+   "dir": "runs/cand_q06_rep2",
+   "cycles": 17286552,
+   "instrs": 1747803,
+   "host_seconds": 121.88,
+   "exit": 0,
+   "tokenlines_sha256": "e9f4b10415585928cf1ebd8ce7f331edcdff1a4c6b0aa2e3199331ebd44f9055"
+  }
+ },
+ "notes_path": "tasks/S11G-B/candidate/notes.md",
+ "evidence_volume_note": "新增证据见 verify.txt；未重跑任何旧证据",
+ "known_deviations": [
+  "TTFT/decode 本 PERF 输出不可得，按任务书口径写「本输出无此字段」+ 复核命令，未估算",
+  "同题仅 2 次重复（任务书 §6.1 允许：第 2 次与第 1 次完全一致即止）；r0 与 r1 两批各 2 次，极差均为 0",
+  "重建控制臂二进制与冻结件哈希不同（已知，按行为等价判）",
+  "r1 首个 q06 窗口与只读 audit 脚本重叠 3 s（非仿真进程，cycles 逐位不变），见 single-instance.md §4",
+  "evidence 目录内 manifest.json / refreeze-check.txt 不列入 frozen_evidence（清单自指，按 r0 同样处理）"
+ ],
+ "path_root_semantics": {
+  "run": "D:\\BaiduNetdiskDownload\\集成电路设计与分析-RouteB交付\\7-审计与验收\\relay-runs\\20261126T082107Z-t11-s11-gpu-rne",
+  "evidence": "D:\\BaiduNetdiskDownload\\集成电路设计与分析-RouteB交付\\7-审计与验收\\T11-20261121\\S11-GPU\\20261126T082107Z-t11-s11-gpu-rne\\B",
+  "note": "path 相对各自 root：run 根=relay run 目录，evidence 根=S11-GPU 证据目录；本次清单全部用 evidence 根"
+ },
+ "frozen_evidence": [
+  {
+   "root": "evidence",
+   "path": "analysis.txt",
+   "sha256": "36cca9b7a7554e9d2e1122b83a1dae8880b800a09b45a8acb40bba4967fa8ae0",
+   "bytes": 5576
+  },
+  {
+   "root": "evidence",
+   "path": "audit-raw.txt",
+   "sha256": "33d76f06d5af731b61ad53ed8a2ef04f3390cdb6ad667533cc5917d7b853ab3c",
+   "bytes": 1080
+  },
+  {
+   "root": "evidence",
+   "path": "audit.txt",
+   "sha256": "5477c22d8e7b647acf9a7f6cda2bb3a1fe5a904080f993fc90f731a6fa9d6ffa",
+   "bytes": 2299
+  },
+  {
+   "root": "evidence",
+   "path": "build.csv",
+   "sha256": "8362563c5967b7ab7ac194d694aa62da83a312150069bb73ac06c4b16090f939",
+   "bytes": 5760
+  },
+  {
+   "root": "evidence",
+   "path": "gate.md",
+   "sha256": "6e97dcd656cf73cec8ca9e63660e0842d0d544a2af3dc3dff77d99ff9c4ad475",
+   "bytes": 11565
+  },
+  {
+   "root": "evidence",
+   "path": "identity.md",
+   "sha256": "9121b4ad5f2d3db35d1aad48d729f6706ab7e06a8e245996442c3b17cf9e3fd2",
+   "bytes": 8327
+  },
+  {
+   "root": "evidence",
+   "path": "maps-r1.txt",
+   "sha256": "7c641bed36966efbffab13101a9de9f7d53867a1e10469260641e6009233b9c5",
+   "bytes": 1414
+  },
+  {
+   "root": "evidence",
+   "path": "onecut-vs-port1.diff",
+   "sha256": "d10d2622b09447acf9f85aff06e56fbe939cd4a7ade59ec086c5ecf9ee7e17f8",
+   "bytes": 2363
+  },
+  {
+   "root": "evidence",
+   "path": "ps-snapshots-r1.txt",
+   "sha256": "00d9bd4e1b257443873da8d6a519c6045d279c42e5484eb5b89a45202b1191f6",
+   "bytes": 8997
+  },
+  {
+   "root": "evidence",
+   "path": "ps-snapshots.txt",
+   "sha256": "bfab07cd412d20e7aa35f4e40a19f9f9cc3863166a546afcd14a15fe4790aef2",
+   "bytes": 8567
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/cand_q02/hosttime.txt",
+   "sha256": "55cbefd160b67d11005f0c801280ee870131635abf10c7343765e5a70b79256d",
+   "bytes": 6
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/cand_q02/launch.txt",
+   "sha256": "38135ba519dd52b1097f8ae3de1132c6722542ebcf91a4550598f633c2d8921e",
+   "bytes": 364
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/cand_q02/ps-window.txt",
+   "sha256": "3dcca189d8819b3e8e65abee72ec607ee48bee838e21e48eb9c96b082b5e4603",
+   "bytes": 13440
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/cand_q02/ramulator.stats.log",
+   "sha256": "31c09797244f2975438c85054fe84acf0e67d037f3e945f8ef68fb83fdf89459",
+   "bytes": 2011
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/cand_q02/rep2/hosttime.txt",
+   "sha256": "10260a873b4263b41b0726a98c62f29e98095ad67f4856df10ddfdabe56c9758",
+   "bytes": 6
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/cand_q02/rep2/launch.txt",
+   "sha256": "e357e6eafe20a1b90b1c52ff7a3b35bfd160d10f01302ca938a974b027c0a462",
+   "bytes": 369
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/cand_q02/rep2/ps-window.txt",
+   "sha256": "0b5142da12fde42acceec5d9f0ab6542031c84f0de5ccdd7a3c9c3291ba1d214",
+   "bytes": 14413
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/cand_q02/rep2/ramulator.stats.log",
+   "sha256": "31c09797244f2975438c85054fe84acf0e67d037f3e945f8ef68fb83fdf89459",
+   "bytes": 2011
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/cand_q02/rep2/result.json",
+   "sha256": "111e0a7ecf7c088f570ae4f8cd79db27a63c092026fdd701729d4dfca3612fc7",
+   "bytes": 225
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/cand_q02/rep2/run.log",
+   "sha256": "d7b9b3ef1aa60e156d16960f48ad68f2b619a1193617e88f5fa54d33e4d95586",
+   "bytes": 8503
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/cand_q02/rep2/tokenlines.txt",
+   "sha256": "b506fb8bf7bc79c781eb4bccb4bc4691b6dcf2e585c1a7dbb4509a23dbaac56b",
+   "bytes": 5644
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/cand_q02/result.json",
+   "sha256": "b717377ce7fe54c47cce6ea6b59a46a1d9cba48c335373b4487485af5d98b67c",
+   "bytes": 220
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/cand_q02/run.log",
+   "sha256": "3391388a0924f8b8778bc439558fe3ed51c8ad4c13eab8ebeb1e580df708876c",
+   "bytes": 8503
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/cand_q02/tokenlines.txt",
+   "sha256": "b506fb8bf7bc79c781eb4bccb4bc4691b6dcf2e585c1a7dbb4509a23dbaac56b",
+   "bytes": 5644
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/cand_q06/hosttime.txt",
+   "sha256": "a9323e57ed19f5e66a16b143feeee586cab998142243e5ed639f0747f5dd678a",
+   "bytes": 7
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/cand_q06/launch.txt",
+   "sha256": "44e6e0204d93116542d139d03b30bedd52b70bf67e8338a37aea70a4a68308be",
+   "bytes": 365
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/cand_q06/ps-window.txt",
+   "sha256": "b214ec0b02f9ed57b5e56df45cac3bb1d5a389ef6a66412cab45e41695dee9f5",
+   "bytes": 13207
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/cand_q06/ramulator.stats.log",
+   "sha256": "1b4fb2f646885837f7aa49bb12867e2ab7fce3592fa224fdd31e67194b6bfd38",
+   "bytes": 2033
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/cand_q06/rep2/hosttime.txt",
+   "sha256": "489b2dd51d0f0e46f50a74bb19ec628224f8eb6451a8f9838ab2d3ed77c2c5dc",
+   "bytes": 7
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/cand_q06/rep2/launch.txt",
+   "sha256": "a500ffa07b90a8ae5b475070b8946aa337d04d373beb78484ece1989f6b3b74b",
+   "bytes": 370
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/cand_q06/rep2/ps-window.txt",
+   "sha256": "3292dbe12b3b39b87c70bc9776f7a5be144d58e2d8dc6ea4bb9814c3aa684bfd",
+   "bytes": 19563
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/cand_q06/rep2/ramulator.stats.log",
+   "sha256": "1b4fb2f646885837f7aa49bb12867e2ab7fce3592fa224fdd31e67194b6bfd38",
+   "bytes": 2033
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/cand_q06/rep2/result.json",
+   "sha256": "6464c45acb8dbaf8c08a3e3c827804237870f385fbb6c4bf5009a671664fd98e",
+   "bytes": 270
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/cand_q06/rep2/run.log",
+   "sha256": "0b9a56609864ad4b55dc2de6ede0f44b6a984707adb7709f50a76fbe314bfd64",
+   "bytes": 18408
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/cand_q06/rep2/tokenlines.txt",
+   "sha256": "e9f4b10415585928cf1ebd8ce7f331edcdff1a4c6b0aa2e3199331ebd44f9055",
+   "bytes": 15520
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/cand_q06/result.json",
+   "sha256": "27ef61d03fe429a0ec53fdba8fe86896633d3af1d5cbdf647c91815562db45c0",
+   "bytes": 265
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/cand_q06/run.log",
+   "sha256": "6c35ce64628ca48749dc93055c4a853795beefb4cc1477f69cb8f6f27b4b1f7d",
+   "bytes": 18409
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/cand_q06/tokenlines.txt",
+   "sha256": "e9f4b10415585928cf1ebd8ce7f331edcdff1a4c6b0aa2e3199331ebd44f9055",
+   "bytes": 15520
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/ctrl_q02/hosttime.txt",
+   "sha256": "177fae7cb0563408c835557d9036d7f413527e1db3a538cbf07498b38857ba3c",
+   "bytes": 6
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/ctrl_q02/launch.txt",
+   "sha256": "1a24e13017a81d370b1398321fe179eebfb8d1a0e4c5885196a6f09ebe505174",
+   "bytes": 364
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/ctrl_q02/ps-window.txt",
+   "sha256": "fc9f57696709f1c0f60c52d89f9242e1272d821599a4df6fd1d8c4dd5d5bc410",
+   "bytes": 7094
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/ctrl_q02/ramulator.stats.log",
+   "sha256": "5b77d78c34830d2869213415e3ccaae2cd5da3afc1166e33a8ad48d0fcfa7c93",
+   "bytes": 2016
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/ctrl_q02/rep2/hosttime.txt",
+   "sha256": "be66ca7ada6edcaae80f09dc3be3c8aeaee84bc73bd9229f17f2aa29033d0f8c",
+   "bytes": 6
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/ctrl_q02/rep2/launch.txt",
+   "sha256": "a78cbdc2611479d892c8f67b1b7c8629e6d6f4d26c8a2c3f5bd17cd87993d19b",
+   "bytes": 369
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/ctrl_q02/rep2/ps-window.txt",
+   "sha256": "78881d0302e4f367b1afb0cf442722e21e6540cc409e77bbb48a4dc740bda152",
+   "bytes": 13450
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/ctrl_q02/rep2/ramulator.stats.log",
+   "sha256": "5b77d78c34830d2869213415e3ccaae2cd5da3afc1166e33a8ad48d0fcfa7c93",
+   "bytes": 2016
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/ctrl_q02/rep2/result.json",
+   "sha256": "e063306dfb054f04797dc6aef2c148678f0f99dd662298b48902cfecb3420d29",
+   "bytes": 225
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/ctrl_q02/rep2/run.log",
+   "sha256": "60b7463f4125935a874392668f4f47ce1e86a1339f2dee2e038f611729e1bb3e",
+   "bytes": 8503
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/ctrl_q02/rep2/tokenlines.txt",
+   "sha256": "b506fb8bf7bc79c781eb4bccb4bc4691b6dcf2e585c1a7dbb4509a23dbaac56b",
+   "bytes": 5644
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/ctrl_q02/result.json",
+   "sha256": "a255a783f5476330edfa92c8b737184af63d8420143a79555daae5459c1ac531",
+   "bytes": 220
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/ctrl_q02/run.log",
+   "sha256": "c9ba19754072cd12657616386c6af0a05df589a0a6ba8c779c5e1ecd327819c5",
+   "bytes": 8503
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/ctrl_q02/tokenlines.txt",
+   "sha256": "b506fb8bf7bc79c781eb4bccb4bc4691b6dcf2e585c1a7dbb4509a23dbaac56b",
+   "bytes": 5644
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/ctrl_q06/hosttime.txt",
+   "sha256": "e0aa940a6c1eea44c35ab7f0a592bacbf5242c313b18a25096cc9ac455918208",
+   "bytes": 7
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/ctrl_q06/launch.txt",
+   "sha256": "1a920705026b472f8025703b5ac321e3fb3fb9ffb1c79f42b14f33f8da75a6a2",
+   "bytes": 365
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/ctrl_q06/ps-window.txt",
+   "sha256": "bef3d611a38e39733a1f2fc095fabbd75733a3d38141743695ee746496ee399c",
+   "bytes": 19951
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/ctrl_q06/ramulator.stats.log",
+   "sha256": "ac9d2162bab486681dd8e4c6a2e195755a91ebf8aaeea30de1133a56667e5274",
+   "bytes": 2030
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/ctrl_q06/rep2/hosttime.txt",
+   "sha256": "0f4e53685465585a49715338e7a2a2399e6eeb8a85f3811379597fa134b43c93",
+   "bytes": 7
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/ctrl_q06/rep2/launch.txt",
+   "sha256": "1503fff725dfc48559edd4694c58ab55c5adb96de383971171d75377b6691ec4",
+   "bytes": 370
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/ctrl_q06/rep2/ps-window.txt",
+   "sha256": "0160e0bdc330c2f31f84d93b0939d7f1da1da739c01dcdc5cfd71d9bff5cd05f",
+   "bytes": 19563
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/ctrl_q06/rep2/ramulator.stats.log",
+   "sha256": "ac9d2162bab486681dd8e4c6a2e195755a91ebf8aaeea30de1133a56667e5274",
+   "bytes": 2030
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/ctrl_q06/rep2/result.json",
+   "sha256": "4c3c43d8766bc2eed48d9089ffc5c1dfa4447a113a4bcfee85935566f406324b",
+   "bytes": 270
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/ctrl_q06/rep2/run.log",
+   "sha256": "ecf80bbd05ed60706228dbf6bc5a6a3ccbc6f23ff2bd96a8d29fd259d602cdd3",
+   "bytes": 18409
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/ctrl_q06/rep2/tokenlines.txt",
+   "sha256": "e9f4b10415585928cf1ebd8ce7f331edcdff1a4c6b0aa2e3199331ebd44f9055",
+   "bytes": 15520
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/ctrl_q06/result.json",
+   "sha256": "2bd970826649b45b1b15e6c7c6034abecffa01c2c1d88e294a8a1bc8301bfe2f",
+   "bytes": 265
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/ctrl_q06/run.log",
+   "sha256": "f0c602bb5fd6c5424e8858c353b86bc57ef7a5354f528e05a892e5847a420ac2",
+   "bytes": 18409
+  },
+  {
+   "root": "evidence",
+   "path": "runs-r1/ctrl_q06/tokenlines.txt",
+   "sha256": "e9f4b10415585928cf1ebd8ce7f331edcdff1a4c6b0aa2e3199331ebd44f9055",
+   "bytes": 15520
+  },
+  {
+   "root": "evidence",
+   "path": "runs/cand_q02/hosttime.txt",
+   "sha256": "fbfb1df6e59b9a2f50d3cb15dd139eeb6d8e49beb1df7c443bb8a47ec826050a",
+   "bytes": 6
+  },
+  {
+   "root": "evidence",
+   "path": "runs/cand_q02/launch.txt",
+   "sha256": "72a04764ad8e97fbb492eac24b0981a1b93586d7eae327a7477449ec8418da44",
+   "bytes": 1307
+  },
+  {
+   "root": "evidence",
+   "path": "runs/cand_q02/ramulator.stats.log",
+   "sha256": "31c09797244f2975438c85054fe84acf0e67d037f3e945f8ef68fb83fdf89459",
+   "bytes": 2011
+  },
+  {
+   "root": "evidence",
+   "path": "runs/cand_q02/rep2/hosttime.txt",
+   "sha256": "2ab5012ed786bdd758c4bbf773e76460def810b7c1411d0d17642bdd59eda9f0",
+   "bytes": 6
+  },
+  {
+   "root": "evidence",
+   "path": "runs/cand_q02/rep2/launch.txt",
+   "sha256": "3d201835035f2278754d90a40e70be89a47b7407df6436c1ccef87ca6224733f",
+   "bytes": 1322
+  },
+  {
+   "root": "evidence",
+   "path": "runs/cand_q02/rep2/ramulator.stats.log",
+   "sha256": "31c09797244f2975438c85054fe84acf0e67d037f3e945f8ef68fb83fdf89459",
+   "bytes": 2011
+  },
+  {
+   "root": "evidence",
+   "path": "runs/cand_q02/rep2/result.json",
+   "sha256": "ae79b8642140d6a7000f0c7136b03cbcc187210c54b8907a85942337d36820a3",
+   "bytes": 225
+  },
+  {
+   "root": "evidence",
+   "path": "runs/cand_q02/rep2/run.log",
+   "sha256": "406f2f25a7d3b023cd9c4e160405e28ae679e5ad9e815e83f0cfcbb1bc9ae821",
+   "bytes": 8502
+  },
+  {
+   "root": "evidence",
+   "path": "runs/cand_q02/rep2/tokenlines.txt",
+   "sha256": "b506fb8bf7bc79c781eb4bccb4bc4691b6dcf2e585c1a7dbb4509a23dbaac56b",
+   "bytes": 5644
+  },
+  {
+   "root": "evidence",
+   "path": "runs/cand_q02/result.json",
+   "sha256": "db318029bac3f2eec154c535e7646c13e1fe686218938cac05d2a4975a346981",
+   "bytes": 220
+  },
+  {
+   "root": "evidence",
+   "path": "runs/cand_q02/run.log",
+   "sha256": "b86e5e57934aa39443b94fe26767de3fa39bddd450f07207ed7305cbae0f60ee",
+   "bytes": 8576
+  },
+  {
+   "root": "evidence",
+   "path": "runs/cand_q02/tokenlines.txt",
+   "sha256": "b506fb8bf7bc79c781eb4bccb4bc4691b6dcf2e585c1a7dbb4509a23dbaac56b",
+   "bytes": 5644
+  },
+  {
+   "root": "evidence",
+   "path": "runs/cand_q06/hosttime.txt",
+   "sha256": "1ec29d96aa23b1f04e00e3281549e84c46adbb17aef16b14009dec34ced477ac",
+   "bytes": 7
+  },
+  {
+   "root": "evidence",
+   "path": "runs/cand_q06/launch.txt",
+   "sha256": "beca1d50ad3a155ef658444b181af0c474ad1f151c5fb20b35ad3928000e029d",
+   "bytes": 1307
+  },
+  {
+   "root": "evidence",
+   "path": "runs/cand_q06/ramulator.stats.log",
+   "sha256": "1b4fb2f646885837f7aa49bb12867e2ab7fce3592fa224fdd31e67194b6bfd38",
+   "bytes": 2033
+  },
+  {
+   "root": "evidence",
+   "path": "runs/cand_q06/rep2/hosttime.txt",
+   "sha256": "eb60f3dd6c82bebfe4657eb187255e1d45559bcb5828f2f7a2131fb938bef727",
+   "bytes": 7
+  },
+  {
+   "root": "evidence",
+   "path": "runs/cand_q06/rep2/launch.txt",
+   "sha256": "ac4b38147ae2765c988de41b7a79ea8f4f40ecd90e130f668a8e5a2c41a87923",
+   "bytes": 1322
+  },
+  {
+   "root": "evidence",
+   "path": "runs/cand_q06/rep2/ramulator.stats.log",
+   "sha256": "1b4fb2f646885837f7aa49bb12867e2ab7fce3592fa224fdd31e67194b6bfd38",
+   "bytes": 2033
+  },
+  {
+   "root": "evidence",
+   "path": "runs/cand_q06/rep2/result.json",
+   "sha256": "c8d7095a330048865191cbec64fcba92f90a605c1c15c883ad9847225466a74f",
+   "bytes": 270
+  },
+  {
+   "root": "evidence",
+   "path": "runs/cand_q06/rep2/run.log",
+   "sha256": "912bc96f96613ff9e367b083898d58d398325161cdd838709c988d2ede0441bc",
+   "bytes": 18409
+  },
+  {
+   "root": "evidence",
+   "path": "runs/cand_q06/rep2/tokenlines.txt",
+   "sha256": "e9f4b10415585928cf1ebd8ce7f331edcdff1a4c6b0aa2e3199331ebd44f9055",
+   "bytes": 15520
+  },
+  {
+   "root": "evidence",
+   "path": "runs/cand_q06/result.json",
+   "sha256": "46f352125694dfaec9cf38bebf2763435ab48e6ccb2f5be54bf4bf40f5412495",
+   "bytes": 264
+  },
+  {
+   "root": "evidence",
+   "path": "runs/cand_q06/run.log",
+   "sha256": "441da9ddadfc873c8d49c18a11c5defae072da49cb5c9306800b731e8223d59f",
+   "bytes": 18457
+  },
+  {
+   "root": "evidence",
+   "path": "runs/cand_q06/tokenlines.txt",
+   "sha256": "e9f4b10415585928cf1ebd8ce7f331edcdff1a4c6b0aa2e3199331ebd44f9055",
+   "bytes": 15520
+  },
+  {
+   "root": "evidence",
+   "path": "runs/ctrl_q02/hosttime.txt",
+   "sha256": "331068bac9ad6522c2d717c4c4e757bed64897ca37cc06bb536fbc60e790df4e",
+   "bytes": 6
+  },
+  {
+   "root": "evidence",
+   "path": "runs/ctrl_q02/launch.txt",
+   "sha256": "ba6b7cb5e3961de6b94fd2c3d99ca6c37d31d503a0245c817a67cebae21765e4",
+   "bytes": 1307
+  },
+  {
+   "root": "evidence",
+   "path": "runs/ctrl_q02/ramulator.stats.log",
+   "sha256": "5b77d78c34830d2869213415e3ccaae2cd5da3afc1166e33a8ad48d0fcfa7c93",
+   "bytes": 2016
+  },
+  {
+   "root": "evidence",
+   "path": "runs/ctrl_q02/rep2/hosttime.txt",
+   "sha256": "4b2423234b7ae5a627b619ccc744994a664d704dba878ef599c15ed935ccc182",
+   "bytes": 6
+  },
+  {
+   "root": "evidence",
+   "path": "runs/ctrl_q02/rep2/launch.txt",
+   "sha256": "328910c05e6f12878a2a0b667685be76d8bcc19fbcf8edd79eeb91f37e52a675",
+   "bytes": 1322
+  },
+  {
+   "root": "evidence",
+   "path": "runs/ctrl_q02/rep2/ramulator.stats.log",
+   "sha256": "5b77d78c34830d2869213415e3ccaae2cd5da3afc1166e33a8ad48d0fcfa7c93",
+   "bytes": 2016
+  },
+  {
+   "root": "evidence",
+   "path": "runs/ctrl_q02/rep2/result.json",
+   "sha256": "25062e369935c80a50136a347727aba8f22b6c147a0be279277beee5af31bd17",
+   "bytes": 225
+  },
+  {
+   "root": "evidence",
+   "path": "runs/ctrl_q02/rep2/run.log",
+   "sha256": "186a972ca5bfc89cd4da6e643233e117171abaf0c2ed3f6c8c0c9c2a7b71d09f",
+   "bytes": 8503
+  },
+  {
+   "root": "evidence",
+   "path": "runs/ctrl_q02/rep2/tokenlines.txt",
+   "sha256": "b506fb8bf7bc79c781eb4bccb4bc4691b6dcf2e585c1a7dbb4509a23dbaac56b",
+   "bytes": 5644
+  },
+  {
+   "root": "evidence",
+   "path": "runs/ctrl_q02/result.json",
+   "sha256": "275cecdae9b636c540c94baa4c4298dc7c68d3e5b7acf6e684888f69a3173039",
+   "bytes": 220
+  },
+  {
+   "root": "evidence",
+   "path": "runs/ctrl_q02/run.log",
+   "sha256": "bce96bb5f84fa6d111d2a84405afec0c2dd5fea56400b2110ee281439cfcb3c2",
+   "bytes": 8503
+  },
+  {
+   "root": "evidence",
+   "path": "runs/ctrl_q02/tokenlines.txt",
+   "sha256": "b506fb8bf7bc79c781eb4bccb4bc4691b6dcf2e585c1a7dbb4509a23dbaac56b",
+   "bytes": 5644
+  },
+  {
+   "root": "evidence",
+   "path": "runs/ctrl_q06/hosttime.txt",
+   "sha256": "942308b5e7581c620a4e0d9b84af0087f2dce6a1e656c0689a03e034f671179f",
+   "bytes": 7
+  },
+  {
+   "root": "evidence",
+   "path": "runs/ctrl_q06/launch.txt",
+   "sha256": "d332ee536a5f31cd8029dfb3a428332ec88b38ff725a95f4c724331446f3896d",
+   "bytes": 1307
+  },
+  {
+   "root": "evidence",
+   "path": "runs/ctrl_q06/ramulator.stats.log",
+   "sha256": "ac9d2162bab486681dd8e4c6a2e195755a91ebf8aaeea30de1133a56667e5274",
+   "bytes": 2030
+  },
+  {
+   "root": "evidence",
+   "path": "runs/ctrl_q06/rep2/hosttime.txt",
+   "sha256": "76b65dd5016fe72a88795e9f317bb9e9c0740ee09eea1dd674e7b69c3f4efc60",
+   "bytes": 7
+  },
+  {
+   "root": "evidence",
+   "path": "runs/ctrl_q06/rep2/launch.txt",
+   "sha256": "0147c18d927caff99c3084b39abc97cc35a9c418c8a9b28c7d320593a45a5f9d",
+   "bytes": 1322
+  },
+  {
+   "root": "evidence",
+   "path": "runs/ctrl_q06/rep2/ramulator.stats.log",
+   "sha256": "ac9d2162bab486681dd8e4c6a2e195755a91ebf8aaeea30de1133a56667e5274",
+   "bytes": 2030
+  },
+  {
+   "root": "evidence",
+   "path": "runs/ctrl_q06/rep2/result.json",
+   "sha256": "2bfa62108d6d2f9b21c5ddbbb1a113404b336362e1ce23367a70e1cc04573cae",
+   "bytes": 270
+  },
+  {
+   "root": "evidence",
+   "path": "runs/ctrl_q06/rep2/run.log",
+   "sha256": "468b27685b4d53088a175166e3c20a947943b4293d30449c938edc58eea08c0b",
+   "bytes": 18384
+  },
+  {
+   "root": "evidence",
+   "path": "runs/ctrl_q06/rep2/tokenlines.txt",
+   "sha256": "e9f4b10415585928cf1ebd8ce7f331edcdff1a4c6b0aa2e3199331ebd44f9055",
+   "bytes": 15520
+  },
+  {
+   "root": "evidence",
+   "path": "runs/ctrl_q06/result.json",
+   "sha256": "fc9f2332f082ee2e1b0365e3839906237e6e02078fbcd3f7022ee0c5485709d7",
+   "bytes": 265
+  },
+  {
+   "root": "evidence",
+   "path": "runs/ctrl_q06/run.log",
+   "sha256": "d8fa56be437d763ed8c722728b396071e1e1f39f9acd89885fbd908d363bd4c1",
+   "bytes": 18384
+  },
+  {
+   "root": "evidence",
+   "path": "runs/ctrl_q06/tokenlines.txt",
+   "sha256": "e9f4b10415585928cf1ebd8ce7f331edcdff1a4c6b0aa2e3199331ebd44f9055",
+   "bytes": 15520
+  },
+  {
+   "root": "evidence",
+   "path": "scripts/s11b_analyze.py",
+   "sha256": "14e38394a0a51f43199eae91937977352c22442f66ef4f338f5202a1edd78219",
+   "bytes": 6754
+  },
+  {
+   "root": "evidence",
+   "path": "scripts/s11b_build.sh",
+   "sha256": "1ae72afadb305312aac438321b68280ea817df76b784c63960dddf14d4fde371",
+   "bytes": 4445
+  },
+  {
+   "root": "evidence",
+   "path": "scripts/s11b_run.sh",
+   "sha256": "63b30b45ff0ea8b9afad2a06265bc955acbea2eecda18089f92226f00bbbf240",
+   "bytes": 5344
+  },
+  {
+   "root": "evidence",
+   "path": "single-instance-r0.md",
+   "sha256": "2cb9373a325c4d58b63a55cf1d5e4b1e6cd72a1b7c153faacf74a15c6b4292c0",
+   "bytes": 4224
+  },
+  {
+   "root": "evidence",
+   "path": "single-instance.md",
+   "sha256": "9c587b327dc22f3326b76a4cd3a3ba3c8b992f6dcd49c311723847886ec0d14f",
+   "bytes": 6486
+  },
+  {
+   "root": "evidence",
+   "path": "src/cand_q02.cu",
+   "sha256": "e9af7a4eacc9bbf2af687d145903475e96648ba8d784c2d4f68b33a0e577c356",
+   "bytes": 32325
+  },
+  {
+   "root": "evidence",
+   "path": "src/cand_q06.cu",
+   "sha256": "35de4ced3e9c31ca044e3033cd270187bba8feb3475e4c178a91b221a3299601",
+   "bytes": 32327
+  },
+  {
+   "root": "evidence",
+   "path": "src/ctrl_q02.cu",
+   "sha256": "549e7da10b547ebb078055fc53b3e07162b9483c4a4eb67a48900fa8c5cd0d1a",
+   "bytes": 30742
+  },
+  {
+   "root": "evidence",
+   "path": "src/ctrl_q06.cu",
+   "sha256": "56c2dba2eb02b101bc24eb3d827d07765f9effabe73d206ca57200293d0f8f79",
+   "bytes": 30744
+  },
+  {
+   "root": "evidence",
+   "path": "summary.json",
+   "sha256": "e6f2b95448b73b9a9c81af2de011b1ac7bb08b4d55a2e730ce30d218c11c859f",
+   "bytes": 7357
+  },
+  {
+   "root": "evidence",
+   "path": "three-metrics.csv",
+   "sha256": "e65e09a944c868b5a00773c5e1a5cae98d6fce6d3d25e7103d88336efaaa1776",
+   "bytes": 961
+  },
+  {
+   "root": "evidence",
+   "path": "verify.txt",
+   "sha256": "91420c40c68a6faf13e43ea1c093b03137da9eeaab89ae804d7d1f718feeef56",
+   "bytes": 155
+  }
+ ],
+ "supersedes_frozen_at": "2026-11-26T17:41:00+08:00",
+ "repair_round": 1,
+ "repair_reason": "tester Round 0 FAIL：E1（无 B/identity.md）、E3（无 B/audit.txt）、E6（PATS 未覆盖被测名 + 快照在窗口外）、S2（无明确落档）。本次只补证据链与落档结论：补 identity/audit、修 PATS 并用已冻结二进制重跑 8 次采窗口内 ps、gate.md 追加 §8.1 落档。**未重编、未改候选源码/二进制、未改任何 B 门数值**。",
+ "repair_items": [
+  "R1 B/identity.md（E1）",
+  "R2 B/audit.txt（E3）",
+  "R3 PATS 修正 + runs-r1 窗口内 ps（E6）",
+  "R4 gate.md §8.1 落档（S2）",
+  "R5 重冻结清单",
+  "R6 refreeze-check"
+ ],
+ "audit": {
+  "rc": 0,
+  "sampled_at": "2026-11-26T17:49:44+08:00",
+  "cwd": "workroot 根",
+  "cmd": "python3 audit_delivery.py",
+  "raw": "evidence:B/audit-raw.txt",
+  "stage": "review-sync 维护轮已收口",
+  "note": "rc 值不作为本轮回归判据（profile §6.2 E3）"
+ },
+ "identity_note": {
+  "path": "evidence:B/identity.md",
+  "rtlsim_loaded": [
+   "9-GPU复现/rtlsim-optimization/librtlsim.so",
+   "9-GPU复现/rtlsim-optimization/libvortex-rtlsim.so"
+  ],
+  "rtlsim_loaded_proof": "/proc/<pid>/maps 于 2026-11-26T17:48:53+08:00 采样（被测进程 pid=625）",
+  "version_string": "无版本串（仅符号名）",
+  "workroot_git": "fatal: not a git repository (rc=128)，原文见 identity.md §4"
+ },
+ "single_instance": {
+  "doc": "evidence:B/single-instance.md",
+  "r0_doc": "evidence:B/single-instance-r0.md",
+  "pats": "ctrl_q[0-9]+|cand_q[0-9]+|native_nano|port_q[0-9]+|port1_q[0-9]+|attr[0-9]?p?_q[0-9]+|micro_s11|vortex|rtlsim|s11b_",
+  "pats_selftest": "四名 4/4 MATCH",
+  "window_samples": 173,
+  "window": "2026-11-26T17:47:37+08:00 → 2026-11-26T17:58:35+08:00 (658.0 s)",
+  "host_sum_seconds": 648.37,
+  "overlap_disclosure": "首个 q06 窗口与只读 audit 脚本重叠 3 s，已在 single-instance.md §4 披露"
+ },
+ "runs_r1": {
+  "dir": "runs-r1/",
+  "reruns_same_as_r0": true,
+  "count": 8,
+  "command": "同 r0 逐字命令、同镜像、同顺序；用已冻结二进制（未重编）",
+  "note": "r1 的 cycles/instrs/tokenlines 与 r0 逐项相同（8/8 SAME），故 B 门数值不并列、不替换、不改动",
+  "detail": {
+   "ctrl_q02": {
+    "cycles": 5007746,
+    "instrs": 509495
+   },
+   "cand_q02": {
+    "cycles": 4983099,
+    "instrs": 507538
+   },
+   "ctrl_q02_rep2": {
+    "cycles": 5007746,
+    "instrs": 509495
+   },
+   "cand_q02_rep2": {
+    "cycles": 4983099,
+    "instrs": 507538
+   },
+   "ctrl_q06": {
+    "cycles": 17451278,
+    "instrs": 1763240
+   },
+   "cand_q06": {
+    "cycles": 17286552,
+    "instrs": 1747803
+   },
+   "ctrl_q06_rep2": {
+    "cycles": 17451278,
+    "instrs": 1763240
+   },
+   "cand_q06_rep2": {
+    "cycles": 17286552,
+    "instrs": 1747803
+   }
+  }
+ }
+}

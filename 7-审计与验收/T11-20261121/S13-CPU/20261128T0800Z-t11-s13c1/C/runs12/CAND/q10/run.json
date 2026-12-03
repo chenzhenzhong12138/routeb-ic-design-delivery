@@ -1,0 +1,78 @@
+{
+ "bid": "CAND",
+ "q": "q10",
+ "wall_s": 20.1,
+ "complete": true,
+ "timeout": false,
+ "pid": 1351,
+ "pgrep_before": "0",
+ "pgrep_after": "0",
+ "digest": "80caa89102eb76f039b2fb15b10a6d99e0a032b2aa96a8ae97774978c9dc350c",
+ "steps": [
+  {
+   "step": 0,
+   "token": 92,
+   "elapsed": 2836862,
+   "hidden_n": 16,
+   "logits_n": 256
+  },
+  {
+   "step": 1,
+   "token": 16,
+   "elapsed": 3405913,
+   "hidden_n": 16,
+   "logits_n": 256
+  },
+  {
+   "step": 2,
+   "token": 15,
+   "elapsed": 3876881,
+   "hidden_n": 16,
+   "logits_n": 256
+  },
+  {
+   "step": 3,
+   "token": 8,
+   "elapsed": 4429656,
+   "hidden_n": 16,
+   "logits_n": 256
+  },
+  {
+   "step": 4,
+   "token": 4,
+   "elapsed": 4990576,
+   "hidden_n": 16,
+   "logits_n": 256
+  }
+ ],
+ "ops": {
+  "1": 237306,
+  "2": 167345,
+  "3": 985983
+ },
+ "cpu_raw": "STUDENT_NATIVE_CPU status=0 count=5 cycles=0:4990805 instructions=0:2889996 ibus_bytes=0:1384640 dbus_bytes=0:772694 dma_bytes=0:0",
+ "cpu": {
+  "status": 0,
+  "count": 5,
+  "cycles": 4990805,
+  "instructions": 2889996,
+  "ibus_bytes": 1384640,
+  "dbus_bytes": 772694,
+  "dma_bytes": 0
+ },
+ "complete_line": "STUDENT_NATIVE_CPU_COMPLETE count=5 p1=1 p2=4 p3=28",
+ "n_token": 5,
+ "n_hidden": 80,
+ "n_logits": 1280,
+ "anomaly": [],
+ "tokens": [
+  92,
+  16,
+  15,
+  8,
+  4
+ ],
+ "ttft": 2836862,
+ "decode": 538428.5,
+ "nonempty_ok": true
+}

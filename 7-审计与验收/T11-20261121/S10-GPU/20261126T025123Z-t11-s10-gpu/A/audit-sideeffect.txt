@@ -1,0 +1,7 @@
+# audit_delivery.py 副作用核验（T1.2）
+# 两次 find 快照（路径|字节|mtime；已排除本轮 audit 自己产的 audit-* 四件）
+rc=1
+executed_at=2026-11-26T11:45:10+08:00
+snapshot_files=23598
+diff_lines=0
+判定：0 行差异 → 无副作用（脚本只读，未写交付树任何文件）

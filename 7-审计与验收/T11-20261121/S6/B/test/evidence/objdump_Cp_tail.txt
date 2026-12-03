@@ -1,0 +1,25 @@
+
+build/Cp/software/bios/bios.elf:     file format elf32-littleriscv
+
+
+Disassembly of section .text:
+
+000034e0 <mini_native_scalar_expert+0x408>:
+    34e0:	00000013          	.word	0x00000013
+    34e4:	00000013          	.word	0x00000013
+    34e8:	00000013          	.word	0x00000013
+    34ec:	00000013          	.word	0x00000013
+    34f0:	00000013          	.word	0x00000013
+    34f4:	00000013          	.word	0x00000013
+    34f8:	00000013          	.word	0x00000013
+    34fc:	00000013          	.word	0x00000013
+    3500:	00000013          	.word	0x00000013
+    3504:	00000013          	.word	0x00000013
+    3508:	e3dff06f          	j	3344 <mini_native_scalar_expert+0x26c>
+
+0000350c <mini_native_scalar_attention.part.0>:
+    350c:	e8010113          	addi	sp,sp,-384
+    3510:	00f12c23          	sw	a5,24(sp)
+    3514:	40b605b3          	sub	a1,a2,a1
+    3518:	00160793          	addi	a5,a2,1
+    351c:	16812c23          	sw	s0,376(sp)

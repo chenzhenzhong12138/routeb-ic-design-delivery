@@ -1,0 +1,49 @@
+# T6 P0 baseline q0 - environment evidence
+# generated: 2026-11-20T16:18:37+08:00
+
+## Artifact hashes (all match T6-plan.md expectations)
+81028debeff2b9cd2ec1158701f868c27b681cb682b65fc3e997fee38bdc0e8c  /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/librtlsim.so
+83114d4ca894d95510bda45b1da3d872923f0fde534cc3f6c5eadf0b293a11cf  /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/libvortex-rtlsim.so
+d1fa240e466d31f5475b086107d0ce9e96ee57582217a92075babeb962f4090b  /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/8-本轮实验/Nano冻结问题GPU目标-20261108/00/kernel-source-and-binary/native_nano
+8f27d85e2e1c9abd62415c42e7e65bdac3d34589de6c91a33a3e7240dd8606c0  /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/8-本轮实验/Nano冻结问题GPU目标-20261108/00/image/image.bin
+c9cbeaf7c92ab72757315d94d70f3217fc471439ff856e3b664167c6eea59814  /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/pocl/lib/libpocl.so.2.14.0
+dcf1af2225ad0f796ac7d86aa60c4d8787f0d6e1965f3c09f0accb1b7f4300d9  /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/pocl/etc/OpenCL/vendors/pocl.icd
+
+## rtlsim_config.stamp (CONFIGS must match nano pinning)
+-DNDEBUG
+-DPERF_ENABLE
+-DVX_CFG_FPU_TYPE=STD
+-DVX_CFG_FPU_TYPE_STD
+-DVX_CFG_NUM_CORES=1
+-DVX_CFG_NUM_THREADS=4
+-DVX_CFG_NUM_WARPS=2
+-DVX_CFG_TCU_TYPE_TFR
+-DVX_CFG_XLEN=32
+-DVX_CFG_XLEN_32
+
+## Explicit env overrides applied on top of the replayed make -n line
+VORTEX_DRIVER=rtlsim
+VORTEX_PROFILING=0
+VORTEX_CP_POLL_TIMEOUT_S=1800
+OCL_ICD_VENDORS=/tmp/t6-q0/icd
+  ^ replacement vendor dir, because the shipped pocl.icd still names the dead /mnt/c root
+LD_LIBRARY_PATH=RT:RAM:BUILD/sw/runtime:TOOLS/chipstar/lib:TOOLS/pocl/lib:TOOLS/llvm-vortex/lib:/usr/lib/x86_64-linux-gnu
+  RT    = /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization
+  RAM   = /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/vortex/third_party/ramulator
+  BUILD = /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/sw/runtime
+
+## STALE PATH FINDING (blocker #2, after the missing loader)
+shipped pocl.icd content (116 bytes, cat -A, single line, LF-terminated):
+/mnt/c/Users/Camellia/Desktop/集成电路设计与分析-RouteB交付/9-GPU复现/tools/pocl/lib/libpocl.so.2.14.0
+its sha256 dcf1af22... equals environment-check.json relocations[0].after,
+i.e. the recorded 'relocation' did NOT rewrite it: it still points at
+/mnt/c/Users/Camellia/Desktop/... which no longer exists (ls: No such file or directory).
+
+## MISSING SYSTEM LIBRARY (blocker #1, hard)
+libCHIP.so has NEEDED libOpenCL.so.1 (RUNPATH=/usr/lib/x86_64-linux-gnu) => not found
+libpocl.so.2.14.0 exports only 8 POcl* vendor symbols and NO standard clGetPlatformIDs,
+so it cannot substitute for the ICD loader. The loader is a separate Ubuntu package.
+dpkg -l | grep -iE 'ocl-icd|opencl'  ->  (none)
+find / -xdev -name 'libOpenCL.so*'   ->  (no results)
+ldconfig -p | grep -i opencl         ->  (none)
+apt-cache policy ocl-icd-libopencl1  ->  Candidate 2.3.2-1build1 (noble-updates/main)

@@ -1,0 +1,33 @@
+{
+ "tag": "g-attr-q3",
+ "exit": 0,
+ "tokens": [
+  67,
+  73,
+  58,
+  30,
+  68,
+  8,
+  4
+ ],
+ "steps": 7,
+ "instrs": 1055157,
+ "cycles": 10520037,
+ "sections": {
+  "prefill_attn": "1586902",
+  "prefill_expert": "2397286",
+  "prefill_lm": "255751",
+  "decode_attn": "2553664",
+  "decode_expert": "2075428",
+  "decode_lm": "1534531"
+ },
+ "step_cycles": [
+  4242000,
+  5215404,
+  6206927,
+  7223553,
+  8261387,
+  9326092,
+  10413217
+ ]
+}

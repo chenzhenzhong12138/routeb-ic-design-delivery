@@ -1,0 +1,119 @@
+{
+ "schema_version": 1,
+ "task_id": "S3-B",
+ "round": 0,
+ "t": 46228,
+ "k": 3,
+ "members": {
+  "C": {
+   "build_id": "Q2 link set (combo parent)",
+   "bare_rom_bytes": 45996,
+   "compensation_bytes": 232,
+   "rom_bytes": 46228,
+   "rounds": 0
+  },
+  "A": {
+   "build_id": "V5",
+   "bare_rom_bytes": 46132,
+   "compensation_bytes": 96,
+   "rom_bytes": 46228,
+   "rounds": 0
+  }
+ },
+ "delta_gain": {
+  "median": 4.6581,
+  "spread": 0.0016,
+  "sigma_th": 0.0066,
+  "adjusted": 4.5952,
+  "per_context": {
+   "matmul": 4.6587,
+   "norm": 4.6581,
+   "rope": 4.6571
+  },
+  "adjusted_per_context": {
+   "matmul": 4.5957,
+   "norm": 4.5952,
+   "rope": 4.5942
+  },
+  "cumulative_chained_pp": 9.1187,
+  "cumulative_absolute_pp": 3.6275,
+  "model_pp_4p5235_plus_16p146r": 8.8379,
+  "note": "median/spread/adjusted are the controlled pair delta pp(C)-pp(A) vs X0=7,184,546; cumulative_chained_pp = S2 frozen 4.5235 + adjusted (both controlled); cumulative_absolute_pp = -pp(A) (layout water level, +/-2.12 pp per S2 F2, not a controlled number)"
+ },
+ "r_op3": {
+  "median": 0.267213,
+  "spread": 3.3e-05,
+  "per_context": {
+   "matmul": 0.267213,
+   "norm": 0.267239,
+   "rope": 0.267206
+  }
+ },
+ "known_offset": {
+  "instr": 1508,
+  "cycles": 4524,
+  "pp": 0.063,
+  "fill_words_per_call": 58,
+  "calls": 26,
+  "derivation": "C-side compensation 232 B = 58 words, executed on every one of the 26 P3 calls = 1,508 instructions; 3 cycles/instr -> 4,524 cycles",
+  "strict_differential": {
+   "instr": 884,
+   "cycles": 2652,
+   "pp": 0.0369,
+   "note": "K=96 B (24 words) is present on BOTH members, so only 34 words/call differ; task-specified value above is the conservative one and is what adjusted uses"
+  }
+ },
+ "ceiling": {
+  "r_max": 0.377,
+  "delta_pp": 6.087,
+  "total_pp": 10.6105
+ },
+ "realization": 0.7549,
+ "realization_vs_model": 1.0651,
+ "realization_r": 0.7088,
+ "verdict": "SC4_BELOW_LINE",
+ "verdict_basis": "plan 11.6 bands applied to the F3 quantity = cumulative session reduction vs X0 = controlled 4.5235 (S2 frozen) + this pair adjusted; mechanism ceiling total_pp 10.61 sits above the 9.0 band edge",
+ "verdict_pair_only": "SC2_NO_GAIN_BAND",
+ "f4_regression": "pass",
+ "checks": {
+  "f1_bit_exact": true,
+  "equal_t": true,
+  "init_sha_differs": true,
+  "pin_common": true,
+  "pin_common_detail": {
+   "matmul": {
+    "pass": true,
+    "n_common": 132,
+    "n_addr_diff": 0,
+    "n_size_diff": 0
+   },
+   "norm": {
+    "pass": true,
+    "n_common": 132,
+    "n_addr_diff": 0,
+    "n_size_diff": 0
+   },
+   "rope": {
+    "pass": true,
+    "n_common": 132,
+    "n_addr_diff": 0,
+    "n_size_diff": 0
+   }
+  },
+  "single_instance": true
+ },
+ "side_effects": {
+  "delta_instr": -139571,
+  "delta_ibus": -207168,
+  "delta_dbus": -83816,
+  "delta_op3": -334494,
+  "delta_area": 0,
+  "delta_power": 0,
+  "delta_timing": 0
+ },
+ "notes": [
+  "F3 target (10.7000 pp) is a CUMULATIVE session reduction vs X0; the controlled pair here measures the increment V5-over-combo. Chained controlled total = 4.5235 + adjusted.",
+  "Model 4.5235+16.146r predicts this increment at 16.146*r_median = 4.3144 pp; measured adjusted = 4.5952 pp (+6.5% vs model). The r->pp conversion is NOT a 3-cycles/instr identity here: measured d_op3/d_instr = 2.40 cycles per removed instruction (fetch-bound). So the pp-per-r model is a lower bound on the pair delta but its ceiling (6.087 pp) is arithmetic, not empirical.",
+  "Even at 100% realization of the weight-residency mechanism the chained total would be 10.6105 pp < 10.7000 pp -> F3 structurally unreachable by this direction (plan 11.3)."
+ ]
+}

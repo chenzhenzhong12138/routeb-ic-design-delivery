@@ -1,0 +1,24 @@
+# A6 bit-exact-v1 digest recomputed from runs/<bid>/console.log (independent re-implementation of norm_console.py rule)
+# rule: keep STUDENT_NATIVE_* lines; TOKEN -> "TOKEN step token hidden logits"; OPERATOR -> "OPERATOR op"; CPU -> "CPU status=<s> count=<c>"; others verbatim; join with \n + trailing \n; sha256
+## P1
+recomputed_digest=1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8
+gate_console_norm_identical=true
+TOKEN_lines=5 hidden_elems=80 logits_elems=1280
+CPU_COMPLETE=STUDENT_NATIVE_CPU_COMPLETE count=5 p1=1 p2=4 p3=26
+readmem_missing=0
+
+## P2
+recomputed_digest=1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8
+gate_console_norm_identical=true
+TOKEN_lines=5 hidden_elems=80 logits_elems=1280
+CPU_COMPLETE=STUDENT_NATIVE_CPU_COMPLETE count=5 p1=1 p2=4 p3=26
+readmem_missing=0
+
+## D1
+recomputed_digest=1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8
+gate_console_norm_identical=true
+TOKEN_lines=5 hidden_elems=80 logits_elems=1280
+CPU_COMPLETE=STUDENT_NATIVE_CPU_COMPLETE count=5 p1=1 p2=4 p3=26
+readmem_missing=0
+
+expected_V0=1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8

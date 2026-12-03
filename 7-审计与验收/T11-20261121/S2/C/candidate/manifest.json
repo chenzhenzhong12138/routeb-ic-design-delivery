@@ -1,0 +1,105 @@
+{
+ "schema_version": 1,
+ "task_id": "S2-T-C",
+ "role": "implementer",
+ "round": 1,
+ "batch_id": null,
+ "status": "frozen",
+ "runtime": "dsh",
+ "runtime_id": "impl-c",
+ "created_at": "2026-11-21T18:17:08.590Z",
+ "workroot": "D:\\BaiduNetdiskDownload\\集成电路设计与分析-RouteB交付",
+ "work_root": "D:\\RouteB-work\\T11-20261121-S2",
+ "deliverable_root": "7-审计与验收/T11-20261121/S2/C",
+ "delivery_bytes_excl_test": 82113,
+ "delivery_bytes_total": 783137,
+ "delivery_bytes_note": "excl_test = S2/C 全树字节（本包无 test/ 目录）；total = S2/ 全树字节（含 A/B 包）",
+ "Vsim_sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+ "no_running_processes": {
+  "pgrep_Vsim": "0",
+  "expect": "0",
+  "evidence": [
+   "S2/C/runs/P1/pgrep.txt",
+   "S2/C/runs/P2/pgrep.txt",
+   "S2/C/runs/D1/pgrep.txt"
+  ]
+ },
+ "sha_before_after": {
+  "identical": true,
+  "files": [
+   "WORKFLOW.md",
+   "relay/IMPLEMENTER-CARD.md",
+   "relay/MAIN-CARD.md",
+   "student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-timing-boundary/13ab94a264ee072d8176ff1f10159f64d1ac7be5af3081c64dec6113cb8a4545/boundary/gpu_fault_memory_adapter.sv",
+   "student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-timing-boundary/13ab94a264ee072d8176ff1f10159f64d1ac7be5af3081c64dec6113cb8a4545/boundary/gpu_status_command_adapter.sv",
+   "8-本轮实验/nano-fixedrom-baseline-1794284177187099883/student_mini_native_nano.c",
+   "8-本轮实验/nano-fixedrom-stride-1794284999705911797/student_mini_native_nano.c"
+  ],
+  "n": 7
+ },
+ "builds": {
+  "P2": {
+   "bios_bin_sha256": "34c009bdf0bd3c2c2fdb0ea168052997a731c6de3cfd614b17ebf3e215130a5f",
+   "sim_rom_init_sha256": "fbe55f755fbd85bf7b1d3407ab2e741a150995f5c30b640ac3a724cd0ebebae7",
+   "rom_bytes": 47000,
+   "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+   "bit_exact": true,
+   "role": "primary instrumented"
+  },
+  "P1": {
+   "bios_bin_sha256": "3f501c6b3a9ecd4b17ff8f54f5c8a5121e2d33c6d51a350cd312ba2e6ae5b117",
+   "sim_rom_init_sha256": "802e83f5a4313a518af932abea1d5d36e8f60e6bfe38f004d0c791be88468ea9",
+   "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+   "bit_exact": true,
+   "role": "replicate instrumented"
+  },
+  "B2": {
+   "bios_bin_sha256": "a785f1420368fbb5ba5932d17654975dd83fc5a1dbd9b1e8b01d8f71e823a59c",
+   "sim_rom_init_sha256": "495d1ebdc636a907d198147ce83072ba0a7e57c52eeaef2639b38bac0abfc9c1",
+   "role": "reproducibility rebuild",
+   "bit_exact": null
+  },
+  "B3": {
+   "bios_bin_sha256": "a785f1420368fbb5ba5932d17654975dd83fc5a1dbd9b1e8b01d8f71e823a59c",
+   "sim_rom_init_sha256": "495d1ebdc636a907d198147ce83072ba0a7e57c52eeaef2639b38bac0abfc9c1",
+   "role": "knob -falign-functions=64 (NOOP)",
+   "bit_exact": null
+  },
+  "D1": {
+   "bios_bin_sha256": "b0e0e29bb2c016ae4b0eccdbdb97ec26f1150e459f7cae063f094b238e350a24",
+   "sim_rom_init_sha256": "0fe5230927ca1f87917f682b4b73ff75766eb9b3cb62d621ff5ea58fbf6e62a4",
+   "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+   "bit_exact": true,
+   "role": "L2 diagnostic (not a candidate)"
+  }
+ },
+ "inputs": [
+  "8-本轮实验/nano-fixedrom-baseline-1794284177187099883/student_mini_native_nano.c",
+  "8-本轮实验/nano-fixedrom-baseline-1794284177187099883/soc/gateware/",
+  "8-本轮实验/NanoCPU可搬移运行包-20261109/clean-runtime/00/modules/",
+  "S2/A/pairs.csv",
+  "S2/A/controlled-method.md",
+  "S1/T-C/results.json",
+  "S1/T-C/decomposition.md",
+  "S1/T-B/variants/",
+  "S1/T-B/tools/norm_console.py",
+  "S1/T-B/tools/gen_init.py",
+  "D:\\RouteB-work\\T11-20261121-S2\\chain\\"
+ ],
+ "artifact_paths": [
+  "S2/C/results.json",
+  "S2/C/quantize-split.md",
+  "S2/C/ibus-fit.md",
+  "S2/C/l1-l2-feasibility.md",
+  "S2/C/ibus-points.csv",
+  "S2/C/candidate/manifest.json",
+  "S2/C/candidate/notes.md"
+ ],
+ "does_not_claim": [
+  "不声称任何收益；D1 的 -4.60pp 含布局漂移，只作上限参考",
+  "不声称 pin_feasible=yes；合判为 no（③ NOOP）",
+  "不声称 26 点拟合可换算成每 MB 8.2506pp 的可得收益；A 的受控对显示同 ibus 下仍有 -1.73pp 非取指项",
+  "不声称 D1 是候选；它是诊断 build",
+  "不使用 A 包或 S1 的数字当本包测量值（S1 15,691.16 与本包 21,336.6 只对照、不相加）"
+ ]
+}

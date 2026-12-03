@@ -1,0 +1,15 @@
+tag=cand_q06/rep2 q=06 bin=/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/bin/cand_q06
+img=/home/czz/t10/img/q06/image.bin
+img_sha256=94d7434739bf16bc8c4e488804e5a92cc6a90a1bbf3dfcb2f57e79c2a7976d96
+bin_sha256=33625e8c10d6fa8aac7f1049b82b8fbc4c8131c8b8832524bc95452668c101ee
+start=2026-11-26T17:28:51+08:00
+=== ps-before:cand_q06/rep2 2026-11-26T17:28:51+08:00 ===
+    308     518 bash -lc bash '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh' 2>&1 | tee '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/logs/run-console.txt'
+    406     518 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+    999       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+end=2026-11-26T17:30:53+08:00
+rc=0
+=== ps-after:cand_q06/rep2 2026-11-26T17:30:54+08:00 ===
+    308     641 bash -lc bash '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh' 2>&1 | tee '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/logs/run-console.txt'
+    406     640 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+   1061       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh

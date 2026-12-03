@@ -1,0 +1,321 @@
+{
+ "schema_version": 1,
+ "task_id": "B-candidate",
+ "frozen_at": "2026-11-25T00:25:24+08:00",
+ "round": 2,
+ "workroot": "D:\\BaiduNetdiskDownload\\集成电路设计与分析-RouteB交付",
+ "package_root": "D:\\BaiduNetdiskDownload\\集成电路设计与分析-RouteB交付\\7-审计与验收\\T11-20261121\\M0-certification\\20261124T143319Z-t11-m0-certify\\B\\M0-candidate",
+ "files": [
+  {
+   "path": "README.md",
+   "sha256": "ae696ad3b93e6f475bf1e3c94029aed5dc8e8040ae380e7e4ec6a5e3ba1fce87",
+   "bytes": 9251,
+   "changed_in_round": 2
+  },
+  {
+   "path": "bin/A0/bios.bin",
+   "sha256": "125210f59af14f930acec3062b48bfde68f949963d0f8c5d964564ef5cab177b",
+   "bytes": 46132
+  },
+  {
+   "path": "bin/A0/bios.elf",
+   "sha256": "5d4d082281c1c8a9a827e747874ec915b32973394333eebdc1628dfadb9ec506",
+   "bytes": 377340
+  },
+  {
+   "path": "bin/C0/bios.bin",
+   "sha256": "026855f44d763dc68b8db1af2666a915f9da50cdc6d4427844bad39a1909f248",
+   "bytes": 45996
+  },
+  {
+   "path": "bin/C0/bios.elf",
+   "sha256": "df1fbc2772cf6e2970ffd3f3b83948e27ba1cd25fdf71df367c4e86dd79a282b",
+   "bytes": 376212
+  },
+  {
+   "path": "bin/M0/bios.bin",
+   "sha256": "5aa7a54dcdb66845f60668ebbcc54218fb7d1c0fd7ce344b8f4472fca7d26432",
+   "bytes": 46332
+  },
+  {
+   "path": "bin/M0/bios.elf",
+   "sha256": "d467e36bf5742f77d4c0e4abc784861425a8679eb540dc416ed10410e4b97108",
+   "bytes": 377888
+  },
+  {
+   "path": "bin/Vsim",
+   "sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+   "bytes": 11848488
+  },
+  {
+   "path": "bin/modules/clocker.so",
+   "sha256": "5cebce4d049369b5678e6a0f504b52f515fa3dfa40dac019416b2414c74bb35b",
+   "bytes": 26840
+  },
+  {
+   "path": "bin/modules/ethernet.so",
+   "sha256": "0acde90c45719b75e51c75de25347b0875a621abfd51b26a471fec42aa1f79e2",
+   "bytes": 81056
+  },
+  {
+   "path": "bin/modules/gmii_ethernet.so",
+   "sha256": "f8c91e88e4bca8bd655a1bf3c07c7fd74205e3bba67c60f537636c3ccf066506",
+   "bytes": 85448
+  },
+  {
+   "path": "bin/modules/jtagremote.so",
+   "sha256": "cd0f3d19278bc95844924f84df9d7b4de1a2e6db39d014e31013930a068cade3",
+   "bytes": 35192
+  },
+  {
+   "path": "bin/modules/serial2console.so",
+   "sha256": "66224471829bad59b2c2e87d4da3c272f76ca8ec9a3a4e61853b58b4fef4a92a",
+   "bytes": 30016
+  },
+  {
+   "path": "bin/modules/serial2tcp.so",
+   "sha256": "2243fe826c678a4bb74761c6709adc0d1f3616dfc1eb51b6e0b2e40978b993ea",
+   "bytes": 36632
+  },
+  {
+   "path": "bin/modules/spdeeprom.so",
+   "sha256": "1c2e7cea842084feb28198a70133759c12e4fabdf6b4bb84e0315c589aaec02f",
+   "bytes": 29208
+  },
+  {
+   "path": "bin/modules/xgmii_ethernet.so",
+   "sha256": "cdce6e396e0f2db1dde87d8aa76beb8f00f310b4b0fd0e546857874b03ed0332",
+   "bytes": 93360
+  },
+  {
+   "path": "bin/sim.v",
+   "sha256": "b3681c8512b3c9d1c1703d50c1bce40fae7e076a5e4d714b5a7d1790ba290d14",
+   "bytes": 622609
+  },
+  {
+   "path": "bin/sim_config.js",
+   "sha256": "e0e6119353e6ae983eec0ae56fdcec58a6ddc0236e6f16905618644481efa3b7",
+   "bytes": 380
+  },
+  {
+   "path": "bin/sim_header.h",
+   "sha256": "ad5b7fca0027a411d70737e73979572ac26177d1826679e79a9d8cbd65c9832c",
+   "bytes": 615
+  },
+  {
+   "path": "bin/sim_init.cpp",
+   "sha256": "41bc69b2295f02ceabf4db2706aeceeeec404c188ca6b2b408145a95f894ce28",
+   "bytes": 972
+  },
+  {
+   "path": "bin/sim_mem.init",
+   "sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+   "bytes": 51
+  },
+  {
+   "path": "bin/sim_mem_1.init",
+   "sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+   "bytes": 557568
+  },
+  {
+   "path": "bin/sim_mem_2.init",
+   "sha256": "2efa63fad2edd00ba1a16d00e37f4d95730e7162db2027cb982cb5628fe1ed3a",
+   "bytes": 557568
+  },
+  {
+   "path": "bin/sim_mem_3.init",
+   "sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+   "bytes": 544368
+  },
+  {
+   "path": "bin/sim_mem_4.init",
+   "sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+   "bytes": 540672
+  },
+  {
+   "path": "bin/sim_rom.init",
+   "sha256": "495d1ebdc636a907d198147ce83072ba0a7e57c52eeaef2639b38bac0abfc9c1",
+   "bytes": 103545
+  },
+  {
+   "path": "bin/sim_sram.init",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0
+  },
+  {
+   "path": "docs/limits-and-rollback.md",
+   "sha256": "2734e1fb4a6adc03d9aa10106360fc4af577d2174104662eba4bd71fb752b089",
+   "bytes": 3826
+  },
+  {
+   "path": "docs/relation-to-baselines.md",
+   "sha256": "5e66426c63d0678bd322a355c04648b18db39ef980ccfbf72283bd4028ade4d5",
+   "bytes": 2600
+  },
+  {
+   "path": "env/requirements.md",
+   "sha256": "df0f5088f634ecfccedc36902f050906f89a2357e4d29afff1d8ad4b0618122b",
+   "bytes": 3711,
+   "changed_in_round": 2
+  },
+  {
+   "path": "images/q09/sim_mem.init",
+   "sha256": "f39497a4ac818a49482bc685ccf171c32d6b92b85eede0b075ec3c443682bbca",
+   "bytes": 51
+  },
+  {
+   "path": "images/q09/sim_mem_1.init",
+   "sha256": "99da1f88c1d6cd2d525f95f400e3a1703e41b9292e7b15bf55c5edaf064c4ac7",
+   "bytes": 557568
+  },
+  {
+   "path": "images/q09/sim_mem_2.init",
+   "sha256": "a47ef5de8a389282ba96b3a8cd9b506fb8c42a26ae99d5e6c6830c980d728d6b",
+   "bytes": 557568
+  },
+  {
+   "path": "images/q09/sim_mem_3.init",
+   "sha256": "c43356ecf1c00b7857c0f89368201a5b2d7607deeac012df976101f6adf1677e",
+   "bytes": 544368
+  },
+  {
+   "path": "images/q09/sim_mem_4.init",
+   "sha256": "51441fbfefd2440e2789f6877487cfcd0410cede4f81177d72d34e0b51d5f061",
+   "bytes": 540672
+  },
+  {
+   "path": "images/q09/sim_rom.init",
+   "sha256": "29b2ee6a8d652bdbae5a956a80f2b361c18d9510a960a91d206465112ed5a835",
+   "bytes": 103491
+  },
+  {
+   "path": "images/q09/sim_sram.init",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0
+  },
+  {
+   "path": "repro/log.md",
+   "sha256": "a89f60589581fba7d217958ccf61a484ff0e23229ba33622d08eb77da34ed582",
+   "bytes": 6508
+  },
+  {
+   "path": "results/bind12.csv",
+   "sha256": "fc147ea3c892dfe53b63510698127bdf790c48217bc1646a112744aabaddf232",
+   "bytes": 2902
+  },
+  {
+   "path": "results/evidence-index.md",
+   "sha256": "500cef40af90df183f4a835e05e5cd646d6cd0da8b6b05db688a1ab07f2d5c14",
+   "bytes": 3848
+  },
+  {
+   "path": "results/per-question.csv",
+   "sha256": "cfcad28fce53e00ac19914084e8f43990fc8825ac2ec5e6c6c0fa104c0b7c02e",
+   "bytes": 2353
+  },
+  {
+   "path": "results/results.json",
+   "sha256": "36197a74a27bc6635d3ee06efda8842eaee2a3914659ae328d35cde915705708",
+   "bytes": 2227
+  },
+  {
+   "path": "source/A0_V5_nano.c",
+   "sha256": "1f8ade4eadbb6009c466a695760062801c0de76627d696b760fcc12423883512",
+   "bytes": 11721
+  },
+  {
+   "path": "source/C0_baseline_combo_nano.c",
+   "sha256": "b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b",
+   "bytes": 11195
+  },
+  {
+   "path": "source/M0_combined_nano.c",
+   "sha256": "c20ddd351584172293ea66ffab6a4b577c609b01653cbd4deb4a87e3f51284c0",
+   "bytes": 12413
+  },
+  {
+   "path": "source/M0_vs_A0.patch",
+   "sha256": "7975154602b07c2474e772f2e1ab81b373ba8f547316b5c5e22875d82ea766cb",
+   "bytes": 2422
+  },
+  {
+   "path": "source/M0_vs_C0.patch",
+   "sha256": "e03668baffbaadaadd0de06b450e9cde0e11aeecf5014a2ca8c8faab295b57a9",
+   "bytes": 4553
+  },
+  {
+   "path": "tools/build4.py",
+   "sha256": "eb1820514a3e358fe67e32f3a9e867ea4383db3a89671eb49e1c6b92898ea9ca",
+   "bytes": 7674
+  },
+  {
+   "path": "tools/norm_console.py",
+   "sha256": "873dba0fa71c8dc6885fdc8829bea137d9181e2259fc0c5707a7294d6f407de0",
+   "bytes": 2252
+  },
+  {
+   "path": "tools/rom12.py",
+   "sha256": "e27bed8d31eb072209889451a11264f66c26a1d91ae2fc1a2b4da9b6d9b46cd7",
+   "bytes": 5843
+  },
+  {
+   "path": "tools/run1.py",
+   "sha256": "3697f4d81bf63b07aa97e008c01fa22fd5acf0b6298dc5a173a071d3e438f826",
+   "bytes": 7065
+  }
+ ],
+ "files_count": 51,
+ "excluded_self": "manifest.json（清单不能包含自身 SHA；除它外覆盖包根下每一个文件）",
+ "member_sha": {
+  "M0_source": "c20ddd351584172293ea66ffab6a4b577c609b01653cbd4deb4a87e3f51284c0",
+  "A0_source": "1f8ade4eadbb6009c466a695760062801c0de76627d696b760fcc12423883512",
+  "C0_source": "b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b",
+  "M0_bios": "5aa7a54dcdb66845f60668ebbcc54218fb7d1c0fd7ce344b8f4472fca7d26432",
+  "A0_bios": "125210f59af14f930acec3062b48bfde68f949963d0f8c5d964564ef5cab177b",
+  "C0_bios": "026855f44d763dc68b8db1af2666a915f9da50cdc6d4427844bad39a1909f248",
+  "Vsim": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf"
+ },
+ "repro_q09": {
+  "digest": "c66bd521e1df022495e362c47531f645fef881abad5f54cf77b62705a014318e",
+  "A0_session": 7126919,
+  "M0_session": 6306442,
+  "steps": 5,
+  "hidden": 80,
+  "logits": 1280,
+  "tokens": [
+   92,
+   16,
+   15,
+   8,
+   4
+  ],
+  "status": 0,
+  "run_dir": "D:\\RouteB-work\\T11-M0-certification-20261124T143319Z-t11-m0-certify\\repro\\q09",
+  "log": "repro/log.md"
+ },
+ "expanded_bytes": 18868860,
+ "no_running_processes": true,
+ "tokens": [
+  0
+ ],
+ "notes_path": "candidate/notes.md",
+ "repair": {
+  "round": 2,
+  "reason": "tester 定向复核：README L34–35 / env L13,L16 与 §3 第 2 步自相矛盾（rom12.py 无条件调 nm）",
+  "changed": [
+   "README.md",
+   "env/requirements.md",
+   "manifest.json"
+  ],
+  "unchanged_count": 49,
+  "prior_round": {
+   "round": 1,
+   "reason": "tester residual 3 项文档级",
+   "changed": [
+    "README.md",
+    "env/requirements.md",
+    "manifest.json"
+   ]
+  }
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "round": "T8",
+ "question": "03",
+ "question_text": "你叫什么",
+ "exit": 0,
+ "timed_out": false,
+ "wall_s": 75.07,
+ "end_local": "2026-11-20T21:21:27+08:00",
+ "tokens": [
+  67,
+  73,
+  58,
+  30,
+  68,
+  8,
+  4
+ ],
+ "steps": 7,
+ "expected_tokens": [
+  67,
+  73,
+  58,
+  30,
+  68,
+  8,
+  4
+ ],
+ "expected_steps": 7,
+ "instrs": 1059540,
+ "cycles": 10558041,
+ "ipc": 0.1,
+ "cache_hit": false,
+ "fresh_build": true,
+ "ttft_wall_s": 74.894,
+ "token_wall_s": [
+  74.894,
+  74.894,
+  74.895,
+  74.895,
+  74.895,
+  74.895,
+  75.029
+ ],
+ "bin_sha256": "8cf2e77ea79b10df1629e18885e2a052441e5a16e84da0e605feddafa88714e1",
+ "img_sha256": "4db433925cc2ba45974dbe54b5332d55754b96b2740051b0e9b642685c72dd78"
+}

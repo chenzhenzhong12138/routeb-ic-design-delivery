@@ -1,0 +1,135 @@
+{
+ "schema_version": 1,
+ "task_id": "S4-A2",
+ "frozen_at": "2026-11-22T21:07:54.244+08:00",
+ "workroot": "D:/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付",
+ "work_root": "D:/RouteB-work/T11-20261121-S4",
+ "candidate": {
+  "touched_files": [],
+  "source_sha256": {
+   "src/combo_nano.c": "b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b",
+   "src/V5_nano.c": "1f8ade4eadbb6009c466a695760062801c0de76627d696b760fcc12423883512",
+   "src/pristine_operator.c": "0033aeca594b264570c6d4ddfd03d11bb4c3c69e7d3b6238970a4120c065c910"
+  },
+  "image_sha256": "0ffa4842ef09b27c9fc1b526eb7b5b2a5370e4eeb37abd0c879e9d07a93f6ff9",
+  "binary_sha256": "125210f59af14f930acec3062b48bfde68f949963d0f8c5d964564ef5cab177b",
+  "build_command": "python3 tools/s4a_build.py --root /mnt/d/RouteB-work/T11-20261121-S4 --src 'src/V5_nano.c' --bid A0",
+  "build_command_measurement": "python3 tools/s4a_build.py --root /mnt/d/RouteB-work/T11-20261121-S4 --src 'src/V5_nano.c' --bid A-norm --anchor norm --comp-words 24",
+  "diff_lines": 0,
+  "note": "本包不改任何源码；只读 src/，产出是取证与规程"
+ },
+ "binding": {
+  "verdict": "BINDABLE",
+  "H1_or_H2": "H1 成立（rom 携带当题 prompt_tokens），H2 排除（冷存 mem 是干净起点）",
+  "step1_replay": {
+   "q00": {
+    "rom": "images/q00/sim_rom.init",
+    "tokens": "23 52 109 4",
+    "archive": "23 52 109 4",
+    "steps_equal": "4/4"
+   },
+   "q07": {
+    "rom": "images/q07/sim_rom.init",
+    "tokens": "67 69 84 97 90 56 71 51 82 8 4",
+    "archive": "同左",
+    "steps_equal": "11/11"
+   }
+  },
+  "the_six_bytes": {
+   "off 0x29B2": "addi a1,zero,COURSE_NANO_PROMPT_TOKENS 的立即数高字节（C0=9 → 当题=len(prompt_tokens)）",
+   "off 0x29F6": "addi a2,zero,COURSE_NANO_PROMPT_TOKENS 的立即数高字节（同上）",
+   "off 0xB3A8..0xB3AB": "trailer = zlib.crc32(bios[0:45992]) 小端，13/13 命中"
+  },
+  "recipe_12of12": "C0(45996) + 两个立即数改 manifest 长度 + CRC32 重算 == 该题归档解码 rom，逐字节相同 12/12",
+  "candidate_side": "A0(46132) + 逐题 patch：q00(pt=6) 与 q07(pt=10) 实跑 token 与归档逐 step 相同；负对照(pt=6 跑 q07) 只出 1 token",
+  "P1": "not_reproducible_without_per_question_image（A 已测，本包未重试）",
+  "P1b": "PASS 12/12",
+  "P2": "q00 PASS / q07 PASS（本包归档 rom + 归档 mem 重放）",
+  "rom_question_independence": "PROVEN(noise_only) —— 但本包进一步定位：差异不是随机噪声，是 prompt_tokens + CRC 两个确定量"
+ },
+ "measurement_kit": {
+  "T": 46228,
+  "anchor": "norm",
+  "compC": 232,
+  "compA": 96,
+  "differential_bytes": 136,
+  "builds": {
+   "C-norm": "5976ad616e975ffccb423b34f85f26be7352099367caca7e2e1a939835699388",
+   "A-norm": "6577c9d31f0df9ae8b684537a7c41a1a93eceb265138e892abb2d69b674959e9"
+  },
+  "session": {
+   "C-norm": 7258594,
+   "A-norm": 6923929,
+   "delta_gain_pp": 4.6581
+  },
+  "note": "本包按 A 的命令重建并实跑，两件 SHA 与 session 与 A 完全一致（差 0）；钉住件绝对水位不可作为性能声明"
+ },
+ "reproducibility_F2": {
+  "verdict": "PASS 判据①（本包重建 C-norm/A-norm 的 bios.bin SHA 与 A 完全相同）",
+  "rebuilt": [
+   "C-norm",
+   "A-norm"
+  ],
+  "not_rebuilt": [
+   "C0",
+   "A0"
+  ],
+  "session_delta": 0,
+  "digest_both": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8"
+ },
+ "symbols": {
+  "common_text": 134,
+  "addr_diff": 0,
+  "size_diff": 0,
+  "note": "A 报 132，本包 nm -S 的 t/T/w/W 过滤得 134；口径差 2，地址/尺寸差 0 的结论一致"
+ },
+ "c_package_warning": "12 题必须逐题生成 rom（父/候选各 12 份）；1 份 rom 跑 12 题会在 11 题上跑错 prompt 长度",
+ "frozen_evidence": [
+  {
+   "path": "replay.csv",
+   "sha256": "4056c578055363d05ef245b01c885c7a6b39b50c1971a4b761fa9f591db95789"
+  },
+  {
+   "path": "byte-diff.md",
+   "sha256": "63aa077405322ef14d205340dd313e19b02cbc71b89829e5e0439fa30e7887cf"
+  },
+  {
+   "path": "binding-recipe.md",
+   "sha256": "dc9e96f89e2d65cc944ef2021bd35017f1504be66b40793d31731a341db184b4"
+  },
+  {
+   "path": "verify-a.csv",
+   "sha256": "27c4fac26ca6396c931311930ab6239b5fae29fff4f6996986261293f2780c4d"
+  },
+  {
+   "path": "candidate/notes.md",
+   "sha256": "5bbb0051a11812c13fbf80f7d0c68ef6f6dae40b3063ec2d2761a9e0d51360c7"
+  }
+ ],
+ "delivery_bytes_excl_test": 24957,
+ "delivery_bytes_total": 24957,
+ "delivery_test_dir_present": false,
+ "file_count": 6,
+ "no_running_processes": true,
+ "no_running_processes_raw": "0\nsep\n0",
+ "build_stash_banned_files": [],
+ "tokens": [
+  0
+ ],
+ "notes_path": "candidate/notes.md",
+ "hard_constraints_selfcheck": {
+  "sv_v_modified": false,
+  "synth_place_route_sta_run": false,
+  "protected_paths_modified": false,
+  "receipt_json_written": false,
+  "html_touched": false,
+  "cold_store_written": false,
+  "build_stash_in_delivery_tree": false,
+  "single_vsim_at_a_time": true,
+  "pgrep_recorded_every_run": true,
+  "a_package_modified": false
+ },
+ "process_deviation": "约 31 次调用 / 约 50 min 墙钟，超 30 calls / 40 min 预算；原因：Vsim 完成 CPU_COMPLETE 后停在 litex> 不退，每次运行要等满 timeout 再 pkill。结果未打折（token 全部对上、A 的数字全部重测）",
+ "status_note": "12 题绑定成立，交 C 包执行；C 必须逐题 rom",
+ "volume_note": "S4/A2 全树 24957 B；test/ 目录不存在；无 .o/.elf/.vcd/Vsim；构建与运行全在 D:/RouteB-work/T11-20261121-S4"
+}

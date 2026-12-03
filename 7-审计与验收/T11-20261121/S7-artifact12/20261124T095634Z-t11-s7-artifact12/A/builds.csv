@@ -1,0 +1,3 @@
+member,src,src_sha,bios_sha256,rom_bytes,anchor,comp_words,source_dir
+A0,src/V5_nano.c,1f8ade4eadbb6009c466a695760062801c0de76627d696b760fcc12423883512,125210f59af14f930acec3062b48bfde68f949963d0f8c5d964564ef5cab177b,46132,bare,0,/mnt/d/RouteB-work/T11-S7-followup-20261124T071008Z-t11-s7-followup/build/A0/software/bios
+M0,src/combined_nano.c,c20ddd351584172293ea66ffab6a4b577c609b01653cbd4deb4a87e3f51284c0,5aa7a54dcdb66845f60668ebbcc54218fb7d1c0fd7ce344b8f4472fca7d26432,46332,bare,0,/mnt/d/RouteB-work/T11-S7-followup-20261124T071008Z-t11-s7-followup/build/M0/software/bios

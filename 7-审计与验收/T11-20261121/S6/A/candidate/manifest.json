@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "task_id": "S6-A",
+  "status": "frozen",
+  "frozen_at": "2026-11-23T19:43:00+08:00",
+  "workroot": "D:/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付",
+  "work_root": [
+    "D:/RouteB-work/T11-20261121-S6/a",
+    "D:/RouteB-work/T11-20261121-S6/b"
+  ],
+  "candidate": {
+    "touched_files": [],
+    "source_sha256": {
+      "src/V6_nano.c": "e5ddcad12a7e65d202f375c694b83855054cd16ccb98b6f296993780fbc91fbb",
+      "src/V5_nano.c": "1f8ade4eadbb6009c466a695760062801c0de76627d696b760fcc12423883512",
+      "src/combo_nano.c": "b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b"
+    },
+    "image_sha256": "n/a（本包不改镜像；单会话用 preflight 自带 sim_mem*）",
+    "binary_sha256": "56bf297210ab64a1ebdc3299d4661b089a44f29781bbdd1aef2999914f5ef2fd",
+    "build_command": "cd /mnt/d/RouteB-work/T11-20261121-S6/a && python3 tools/s4a_build.py --root /mnt/d/RouteB-work/T11-20261121-S6/a --src 'src/V6_nano.c' --bid B0a",
+    "diff_lines": 0
+  },
+  "verdict": {
+    "A": "STABLE",
+    "session": 5936571,
+    "instructions": 3623303,
+    "ibus": 1331584,
+    "dbus": 874466,
+    "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+    "run_noise_cycles": 0
+  },
+  "builds": [
+    {
+      "build_id": "B0a",
+      "root": "D:/RouteB-work/T11-20261121-S6/a",
+      "rom_bytes": 46524,
+      "bios_sha256": "56bf297210ab64a1ebdc3299d4661b089a44f29781bbdd1aef2999914f5ef2fd",
+      "init_sha256": "431eaf5ceeab3aa8822ee403760adf7fa5e2e1b1965255c4a689f4179f2cb983",
+      "built_at": "2026-11-23T19:37:28+08:00"
+    },
+    {
+      "build_id": "B0b",
+      "root": "D:/RouteB-work/T11-20261121-S6/b",
+      "rom_bytes": 46524,
+      "bios_sha256": "56bf297210ab64a1ebdc3299d4661b089a44f29781bbdd1aef2999914f5ef2fd",
+      "init_sha256": "431eaf5ceeab3aa8822ee403760adf7fa5e2e1b1965255c4a689f4179f2cb983",
+      "built_at": "2026-11-23T19:37:55+08:00"
+    }
+  ],
+  "runs": {
+    "total": 4,
+    "roots": {
+      "a": 3,
+      "b": 1
+    },
+    "pgrep_before_after": "0/0",
+    "run_noise_cycles": 0
+  },
+  "frozen_evidence": [
+    {
+      "path": "identity.md",
+      "sha256": "c915473cafe0902e0db2e5ad05000f352ec52d2eb0a37af4a4c9730a29e0c78f"
+    },
+    {
+      "path": "src/V6_nano.c",
+      "sha256": "e5ddcad12a7e65d202f375c694b83855054cd16ccb98b6f296993780fbc91fbb"
+    },
+    {
+      "path": "src/sha256.txt",
+      "sha256": "9a6e256d086899e068e1f08bcf054805634a15a79ad6247273a7d86791c56dfb"
+    },
+    {
+      "path": "builds.csv",
+      "sha256": "f16ea8d9eca4cc395770e062fbb1fa7ff12357f59c0e0b65c0c074fb332fab33"
+    },
+    {
+      "path": "runs.csv",
+      "sha256": "6a23bfb9c3be771ab5f963701f2e8560d3117d02dfaaccec3d5931be23e66b95"
+    },
+    {
+      "path": "reproducibility.md",
+      "sha256": "8ad11735d4efdc087dcd969aad53620eac96c160f2f829d2d4ce59b4774ebef0"
+    },
+    {
+      "path": "symbols-v6.csv",
+      "sha256": "2b0559ee8c13a4af8e0c786338e2fa33d2bbc2c91dc042f6dc9b896a88622f88"
+    },
+    {
+      "path": "build-commands.md",
+      "sha256": "3c996377d0c6b63ea07ac7370e459c1a4521a33fcde185ab62c3f08c771db24e"
+    },
+    {
+      "path": "candidate/notes.md",
+      "sha256": "2ccefe9f7a8be86710aa29d1c0142d52f93febaf73f9f93c3fedb5925eb7d5e9"
+    },
+    {
+      "path": "runs/a-r1/console.norm",
+      "sha256": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8"
+    },
+    {
+      "path": "runs/a-r2/console.norm",
+      "sha256": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8"
+    },
+    {
+      "path": "runs/a-r3/console.norm",
+      "sha256": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8"
+    },
+    {
+      "path": "runs/b-r1/console.norm",
+      "sha256": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8"
+    }
+  ],
+  "no_running_processes": true,
+  "tokens": [
+    0
+  ],
+  "notes_path": "candidate/notes.md"
+}

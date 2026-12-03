@@ -1,0 +1,8 @@
+round=T9 B instrumented question=09
+start_local=2026-11-20T22:43:28+08:00
+bin=/home/czz/t9/work/B/native_nano_instr_09
+bin_sha256=53c5ab69f9f21ae6f06e9458656b83958a9555c3e50177ddf4eba62132c70ddf
+img_sha256=6c51d6680ed34474bfe9a2267ecddeca2c492724faa857044ab1ee9d6067f5f5
+exit=0
+wall_ms=77074
+end_local=2026-11-20T22:44:45+08:00

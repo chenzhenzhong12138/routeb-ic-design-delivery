@@ -1,0 +1,34 @@
+# A/script-validation/rebuild-sha.txt  2026-11-26T11:06:31+08:00
+expected_sha256 port1_q02=651040bc6583dc0f970d96070deab47734ff39a5fb9cddb19c7560d3b5d969b5
+actual_sha256   port1_q02=6e1490ef7939e48d061043fa372142675c0da7687a19c97d73d614f44dd98395
+expected_sha256 port1_q06=086b9b5235d4723f7a412bf6ad3c31ad6b144b9c5241dc1e4af1e4928daab290
+actual_sha256   port1_q06=180fc1e96452b682463a19251c3d711d067be740258349bc908a4a3e1f6c7e87
+verdict_SC2=DRIFT
+workdir=/mnt/d/RouteB-work/T11-S10-GPU-20261126T025123Z-t11-s10-gpu/gpu/work  out=/mnt/d/RouteB-work/T11-S10-GPU-20261126T025123Z-t11-s10-gpu/gpu/bin/<arm>
+cucc_cmd(verbatim from S9 manifest, 只换工作目录与输出名)=
+/home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/bin/cucc -O2 -ffp-contract=off -fno-fast-math -fno-builtin -fno-builtin-abs -fno-builtin-labs -std=c++17 -DVX_CFG_NUM_CORES=1 -DVX_CFG_NUM_WARPS=2 -DVX_CFG_NUM_THREADS=4 -DVX_CFG_FPU_TYPE=STD --offload-pointer-width=32 --hip-path=/home/czz/t11s9gpu-20261125T195013Z/tools/chipstar -L/home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/lib -Wl,-rpath,/home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/lib -Wl,-rpath-link,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/sw/runtime -Wl,-rpath-link,/home/czz/t11s9gpu-20261125T195013Z/tools/pocl/lib -Wl,-rpath-link,/home/czz/t11s9gpu-20261125T195013Z/tools/llvm-vortex/lib -O2 -I. native_nano_instr.cu -o native_nano_instr -L/home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu -l:libOpenCL.so.1 -lpthread
+
+## SC2 判定（字面口径，不放宽；profile 变更 1）
+
+- 字面判据（任务书 A1.3 / profile SC2）：新副本重建 port1_q02 的 SHA 必须等于 P3 = 651040bc…；实测不等（实测 6e1490ef…）。
+- 处置：SC2 触发 → B 不得开始。本轮 B 本已因 G2/G3/G5 不成立被否，二者一致。
+- 三次数值：本轮 r1 = 6e1490ef…、本轮 r2（同目录再建）= b04a3491…、P3 = 651040bc… → 该工具链构建不可复现。
+
+## 段级事实表（readelf -S 段名/大小，与 S9 二进制的差异字节数按 cmp 偏移归段）
+
+对象：本轮重建 gpu/bin/port1_q02 vs S9 gpu/bin/port1_q02。整文件 cmp 差异 = 646 字节。只陈述事实，不作等价判断。
+
+| 段 | 类型 | 段内文件大小 | 差异字节数 |
+|---|---|---:|---:|
+| .text | PROGBITS | 4018 | 0 |
+| .rodata | PROGBITS | 6578 | 0 |
+| .hip_fatbin | PROGBITS | 124020 | 0 |
+| .data | PROGBITS | 16 | 0 |
+| .symtab | SYMTAB | 2136 | 103 |
+| .strtab | STRTAB | 1705 | 543 |
+| .shstrtab | STRTAB | 306 | 0 |
+
+- 归段合计 = 646 字节，未落入任何段（段头表/对齐填充）= 0 字节；两者相加 = 整文件 cmp 差异 646 字节。
+- 差异的语义：__.hip_fatbin 与 .symtab/.strtab 里出现的 __hip_gpubin_handle_<16 位十六进制> 每次构建随机生成，故字节数与符号名长度都相同、内容不同。
+- 行为观测事实（仅记录）：token 行逐字节相同；整会话 cycles 与 P6 基线 Δ=0.000%（5,007,746 / 17,451,278）。
+- 该事实不是等价判据，不改变 SC2 触发状态；若后续要把本轮副本的重建件当父版，须先解决可复现性并由 planner 另立变更。

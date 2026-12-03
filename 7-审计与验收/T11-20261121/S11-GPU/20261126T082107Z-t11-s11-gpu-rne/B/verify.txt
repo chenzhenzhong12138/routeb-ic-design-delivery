@@ -1,0 +1,5 @@
+=== S11G-B E1b 自检 2026-11-26T17:41+08:00 ===
+
+entries=70 unresolved_or_mismatch=0
+evidence_files=63 total_bytes=408249 (0.39 MiB)
+200MiB_limit_ok=True

@@ -1,0 +1,72 @@
+{
+ "steps": [
+  {
+   "step": 0,
+   "token": 23,
+   "elapsed": 2708617
+  },
+  {
+   "step": 1,
+   "token": 52,
+   "elapsed": 3429706
+  },
+  {
+   "step": 2,
+   "token": 109,
+   "elapsed": 4174961
+  },
+  {
+   "step": 3,
+   "token": 4,
+   "elapsed": 4942952
+  }
+ ],
+ "ops": {
+  "1": 120568,
+  "2": 94535,
+  "3": 868186
+ },
+ "cpu": {
+  "status": 0,
+  "count": 4,
+  "cycles": 4943179,
+  "instructions": 2584152,
+  "ibus_bytes": 2048704,
+  "dbus_bytes": 670466,
+  "dma_bytes": 0
+ },
+ "complete": {
+  "count": "4",
+  "p1": "1",
+  "p2": "3",
+  "p3": "18"
+ },
+ "complete_line": "STUDENT_NATIVE_CPU_COMPLETE count=4 p1=1 p2=3 p3=18",
+ "wall_s": 15.6,
+ "pgrep_before": "0",
+ "pgrep_after": "0",
+ "digest": "faf7a43557be8fc0a4efd1240caa3f59547d6884f4c983f9804ef406501c860c",
+ "n_token": 4,
+ "n_hidden": 64,
+ "n_logits": 1024,
+ "anomaly": [],
+ "readmem_notfound": 0,
+ "tokens": [
+  [
+   0,
+   23
+  ],
+  [
+   1,
+   52
+  ],
+  [
+   2,
+   109
+  ],
+  [
+   3,
+   4
+  ]
+ ]
+}

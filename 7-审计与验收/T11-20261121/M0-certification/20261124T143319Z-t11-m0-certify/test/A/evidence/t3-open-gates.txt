@@ -1,0 +1,17 @@
+T3 open_gates 定案
+原始产物: 7-审计与验收/T11-20261121/S0/audit-after.json  sha256=a502c0ac074227ac372360f3aa2e45639c476f48a3bbcb5b9ac2b8c6d0127b52
+  checked_at: 2026-11-21T07:20:32Z
+  status=SELECTED_SEALED_EVIDENCE_PASS_WITH_OPEN_GATES / formal_promotion=HOLD / physical_signoff=false
+  L10 selected_evidence.gpu_baseline_1000_sealed = true
+  L20 "open_gates": [ L21..L26 ]  -> 实际 6 条:
+    L21 原物理来源仍18项未匹配，新硬件单独验收
+    L22 映射后整机等价、布局布线及提取后时序未闭环
+    L23 功耗与能耗证据未完成
+    L24 GPU Nano优化前后交互性能对照未完成
+    L25 最终ZIP/CRC与完整干净环境复现未完成
+    L26 正式优化晋升仍HOLD
+PARENT-CHAIN.md: L96 "| G9 | 正式晋升 | 全门闭合 | ... audit_delivery.py.open_gates（6 项） | HOLD |"; L101 "...—— 这 6 项在 audit_delivery.py 的 open_gates 里逐条列明。"
+audit_delivery.py: L19 if not gpu['full_board']:open_gates.append('完整1000条候选板尚未独立封存'); L20 += 6 条（含汇总条） -> 脚本条件为真时最多 7 条。
+A 的 7 条 = 脚本 L19 条件分支的最坏字面量集合，不等于 S0 冻结产物实际输出；
+多出的第 1 条与 audit-after.json L10 (gpu_baseline_1000_sealed=true) 直接矛盾。
+判定: 实际 6 条 -> A "7 条" 为事实错误。

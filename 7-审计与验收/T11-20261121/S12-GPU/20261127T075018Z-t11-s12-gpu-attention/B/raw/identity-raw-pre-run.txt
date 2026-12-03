@@ -1,0 +1,52 @@
+=== identity raw 2026-11-27T17:10:21+08:00 ===
+--- git（工作根非仓库，E1 替代口径 ①原文）---
+fatal: not a git repository (or any parent up to mount point /mnt)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+fatal: not a git repository (or any parent up to mount point /mnt)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+--- rtlsim（本轮重采）---
+81028debeff2b9cd2ec1158701f868c27b681cb682b65fc3e997fee38bdc0e8c  /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/librtlsim.so
+83114d4ca894d95510bda45b1da3d872923f0fde534cc3f6c5eadf0b293a11cf  /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/libvortex-rtlsim.so
+2138824 2026-11-19 14:14:15.572363500 +0800 /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/librtlsim.so
+107528 2026-11-19 14:14:13.111497500 +0800 /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/libvortex-rtlsim.so
+--- cucc ---
+f88916ae993a6b34261f84e27f0ad2242b902031e84c4d4ae9f91c1324784542  /home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/bin/cucc
+warning: cucc is a work-in-progress. It is incomplete and may behave incorrectly.
+Please, report issues at https://github.com/CHIP-SPV/chipStar/issues.
+Hip Clang Compiler not found
+--- 镜像 ---
+916941cb2e26280e30be46a82e9769bdd68fa7a44d641171ee16af2da3b34fda  /home/czz/t10/img/q02/image.bin
+94d7434739bf16bc8c4e488804e5a92cc6a90a1bbf3dfcb2f57e79c2a7976d96  /home/czz/t10/img/q06/image.bin
+1066432 2026-11-21 12:00:36.300042276 +0800 /home/czz/t10/img/q02/image.bin
+1066432 2026-11-21 12:00:36.644042321 +0800 /home/czz/t10/img/q06/image.bin
+--- 12 件（源码 4 / 二进制 4 / 镜像 2 / rtlsim 2）sha + mtime ---
+e9af7a4eacc9bbf2af687d145903475e96648ba8d784c2d4f68b33a0e577c356  /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S11-GPU/20261126T082107Z-t11-s11-gpu-rne/B/src/cand_q02.cu
+  32325 bytes  mtime=2026-11-26 17:35:08.636726200 +0800
+35de4ced3e9c31ca044e3033cd270187bba8feb3475e4c178a91b221a3299601  /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S11-GPU/20261126T082107Z-t11-s11-gpu-rne/B/src/cand_q06.cu
+  32327 bytes  mtime=2026-11-26 17:35:08.669124500 +0800
+2ee4f6dba4408efdedcc1ec825e1cb9b501c4e00b99bf21184e0300c6b56a102  /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S12-GPU/20261127T075018Z-t11-s12-gpu-attention/B/../A/candidate/src/cand_q02_s12.cu
+  32377 bytes  mtime=2026-11-27 16:27:57.543670700 +0800
+64b3877edfea25330a88de7265d07ec3a8e9c8efdd35e1fbd98d9d4ef1e2c992  /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S12-GPU/20261127T075018Z-t11-s12-gpu-attention/B/../A/candidate/src/cand_q06_s12.cu
+  32379 bytes  mtime=2026-11-27 16:27:57.556106200 +0800
+6ce0a79c12a7abaed7187a8f7d84b411446481fab2320a19e3958af3fccaf3e0  /mnt/d/RouteB-work/T11-S12-GPU-20261127T075018Z-t11-s12-gpu-attention/bin/b/ctrl_s12_q02
+  154128 bytes  mtime=2026-11-27 17:10:17.090559200 +0800
+98645b03a63ff1ef719c0b5150de001e78177e825da3f74872f4367625b1aa47  /mnt/d/RouteB-work/T11-S12-GPU-20261127T075018Z-t11-s12-gpu-attention/bin/b/ctrl_s12_q06
+  154128 bytes  mtime=2026-11-27 17:10:20.946849400 +0800
+d4336ea45d726793d2e57531d49a90d19a9c4c7e2be9137904a93f03d0216c1e  /mnt/d/RouteB-work/T11-S12-GPU-20261127T075018Z-t11-s12-gpu-attention/bin/b/cand_s12_q02
+  154128 bytes  mtime=2026-11-27 16:21:39.000000000 +0800
+MISSING /mnt/d/RouteB-work/T11-S12-GPU-20261127T075018Z-t11-s12-gpu-attention/bin/b/cand_s12_q06
+916941cb2e26280e30be46a82e9769bdd68fa7a44d641171ee16af2da3b34fda  /home/czz/t10/img/q02/image.bin
+  1066432 bytes  mtime=2026-11-21 12:00:36.300042276 +0800
+94d7434739bf16bc8c4e488804e5a92cc6a90a1bbf3dfcb2f57e79c2a7976d96  /home/czz/t10/img/q06/image.bin
+  1066432 bytes  mtime=2026-11-21 12:00:36.644042321 +0800
+81028debeff2b9cd2ec1158701f868c27b681cb682b65fc3e997fee38bdc0e8c  /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/librtlsim.so
+  2138824 bytes  mtime=2026-11-19 14:14:15.572363500 +0800
+83114d4ca894d95510bda45b1da3d872923f0fde534cc3f6c5eadf0b293a11cf  /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/libvortex-rtlsim.so
+  107528 bytes  mtime=2026-11-19 14:14:13.111497500 +0800
+--- S9/S11 四件只读 sha（与 profile 冻结值比对）---
+e9af7a4eacc9bbf2af687d145903475e96648ba8d784c2d4f68b33a0e577c356  /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S11-GPU/20261126T082107Z-t11-s11-gpu-rne/B/src/cand_q02.cu
+35de4ced3e9c31ca044e3033cd270187bba8feb3475e4c178a91b221a3299601  /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S11-GPU/20261126T082107Z-t11-s11-gpu-rne/B/src/cand_q06.cu
+916941cb2e26280e30be46a82e9769bdd68fa7a44d641171ee16af2da3b34fda  /home/czz/t10/img/q02/image.bin
+94d7434739bf16bc8c4e488804e5a92cc6a90a1bbf3dfcb2f57e79c2a7976d96  /home/czz/t10/img/q06/image.bin
+--- 采样时刻无并发仿真进程 ---
+NONE

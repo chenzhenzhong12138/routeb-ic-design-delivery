@@ -1,0 +1,4 @@
+member,bios_elf_sha256,bios_elf_bytes,bios_bin_sha256,bios_bin_bytes,source_sha256,build_command,note
+M0,d467e36bf5742f77d4c0e4abc784861425a8679eb540dc416ed10410e4b97108,377888,5aa7a54dcdb66845f60668ebbcc54218fb7d1c0fd7ce344b8f4472fca7d26432,46332,c20ddd351584172293ea66ffab6a4b577c609b01653cbd4deb4a87e3f51284c0,sealed,封存二进制（父版），本轮未重编
+CTRL,f070ef4b9336eba9f8554bf43fcfed213902f868a34abea5f1c7ed5a1833e941,378228,5aa7a54dcdb66845f60668ebbcc54218fb7d1c0fd7ce344b8f4472fca7d26432,46332,c20ddd351584172293ea66ffab6a4b577c609b01653cbd4deb4a87e3f51284c0,cd <新根>/build/M0/software/bios && COURSE_ROOT=<新根>/build/M0/course make,新树用未改动 M0 源重编；bios.bin 与封存值逐字节相同
+CAND,ebc7c05fd86595e70ccfe4ce1a8335ee5999294606df3695a00c29165442a472,382784,c47a4cf5d36f5c1f17d4ea4f0718f7d5ff390ec572d93ec14b9c430dfd3352a0,47004,8054299774836b01e247a03e80a81ce82c21436d35414147cfc6890444ad1d7a,cd <新根>/build/M0/software/bios && COURSE_ROOT=<新根>/build/M0/course make,候选源（M1–M4）；先 mv 走 .o 强制该对象重编

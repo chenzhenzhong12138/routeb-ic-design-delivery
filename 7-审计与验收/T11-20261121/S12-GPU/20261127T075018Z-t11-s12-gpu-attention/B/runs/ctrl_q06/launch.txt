@@ -1,0 +1,16 @@
+tag=ctrl_q06 q=06 bin=/mnt/d/RouteB-work/T11-S12-GPU-20261127T075018Z-t11-s12-gpu-attention/bin/b/ctrl_s12_q06
+img=/home/czz/t10/img/q06/image.bin
+img_sha256=94d7434739bf16bc8c4e488804e5a92cc6a90a1bbf3dfcb2f57e79c2a7976d96
+bin_sha256=98645b03a63ff1ef719c0b5150de001e78177e825da3f74872f4367625b1aa47
+bin_bytes=154128
+env_VORTEX_DRIVER=rtlsim env_VORTEX_PROFILING=0 POCL_VORTEX_XLEN=32
+start=2026-11-27T17:12:57+08:00
+=== ps-before:ctrl_q06 2026-11-27T17:12:57+08:00 ===
+    317     165 bash /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S12-GPU/20261127T075018Z-t11-s12-gpu-attention/B/scripts/s12b_all.sh
+    511     156 bash /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S12-GPU/20261127T075018Z-t11-s12-gpu-attention/B/scripts/s12b_run.sh
+launcher_pid=902
+end=2026-11-27T17:15:02+08:00
+rc=0
+=== ps-after:ctrl_q06 2026-11-27T17:15:02+08:00 ===
+    317     290 bash /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S12-GPU/20261127T075018Z-t11-s12-gpu-attention/B/scripts/s12b_all.sh
+    511     281 bash /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S12-GPU/20261127T075018Z-t11-s12-gpu-attention/B/scripts/s12b_run.sh

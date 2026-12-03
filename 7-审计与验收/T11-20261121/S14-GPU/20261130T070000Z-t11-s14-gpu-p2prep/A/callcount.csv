@@ -1,0 +1,7 @@
+question,segment,rows,sum_count_minus1,sum_visible,div_d32768,div_variable_d,div_total,src
+q02,prefill,4,6,10,54,32,86,A/callcount 推算（count=[1,2,3,4]）
+q02,decode,3,15,18,135,24,159,A/callcount 推算（L=[5,6,7]）
+q02,total,7,21,28,189,56,245,
+q06,prefill,11,27,66,243,88,331,A/callcount 推算（count=[1,2,3,4,4,4,4,4,4,4,4]）
+q06,decode,10,155,165,1395,80,1475,A/callcount 推算（L=[12..21]）
+q06,total,21,182,231,1638,168,1806,

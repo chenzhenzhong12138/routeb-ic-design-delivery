@@ -1,0 +1,4 @@
+# command=node script over gpu/runs/<tag>/result.json（逐位 token 行见 A/runs/<q>/token-diff.txt）
+q,ctrl_cycles,port_cycles,dcyc_pct,ctrl_instrs,port_instrs,dins_pct,tokens_equal,exit_equal,ctrl_ttft,port_ttft,ctrl_decode,port_decode,ctrl_session,port_session,host_seconds_ctrl,host_seconds_port
+q02,5370739,5096153,-5.1126,540238,517419,-4.2239,1,1,NA,NA,NA,NA,NA,NA,41.64,42.09
+q06,18484680,17630449,-4.6213,1849833,1778038,-3.8812,1,1,NA,NA,NA,NA,NA,NA,133.22,130.38

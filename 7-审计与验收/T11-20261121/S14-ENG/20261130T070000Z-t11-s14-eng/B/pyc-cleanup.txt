@@ -1,0 +1,22 @@
+# pyc-cleanup.txt · Round 1 修复：导入 package_delivery 模块时误落的 pyc
+# 生成时刻 2026-11-30T15:15:37+0800
+# 依据：AGENTS §5.3 / WORKFLOW §9.3「删除仅限 __pycache__」；planner 裁定（plan.md §10 profile 变更）允许删除这一个文件。
+
+## 1 删除前 __pycache__ 目录清单（原样）
+目录: D:/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付\__pycache__
+条目数: 1
+  package_delivery.cpython-311.pyc                    16956  2026-11-30T14:51:28
+
+## 2 删除动作（只这一个文件）
+删除前再次清点: ['package_delivery.cpython-311.pyc']
+目标: D:/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付\__pycache__\package_delivery.cpython-311.pyc
+字节: 16956
+mtime: 2026-11-30T14:51:28
+sha256: 3c5e9adcd58078ec94fd0ac19dc16788127b7587878344afd572046420217121
+已删除（os.remove）。
+目录已空 → 一并删除空目录 D:/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付\__pycache__（AGENTS §5.3 允许）。
+
+## 3 删除后复核
+__pycache__ 存在=False
+pyc 存在=False
+删除后时刻: 2026-11-30T15:15:48+0800

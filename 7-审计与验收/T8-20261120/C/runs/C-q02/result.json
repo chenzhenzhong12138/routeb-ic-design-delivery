@@ -1,0 +1,37 @@
+{
+ "round": "T8",
+ "question": "02",
+ "question_text": "嗨",
+ "exit": 0,
+ "timed_out": false,
+ "wall_s": 43.028,
+ "end_local": "2026-11-20T21:26:55+08:00",
+ "tokens": [
+  23,
+  52,
+  109,
+  4
+ ],
+ "steps": 4,
+ "expected_tokens": [
+  23,
+  52,
+  109,
+  4
+ ],
+ "expected_steps": 4,
+ "instrs": 540238,
+ "cycles": 5370739,
+ "ipc": 0.101,
+ "cache_hit": false,
+ "fresh_build": true,
+ "ttft_wall_s": 42.841,
+ "token_wall_s": [
+  42.841,
+  42.841,
+  42.841,
+  42.99
+ ],
+ "bin_sha256": "09dd9002859cd12bef7ba5d565bddbc7b0d5c8630d8e7bca4b95bcff50eb6ae5",
+ "img_sha256": "916941cb2e26280e30be46a82e9769bdd68fa7a44d641171ee16af2da3b34fda"
+}

@@ -1,0 +1,23 @@
+S3-B tester · bit-exact-v1 摘要重算（我自己算的）
+方法：按 D:\RouteB-work\T11-20261121-S3\tools\norm_console.py 的同一规则（TOKEN/OPERATOR/CPU 三类行重写、
+其余 STUDENT_NATIVE_ 行原样、末尾补 '\n'）用独立实现重算 sha256；但**先去掉每条 STUDENT_NATIVE_ 行行首的 CR**（见下）。
+
+build         我算的 sha256                                                      记录值  一致  TOKEN hidden logits CPU_COMPLETE
+C-matmul      1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8  同      是    5     80     1280   count=5 p1=1 p2=4 p3=26
+A-matmul      1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8  同      是    5     80     1280   count=5 p1=1 p2=4 p3=26
+C-norm        1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8  同      是    5     80     1280   count=5 p1=1 p2=4 p3=26
+A-norm        1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8  同      是    5     80     1280   count=5 p1=1 p2=4 p3=26
+C-rope        1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8  同      是    5     80     1280   count=5 p1=1 p2=4 p3=26
+A-rope        1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8  同      是    5     80     1280   count=5 p1=1 p2=4 p3=26
+
+锚点 1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8 -> 6/6 相等
+TOKEN 行 token 序列 6/6 全是 92,16,15,8,4（逐 build 相同）；hidden 每条 16 元素、logits 每条 256 元素；宽告警 0 条。
+
+!! ISSUE-1 归一化输入偏差（必须记录，不影响 F1 结论）
+runs/<bid>/console.log 里每条 STUDENT_NATIVE_ 行都以 0x0D(CR) 起始（Vsim 串口输出的行首 CR）。
+冻结的 tools/norm_console.py 只做 raw.rstrip('\r')（去**尾部** CR），对行首 CR 不做处理；把该文件原样喂给冻结脚本，
+6 个 build 都会得到 sha256("\n") = 01ba4719c80b6fe9…（即「一行都没识别到」），而不是记录的 1b815094…。
+我按同一规则 + 去掉行首 CR，6/6 复现 1b815094…，且 TOKEN/hidden/logits/COMPLETE 全部与锚点一致，
+故**内容层面逐位一致成立**（F1 不受影响），但「用冻结脚本原样复现」这一步在机械上不成立。
+要求：S3 报告/S4 交接写明「归一化前先 tr -d '\r'」，或把 console.log 以无 CR 形态归档；否则下一位复测者会直接撞上这条。
+（脚本本身与 S2 逐字节相同，未改规则 —— profile §4.13 未破。）

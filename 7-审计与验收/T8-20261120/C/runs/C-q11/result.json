@@ -1,0 +1,40 @@
+{
+ "round": "T8",
+ "question": "11",
+ "question_text": "一加一？",
+ "exit": 0,
+ "timed_out": false,
+ "wall_s": 61.88,
+ "end_local": "2026-11-20T21:37:12+08:00",
+ "tokens": [
+  92,
+  16,
+  15,
+  8,
+  4
+ ],
+ "steps": 5,
+ "expected_tokens": [
+  92,
+  16,
+  15,
+  8,
+  4
+ ],
+ "expected_steps": 5,
+ "instrs": 842200,
+ "cycles": 8388052,
+ "ipc": 0.1,
+ "cache_hit": true,
+ "fresh_build": false,
+ "ttft_wall_s": 61.778,
+ "token_wall_s": [
+  61.778,
+  61.778,
+  61.778,
+  61.845,
+  61.845
+ ],
+ "bin_sha256": "bf674735bae3c172715f3fc92a7cdf1609052f076b6fda83202471a6d80a8110",
+ "img_sha256": "666c39a97a385eb9e9bb7777eb4a33e5e79bdbf703fe7a1ae84c2447f6170c04"
+}

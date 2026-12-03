@@ -1,0 +1,248 @@
+{
+ "cold_root": "D:\\RouteB-cold\\T11-20261121T0710Z",
+ "manifest_rows": 53880,
+ "manifest_bytes": 24756325877,
+ "cold_present": 53880,
+ "cold_missing": 0,
+ "cold_bytes": 24756325877,
+ "still_in_workspace": 0,
+ "sha_sampled": 23996,
+ "sha_bad": [],
+ "evidence": {
+  "cpu_meta": {
+   "receipt_status": "CPU_COMBO_RESET3X2_FROZEN12_INDEPENDENTLY_SEALED",
+   "manifest_entries": 286,
+   "receipt_bound_files": 20,
+   "all_manifest_entries_intact": true,
+   "8-本轮实验/GPU同硬件全1000-20261108": {
+    "receipt_status": "SAME_HARDWARE_1000_REPLAY_INDEPENDENTLY_SEALED",
+    "status_sha256_matches": true,
+    "records": 1000,
+    "sampled_logs": 5
+   },
+   "8-本轮实验/GPU完整候选板-20261109": {
+    "receipt_status": "FULL_1000_CANDIDATE_BOARD_INDEPENDENTLY_SEALED",
+    "status_sha256_matches": true,
+    "records": 1000,
+    "sampled_logs": 5
+   }
+  },
+  "cpu_rows": [
+   {
+    "chain": "CPU组合验收结论 -> evidence-sha256.json",
+    "path": "8-本轮实验/nano-fixedrom-frozen-combo-9-1794287258786866224/rom-policy.json",
+    "expected": "efa121c1ad1d81b247e3a42e5fcdfa9274020c6cfc4375a850df32809a8b1ed6",
+    "exists": true,
+    "ok": true
+   },
+   {
+    "chain": "CPU组合验收结论 -> evidence-sha256.json",
+    "path": "8-本轮实验/CPU-Nano固定ROM-组合冻结12题-1794286018612642703/11/case-status.json",
+    "expected": "7f64813ab9baf6d3a7e75677666e0c0611430326d72ab95ef0733f038ae79b7c",
+    "exists": true,
+    "ok": true
+   },
+   {
+    "chain": "CPU组合验收结论 -> evidence-sha256.json",
+    "path": "8-本轮实验/nano-fixedrom-final-rne15-1794285416597010558/rom-policy.json",
+    "expected": "d43ec12f62c0b705d383122a4bd6115d0d278d7fd568cbf739936f433c2600cd",
+    "exists": true,
+    "ok": true
+   },
+   {
+    "chain": "CPU组合验收结论 -> evidence-sha256.json",
+    "path": "8-本轮实验/nano-fixedrom-frozen-combo-1-1794286144483242763/image/manifest.json",
+    "expected": "94e20d1f87e2b2f072c94d72291d52586825081fdd86e5a1aadf9b8fd0b11dc3",
+    "exists": true,
+    "ok": true
+   },
+   {
+    "chain": "CPU组合验收结论 -> evidence-sha256.json",
+    "path": "8-本轮实验/CPU-Nano固定ROM-组合冻结12题-1794286018612642703/03/console.log",
+    "expected": "2e4f8b866f41f2655dfb751fc08ae0b03896569218051cb3a5ca112108f97bb7",
+    "exists": true,
+    "ok": true
+   },
+   {
+    "chain": "CPU组合验收结论 -> evidence-sha256.json",
+    "path": "8-本轮实验/nano-fixedrom-frozen-combo-0-1794286022081920850/soc/gateware/sim.v",
+    "expected": "871c1c8bb6c88fc3e357bbf0c57243fbec6d8c48141d125e8048c5151ef59b52",
+    "exists": true,
+    "ok": true
+   },
+   {
+    "chain": "CPU组合验收结论 -> evidence-sha256.json",
+    "path": "8-本轮实验/CPU-Nano固定ROM-组合冻结12题-1794286018612642703/02/image-manifest.json",
+    "expected": "8a016e9a4308a84e5ef08fc2f8767988752575e5852a84c4df25bf99bdb9ee2f",
+    "exists": true,
+    "ok": true
+   },
+   {
+    "chain": "CPU组合验收结论 -> evidence-sha256.json",
+    "path": "7-审计与验收/run_cpu_stride_rne_fixedrom_trial.py",
+    "expected": "0835340e456618fc782fa27d47b51d15ba4d4a31fa693f47ee2869553d74704c",
+    "exists": true,
+    "ok": true
+   },
+   {
+    "chain": "CPU组合验收结论 -> evidence-sha256.json",
+    "path": "8-本轮实验/CPU-Nano固定ROM-组合冻结12题-1794286018612642703/11/rom-policy.json",
+    "expected": "efa121c1ad1d81b247e3a42e5fcdfa9274020c6cfc4375a850df32809a8b1ed6",
+    "exists": true,
+    "ok": true
+   },
+   {
+    "chain": "CPU组合验收结论 -> evidence-sha256.json",
+    "path": "8-本轮实验/CPU-Nano固定ROM-组合冻结12题-1794286018612642703/09/runner.log",
+    "expected": "a7f6dfadb21b74f28ca9d38c04c2305947b205b35bacbb0e22a5db514956fffc",
+    "exists": true,
+    "ok": true
+   },
+   {
+    "chain": "CPU组合验收结论 -> evidence-sha256.json",
+    "path": "8-本轮实验/nano-fixedrom-frozen-combo-1-1794286144483242763/student_mini_native_nano.c",
+    "expected": "b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b",
+    "exists": true,
+    "ok": true
+   },
+   {
+    "chain": "CPU组合验收结论 -> evidence-sha256.json",
+    "path": "8-本轮实验/nano-fixedrom-frozen-combo-1-1794286144483242763/rom-policy.json",
+    "expected": "efa121c1ad1d81b247e3a42e5fcdfa9274020c6cfc4375a850df32809a8b1ed6",
+    "exists": true,
+    "ok": true
+   },
+   {
+    "chain": "CPU组合验收结论 -> evidence-sha256.json",
+    "path": "8-本轮实验/CPU-Nano固定ROM-组合冻结12题-1794286018612642703/10/rtl-reuse.json",
+    "expected": "d85eabec288b2a0902b0575b1c7f33f36ec1be14405df4a454876f8b2c972fb6",
+    "exists": true,
+    "ok": true
+   },
+   {
+    "chain": "CPU组合验收结论 -> evidence-sha256.json",
+    "path": "8-本轮实验/CPU-Nano固定ROM-组合冻结12题-1794286018612642703/10/console.log",
+    "expected": "a11198b063142a376b43ac5f1476d475239bffde2c73272cad7cd5ee3d37054c",
+    "exists": true,
+    "ok": true
+   },
+   {
+    "chain": "CPU组合验收结论 -> evidence-sha256.json",
+    "path": "8-本轮实验/nano-fixedrom-frozen-combo-10-1794287380863923517/image/image.bin",
+    "expected": "273538f160b6289b351f70f649d647df4e67690bb5fca590b4476cb5a385657f",
+    "exists": true,
+    "ok": true
+   },
+   {
+    "chain": "CPU组合验收结论 -> evidence-sha256.json",
+    "path": "8-本轮实验/nano-fixedrom-frozen-combo-11-1794291074672010244/soc/gateware/sim_header.h",
+    "expected": "ad5b7fca0027a411d70737e73979572ac26177d1826679e79a9d8cbd65c9832c",
+    "exists": true,
+    "ok": true
+   },
+   {
+    "chain": "CPU组合验收结论 -> evidence-sha256.json",
+    "path": "8-本轮实验/nano-fixedrom-frozen-combo-0-1794286022081920850/student_mini_native_nano.c",
+    "expected": "b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b",
+    "exists": true,
+    "ok": true
+   },
+   {
+    "chain": "CPU组合验收结论 -> evidence-sha256.json",
+    "path": "8-本轮实验/CPU-Nano固定ROM-组合冻结12题-1794286018612642703/06/case-status.json",
+    "expected": "05d2ee21b1a5d9557f5e9b8d25b58b58b2b4c4ae1cdca418f00fad656d68ecb8",
+    "exists": true,
+    "ok": true
+   },
+   {
+    "chain": "CPU组合验收结论 -> evidence-sha256.json",
+    "path": "8-本轮实验/nano-fixedrom-baseline-1794284177187099883/soc/gateware/sim.v",
+    "expected": "b3681c8512b3c9d1c1703d50c1bce40fae7e076a5e4d714b5a7d1790ba290d14",
+    "exists": true,
+    "ok": true
+   },
+   {
+    "chain": "CPU组合验收结论 -> evidence-sha256.json",
+    "path": "8-本轮实验/nano-fixedrom-frozen-combo-2-1794286263120878014/soc/gateware/sim_config.js",
+    "expected": "e0e6119353e6ae983eec0ae56fdcec58a6ddc0236e6f16905618644481efa3b7",
+    "exists": true,
+    "ok": true
+   }
+  ],
+  "gpu_meta": {},
+  "gpu_rows": [
+   {
+    "chain": "8-本轮实验/GPU同硬件全1000-20261108 -> status.json -> 日志",
+    "path": "8-本轮实验/GPU同硬件全1000-20261108/0961.log",
+    "expected": "5794b894e21435c7b7871a1cd275d8b2f28f835424ff0720e5248b288b48d1a6",
+    "exists": true,
+    "ok": true
+   },
+   {
+    "chain": "8-本轮实验/GPU同硬件全1000-20261108 -> status.json -> 日志",
+    "path": "8-本轮实验/GPU同硬件全1000-20261108/0539.log",
+    "expected": "653e829246375a7a6341caf9a26e5d58d701f971c4aa0b2d24e98d27a84246c0",
+    "exists": true,
+    "ok": true
+   },
+   {
+    "chain": "8-本轮实验/GPU同硬件全1000-20261108 -> status.json -> 日志",
+    "path": "8-本轮实验/GPU同硬件全1000-20261108/0178.log",
+    "expected": "dfd48c5eae91f847caccfdf72cd7756495862775f8667dc8fb37d4bb6077f45c",
+    "exists": true,
+    "ok": true
+   },
+   {
+    "chain": "8-本轮实验/GPU同硬件全1000-20261108 -> status.json -> 日志",
+    "path": "8-本轮实验/GPU同硬件全1000-20261108/0287.log",
+    "expected": "65c2fe21d6232fad2f435eb5ab9ffa4b03239cd8dc148908eb962a8e70adefad",
+    "exists": true,
+    "ok": true
+   },
+   {
+    "chain": "8-本轮实验/GPU同硬件全1000-20261108 -> status.json -> 日志",
+    "path": "8-本轮实验/GPU同硬件全1000-20261108/0356.log",
+    "expected": "76afc80abdffb3f7549339e2f20093a59613dcb70909eb57439b1c17c81bfc1e",
+    "exists": true,
+    "ok": true
+   },
+   {
+    "chain": "8-本轮实验/GPU完整候选板-20261109 -> status.json -> 日志",
+    "path": "8-本轮实验/GPU完整候选板-20261109/0961.log",
+    "expected": "9d4ae9207b49e1222a62bdbf603edd035501785f1dc8ea6aa9527de1aafc8b65",
+    "exists": true,
+    "ok": true
+   },
+   {
+    "chain": "8-本轮实验/GPU完整候选板-20261109 -> status.json -> 日志",
+    "path": "8-本轮实验/GPU完整候选板-20261109/0539.log",
+    "expected": "383ba0f7f59594bc91e43a8c176c5734135cbebe1f088b80182841d61291bcbf",
+    "exists": true,
+    "ok": true
+   },
+   {
+    "chain": "8-本轮实验/GPU完整候选板-20261109 -> status.json -> 日志",
+    "path": "8-本轮实验/GPU完整候选板-20261109/0178.log",
+    "expected": "3d0994050f9c602254c45268ff9814e7097531b700e3428a1568c3078adc670d",
+    "exists": true,
+    "ok": true
+   },
+   {
+    "chain": "8-本轮实验/GPU完整候选板-20261109 -> status.json -> 日志",
+    "path": "8-本轮实验/GPU完整候选板-20261109/0287.log",
+    "expected": "3678800a99dea0b0a89f35bd5b157f900dd6eb6e9a544f791f9fc52d19634857",
+    "exists": true,
+    "ok": true
+   },
+   {
+    "chain": "8-本轮实验/GPU完整候选板-20261109 -> status.json -> 日志",
+    "path": "8-本轮实验/GPU完整候选板-20261109/0356.log",
+    "expected": "d4dc32db545944e2867088415f9b3cead8faa22ea4d035462c6cb0fa17af4936",
+    "exists": true,
+    "ok": true
+   }
+  ]
+ },
+ "evidence_cpu_pass": true,
+ "evidence_gpu_pass": true
+}

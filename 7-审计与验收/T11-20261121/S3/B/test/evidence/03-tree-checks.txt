@@ -1,0 +1,63 @@
+S3-B tester · 交付树与只读树机械检查（本 tester 亲自跑 PowerShell/WSL，2026-11-22）
+workroot = D:\BaiduNetdiskDownload\集成电路设计与分析-RouteB交付
+run 起点（run_id 时间戳）= 2026-11-22T09:42:56Z = 2026-11-22T17:42:56+08:00
+
+## E1 不碰 .sv/.v、不跑 synth/place/route/STA
+命令: Get-ChildItem $root -Recurse -File -Include *.sv,*.v | 统计 / 比 mtime
+输出: n_sv_v=2102   newest=2026-11-19T18:05:12+08:00   after_run=0
+命令: work_root 下 44 份 *.log 里搜 synth|openroad|nextpnr|yosys|place_|route_
+输出: log_files_with_hits=0
+判定: PASS（交付树内 2,102 个 .sv/.v 无一份在 run 之后被写；构建日志 0 命中）
+
+## E2 不重跑/不重封存既有证据、不写收据、不更新 HTML
+7-审计与验收\T11-20261121\S1 : files=252 newest=2026-11-21T20:33:44+08:00 after_run=0
+7-审计与验收\T11-20261121\S2 : files=255 newest=2026-11-22T04:03:59+08:00 after_run=0
+8-本轮实验\nano-fixedrom-baseline-1794284177187099883 : files=39  newest=2026-11-19T16:43:26+08:00 after_run=0
+8-本轮实验\nano-fixedrom-final-stride_rne15-1794285560216420872 : files=37 newest=2026-11-19T16:43:54+08:00 after_run=0
+8-本轮实验\CPU-Nano固定ROM-组合冻结12题-1794286018612642703 : files=74 newest=2026-11-19T14:15:07+08:00 after_run=0
+既有 验收结论.json 8 份（全部 2026-11-19/11-20，run 前）：0 份新增
+既有 *.html 21 份，newest=2026-11-20T02:33:57+08:00，after_run=0
+判定: PASS
+
+## E3 构建暂存在交付树外、S3/ 体积、无 *.o/*.elf/Vsim
+S3 files=44 total_bytes=107,887 (=105.4 KiB)；excl_test 同（本 tester 的 test/ 另计，见下）
+*.o=0  *.elf=0  Vsim=0  *.init=0  S3/work 存在=False
+全部构建/运行在 D:\RouteB-work\T11-20261121-S3（bios.elf / *.o / Vsim / sim_rom.init 都在那里）
+判定: PASS（107,887 B 远低于 20 MiB；E3 的 mechanical 形态全满足）
+
+## E4 13 条受保护路径
+#  路径                                                                    mtime                        run 前?  sha256(16)
+1  WORKFLOW.md                                                             2026-11-21T20:20:59+08:00    是      070a8b9e0177fa3a
+2  relay\MAIN-CARD.md                                                      2026-11-21T16:22:17+08:00    是      5236fafbe93cb545
+3  relay\TESTER-CARD.md                                                    2026-11-21T16:22:17+08:00    是      6c82c4176933659d
+4  relay\IMPLEMENTER-CARD.md                                               2026-11-21T16:22:17+08:00    是      53084cc590b45b1d
+5  relay\PLANNER-BRIEF.md                                                  2026-11-21T16:12:25+08:00    是      598cfe4f49b50eb9
+6  relay\briefs\S3.md                                                     2026-11-22T17:22:22+08:00    是      e98c846b49b04305
+7  T11\ROUTE.md                                                            2026-11-21T20:20:15+08:00    是      08dad97e1611ac81
+8  T11\PLAN.md                                                             2026-11-21T20:20:15+08:00    是      7e855824571fcd04
+9  T11\EVIDENCE.md                                                         2026-11-22T17:22:03+08:00    是      413fc4305187df87
+10 8-本轮实验\nano-fixedrom-baseline-*/student_mini_native_nano.c          2026-11-19T14:13:21+08:00    是      3d45d0a4587ebcc0
+11 8-本轮实验\nano-fixedrom-final-stride_rne15-*/student_mini_native_nano.c 2026-11-19T14:13:22+08:00   是      b3ccf5cb4f48245a
+12 student-mini-v1-cpu-gpu\sources\integration\litex\native_nano_bios\Makefile 2026-11-19T16:15:03+08:00 是     73c07593e870b6e0
+13 T11\S2\B\pairs.csv                                                      2026-11-22T03:24:57+08:00    是      6a1abb455c9f25a0
+判定: PASS —— 13/13 mtime 全在 run 起点之前，且 E2 的递归扫描证明 S1/S2/8-本轮实验 零写入；
+     缺 prior-SHA 快照（planner 未提供 before 清单），故以「run 后零写入 + 现算 SHA 存档」作为等价证据。
+
+## E5 单实例串行（6 次运行 × pgrep 前/后）
+A-matmul before=0 after=0 | A-norm 0/0 | A-rope 0/0
+C-matmul before=0 after=0 | C-norm 0/0 | C-rope 0/0
+本 tester 收尾时 wsl pgrep -c Vsim = 0
+判定: PASS
+
+## E6 先裸建再取 T（等大目标）
+裸建（本 tester 直接读 bios.bin 的字节数，不采信自报）:
+  C0 bios.bin = 45,996 B  sha 026855f44d763dc6…（= A/r1/control.json 的 bios_sha256 前 16 位，一致）
+  A0 bios.bin = 46,132 B  sha 125210f59af14f93…（= A/r1/candidate/manifest.json 的 binary_sha256 前 16 位，一致）
+  build/V5 的 bios.bin 同 46,132 B / 同一 sha → A0 就是 V5 裸建
+T = max(45,996 ; 46,132) + 96 = 46,228 ；46,228 % 4 = 0 → 调整 0 次（≤3）
+comp(C) = 232 ≥0 且 %4==0 ; comp(A) = 96 ≥0 且 %4==0
+6 个配对 build 的 bios.bin 全 = 46,228 B，且 6 个 sha 互不相同：
+  220f8ed8aebfe791 / e54c95217e6df134 / 5976ad616e975ffc / 6577c9d31f0df9ae / db3905276bb4f12d / 91791089ca3d9c9d
+sim_rom.init 逐个 104,013 B（文本形态，×4/9 = 46,228 B），6 个 sha 与 pairs.csv 的 sim_rom_init_sha256 前 32 位逐一相等：
+  C-matmul 89c00c4e… / A-matmul c00383bf… / C-norm b42590db… / A-norm 04b903f8… / C-rope 1a773526… / A-rope e4883593…
+判定: PASS（裸建表在算式之前；comp 两条都满足；0 次调整）

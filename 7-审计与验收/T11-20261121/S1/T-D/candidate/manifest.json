@@ -1,0 +1,207 @@
+{
+ "schema_version": 1,
+ "task_id": "S1-T-D",
+ "frozen_at": "2026-11-21T18:10:15.666+08:00",
+ "workroot": "D:\\BaiduNetdiskDownload\\集成电路设计与分析-RouteB交付",
+ "task_kind": "evidence-collection（只读采集 + 独立复算；未启动 Vsim/native_nano，未构建，未重跑）",
+ "candidate": {
+  "touched_files": [],
+  "source_sha256": {},
+  "image_sha256": "n/a（本任务不产出镜像；12 个封存目录内无 .init）",
+  "binary_sha256": "n/a（本任务不产出二进制）",
+  "build_command": "n/a（本任务不构建；只读 8-本轮实验 下封存件）",
+  "diff_lines": 0
+ },
+ "inputs_readonly": [
+  "8-本轮实验/CPU-Nano固定ROM-组合冻结12题-1794286018612642703/",
+  "8-本轮实验/nano-fixedrom-baseline-1794284177187099883/status.json",
+  "8-本轮实验/nano-fixedrom-stride-1794284999705911797/status.json",
+  "8-本轮实验/nano-fixedrom-final-rne15-1794285416597010558/status.json",
+  "8-本轮实验/nano-fixedrom-final-stride_rne15-1794285560216420872/status.json"
+ ],
+ "checks": {
+  "cases_collected": 12,
+  "formula_recheck_cases_ok": 12,
+  "formula_recheck_sealed_variants_ok": 4,
+  "console_sha256_ok": 12,
+  "tokens_match_console": 12,
+  "operators_match_console": 12,
+  "logical_counters_match_console": 12,
+  "cpu_complete_present": 12,
+  "crosscheck_same_token_groups": 4,
+  "crosscheck_same_question_groups": 0,
+  "csv_sha256": "2044f27aacd8b3403a8d4cd84fd324ccde925d3a28e065c65d2c99ab44bf6df8"
+ },
+ "frozen_evidence": [
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/parent-12.csv",
+   "sha256": "2044f27aacd8b3403a8d4cd84fd324ccde925d3a28e065c65d2c99ab44bf6df8",
+   "bytes": 9837
+  },
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/COLLECT.md",
+   "sha256": "abc93608c1af5ae860acc4d924f13536f700ecba7e03595f815af4098567f24d",
+   "bytes": 14513
+  },
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/derive-metrics.md",
+   "sha256": "249d539373d136e2d6d9a3c4aa6ef1227ce92f61ee233676b5150062e072fe34",
+   "bytes": 3796
+  },
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/tools/collect_parent12.py",
+   "sha256": "ce104da70cd3126868464753aa2dddde54d714080a77debb56282b8d9717ab8b",
+   "bytes": 18537
+  },
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/candidate/notes.md",
+   "sha256": "718ba447925c5c07ccac287037fdbb6dafc5933d3086dbb51ebd6ab49b677475",
+   "bytes": 2957
+  },
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/questions/00.txt",
+   "sha256": "d2033138c3b3be1321ad29d0aff15a4b1b47934a2b91afcea6f59b96a9fed115",
+   "bytes": 9
+  },
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/questions/01.txt",
+   "sha256": "3cc2e31eb28e33773214184e9f0edee2403745e6ffe40762d771c6ed8194c8a5",
+   "bytes": 9
+  },
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/questions/02.txt",
+   "sha256": "c2defdcad3028c95e4512ac22179c5edfd7dc268bec71c2e14082e7bb349c5d0",
+   "bytes": 3
+  },
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/questions/03.txt",
+   "sha256": "5339b933265e50797805e4a6e2514273614e2d6edb8f27fd7561c3b1e58b90a5",
+   "bytes": 12
+  },
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/questions/04.txt",
+   "sha256": "6602e2f89c24776ccb526eaf296579783bb2e6acd85b306e41f86dbb451b0c6e",
+   "bytes": 12
+  },
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/questions/05.txt",
+   "sha256": "dc81cdf1483b7415466686e78cc467390e4fd91e7d78ea0cc4ac617476a21a1c",
+   "bytes": 12
+  },
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/questions/06.txt",
+   "sha256": "b275115781d4bf41acaa3817efbbb9067a164c732f440bcbb7d42a1c106b18d3",
+   "bytes": 24
+  },
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/questions/07.txt",
+   "sha256": "9189fe8938fa7c58dc30a7832352cb54d9a4ffe24db3c9cb754bf0fc158ea891",
+   "bytes": 21
+  },
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/questions/08.txt",
+   "sha256": "39f94664524354e9c1b9371a9b66de30a84ade049c32319a8c809ff7c7416990",
+   "bytes": 18
+  },
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/questions/09.txt",
+   "sha256": "514a3cb3264c35503839ee9937442588502fde44a1a72869fb9cd13973074b2b",
+   "bytes": 21
+  },
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/questions/10.txt",
+   "sha256": "2eff4b2d7b2b80ea169e45ff7897fff9aa71f08140640a56b87e2a62a591012a",
+   "bytes": 15
+  },
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/questions/11.txt",
+   "sha256": "64c56af818b0aba6948865fcd6b172e7919dfe27b6a635d72a19fa9dde59cffb",
+   "bytes": 12
+  },
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/console-lines/00.txt",
+   "sha256": "0d93ea23c2785033ee70325fb71929225899e7aa0dc098f723459c42356a1304",
+   "bytes": 6127
+  },
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/console-lines/01.txt",
+   "sha256": "2553175373744dd4649a9b65c226ab070d380edcfd2f09c6ed13dcffb63eeb5f",
+   "bytes": 6127
+  },
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/console-lines/02.txt",
+   "sha256": "a72dcbf927be84d67ff76ff1a0b90134eb0a8e8a8f2e6149d1ff7ac0876cb333",
+   "bytes": 6125
+  },
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/console-lines/03.txt",
+   "sha256": "7e8940c57d5bdd06d50f1bd993e484862e121d1d04206ed0dc6c63381e312b3f",
+   "bytes": 10438
+  },
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/console-lines/04.txt",
+   "sha256": "2c2ea5f98af9ebcb5426020a1f93060e24f67f77da0f7612d676ab089b2de322",
+   "bytes": 10438
+  },
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/console-lines/05.txt",
+   "sha256": "786b134480633ffe15515d47b3170531ee6f904dd94eb3f00487398d20fc2011",
+   "bytes": 10438
+  },
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/console-lines/06.txt",
+   "sha256": "cb9c0cc7eec8b7848f18b96d8974e1f428418a1bc0e6a5d151b9bf3287832fa0",
+   "bytes": 16196
+  },
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/console-lines/07.txt",
+   "sha256": "25017e94c30693958367d84c8be6739b6b8c357bf92a9aa23c4c5ce72099cd44",
+   "bytes": 16195
+  },
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/console-lines/08.txt",
+   "sha256": "af0b616153634172436ec7de1c2f818652f8be1bdbbbe62e8688adca0dcc5ece",
+   "bytes": 16194
+  },
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/console-lines/09.txt",
+   "sha256": "4a3e6029299558b5a99a3b240a0f619408a913e97b9fbf2d1405b3289180730d",
+   "bytes": 7565
+  },
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/console-lines/10.txt",
+   "sha256": "89836071e6b587eed3f30b443780705e48cb3bbb9137968cf33cecfe39d2c7b7",
+   "bytes": 7565
+  },
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/console-lines/11.txt",
+   "sha256": "c454b992d56c057805933a7c9cc817eb9d8024f57e32cf7b5c124ab2a6c66fa9",
+   "bytes": 7562
+  },
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/raw/console-checks.json",
+   "sha256": "a9b6600ef8d3b4a1bd6c25ab94e5c5ce588f9c0e261c60ad9c9a4155222a345c",
+   "bytes": 3480
+  },
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/raw/crosscheck.json",
+   "sha256": "5ed5cbc2427875c826df9f37ef3021b6333f42036483d8adabeede065bdac42d",
+   "bytes": 7229
+  },
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/raw/formula-recheck.json",
+   "sha256": "bd423c8a8d18059b28f4f37d798cf511dee8e8d0af878f2d698131ba9ebf580a",
+   "bytes": 3818
+  },
+  {
+   "path": "7-审计与验收/T11-20261121/S1/T-D/raw/parent12.json",
+   "sha256": "b2ab4640bf7d801f9448dd37ccd67656ebd4c57109d5e8dd0a92becfdf5ed5eb",
+   "bytes": 40231
+  }
+ ],
+ "no_running_processes": true,
+ "tokens": [
+  0
+ ],
+ "notes_path": "7-审计与验收/T11-20261121/S1/T-D/candidate/notes.md"
+}

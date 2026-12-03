@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "task_id": "C-entry",
+  "round": 1,
+  "run_id": "20261124T143319Z-t11-m0-certify",
+  "role": "implementer",
+  "status": "frozen",
+  "changed_files": [
+    {
+      "path": "7-审计与验收/T11-20261121/INDEX.md",
+      "before_sha256": "31c830ff8218f00a2c06a5bb9e6917bd79d9ae53a5882ae098b92945f7628fc5",
+      "after_sha256": "f699bd334d09b351bdf79f5f1f754c0da2a1eee8fc693c4750bce691c80485bf",
+      "changed_lines": 1,
+      "deleted_lines": 1,
+      "note": "顶部**当前进度**行末尾追加，原行保留"
+    },
+    {
+      "path": "5-技术报告/技术报告.md",
+      "before_sha256": "010347caeec94e6529593f7156cc65bcfb69328b8809270c34ea1449a59d8fbd",
+      "after_sha256": "3c61335fe1e2c3f9f4adcbe14d5b170d5716e6b8583f5114025810cfada9e60b",
+      "inserted_lines": 16,
+      "deleted_lines": 0,
+      "inserted_block": "L60-L75（## CPU优化结果 段末尾）"
+    }
+  ],
+  "backups": [
+    {
+      "path": "C/backup/INDEX.md.orig",
+      "sha256": "31c830ff8218f00a2c06a5bb9e6917bd79d9ae53a5882ae098b92945f7628fc5",
+      "equals_original": true
+    },
+    {
+      "path": "C/backup/技术报告.md.orig",
+      "sha256": "010347caeec94e6529593f7156cc65bcfb69328b8809270c34ea1449a59d8fbd",
+      "equals_original": true
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "C/entry-update.md",
+      "note": "C-F1…C-F5 自检与出处"
+    }
+  ],
+  "verdict": {
+    "backup_sha4_equal": true,
+    "index_changed_lines": 1,
+    "report_deleted_lines": 0,
+    "report_inserted_block_outside": 0
+  },
+  "forbidden_touched": {
+    "rtl": false,
+    "html": false,
+    "gpu_section": false,
+    "acceptance_json": false,
+    "commit_or_push": false,
+    "simulation": false
+  }
+}

@@ -1,0 +1,23 @@
+# F8 / E1 文件 SHA 与体积（tester-d 自算：node crypto sha256）
+
+INPUT（manifest.inputs_readonly 期望 vs 实测）
+S2/A/pairs.csv              4640e63a1c59b557f8b0c9f2adb671eca696de3639bd33487dc8c2eba3a8e439  OK  (4790 B)
+S2/A/controlled-method.md   c953a79f316af504bdd038705abcb2a33cd5009ead583d3bfa9d72094ba421f0  OK  (8139 B)
+S2/C/results.json           5c6a5b4ab403236e61a9a33e7280d79b70e0d11f6609e50c13886bde560dd1da  OK  (14638 B)
+S2/B/pairs.csv              6a1abb455c9f25a0cd1c63945c8b79e13aa7b9cbd56f8baf3acc069d64479dbb  OK  (8694 B)
+S2/B/algebra.md             43c3d1de57420f9fb609306c964e772bea0c9e8cfb427782f19fb8c92b01a200  OK  (4743 B)
+S2/B/verdicts.md            231ffb6d05b109d43a53e16659015628ec7e47985bfc82d318489c90f5c53d7b  OK  (11336 B)
+S1/T-C/results.json         883f2c5e3dd171717034ed27f5e3e32406898f71bc45085fb9dc74a62e32aa59  OK  (12786 B)
+=> 7/7 与 manifest 记录逐位一致（未改动上游）
+
+DELIVERABLE（manifest.hashes_of_deliverables 期望 vs 实测）
+S2/D/ceilings.csv           a8e89e00678415b723370f83cb5af165466f8a5d7c018bfd353eff200bb39386  OK
+S2/D/decision.md            26c36b4b2016529a85841894d313f2496a73043fe90d4064742958c1f80aae32  OK
+S2/D/candidate/notes.md     2538296112b49a783dac41d9beff8e704d199185b611553201020868cd7f76a8  OK
+=> 3/3 与 manifest 一致
+
+E1 体积/位置
+S2 全树 247 个文件 1,330,683 B = 1.2690 MiB（<= 20 MiB）  A=701,024 B  B=499,473 B  C=113,033 B  D=17,153 B
+S2/work/ 不存在：True（fs.existsSync=false）
+frozen_at 之后被改动的文件（S2 全树）：仅 D/candidate/manifest.json（即 manifest 自身，位于 S2/D 内）
+=> 只新增 S2/D/**，上游三包零改动

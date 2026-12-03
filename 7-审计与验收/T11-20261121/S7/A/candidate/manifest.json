@@ -1,0 +1,69 @@
+{
+ "schema_version": 1,
+ "task_id": "S7-A",
+ "round": 0,
+ "status": "BLOCKED",
+ "frozen": false,
+  "blocked_reason": "r1(2026-11-23T22:26): 进场闸的 danger-full-access 升级被运行时拒绝（ToolCallError: user rejected escalating ... it stays denied）→ approval_unavailable，闸门未执行；r0: 构建根 D:/RouteB-work/T11-20261121-S7 不可写 + WSL Wsl/E_ACCESSDENIED。证据见 A/self-check.md §1/§6。",
+ "frozen_at": null,
+ "workroot": "D:/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付",
+ "candidate": {
+  "touched_files": [
+   "A/src/combined_nano.c"
+  ],
+  "source_sha256": {
+   "A/src/combined_nano.c": "c20ddd351584172293ea66ffab6a4b577c609b01653cbd4deb4a87e3f51284c0"
+  },
+  "image_sha256": null,
+  "binary_sha256": null,
+  "build_command": "python3 tools/s4a_build.py --root D:/RouteB-work/T11-20261121-S7 --src 'src/combined_nano.c' --bid M0",
+  "build_status": "NOT_RUN",
+  "diff_lines": 52,
+  "diff_note": "A/src/patches/dM.patch（V5→M0，52 行）+ A/src/patches/dQ.patch（Q0→M0，49 行）；两条反打回判据均逐字节相同（merge.md §2）"
+ },
+ "frozen_evidence": [
+  {
+   "path": "A/identity.md",
+   "sha256": null
+  },
+  {
+   "path": "A/merge.md",
+   "sha256": null
+  },
+  {
+   "path": "A/src/sha256.txt",
+   "sha256": null
+  },
+  {
+   "path": "A/src/patches/normalized-t10.patch",
+   "sha256": "e4c3dcbd133aef660f5b9f6220ac7b94b09a3975a2798746ab4ba49116347193"
+  },
+  {
+   "path": "A/src/patches/normalized-p3.patch",
+   "sha256": "cd59fc47b1a6f554055c2745824155a15eefc531c18cba437f0deaa9c41742cd"
+  },
+  {
+   "path": "A/src/patches/dM.patch",
+   "sha256": "eb70aa616c7c28a8b2d659c7c9d2917d4b49ff166556b5a07baaab5fb3d778f8"
+  },
+  {
+   "path": "A/src/patches/dQ.patch",
+   "sha256": "d9a600ffcdc0029c5c6003febb9ba9635352d7aff73bbba2d9c597693cebfedd"
+  },
+  {
+   "path": "A/self-check.md",
+   "sha256": null
+  },
+  {
+   "path": "A/builds.csv",
+   "sha256": null
+  },
+  {
+   "path": "A/build-commands.md",
+   "sha256": null
+  }
+ ],
+ "no_running_processes": true,
+ "tokens": [],
+ "notes_path": "candidate/notes.md"
+}

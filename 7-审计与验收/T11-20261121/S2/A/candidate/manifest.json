@@ -1,0 +1,208 @@
+{
+ "schema_version": 1,
+ "task_id": "S2-T-A",
+ "round": 1,
+ "frozen_at": "2026-11-22T01:45:22.533679+08:00",
+ "status": "frozen",
+ "frozen": true,
+ "workroot": "D:\\\\BaiduNetdiskDownload\\\\集成电路设计与分析-RouteB交付",
+ "work_root": "D:\\\\RouteB-work\\\\T11-20261121-S2",
+ "toolchain": {
+  "gcc": "riscv64-unknown-elf-gcc 13.2.0",
+  "cflags_contract": "-ffp-contract=off -fno-fast-math"
+ },
+ "simulator": {
+  "Vsim_sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+  "rebuilt_with_verilog_5020": false
+ },
+ "anchor": {
+  "bios_bin_sha256": "a785f1420368fbb5ba5932d17654975dd83fc5a1dbd9b1e8b01d8f71e823a59c",
+  "session": 7184546,
+  "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "instructions": 3987658
+ },
+ "method": {
+  "name": "pair-equal-size-v3",
+  "T_bytes": 46140,
+  "K_bytes": 96,
+  "delta_bytes": 24,
+  "padding_site": "existing called function first statement",
+  "contexts": {
+   "C1": "matmul(120)",
+   "C2": "norm(96)+matmul(24)",
+   "C3": "rope(96)+matmul(24)",
+   "C4": "mini_native_generate(88)+matmul(24)",
+   "C5": "mini_native_scalar_expert(96)+matmul(24)"
+  }
+ },
+ "known_offset": {
+  "delta_instr_per_pair": -122015,
+  "padding_component_instr": 156,
+  "cycles_per_instr": 3,
+  "known_offset_cycles_e": 468,
+  "pp_equivalent": 0.0065
+ },
+ "builds": [
+  {
+   "build_id": "V0",
+   "arithmetic": "baseline",
+   "source_sha256": "3d45d0a4587ebcc0489f97835dd874781648d9c4561bbe0e044ad8e197cbd1e6",
+   "rom_bytes": 46020,
+   "sim_rom_init_sha256": "495d1ebdc636a907d198147ce83072ba0a7e57c52eeaef2639b38bac0abfc9c1",
+   "symvec_sha256": "8a95c40bc3972a188175dc8897a5497248933ccce7cf38e7b08ea47e82a8ffd1",
+   "instructions": 3987658,
+   "session_cycles": 7184546,
+   "bit_exact": true,
+   "status": "OK"
+  },
+  {
+   "build_id": "C1",
+   "arithmetic": "baseline",
+   "source_sha256": "3d45d0a4587ebcc0489f97835dd874781648d9c4561bbe0e044ad8e197cbd1e6",
+   "rom_bytes": 46140,
+   "sim_rom_init_sha256": "8635f05f1a8a4cec72bf5db107a9066636588da1759b3cd794be5413982b9a42",
+   "symvec_sha256": "4cb0eea96f53b66caa4dea17258cda6b9c2b434a3710671294cf143a3309e5cd",
+   "instructions": 3990928,
+   "session_cycles": 7294137,
+   "bit_exact": true,
+   "status": "OK"
+  },
+  {
+   "build_id": "A1",
+   "arithmetic": "stride",
+   "source_sha256": "1b604eaf9d17240301c0dbe76e8343cae50147f88eb60b2e537f189dc66a8305",
+   "rom_bytes": 46140,
+   "sim_rom_init_sha256": "f401e59417e8fc88e650f441309dc5466bfffaa4624409c97b816441c2fed40e",
+   "symvec_sha256": "4cb0eea96f53b66caa4dea17258cda6b9c2b434a3710671294cf143a3309e5cd",
+   "instructions": 3868913,
+   "session_cycles": 7169881,
+   "bit_exact": true,
+   "status": "OK"
+  },
+  {
+   "build_id": "C2",
+   "arithmetic": "baseline",
+   "source_sha256": "3d45d0a4587ebcc0489f97835dd874781648d9c4561bbe0e044ad8e197cbd1e6",
+   "rom_bytes": 46140,
+   "sim_rom_init_sha256": "68a719f2ea28ccffe60362663d129bbcc26fb263ed4f32731ceb12d2ba28b423",
+   "symvec_sha256": "86507ae5bc6e700eccbd03972d621d8c0eac3032f07af41752ca98fb66dda0d5",
+   "instructions": 3989056,
+   "session_cycles": 7292221,
+   "bit_exact": true,
+   "status": "OK"
+  },
+  {
+   "build_id": "A2",
+   "arithmetic": "stride",
+   "source_sha256": "1b604eaf9d17240301c0dbe76e8343cae50147f88eb60b2e537f189dc66a8305",
+   "rom_bytes": 46140,
+   "sim_rom_init_sha256": "90e0dc0b9bcc892f38e895042bc3ea57da1c0211c82a001d006585cebe55a8a6",
+   "symvec_sha256": "86507ae5bc6e700eccbd03972d621d8c0eac3032f07af41752ca98fb66dda0d5",
+   "instructions": 3867041,
+   "session_cycles": 7167680,
+   "bit_exact": true,
+   "status": "OK"
+  },
+  {
+   "build_id": "C3",
+   "arithmetic": "baseline",
+   "source_sha256": "3d45d0a4587ebcc0489f97835dd874781648d9c4561bbe0e044ad8e197cbd1e6",
+   "rom_bytes": 46140,
+   "sim_rom_init_sha256": "fb8840c4771db0a680d6fc0ebf778bd670af15f9c299a42d0174a23159653d20",
+   "symvec_sha256": "3bbc2c31823bbab151484a7148a1d1e059746c1b4f3df18322bb2a21940e52cb",
+   "instructions": 3988936,
+   "session_cycles": 7250624,
+   "bit_exact": true,
+   "status": "OK"
+  },
+  {
+   "build_id": "A3",
+   "arithmetic": "stride",
+   "source_sha256": "1b604eaf9d17240301c0dbe76e8343cae50147f88eb60b2e537f189dc66a8305",
+   "rom_bytes": 46140,
+   "sim_rom_init_sha256": "181f7750e4717da7118425616f7ba9bda32054171068432cb2744f0fed7879fa",
+   "symvec_sha256": "3bbc2c31823bbab151484a7148a1d1e059746c1b4f3df18322bb2a21940e52cb",
+   "instructions": 3866921,
+   "session_cycles": 7126008,
+   "bit_exact": true,
+   "status": "OK"
+  },
+  {
+   "build_id": "C4",
+   "arithmetic": "baseline",
+   "source_sha256": "3d45d0a4587ebcc0489f97835dd874781648d9c4561bbe0e044ad8e197cbd1e6",
+   "rom_bytes": 46140,
+   "sim_rom_init_sha256": "bf37ccd52320dddc5421dcc4007814af7e3e7bb8a2abcc5afd767c21661af7a1",
+   "symvec_sha256": "5c0cfae4eebdbc55c5c03a32a069b6ea6efa8dbe4bd0b0327738f33fc5db2a77",
+   "instructions": 3988335,
+   "session_cycles": 7247213,
+   "bit_exact": true,
+   "status": "OK"
+  },
+  {
+   "build_id": "A4",
+   "arithmetic": "stride",
+   "source_sha256": "1b604eaf9d17240301c0dbe76e8343cae50147f88eb60b2e537f189dc66a8305",
+   "rom_bytes": 46140,
+   "sim_rom_init_sha256": "37ed98f5202d3c7f0fc98de1a032293a0434a5612a0a03810083b93f491bff29",
+   "symvec_sha256": "5c0cfae4eebdbc55c5c03a32a069b6ea6efa8dbe4bd0b0327738f33fc5db2a77",
+   "instructions": 3866320,
+   "session_cycles": 7122477,
+   "bit_exact": true,
+   "status": "OK"
+  },
+  {
+   "build_id": "C5",
+   "arithmetic": "baseline",
+   "source_sha256": "3d45d0a4587ebcc0489f97835dd874781648d9c4561bbe0e044ad8e197cbd1e6",
+   "rom_bytes": 46140,
+   "sim_rom_init_sha256": "385022983660c7123c97bb22c2774b983cdcc38b30c945af23c1726b11488975",
+   "symvec_sha256": "b30d98d15d5af2551070d3a341e70754d14fc63c80712866d3e1afe0746eb53e",
+   "instructions": 3988936,
+   "session_cycles": 7399823,
+   "bit_exact": true,
+   "status": "OK"
+  },
+  {
+   "build_id": "A5",
+   "arithmetic": "stride",
+   "source_sha256": "1b604eaf9d17240301c0dbe76e8343cae50147f88eb60b2e537f189dc66a8305",
+   "rom_bytes": 46140,
+   "sim_rom_init_sha256": "16bd5593d331a28ccca3ceae88b07f8b86eadba01001d1bcfa789c6229e25eb2",
+   "symvec_sha256": "b30d98d15d5af2551070d3a341e70754d14fc63c80712866d3e1afe0746eb53e",
+   "instructions": 3866921,
+   "session_cycles": 7275409,
+   "bit_exact": true,
+   "status": "OK"
+  }
+ ],
+ "precision": {
+  "f2_max_pairwise_pp": 2.1242,
+  "spread_pp": 0.0066,
+  "precision_pp": 2.1242,
+  "l1_half_range_pp": 1.0621,
+  "paired_delta_spread_pp": 0.0066,
+  "control_method": "L1_fallback"
+ },
+ "frozen_evidence": [
+  {
+   "path": "S2/A/pairs.csv",
+   "sha256": "4640e63a1c59b557f8b0c9f2adb671eca696de3639bd33487dc8c2eba3a8e439"
+  },
+  {
+   "path": "S2/A/controlled-method.md",
+   "sha256": "c953a79f316af504bdd038705abcb2a33cd5009ead583d3bfa9d72094ba421f0"
+  }
+ ],
+ "footprint_bytes": {
+  "work_root": 3930681702,
+  "delivery_S2": 209830
+ },
+ "no_running_processes": true,
+ "does_not_claim": [
+  "本包不产生收益",
+  "不等价于 S3 候选",
+  "symvec 相等只对同 T 同上下文族成立",
+  "配对差精度 0.0066 pp 不等于绝对水位精度 1.0621 pp"
+ ]
+}

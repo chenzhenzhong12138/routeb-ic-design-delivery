@@ -1,0 +1,24 @@
+--- /mnt/d/RouteB-work/T11-S12-GPU-20261127T075018Z-t11-s12-gpu-attention/src/s11/cand_q06.cu	2026-11-26 17:35:08.000000000 +0800
++++ /mnt/d/RouteB-work/T11-S12-GPU-20261127T075018Z-t11-s12-gpu-attention/src/cand/cand_q06_s12.cu	2026-11-27 16:14:44.352667900 +0800
+@@ -343,14 +343,14 @@
+     if(!rows || rows>length || length>32) return -1;
+     for(unsigned row=0;row<rows;++row) {
+         unsigned visible=length-rows+row+1, ids[32], count=visible;
+-        int16_t scores[32];
+-        for(unsigned t=0;t<visible;++t) {
+-            ids[t]=t;
+-            int32_t a=0;
+-            for(unsigned j=0;j<8;++j) a+=(int32_t)iq[row*8+j]*ik[t*8+j];
+-            if(course_int32_scale_to_q5_11(a,index_scale,&scores[t])) return -2;
+-        }
++        for(unsigned t=0;t<visible;++t) ids[t]=t;
+         if(prefill) {
++            int16_t scores[32];
++            for(unsigned t=0;t<visible;++t) {
++                int32_t a=0;
++                for(unsigned j=0;j<8;++j) a+=(int32_t)iq[row*8+j]*ik[t*8+j];
++                if(course_int32_scale_to_q5_11(a,index_scale,&scores[t])) return -2;
++            }
+             for(unsigned i=0;i<visible;++i) for(unsigned j=i+1;j<visible;++j)
+                 if(scores[ids[j]]>scores[ids[i]] || (scores[ids[j]]==scores[ids[i]] && ids[j]<ids[i])) {
+                     unsigned tmp=ids[i]; ids[i]=ids[j]; ids[j]=tmp;

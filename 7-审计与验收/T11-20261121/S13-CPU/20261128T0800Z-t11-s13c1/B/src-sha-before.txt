@@ -1,0 +1,1 @@
+c20ddd351584172293ea66ffab6a4b577c609b01653cbd4deb4a87e3f51284c0  /mnt/d/RouteB-work/T11-S13-CPU-20261128T0800Z/build/M0/course/software/student_mini_native_nano.c

@@ -1,0 +1,4 @@
+ELF .\student-mini-v1-cpu-gpu\sources\build\student-mini\cpu\b6c6d99e4d0554083c76eb25bb77554ff73cca312ce942cd90dc2bc8a063ce68\soc\software\bios\bios.elf 2026-11-19T17:54:37 361540
+ELF .\student-mini-v1-cpu-gpu\sources\build\student-mini\cpu\dcf304b723c11d9865ed109c805845e882c129a1688687f3eb45a3bb3262dd30\soc\software\bios\bios.elf 2026-11-19T17:57:54 361268
+VSIM .\7-审计与验收\T11-20261121\S0\tools\vsim_bound.py 2026-11-21T15:19:18 845
+VSIM .\9-GPU复现\vortex\hw\syn\libs\cln28hpc\rf2_32x128_wm1\vsim\vsim.wlf 2026-11-19T17:31:07 49152

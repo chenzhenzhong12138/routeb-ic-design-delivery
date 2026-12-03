@@ -1,0 +1,46 @@
+# A1 三单元 m / spread / sigma_th  —— 全精度重算（pp 由 session_cycles 直接算，不用 pp_vs_V0 列）
+stride C1->A1  ppC=1.525371 ppU=-0.204119 Delta_gain=1.729490  pp_delta_col=-1.7295
+stride C2->A2  ppC=1.498703 ppU=-0.234754 Delta_gain=1.733457  pp_delta_col=-1.7335
+stride C3->A3  ppC=0.919724 ppU=-0.814777 Delta_gain=1.734501  pp_delta_col=-1.7345
+stride C4->A4  ppC=0.872247 ppU=-0.863924 Delta_gain=1.736171  pp_delta_col=-1.7361
+stride C5->A5  ppC=2.996390 ppU=1.264701 Delta_gain=1.731689  pp_delta_col=-1.7317
+rne15  G1->W1R  ppC=2.840500 ppU=0.047825 Delta_gain=2.792675  pp_delta_col=-2.7927
+rne15  G2->W2R  ppC=2.815348 ppU=0.021421 Delta_gain=2.793927  pp_delta_col=-2.7939
+combo  G1->W1K  ppC=2.840500 ppU=-1.682083 Delta_gain=4.522582  pp_delta_col=-4.5226
+combo  G2->W2K  ppC=2.815348 ppU=-1.708918 Delta_gain=4.524266  pp_delta_col=-4.5242
+combo  G3->W3K  ppC=1.996995 ppU=-2.526492 Delta_gain=4.523487  pp_delta_col=-4.5235
+
+stride: n=5 m=1.733457 (报 1.7335) spread=0.006681 -> 4dp 0.0067 (报 0.0066) sigma_th=0.006681
+rne15: n=2 m=2.793301 (报 2.7933) spread=0.001253 -> 4dp 0.0013 (报 0.0012) sigma_th=0.006600
+combo: n=3 m=4.523487 (报 4.5235) spread=0.001684 -> 4dp 0.0017 (报 0.0016) sigma_th=0.006600
+
+# A2 可加性
+1.7335 + 2.7933 = 4.5268 ; combo m = 4.5235 ; diff = 0.0033 (<= sigma_th 0.0066)
+# A3 Δinstr 可加性
+-122015 + (-105732) = -227747 ; combo 实测 -227747/-227747/-227747
+# A4 分解与 UB
+5.827 - 4.5235 = 1.3035 ; UB = max(4.5226,4.5243,4.5235)=4.524266 + 0.0066 = 4.530866 (报 4.5308 = 4.5242+0.0066)
+1.3035 + 4.5308 = 5.8343 >= 5.827 ; 偏差 max|dg-median| = 0.0009 (< 1.0)
+# A5 族分布 sd（样本 sd, n=3）
+base sample sd=0.4799 pop sd=0.3918 | cand sample sd=0.4800 pop sd=0.3919 | diff(sample)=0.0001 H_dist thr 0.5
+若把 A 的 5 个上下文混入 base（n=8）: sd=0.8655 vs cand 0.4800 -> diff 0.3855 < 0.5 -> H_dist 仍成立
+# A6 对内 Δibus
+C1->A1: ibus 2737856 -> 2737856 = 0 B ; x8.2506 pp/MB(1e6) = 0.0000 pp
+C2->A2: ibus 2737856 -> 2737856 = 0 B ; x8.2506 pp/MB(1e6) = 0.0000 pp
+C3->A3: ibus 2675392 -> 2675392 = 0 B ; x8.2506 pp/MB(1e6) = 0.0000 pp
+C4->A4: ibus 2665760 -> 2665760 = 0 B ; x8.2506 pp/MB(1e6) = 0.0000 pp
+C5->A5: ibus 2896832 -> 2896832 = 0 B ; x8.2506 pp/MB(1e6) = 0.0000 pp
+G1->W1R: ibus 2900448 -> 2843488 = -56960 B ; x8.2506 pp/MB(1e6) = -0.4700 pp
+G2->W2R: ibus 2900448 -> 2843488 = -56960 B ; x8.2506 pp/MB(1e6) = -0.4700 pp
+G1->W1K: ibus 2900448 -> 2843488 = -56960 B ; x8.2506 pp/MB(1e6) = -0.4700 pp
+G2->W2K: ibus 2900448 -> 2843488 = -56960 B ; x8.2506 pp/MB(1e6) = -0.4700 pp
+G3->W3K: ibus 2808224 -> 2751264 = -56960 B ; x8.2506 pp/MB(1e6) = -0.4700 pp
+# A7 nm 公共符号：见 nm-common-symbols.txt（ELF .symtab 自解析；5/5 对 0 处不等）
+G1: bios.bin 46252
+G2: bios.bin 46252
+G3: bios.bin 46252
+W1R: bios.bin 46252
+W2R: bios.bin 46252
+W1K: bios.bin 46252
+W2K: bios.bin 46252
+W3K: bios.bin 46252

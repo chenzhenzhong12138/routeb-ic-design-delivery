@@ -1,0 +1,7 @@
+tag=attr2_q02 q=02 bin=/mnt/d/RouteB-work/T11-S9-GPU-20261125T195013Z-t11-s9-gpu/gpu/bin/attr2_q02
+img=/home/czz/t10/img/q02/image.bin
+start=2026-11-26T04:51:58+08:00
+=== ps-before:attr2_q02 2026-11-26T04:51:59+08:00 ===
+end=2026-11-26T04:52:36+08:00
+rc=0
+=== ps-after:attr2_q02 2026-11-26T04:52:37+08:00 ===

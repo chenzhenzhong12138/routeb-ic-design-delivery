@@ -1,0 +1,42 @@
+# A/rtlsim.txt（r1：实际加载的 RTLSIM 已由 LD_DEBUG=libs 实测，不再是推断）  2026-11-26T11:49:21+08:00
+
+## (a) 运行脚本注入的加载路径（与 S9 逐字一致）
+export OCL_ICD_VENDORS="$ROOT/icd"
+export LD_LIBRARY_PATH="$OCLDIR:$RT:$R/9-GPU复现/vortex/third_party/ramulator:$TOOLS/chipstar/lib:$TOOLS/pocl/lib:$BUILD/sw/runtime:$TOOLS/llvm-vortex/lib:/usr/lib/x86_64-linux-gnu"
+export VORTEX_DRIVER=rtlsim VORTEX_PROFILING=0 VORTEX_CP_POLL_TIMEOUT_S=1800
+
+## (b) ldd /mnt/d/RouteB-work/T11-S10-GPU-20261126T025123Z-t11-s10-gpu/gpu/bin/port1_q02（带运行期 LD_LIBRARY_PATH）
+	linux-vdso.so.1 (0x000070308d07f000)
+	libOpenCL.so.1 => /home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu/libOpenCL.so.1 (0x000070308d03e000)
+	libCHIP.so => /home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/lib/libCHIP.so (0x000070308cc00000)
+	libstdc++.so.6 => /usr/lib/x86_64-linux-gnu/libstdc++.so.6 (0x000070308c800000)
+	libm.so.6 => /usr/lib/x86_64-linux-gnu/libm.so.6 (0x000070308cb17000)
+	libgcc_s.so.1 => /usr/lib/x86_64-linux-gnu/libgcc_s.so.1 (0x000070308d00e000)
+	libc.so.6 => /usr/lib/x86_64-linux-gnu/libc.so.6 (0x000070308c400000)
+	/lib64/ld-linux-x86-64.so.2 (0x000070308d081000)
+
+## (c) 实测：LD_DEBUG=libs 抓到的实际 dlopen 绝对路径（arm port1_q02_libs；同一二进制，cycles=5,007,746 与 r1/r2 一致）
+  sha256=4f604bad7420b753bad559186002c58064d5c97813b107ea11c249fb1820b33a bytes=73384 /home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu/libOpenCL.so.1
+  sha256=1ecdc073315c5f41f995828efd97c0c8150b7b990329cf228e60c56ef8c53ddd bytes=35588008 /home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/lib/libCHIP.so
+  sha256=81028debeff2b9cd2ec1158701f868c27b681cb682b65fc3e997fee38bdc0e8c bytes=2138824 /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/librtlsim.so
+  sha256=83114d4ca894d95510bda45b1da3d872923f0fde534cc3f6c5eadf0b293a11cf bytes=107528 /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/libvortex-rtlsim.so
+  sha256=8ebfe0d7ec93f72a5b79c8a9f1a51002f33a3933b93f4490101f972e76a05986 bytes=5905504 /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/vortex/third_party/ramulator/libramulator.so
+  （本次 dlopen 的全部 .so 清单见 A/rtlsim-dlopen.txt，共 167 条）
+  【口径说明】该清单合并了 LD_DEBUG 的候选行与实际加载行（含 glibc-hwcaps 变体的尝试行）；实际生效路径以 (b) ldd 的解析结果与 (e) 的 SHA 为准。
+
+## (d) 运行日志里的驱动证据（arm port1_q02_libs）
+CONFIGS: num_threads=4, num_warps=2, num_cores=1, num_clusters=1, socket_size=1, local_mem_base=0xffff0000, num_barriers=8
+[VXDRV] Warning: CP has not retired a command in 10s.
+[VXDRV]   Q_SEQNUM=255 target=256 CP_CTRL=0x00000001 CP_STATUS=0x00000001 Q_ERROR=0x00000000
+[VXDRV]   RING_BASE=0x0000579a9cf39100 HEAD_ADDR=0x0000579a9cf491c0 CMPL_ADDR=0x0000579a9cf492c0
+[VXDRV]   The ring was accepted but nothing is executing. Set VORTEX_CP_POLL_TIMEOUT_S=<sec> to abort instead of spinning.
+
+## (e) RTLSIM 目录下 .so 的绝对路径 / 大小 / SHA
+  81028debeff2b9cd2ec1158701f868c27b681cb682b65fc3e997fee38bdc0e8c  bytes=2138824  /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/librtlsim.so
+  83114d4ca894d95510bda45b1da3d872923f0fde534cc3f6c5eadf0b293a11cf  bytes=107528  /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/libvortex-rtlsim.so
+
+## (f) 判定
+1) 实测：chipStar 在该次运行里 dlopen 了 (c) 段 5 个提供者——libCHIP.so（chipStar API）、librtlsim.so 与 libvortex-rtlsim.so（VORTEX RTLSIM 及驱动）、libramulator.so（内存模型）、libOpenCL.so.1。
+   绝对路径与 SHA 见 (c)，全部落在运行脚本注入的 LD_LIBRARY_PATH 段内，系统目录同名旧件未被加载。
+2) 该次运行（arm port1_q02_libs）cycles = 5,007,746、instrs = 509,495、tokens = [23,52,109,4]，与 r1/r2 两次无 LD_DEBUG 运行逐字节相同 → LD_DEBUG 未改变行为。
+3) E1 的「实际加载的 RTLSIM（路径 + SHA）」至此为实测值。

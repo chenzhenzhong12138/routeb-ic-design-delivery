@@ -1,0 +1,26 @@
+# A/host-diff/build-gcc.txt · gcc 构建原始记录（R4 补录）
+
+## 关键更正（必须先看）
+Round 0 落盘时本文件为 0 字节。R4 补录时**第一次在 Windows 侧用 MSYS2 gcc 重跑是错的**：
+该源码 `#include` 的是 WSL 路径 `/mnt/d/.../numeric_luts.h`，Windows gcc 找不到 → 报
+`s11a_hostdiff.c:11:10: fatal error: /mnt/d/.../numeric_luts.h: No such file or directory`。
+**正确宿主是 WSL。** 下面是 WSL 内重跑的真实输出。
+
+## 命令（逐字，工作目录 /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/hostdiff）
+gcc -O2 -std=gnu11 -Wall -Wextra -o s11a_hostdiff s11a_hostdiff.c
+
+## 原始输出（2026-11-26T17:12+08:00 采样）
+stdout（gccstdout.txt）：空，0 字节
+stderr（gccstderr.txt）：空，0 字节
+exit code：0
+编译器：gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+产物：s11a_hostdiff，sha256 2786a98b2f6c41c858672d03e0886b273ce23f20536adbd95315939bf4e2383e
+
+## 为什么文件是空的
+gcc 在 `-Wall -Wextra` 下对这份源码**没有任何告警或错误**，成功时按惯例不产生输出。
+Round 0 把空 stdout/stderr 重定向进本文件，所以 0 字节是"真实的空输出"，不是"输出丢失"。
+本轮重跑得到**同一个二进制哈希**`2786a98b…`（与 Round 0 记录一致），说明构建可复现，宿主与参数无误。
+
+## 复核入口
+- 源码：A/host-diff/s11a_hostdiff.c
+- 运行原始输出：A/host-diff/run.txt（`groups=134283264 mismatches=0`、`S11_HOSTDIFF_VERDICT PASS`）

@@ -1,0 +1,40 @@
+# C-entry 独立复核原始输出（tester-c-entry，2026-11-25T00:44+08:00）
+
+## 1. 自算 SHA256 / 字节 / mtime（Get-FileHash + Get-Item）
+INDEX.md.orig|31C830FF8218F00A2C06A5BB9E6917BD79D9AE53A5882AE098B92945F7628FC5|3826|2026-11-23T17:42:58.407
+技术报告.md.orig|010347CAEEC94E6529593F7156CC65BCFB69328B8809270C34EA1449A59D8FBD|7919|2026-11-19T14:10:00.908
+INDEX.md|F699BD334D09B351BDF79F5F1F754C0DA2A1EEE8FC693C4750BCE691C80485BF|4106|2026-11-25T00:24:55.777
+技术报告.md|3C61335FE1E2C3F9F4ADCBE14D5B170D5716E6B8583F5114025810CFADA9E60B|10904|2026-11-25T00:29:42.870
+
+## 2. 逐行 diff（自算 LCS，非 numstat）
+INDEX : add=1 del=1 ; 变化行 = 现 L3（- orig#3 / + cur#3）；56 段相等（PS 粗粒度 47 行相等 + 同一行 <=/=> 一对）
+REPORT: add=16 del=0 ; 100 行 ; 新增行 = cur#60..cur#75 ; GPU 段 cur#76..100 与 orig#60..84 逐字相等
+
+## 3. 子串与计数
+PS_LINES cur=48 org=48 ; cur[2].Contains(org[2]) = True ; Compare-Object 条目 = 2
+
+## 4. 标题位置（技术报告）
+41: ## CPU优化结果
+76: ## GPU优化结果与测量边界
+84: ## Nano模型能力边界
+90: ## 贡献、引用与当前判断
+98: ## 2026-11-05 Top-K退化处置
+
+## 5. Test-Path 与重复前缀
+TESTPATH(B/M0-candidate/README.md) = True
+重复前缀正则命中 = 0
+
+## 6. 红线 grep（Select-String）
+INDEX.md:3: **当前进度** … 正式晋升仍 HOLD …
+技术报告.md:70: 正式晋升：HOLD …
+技术报告.md:72: 评分五项…（A 包对账，不判总分）…
+技术报告.md:82: …未宣称正式晋升或GPU计分…
+1000条候选板|完整1000 命中 = 0
+
+## 7. 未动路径与收据
+2026-11-24T22:00 起 .sv/.v/.html 改动 = 0
+M0-certification 树下 验收结论.json = 0；workroot 根 验收结论.json = False
+2026-11-24T22:55 起、排除 C/test/A/B 与 relay-runs 的改动文件：
+  5-技术报告/技术报告.md
+  7-审计与验收/T11-20261121/INDEX.md
+git rev-parse --is-inside-work-tree = （无输出，非仓库）

@@ -1,0 +1,57 @@
+# T11-20261121 · 审计目录导航
+
+**当前进度**：S0 ✅ · S1 ✅ · S2 ✅ · S3 ✅（受控 9.1187）· S4 ✅（12 题 **9.1012 pp**，取低后 **未跨 10.0**；C 包 **NOT_VERIFIED**）· **S5 未开始** = 补 C 验收 + 18 行记分卡 + 技术报告重写。详见 [S4-HANDOFF](S4/S4-HANDOFF.md)。
+
+> 这个目录只回答三件事：**路线是什么、证据从哪来、清场做了没有**。所有数字都能落回被封存的 `status.json` / `验收结论.json`。
+>
+> **执行方式**见根目录 [WORKFLOW.md](../../WORKFLOW.md)：relay 角色映射、三清单验收、硬约束、运行目录。开新会话执行任何 S 阶段前先读它。
+
+## 1. 按这个顺序读
+
+| 顺序 | 文件 | 回答什么 | 什么时候需要 |
+|---:|---|---|---|
+| 1 | [ROUTE.md](ROUTE.md) | 唯一路线：为什么做 P3 weight-stationary、三条硬边界、时间表 | 想质疑「为什么这么排」 |
+| 2 | [EVIDENCE.md](EVIDENCE.md) | 派生证据：2×2 消融、残差分解、切片占比、P3 目标算术 | 想核「数字对不对」 |
+| 3 | [PLAN.md](PLAN.md) | 阶段预算与判停 | 看进度是否越界 |
+| 4 | [CLEANUP.md](CLEANUP.md) | 清场协议：先移后删、白名单、回滚 | 想核「移动是否合规」 |
+| 5 | [S0/S0-REPORT.md](S0/S0-REPORT.md) | S0 实际执行结果（一页事实 + 数字） | 只想知道「做完了没」 |
+| 6 | [S0/CLEANUP-REPORT.md](S0/CLEANUP-REPORT.md) | 清场全量账：移动/保留/删除、复验、回滚 | 想逐条核「移了什么」 |
+| 7 | [S0/SOURCE-BINDING.json](S0/SOURCE-BINDING.json) | 来源绑定：工具版本/SHA、git HEAD、产物 SHA | 想核「跑的是同一套东西吗」 |
+| 8 | [S0/HARDWARE-UNCHANGED.md](S0/HARDWARE-UNCHANGED.md) | 硬件未改：20 个候选的 diff 只在 `.c`；GPU 只在 `.cu` | 想核「有没有偷偷改 RTL」 |
+| 9 | [S0/PARENT-CHAIN.md](S0/PARENT-CHAIN.md) | 父链：父 SHA → diff → 9 项门槛 | 想核「晋升依据」 |
+
+## 2. S0 目录里每样东西的用途
+
+| 路径 | 用途 | 可复核方式 |
+|---|---|---|
+| `S0/COLD-MANIFEST.csv` | 53,880 条冷存清单（路径/字节/SHA/类别/理由） | 与冷存目录逐条比对 |
+| `S0/dryrun/` | 执行**前**的三份清单与试运行记录（历史原样，不覆盖） | 与最终清单对照 |
+| `S0/binding/` | 四条来源绑定命令的原始输出（版本串、HEAD、porcelain、配置） | 直接打开看原文 |
+| `S0/tools/` | 盘点/分类/移动/复验脚本（只读逻辑，可重跑） | 重跑即复算 |
+| `S0/audit-before.json` / `audit-after.json` / `audit-compare.json` | 清场前后审计收据与逐字段比较 | 差异应为 0 |
+| `S0/verify-result.json` | 冷存完整性 + 20 条证据 SHA 追溯结果 | `tools/verify.py` |
+| `S0/package-plan.json` | 打包预检清单（展开体积） | `python package_delivery.py --plan-output …` |
+| `S0/variant-matrix.json` | 20 个候选的 `.c`/`sim.v`/`Vsim` SHA 与 diff 行数 | `tools/build_matrix.py` |
+
+## 3. 一键自检
+
+```powershell
+python 7-审计与验收\T11-20261121\S0\tools\selftest.py
+```
+
+四项全 PASS 才说明：审计通过、冷存完整、打包体积达标、证据 SHA 可追。
+
+## 4. 冷存与回滚
+
+| 项 | 值 |
+|---|---|
+| 冷存根 | `D:\RouteB-cold\T11-20261121T0710Z` |
+| 清单一 | `MANIFEST.sha256`（`sha256sum` 兼容格式） |
+| 回滚 | `pwsh -File RESTORE.ps1`（只校验+计划）/ `-Apply`（复制回去并逐文件复核） |
+| 只读校验 | `pwsh -File RESTORE.ps1 -VerifyOnly` |
+
+## 5. 别在这里找什么
+
+- **没有**新硬件身份、没有重跑 synth/place/route/STA、没有重封存任何既有证据。
+- **没有**更新 HTML 成果页；成果页仍是 2026-11-20 的封存版本。
+- 物理/PPA 结论仍是 **HOLD**，`audit_delivery.py` 的 6 项 `open_gates` 一条没关。

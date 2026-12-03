@@ -1,0 +1,72 @@
+# S1-T-A tester · 证据 02 · 末行 / CSV / 计数点复算（实测）
+
+## A. 末行逐字节比对
+bytes=24204  BOM=False  endsWithNewline=True
+lastline=[CONCLUSION: 口径正确，EVIDENCE §3 残差表可直接引用]  len=37
+byte-equal to "CONCLUSION: 口径正确，EVIDENCE §3 残差表可直接引用" -> True
+AFFECTED_ROWS present? False（且非"部分成立"，无需补行）
+
+## B. 槽词扫描（结论性表述）
+可能=0  大概=0  约等于=0  看起来=0  似乎=0  基本一致=0
+（"约 3 个数量级"出现在 §4.2 裕度描述，属描述性、非结论性，且不在禁用词表）
+
+## C. counter-sites.csv 结构
+header 逐字 == "site_id,file,line,symbol,macro,depth_in_scope,nested_parent,counts_printf,notes" -> True
+数据行 7 行，每行 fields=9（无引号/逗号错列）
+
+## D. 七个 site 的 file:line 逐条打开源码核对（源 student_mini_native_session.c，89 行）
+S01 :35  uint64_t begin=counter(0);                                          [attention 体内]
+S02 :37  ((timings *)user)->op_cycles[prefill?0:1]+=counter(0)-begin;        [attention 体内]
+S03 :41  uint64_t begin=counter(0);                                          [expert 体内]
+S04 :43  ((timings *)user)->op_cycles[2]+=counter(0)-begin;                  [expert 体内]
+S05 :67  uint64_t inst=counter(1);timer.start=counter(0);                    [session]
+S06 :69  uint64_t cycles=counter(0)-timer.start,instructions=counter(1)-inst;[session]
+S07 :30  t->step[step]=counter(0)-t->start;                                  [step_done]
+=> 7/7 行号存在、语句逐字对得上、symbol/macro 归属正确
+
+## E. 计数点完备性（tester 自查，防漏行）
+grep "counter\(0\)" student_mini_native_session.c -> 7 处：30,35,37,41,43,67,69
+=> 与 CSV 的 7 个 site 完全同集合，无遗漏、无多列
+
+## F. 调用点枚举复核（student_mini_native_nano.c, 214 行）
+op_cycles 命中 4 处：26(声明) / 37(写 op1|op2) / 43(写 op3) / 86(读+打印) -> 与 audit §1.2 一致，无第 5 处
+matmul 调用点：171,172,174,175,176,178,190,193,202 = 9 处 -> 与 audit §2.3 一致
+rne_div 调用点：106,107,112 -> 与 audit §2.3 一致
+rounded 调用点：44,52,68(×2),169,**191**,**198** -> audit §2.3 只列 44,52,68,169，**缺 191/198**（见 report §5 D1）
+nano.c 内 printf 计数 = 0 -> audit §4.1 "整棵树 grep printf 命中 0" 成立
+
+## G. 四个变体 status.json 原始值（tester 直接 JSON 解析，非引用 results.csv）
+baseline      session=7184546 op={1:293328,2:342286,3:1264956} ttft=3859315 decode=[791788,819346,845367,868501]
+stride        session=7007122 op={1:282716,2:322164,3:1271758} ttft=3785717 decode=[766790,793713,818972,841701]
+              （取自 nano-fixedrom-stride-1794284999705911797；另两个 stride 目录 run0 仅有 error，无计数）
+rne15         session=7099120 op={1:197977,2:156299,3:1234348} ttft=3851571 decode=[776743,801360,824603,844615]
+stride_rne15  session=6765949 op={1:199470,2:157297,3:1160018} ttft=3681514 decode=[737176,760965,783551,802515]
+四者 tokens 均 [92,16,15,8,4]
+
+## H. tester 独立重算（不采信 audit 的算式）
+baseline     Σop=293328+342286+1264956=1900570   残差=7184546-1900570=5283976
+stride       Σop=282716+322164+1271758=1876638   残差=7007122-1876638=5130484  Δ=-153492
+rne15        Σop=197977+156299+1234348=1588624   残差=7099120-1588624=5510496  Δ=+226520
+stride_rne15 Σop=199470+157297+1160018=1516785   残差=6765949-1516785=5249164  Δ=-34812
+=> 与 EVIDENCE.md:32-35 四行、audit §5 四行逐位相同
+
+## I. session 单跨度论证复核（229 尾巴）
+baseline: 3859315 + (791788+819346+845367+868501=3325002) = 7184317; 7184546-7184317 = 229
+stride:   3785717 + (766790+793713+818972+841701=3221176) = 7006893; 7007122-7006893 = 229
+rne15:    3851571 + 3247321 = 7098892; 7099120-7098892 = 228
+stride_rne15: 3681514 + 3084207 = 6765721; 6765949-6765721 = 228
+=> session ≠ ttft+Σdecode_intervals，证明 session 是单跨度计数（非分段相加），audit §1.4 第 3 条成立
+
+## J. console-000.log 行号复核（baseline 封存件）
+63| STUDENT_NATIVE_CPU_BEGIN prompt_tokens=9 max_tokens=12
+65| STUDENT_NATIVE_CPU status=0 count=5 cycles=0:7184546 instructions=0:3987658 ...
+77| STUDENT_NATIVE_OPERATOR op=1 cycles=0:293328
+79| STUDENT_NATIVE_OPERATOR op=2 cycles=0:342286
+81| STUDENT_NATIVE_OPERATOR op=3 cycles=0:1264956
+83| STUDENT_NATIVE_CPU_COMPLETE count=5 p1=1 p2=4 p3=26
+=> audit 引用的 :63/:65/:77/:79/:81/:83 六行全部存在且内容一致；:63 与 :65 之间无任何其他输出行
+
+## K. 解析器强制恰 3 个 op（audit §4.3 依据）
+assemble_student_mini_native_session.py:70-72  pairs 必须恰 5 个且键集固定 -> 否则 raise
+assemble_student_mini_native_session.py:77-79  len(ops)!=3 or sorted!=[1,2,3] -> raise ValueError('missing/duplicate operator cycles')
+=> 第 4 个 op 会使 status.json 无法生成，audit §4.3 成立

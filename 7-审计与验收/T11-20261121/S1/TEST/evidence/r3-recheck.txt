@@ -1,0 +1,9 @@
+# R3 targeted re-check (tester)
+# 1) callsites.md:29 quantize = 2,228,145 / 142 ; :30 legacy-value rationale present (r1 2,354,162 void)
+#    decomposition.md occurrences of 2,228,145: lines 14, 50, 96
+# 2) results.json passA.leaf_blocks n=11, ids = logits_argmax, embed, norm, rope, quantize, silu_requant, expert_gateup, expert_down, attn_scores, hidden_add, softmax
+#    decomposition.md 7.1 table: 11 rows, same ids/cycles/calls
+# 3) decomposition.md 0.1 contains "passA 未达标，其分块数字不得用于任何 S2 决策"
+#    manifest.does_not_claim contains the same + "单趟 passB 是唯一闸门"
+#    manifest.gates.passA.passed = false
+# 4) regression vs R2: passB.s_instr 6505088, sum_blocks 6494545, closure_after 0.997395, max_block quantize 2228145/34.25/142/15691.16  -- identical

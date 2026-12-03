@@ -1,0 +1,46 @@
+{
+ "round": "T8",
+ "question": "05",
+ "question_text": "介绍自己",
+ "exit": 0,
+ "timed_out": false,
+ "wall_s": 76.065,
+ "end_local": "2026-11-20T21:29:28+08:00",
+ "tokens": [
+  67,
+  73,
+  58,
+  30,
+  68,
+  8,
+  4
+ ],
+ "steps": 7,
+ "expected_tokens": [
+  67,
+  73,
+  58,
+  30,
+  68,
+  8,
+  4
+ ],
+ "expected_steps": 7,
+ "instrs": 1059161,
+ "cycles": 10554498,
+ "ipc": 0.1,
+ "cache_hit": true,
+ "fresh_build": false,
+ "ttft_wall_s": 75.954,
+ "token_wall_s": [
+  75.954,
+  75.954,
+  75.954,
+  75.954,
+  75.954,
+  75.954,
+  76.025
+ ],
+ "bin_sha256": "b69950fd192022dd9db6c1a55f8044474f990bbf42e902422887db138823400f",
+ "img_sha256": "949f39d138c41884a55b20aa5aec12eb214d29940ea3bfb3bb59f4439e24a47c"
+}

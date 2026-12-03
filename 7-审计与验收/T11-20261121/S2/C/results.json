@@ -1,0 +1,540 @@
+{
+ "schema_version": 1,
+ "task_id": "S2-T-C",
+ "round": 1,
+ "package": "S2/C",
+ "status": "frozen",
+ "work_root": "D:\\RouteB-work\\T11-20261121-S2",
+ "deliverable_root": "7-\u5ba1\u8ba1\u4e0e\u9a8c\u6536/T11-20261121/S2/C",
+ "build": {
+  "build_id": "P2",
+  "bios_bin_sha256": "34c009bdf0bd3c2c2fdb0ea168052997a731c6de3cfd614b17ebf3e215130a5f",
+  "sim_rom_init_sha256": "fbe55f755fbd85bf7b1d3407ab2e741a150995f5c30b640ac3a724cd0ebebae7",
+  "rom_bytes": 47000,
+  "bit_exact": true,
+  "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+  "c_read": 7.337891,
+  "probe_cost": {
+   "per_read_cycles": 7.337891,
+   "events": 852,
+   "cycles": 12503.8,
+   "share": 0.004127
+  },
+  "replicate_build": {
+   "build_id": "P1",
+   "bios_bin_sha256": "3f501c6b3a9ecd4b17ff8f54f5c8a5121e2d33c6d51a350cd312ba2e6ae5b117",
+   "sim_rom_init_sha256": "802e83f5a4313a518af932abea1d5d36e8f60e6bfe38f004d0c791be88468ea9",
+   "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+   "sum_blocks": 2942048,
+   "q0": 2957567,
+   "note": "\u540c\u63d2\u6869\u6e90\u7801\u7684\u7b2c\u4e8c\u4e2a build\uff08\u591a\u4e00\u6761 s2_sum+=n\uff09\uff0c\u7528\u4e8e\u590d\u73b0\u6027\u5bf9\u7167\uff1b\u7edd\u5bf9\u91cf\u968f\u5e03\u5c40\u6f02\u79fb\uff0c\u4e0d\u4e0e P2 \u76f8\u52a0"
+  }
+ },
+ "quantize": {
+  "total_cycles": 3029674,
+  "calls": 142,
+  "per_call": 21335.73,
+  "blocks": [
+   {
+    "id": "q_peak",
+    "cycles": 272884,
+    "calls": 142,
+    "share_pct": 9.007,
+    "share_of_sum_pct": 9.0552
+   },
+   {
+    "id": "q_scale",
+    "cycles": 48577,
+    "calls": 142,
+    "share_pct": 1.6034,
+    "share_of_sum_pct": 1.6119
+   },
+   {
+    "id": "q_elem",
+    "cycles": 2692100,
+    "calls": 142,
+    "share_pct": 88.8577,
+    "share_of_sum_pct": 89.3329
+   }
+  ],
+  "unattributed": {
+   "cycles": 3609.2,
+   "share": 0.001191,
+   "raw_gap_cycles": 16113,
+   "raw_gap_share": 0.005318,
+   "note": "raw_gap = Q0-\u03a3\uff1b\u6263\u9664\u63a2\u9488\u81ea\u6d4b\u5f00\u9500 c_read*2*events \u540e\u4e3a unattributed\u3002"
+  },
+  "closure_before": 0.994682,
+  "closure_after": 0.990555,
+  "distribution": {
+   "n16": 109,
+   "n8": 17,
+   "other": 16,
+   "calls": 142,
+   "sum_n": 3208
+  },
+  "s1_reference": {
+   "total_cycles": 2228145,
+   "calls": 142,
+   "per_call": 15691.16,
+   "note": "S1-T-C passB \u7684 quantize \u5757\uff1b\u4e0d\u540c build\uff08ROM 48644 B\uff09\u53ea\u4f5c\u5bf9\u7167\uff0c\u4e0d\u5f97\u76f8\u52a0\u6216\u6df7\u7b97"
+  }
+ },
+ "div": {
+  "static_sites": [
+   {
+    "addr": "0x3094",
+    "insn": "3094: 698030ef jal 672c <__divsf3>"
+   },
+   {
+    "addr": "0x3254",
+    "insn": "3254: 4d8030ef jal 672c <__divsf3>"
+   }
+  ],
+  "static_site_count": 2,
+  "quantize_insn_count": 213,
+  "dynamic_count": 3350,
+  "calls": 142,
+  "div_per_call": 23.5915,
+  "microbench": {
+   "loop_div_4096": 1048730,
+   "loop_add_4096": 528416,
+   "cycles_per_div": 127.0298
+  },
+  "cycles_per_div": 127.0298,
+  "div_cycles_total": 425549.8,
+  "div_share": 0.140461,
+  "sc2": "L2_ELIMINATED_SC2",
+  "consistency": {
+   "q2_cycles": 48577,
+   "q2_div_cycles": 18038.2,
+   "q3_cycles": 2692100,
+   "q3_div_cycles": 407511.6,
+   "check_q0_ge_div_plus_peak_plus_rest": true,
+   "check_identity": 2588011.2
+  }
+ },
+ "ibus": {
+  "points": [
+   {
+    "id": "V1",
+    "origin": "S1/T-B",
+    "rom_bytes": null,
+    "source_path": "S1/T-B/variants/V1/console.log",
+    "instructions": 3987658,
+    "ibus_bytes": 2556800,
+    "dbus_bytes": 1045926,
+    "dma_bytes": 0,
+    "session_cycles": 7184546,
+    "status": 0,
+    "pp_vs_V0": 0.0
+   },
+   {
+    "id": "V10",
+    "origin": "S1/T-B",
+    "rom_bytes": null,
+    "source_path": "S1/T-B/variants/V10/console.log",
+    "instructions": 3987658,
+    "ibus_bytes": 2556800,
+    "dbus_bytes": 1045926,
+    "dma_bytes": 0,
+    "session_cycles": 7184546,
+    "status": 0,
+    "pp_vs_V0": 0.0
+   },
+   {
+    "id": "V11",
+    "origin": "S1/T-B",
+    "rom_bytes": null,
+    "source_path": "S1/T-B/variants/V11/console.log",
+    "instructions": 3987658,
+    "ibus_bytes": 1197760,
+    "dbus_bytes": 1042086,
+    "dma_bytes": 0,
+    "session_cycles": 6342099,
+    "status": 0,
+    "pp_vs_V0": -11.7258
+   },
+   {
+    "id": "V12",
+    "origin": "S1/T-B",
+    "rom_bytes": null,
+    "source_path": "S1/T-B/variants/V12/console.log",
+    "instructions": 3987658,
+    "ibus_bytes": 1555232,
+    "dbus_bytes": 1030630,
+    "dma_bytes": 0,
+    "session_cycles": 6565447,
+    "status": 0,
+    "pp_vs_V0": -8.6171
+   },
+   {
+    "id": "V13",
+    "origin": "S1/T-B",
+    "rom_bytes": null,
+    "source_path": "S1/T-B/variants/V13/console.log",
+    "instructions": 3987658,
+    "ibus_bytes": 2431264,
+    "dbus_bytes": 1079622,
+    "dma_bytes": 0,
+    "session_cycles": 7149510,
+    "status": 0,
+    "pp_vs_V0": -0.4877
+   },
+   {
+    "id": "V14",
+    "origin": "S1/T-B",
+    "rom_bytes": null,
+    "source_path": "S1/T-B/variants/V14/console.log",
+    "instructions": 3987658,
+    "ibus_bytes": 2458784,
+    "dbus_bytes": 1042950,
+    "dma_bytes": 0,
+    "session_cycles": 7135071,
+    "status": 0,
+    "pp_vs_V0": -0.6886
+   },
+   {
+    "id": "V15",
+    "origin": "S1/T-B",
+    "rom_bytes": null,
+    "source_path": "S1/T-B/variants/V15/console.log",
+    "instructions": 3994314,
+    "ibus_bytes": 943168,
+    "dbus_bytes": 1037350,
+    "dma_bytes": 0,
+    "session_cycles": 6170800,
+    "status": 0,
+    "pp_vs_V0": -14.1101
+   },
+   {
+    "id": "V16",
+    "origin": "S1/T-B",
+    "rom_bytes": null,
+    "source_path": "S1/T-B/variants/V16/console.log",
+    "instructions": 3987658,
+    "ibus_bytes": 2556800,
+    "dbus_bytes": 1045926,
+    "dma_bytes": 0,
+    "session_cycles": 7184546,
+    "status": 0,
+    "pp_vs_V0": 0.0
+   },
+   {
+    "id": "V2",
+    "origin": "S1/T-B",
+    "rom_bytes": null,
+    "source_path": "S1/T-B/variants/V2/console.log",
+    "instructions": 3987658,
+    "ibus_bytes": 2556800,
+    "dbus_bytes": 1045926,
+    "dma_bytes": 0,
+    "session_cycles": 7184546,
+    "status": 0,
+    "pp_vs_V0": 0.0
+   },
+   {
+    "id": "V3",
+    "origin": "S1/T-B",
+    "rom_bytes": null,
+    "source_path": "S1/T-B/variants/V3/console.log",
+    "instructions": 3987658,
+    "ibus_bytes": 2556800,
+    "dbus_bytes": 1045926,
+    "dma_bytes": 0,
+    "session_cycles": 7184546,
+    "status": 0,
+    "pp_vs_V0": 0.0
+   },
+   {
+    "id": "V4",
+    "origin": "S1/T-B",
+    "rom_bytes": null,
+    "source_path": "S1/T-B/variants/V4/console.log",
+    "instructions": 3990314,
+    "ibus_bytes": 2857504,
+    "dbus_bytes": 1041286,
+    "dma_bytes": 0,
+    "session_cycles": 7384562,
+    "status": 0,
+    "pp_vs_V0": 2.784
+   },
+   {
+    "id": "V5",
+    "origin": "S1/T-B",
+    "rom_bytes": null,
+    "source_path": "S1/T-B/variants/V5/console.log",
+    "instructions": 3987658,
+    "ibus_bytes": 2556800,
+    "dbus_bytes": 1045926,
+    "dma_bytes": 0,
+    "session_cycles": 7184546,
+    "status": 0,
+    "pp_vs_V0": 0.0
+   },
+   {
+    "id": "V6",
+    "origin": "S1/T-B",
+    "rom_bytes": null,
+    "source_path": "S1/T-B/variants/V6/console.log",
+    "instructions": 3987658,
+    "ibus_bytes": 2506624,
+    "dbus_bytes": 1040230,
+    "dma_bytes": 0,
+    "session_cycles": 7135212,
+    "status": 0,
+    "pp_vs_V0": -0.6867
+   },
+   {
+    "id": "V7",
+    "origin": "S1/T-B",
+    "rom_bytes": null,
+    "source_path": "S1/T-B/variants/V7/console.log",
+    "instructions": 3987658,
+    "ibus_bytes": 2276384,
+    "dbus_bytes": 1042086,
+    "dma_bytes": 0,
+    "session_cycles": 7015533,
+    "status": 0,
+    "pp_vs_V0": -2.3525
+   },
+   {
+    "id": "V8",
+    "origin": "S1/T-B",
+    "rom_bytes": null,
+    "source_path": "S1/T-B/variants/V8/console.log",
+    "instructions": 3987658,
+    "ibus_bytes": 2506624,
+    "dbus_bytes": 1040230,
+    "dma_bytes": 0,
+    "session_cycles": 7135212,
+    "status": 0,
+    "pp_vs_V0": -0.6867
+   },
+   {
+    "id": "V9",
+    "origin": "S1/T-B",
+    "rom_bytes": null,
+    "source_path": "S1/T-B/variants/V9/console.log",
+    "instructions": 3987658,
+    "ibus_bytes": 2556800,
+    "dbus_bytes": 1045926,
+    "dma_bytes": 0,
+    "session_cycles": 7184546,
+    "status": 0,
+    "pp_vs_V0": 0.0
+   },
+   {
+    "id": "A/C1",
+    "origin": "S2/A",
+    "rom_bytes": 46140,
+    "source_path": "S2/A/pairs.csv#C1",
+    "instructions": 3990928,
+    "ibus_bytes": 2737856,
+    "dbus_bytes": 1039238,
+    "dma_bytes": 0,
+    "session_cycles": 7294137,
+    "status": 1,
+    "pp_vs_V0": 1.5254
+   },
+   {
+    "id": "A/A1",
+    "origin": "S2/A",
+    "rom_bytes": 46140,
+    "source_path": "S2/A/pairs.csv#A1",
+    "instructions": 3868913,
+    "ibus_bytes": 2737856,
+    "dbus_bytes": 1039002,
+    "dma_bytes": 0,
+    "session_cycles": 7169881,
+    "status": 1,
+    "pp_vs_V0": -0.2041
+   },
+   {
+    "id": "A/C2",
+    "origin": "S2/A",
+    "rom_bytes": 46140,
+    "source_path": "S2/A/pairs.csv#C2",
+    "instructions": 3989056,
+    "ibus_bytes": 2737856,
+    "dbus_bytes": 1039238,
+    "dma_bytes": 0,
+    "session_cycles": 7292221,
+    "status": 1,
+    "pp_vs_V0": 1.4987
+   },
+   {
+    "id": "A/A2",
+    "origin": "S2/A",
+    "rom_bytes": 46140,
+    "source_path": "S2/A/pairs.csv#A2",
+    "instructions": 3867041,
+    "ibus_bytes": 2737856,
+    "dbus_bytes": 1039002,
+    "dma_bytes": 0,
+    "session_cycles": 7167680,
+    "status": 1,
+    "pp_vs_V0": -0.2348
+   },
+   {
+    "id": "A/C3",
+    "origin": "S2/A",
+    "rom_bytes": 46140,
+    "source_path": "S2/A/pairs.csv#C3",
+    "instructions": 3988936,
+    "ibus_bytes": 2675392,
+    "dbus_bytes": 1039238,
+    "dma_bytes": 0,
+    "session_cycles": 7250624,
+    "status": 1,
+    "pp_vs_V0": 0.9197
+   },
+   {
+    "id": "A/A3",
+    "origin": "S2/A",
+    "rom_bytes": 46140,
+    "source_path": "S2/A/pairs.csv#A3",
+    "instructions": 3866921,
+    "ibus_bytes": 2675392,
+    "dbus_bytes": 1039002,
+    "dma_bytes": 0,
+    "session_cycles": 7126008,
+    "status": 1,
+    "pp_vs_V0": -0.8148
+   },
+   {
+    "id": "A/C4",
+    "origin": "S2/A",
+    "rom_bytes": 46140,
+    "source_path": "S2/A/pairs.csv#C4",
+    "instructions": 3988335,
+    "ibus_bytes": 2665760,
+    "dbus_bytes": 1039238,
+    "dma_bytes": 0,
+    "session_cycles": 7247213,
+    "status": 1,
+    "pp_vs_V0": 0.8722
+   },
+   {
+    "id": "A/A4",
+    "origin": "S2/A",
+    "rom_bytes": 46140,
+    "source_path": "S2/A/pairs.csv#A4",
+    "instructions": 3866320,
+    "ibus_bytes": 2665760,
+    "dbus_bytes": 1039002,
+    "dma_bytes": 0,
+    "session_cycles": 7122477,
+    "status": 1,
+    "pp_vs_V0": -0.8639
+   },
+   {
+    "id": "A/C5",
+    "origin": "S2/A",
+    "rom_bytes": 46140,
+    "source_path": "S2/A/pairs.csv#C5",
+    "instructions": 3988936,
+    "ibus_bytes": 2896832,
+    "dbus_bytes": 1039238,
+    "dma_bytes": 0,
+    "session_cycles": 7399823,
+    "status": 1,
+    "pp_vs_V0": 2.9964
+   },
+   {
+    "id": "A/A5",
+    "origin": "S2/A",
+    "rom_bytes": 46140,
+    "source_path": "S2/A/pairs.csv#A5",
+    "instructions": 3866921,
+    "ibus_bytes": 2896832,
+    "dbus_bytes": 1039002,
+    "dma_bytes": 0,
+    "session_cycles": 7275409,
+    "status": 1,
+    "pp_vs_V0": 1.2647
+   }
+  ],
+  "r2": 0.969287,
+  "n": 26,
+  "slope_cycles_per_byte": 0.5928,
+  "intercept_cycles": 5642276.8,
+  "slope_pp_per_mb": 8.2506,
+  "ibus_v0": 2556800,
+  "ibus_min": 943168,
+  "ibus_max": 2896832,
+  "resid_max": {
+   "id": "A/A3",
+   "ibus_bytes": 2675392,
+   "resid_cycles": -102147.7
+  },
+  "anchor_v0": {
+   "session_cycles": 7184546,
+   "ibus_bytes": 2556800,
+   "excluded_from_fit": true
+  },
+  "robustness_n27": {
+   "r2": 0.969058,
+   "slope_cycles_per_byte": 0.5932,
+   "n": 27
+  },
+  "control_multivariate": {
+   "formula": "session ~ ibus_bytes + rom_bytes",
+   "r2": 0.969287,
+   "note": "rom_bytes \u5728\u53ef\u8bc6\u522b\u5b50\u96c6\u5185\u65e0\u53d8\u5f02\uff08A \u5168\u90e8 46,140 B\uff1bS1 \u53d8\u4f53\u672a\u63d0\u4f9b rom_bytes\uff09\uff0c\u7b2c\u4e8c\u53d8\u91cf\u4e0d\u53ef\u8bc6\u522b\uff0c\u6545 r\u00b2 \u4e0e\u5355\u53d8\u91cf\u76f8\u540c\uff1b\u4e0d\u53c2\u4e0e\u5224\u5b9a"
+  },
+  "sc3": "SC3_NOT_TRIGGERED"
+ },
+ "feasibility": {
+  "pin_can_equalize": {
+   "value": "yes",
+   "evidence": "S2/A/pairs.csv\uff1a5/5 \u5bf9 rom_bytes \u76f8\u7b49(46,140) \u4e14 symvec_sha256 \u76f8\u7b49\uff1b\u672c\u5305\u590d\u7b97 eq_pairs=5/5"
+  },
+  "pin_reproducible": {
+   "value": "yes",
+   "evidence": "build B2\uff08\u4e0e V0 \u540c\u6e90\u540c\u53c2\uff09bios.bin=a785f1420368fbb5ba5932d17654975dd83fc5a1dbd9b1e8b01d8f71e823a59c == V0 a785f1420368fbb5ba5932d17654975dd83fc5a1dbd9b1e8b01d8f71e823a59c\uff1bsim_rom.init=495d1ebdc636a907d198147ce83072ba0a7e57c52eeaef2639b38bac0abfc9c1"
+  },
+  "pin_knobs": {
+   "value": "no",
+   "evidence": "build B3 (-falign-functions=64) bios.bin=a785f1420368fbb5ba5932d17654975dd83fc5a1dbd9b1e8b01d8f71e823a59c, sim_rom.init=495d1ebdc636a907d198147ce83072ba0a7e57c52eeaef2639b38bac0abfc9c1\uff0c\u4e0e V0 \u9010\u4f4d\u76f8\u540c\uff08NOOP\uff09\uff0c\u590d\u6838 S1 V16\uff1bmake -n \u4e2d\u8be5\u65d7\u6807\u51fa\u73b0 18 \u6b21"
+  },
+  "pin_feasible": {
+   "value": "no",
+   "rule": "yes \u5f53\u4e14\u4ec5\u5f53 \u2460\u2461\u2462 \u5168\u6210\u7acb\u4e14\u4e0d\u9700\u6539 RTL/litex \u751f\u6210\u5668",
+   "derivation": "\u2460 yes \u2461 yes \u2462 no \u2192 \u5408\u5224 no\uff08\u4e0d\u9700\u6539 RTL/litex \u751f\u6210\u5668\u8fd9\u6761\u4e0d\u5f71\u54cd\u7ed3\u8bba\uff09"
+  },
+  "bit_exact_div_free": {
+   "value": "yes",
+   "evidence": "build D1\uff08x[i]/s \u2192 x[i]*(1.0f/s)\uff09digest=1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8 == V0\uff1brom_bytes=46044\uff1bsession_cycles=6853740\uff1bquantize \u5185 __divsf3 \u9759\u6001\u70b9\u4f4d 2 \u6761\uff08\u4ec5\u5269 peak/127.0f \u4e0e 1.0f/s\uff0c\u9010\u5143\u7d20\u9664\u6cd5\u88ab\u6d88\u6389\uff09",
+   "d1_bios_sha256": "b0e0e29bb2c016ae4b0eccdbdb97ec26f1150e459f7cae063f094b238e350a24",
+   "d1_init_sha256": "0fe5230927ca1f87917f682b4b73ff75766eb9b3cb62d621ff5ea58fbf6e62a4",
+   "d1_digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+   "d1_session_cycles": 6853740,
+   "d1_rom_bytes": 46044,
+   "d1_delta_vs_v0_pp": -4.6044
+  },
+  "evidence_paths": [
+   "S2/C/runs/P2/console.log",
+   "S2/C/runs/P1/console.log",
+   "S2/C/runs/D1/console.log",
+   "S2/C/gates/P2/console.norm",
+   "S2/C/gates/D1/console.norm",
+   "S2/C/quantize-split.md",
+   "S2/C/ibus-fit.md",
+   "S2/C/l1-l2-feasibility.md"
+  ]
+ },
+ "checks": {
+  "F4_closure_before_ge_0.98": true,
+  "F4_closure_before_le_1.00": true,
+  "F4_closure_after_ge_0.98": true,
+  "F4_closure_after_le_1.00": true,
+  "F4_unattributed_le_0.5pct": true,
+  "F1_bit_exact_P1": true,
+  "F1_bit_exact_P2": true,
+  "F1_bit_exact_D1": true,
+  "probe_overlap_zero": true,
+  "pgrep_before_after_zero": true,
+  "readmem_missing_zero": true
+ }
+}

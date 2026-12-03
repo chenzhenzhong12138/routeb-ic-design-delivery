@@ -1,0 +1,8 @@
+# Variant source vs V0 (line multiset difference, tester)
+V4  +48 lines  all "__asm__ __volatile__(\"nop\");"   -2 blank lines
+V15 +256 lines all "__asm__ __volatile__(\"nop\");"   -0
+V6  +2 lines   "__attribute__((aligned(64)))"           -2 blank lines
+V7  +1 line    "__attribute__((aligned(32)))"           -2 blank lines
+V1  +0 lines                                            -2 blank lines (NOOP, ROM identical)
+V16 +0 / -0 (byte-identical source; only -falign-functions=64 differs)
+# no arithmetic / constant / loop-bound changes in any sampled diff

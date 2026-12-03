@@ -1,0 +1,64 @@
+{
+ "schema_version": 1,
+ "task_id": "S7A-12q",
+ "run_id": "20261124T095634Z-t11-s7-artifact12",
+ "X0": 7184546,
+ "X0_note": "X0=7,184,546 沿用 S4 冻结值，仅用于 p_pp 旁注；禁止与旧 4.5235/9.1012 等累计 pp 相加，禁止替代 r(q) 作判据",
+ "formula": "r(q) = 100 * (S(A0,q) - S(M0,q)) / S(A0,q)   每题用该题自己的 V5 周期作分母",
+ "session_definition": "run.json 的 cpu.cycles（= console 里 STUDENT_NATIVE_CPU status=... cycles= 的绝对累计），不是 digest、不是 wall_s",
+ "ttft_definition": "run.json 的 ttft = step0 的 elapsed_cycles",
+ "decode_definition": "run.json 的 decode = 相邻 step elapsed_cycles 差的算术平均",
+ "aggregate_definition": "12 题等权平均 + 中位数 + 最差题 + 逐题回退清单（不剔除任何题、不按 token 加权）",
+ "mean_r": 10.5537,
+ "median_r": 10.7142,
+ "min_r": 9.0134,
+ "min_q": "q08",
+ "regressions": [],
+ "j1": "PASS",
+ "j2": "PASS",
+ "j3": "PASS",
+ "j4": "PASS",
+ "j5": "PASS",
+ "j_detail": {
+  "j1": "12/12 题 digest/步数/hidden/logits/token/CPU_COMPLETE 逐位一致",
+  "j2": "mean_r=10.55%",
+  "j3": "无题 >+5%",
+  "j4": "无题 >+5%",
+  "j5": "无题 >+5%"
+ },
+ "verdict": "满足（建议 M0 作下一交付候选）",
+ "attribution": "本轮比较的是两件固定可执行件的整体运行表现；不分离算法改动与代码布局贡献，不得把整体变化归因于某一项算法",
+ "reuse": [
+  {
+   "q": "q02",
+   "member": "A0",
+   "source_dir": "/mnt/d/RouteB-work/T11-S7-followup-20261124T071008Z-t11-s7-followup/runs/A0-q02",
+   "reuse_ok": "true"
+  },
+  {
+   "q": "q02",
+   "member": "M0",
+   "source_dir": "/mnt/d/RouteB-work/T11-S7-followup-20261124T071008Z-t11-s7-followup/runs/M0-q02",
+   "reuse_ok": "true"
+  },
+  {
+   "q": "q06",
+   "member": "A0",
+   "source_dir": "/mnt/d/RouteB-work/T11-S7-followup-20261124T071008Z-t11-s7-followup/runs/B/A0-q06-bare",
+   "reuse_ok": "true"
+  },
+  {
+   "q": "q06",
+   "member": "M0",
+   "source_dir": "/mnt/d/RouteB-work/T11-S7-followup-20261124T071008Z-t11-s7-followup/runs/B/M0-q06-bare",
+   "reuse_ok": "true"
+  }
+ ],
+ "counts": {
+  "questions_with_data": 12,
+  "expected": 12,
+  "runs_fresh": 20,
+  "runs_reuse": 4,
+  "voided": 0
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "tag": "cand_q06",
+ "exit": 0,
+ "tokens": [
+  67,
+  69,
+  84,
+  97,
+  90,
+  56,
+  71,
+  51,
+  82,
+  8,
+  4
+ ],
+ "steps": 11,
+ "instrs": 1687652,
+ "cycles": 16692853,
+ "ipc": 0.101,
+ "host_seconds": 119.18,
+ "tokenlines_sha256": "e9f4b10415585928cf1ebd8ce7f331edcdff1a4c6b0aa2e3199331ebd44f9055",
+ "status_line": "STUDENT_NATIVE_GPU status=0 count=11"
+}

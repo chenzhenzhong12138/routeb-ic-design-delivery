@@ -1,0 +1,33 @@
+S11_HOSTDIFF_BOUNDARY_BEGIN n=26
+BC i=00 product=0 g=0 u=0 orig=0 new=0 ref=0 exp=0 rc=0/0 OK zero
+BC i=01 product=32767 g=1 u=32767 orig=0 new=0 ref=0 exp=0 rc=0/0 OK just below 0.5 lsb
+BC i=02 product=32768 g=-1 u=-32768 orig=0 new=0 ref=0 exp=0 rc=0/0 OK exactly half q=0 even
+BC i=03 product=32769 g=3 u=10923 orig=1 new=1 ref=1 exp=1 rc=0/0 OK just above half
+BC i=04 product=65535 g=3 u=21845 orig=1 new=1 ref=1 exp=1 rc=0/0 OK just below 1.0
+BC i=05 product=65536 g=-2 u=-32768 orig=1 new=1 ref=1 exp=1 rc=0/0 OK exactly 1.0
+BC i=06 product=65538 g=3 u=21846 orig=1 new=1 ref=1 exp=1 rc=0/0 OK just above 1.0 (6*10923)
+BC i=07 product=98303 g=197 u=499 orig=1 new=1 ref=1 exp=1 rc=0/0 OK just below 1.5
+BC i=08 product=98304 g=-3 u=-32768 orig=2 new=2 ref=2 exp=2 rc=0/0 OK exactly 1.5 ties to even 2
+BC i=09 product=98305 g=5 u=19661 orig=2 new=2 ref=2 exp=2 rc=0/0 OK just above 1.5
+BC i=10 product=8323072 g=-254 u=-32768 orig=127 new=127 ref=127 exp=127 rc=0/0 OK 127.0 exact
+BC i=11 product=8355840 g=-255 u=-32768 orig=127 new=127 ref=127 exp=127 rc=0/0 OK 127.5 ties 128 sat 127
+BC i=12 product=8388096 g=256 u=32766 orig=127 new=127 ref=127 exp=127 rc=0/0 OK just below 128 (512*16383)
+BC i=13 product=8388608 g=-256 u=-32768 orig=127 new=127 ref=127 exp=127 rc=0/0 OK 128.0 sat 127
+BC i=14 product=-32768 g=1 u=-32768 orig=0 new=0 ref=0 exp=0 rc=0/0 OK neg half even 0
+BC i=15 product=-32769 g=3 u=-10923 orig=-1 new=-1 ref=-1 exp=-1 rc=0/0 OK neg just above half
+BC i=16 product=-65535 g=3 u=-21845 orig=-1 new=-1 ref=-1 exp=-1 rc=0/0 OK neg just below 1
+BC i=17 product=-65536 g=2 u=-32768 orig=-1 new=-1 ref=-1 exp=-1 rc=0/0 OK neg exactly 1
+BC i=18 product=-65538 g=3 u=-21846 orig=-1 new=-1 ref=-1 exp=-1 rc=0/0 OK neg just above 1
+BC i=19 product=-98304 g=3 u=-32768 orig=-2 new=-2 ref=-2 exp=-2 rc=0/0 OK neg 1.5 ties -2
+BC i=20 product=-8323072 g=254 u=-32768 orig=-127 new=-127 ref=-127 exp=-127 rc=0/0 OK neg 127 exact
+BC i=21 product=-8355840 g=255 u=-32768 orig=-128 new=-128 ref=-128 exp=-128 rc=0/0 OK neg 127.5 sat INT8_MIN
+BC i=22 product=-8388608 g=256 u=-32768 orig=-128 new=-128 ref=-128 exp=-128 rc=0/0 OK neg 128 sat INT8_MIN
+BC i=23 product=1073676289 g=32767 u=32767 orig=127 new=127 ref=127 exp=127 rc=0/0 OK 32767*32767
+BC i=24 product=-1073709056 g=32767 u=-32768 orig=-128 new=-128 ref=-128 exp=-128 rc=0/0 OK (-32768)*32767
+BC i=25 product=1073741824 g=-32768 u=-32768 orig=127 new=127 ref=127 exp=127 rc=0/0 OK (-32768)*(-32768)=2^30
+S11_HOSTDIFF_BOUNDARY_END fail=0
+S11_HOSTDIFF_TOTAL groups=134283264 mismatches=0
+S11_HOSTDIFF_RC orig_minus3=0 new_minus3=0
+S11_HOSTDIFF_DIST neg=51799867 sat127=34147406 satm128=34107988
+S11_HOSTDIFF_LUT_RANGE min=0 max=32767
+S11_HOSTDIFF_VERDICT PASS

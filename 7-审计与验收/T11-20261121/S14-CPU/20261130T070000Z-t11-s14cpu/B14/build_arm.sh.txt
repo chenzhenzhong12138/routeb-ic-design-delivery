@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+set -uo pipefail
+SRC="$1"; ARM="$2"
+C=/mnt/d/RouteB-work/T11-S14-CPU-20261130T070000Z/c2
+ROOT=$C/build/M0
+cd "$ROOT/software/bios" || exit 1
+export COURSE_ROOT="$ROOT/course"
+cp -f "$SRC" "$ROOT/course/software/student_mini_native_nano.c" || exit 1
+if [ -f student_mini_native_nano.o ]; then mv -f student_mini_native_nano.o "$C/keep/nano-$ARM.o"; fi
+make > "$C/logs/make-$ARM.log" 2>&1
+rc=$?
+echo "make rc=$rc arm=$ARM"
+grep -Ei 'error|warning: ' "$C/logs/make-$ARM.log" | head -8
+if [ $rc -ne 0 ]; then exit $rc; fi
+mkdir -p "$C/arms/$ARM"
+cp -f bios.elf bios.bin "$C/arms/$ARM/" || exit 1
+riscv64-unknown-elf-size -A bios.elf | grep -E '^\.text|^\.rodata|^\.data|^\.bss'
+sha256sum bios.elf bios.bin
+stat -c '%n %s' bios.elf bios.bin

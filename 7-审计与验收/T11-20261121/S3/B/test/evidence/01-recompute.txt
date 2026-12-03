@@ -1,0 +1,56 @@
+S3-B tester · 原始 console 重算（我自己算的，未采用任何汇总列）
+生成时间 2026-11-22 (tester run)  源 = S3/B/runs/<bid>/console.log
+
+ctx      C.session  A.session   pp(C)     pp(A)     Δ_gain   r_op3      op3(C)   op3(A)   Δinstr    Δibus     Δdbus     Δop3      Δsession
+matmul     7260890   6926184    1.0626   -3.5961   4.6587   26.7213%  1251789   917295  -139571   -207168    -83816   -334494   -334706
+norm       7258594   6923929    1.0307   -3.6275   4.6581   26.7239%  1251775   917252  -139571   -207168    -83816   -334523   -334665
+rope       7199064   6864470    0.2021   -4.4551   4.6571   26.7206%  1251763   917284  -139571   -207168    -83816   -334479   -334594
+
+median Δ_gain = 4.6581 pp      (exact 4.65812314375884)
+spread        = 0.0016 pp   (max 4.6587 - min 4.6571)
+σ_th          = max(0.0066, spread) = 0.0066 pp   可测判据 Δ≥2σ_th=0.0132 -> 可测
+known_offset 保守 = 58 words/call × 26 calls × 3 cyc = 4524 cycles = 0.0630 pp
+known_offset 严格 = 34 words/call × 26 calls × 3 cyc = 2652 cycles = 0.0369 pp  (adjusted_strict = 4.6212)
+adjusted = 4.6581 - 0.0630 = 4.5952  (用更保守的 0.0630)
+累计受控 = 4.5235 + 4.5952 = 9.1187 pp
+r_op3 median = 0.267213 = 26.7213%  spread = 0.003259 pp
+模型 4.5235 + 16.1460·r = 8.8379 pp
+实测 pp/单位r = 17.4323（模型 16.1460，实测比模型高 7.9664%）
+机制上限 = 4.5235 + 16.1460×0.377 = 10.6105 pp   (16.1460×0.377=6.0870)
+兑现率 = Δ/ceiling = 0.7653 ; r/r_max = 0.7088
+
+绝对口径（不得与上面混用）：
+  裸 V5 6,661,785 vs X0 7,184,546 : -7.2762%
+  裸 V5 6,661,785 vs 父版 combo 6,765,949 : -1.5395%
+  归档 combo 6,765,949 vs X0 : -5.8264%
+  padded A 6,923,929 vs X0 (results.json cumulative_absolute_pp) : -3.6275%
+  受控累计 9.1187 - 裸绝对 7.2762 = 1.8425  <- 布局抽签占用
+
+10 格回退（5 步 × 2 指标 × 3 上下文 = 30 格，逐格 (A−C)/C）
+matmul  step0 interval  3948902/ 3716603   -5.8826%   cum  3948902/ 3716603   -5.8826%
+matmul  step1 interval   790668/  764709   -3.2832%   cum  4739570/ 4481312   -5.4490%
+matmul  step2 interval   816856/  791754   -3.0730%   cum  5556426/ 5273066   -5.0997%
+matmul  step3 interval   841307/  815197   -3.1035%   cum  6397733/ 6088263   -4.8372%
+matmul  step4 interval   862930/  837694   -2.9245%   cum  7260663/ 6925957   -4.6099%
+norm    step0 interval  3947412/ 3715052   -5.8864%   cum  3947412/ 3715052   -5.8864%
+norm    step1 interval   790509/  764610   -3.2762%   cum  4737921/ 4479662   -5.4509%
+norm    step2 interval   816633/  791560   -3.0703%   cum  5554554/ 5271222   -5.1009%
+norm    step3 interval   841110/  814934   -3.1121%   cum  6395664/ 6086156   -4.8393%
+norm    step4 interval   862703/  837546   -2.9161%   cum  7258367/ 6923702   -4.6107%
+rope    step0 interval  3911216/ 3678993   -5.9374%   cum  3911216/ 3678993   -5.9374%
+rope    step1 interval   784715/  758738   -3.3104%   cum  4695931/ 4437731   -5.4984%
+rope    step2 interval   810779/  785706   -3.0925%   cum  5506710/ 5223437   -5.1441%
+rope    step3 interval   835288/  809108   -3.1342%   cum  6341998/ 6032545   -4.8794%
+rope    step4 interval   856839/  831698   -2.9342%   cum  7198837/ 6864243   -4.6479%
+最大格 (A−C)/C = -2.9161%  @ norm/step4/interval  -> 阈值 +5.0% 未超
+
+三指标（session 为主指标）
+matmul  TTFT 3948902 -> 3716603 (-5.8826%)  decode 827940.25 -> 802338.50 (-3.0922%)  session 7260890 -> 6926184 (-4.6097%)
+norm    TTFT 3947412 -> 3715052 (-5.8864%)  decode 827738.75 -> 802162.50 (-3.0899%)  session 7258594 -> 6923929 (-4.6106%)
+rope    TTFT 3911216 -> 3678993 (-5.9374%)  decode 821905.25 -> 796312.50 (-3.1138%)  session 7199064 -> 6864470 (-4.6477%)
+
+
+pairs.csv 逐字段交叉核对（正确列索引：instructions/ibus/dbus/session/op1-3/pp_vs_V0 + rom_bytes/bit_exact/pin_common/status + 派生列 delta_gain_pp/r_op3/known_offset_cycles）
+不一致 0 处
+regression.csv 交叉核对（30 行）：不一致 0 处
+metrics.csv 交叉核对（6 行）：不一致 0 处

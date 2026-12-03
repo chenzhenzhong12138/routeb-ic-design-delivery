@@ -1,0 +1,16 @@
+{
+ "tag": "cand_q02/rep2",
+ "exit": 0,
+ "tokens": [
+  23,
+  52,
+  109,
+  4
+ ],
+ "steps": 4,
+ "instrs": 507538,
+ "cycles": 4983099,
+ "ipc": 0.102,
+ "status_line": "STUDENT_NATIVE_GPU status=0 count=4",
+ "host_seconds": 37.81
+}

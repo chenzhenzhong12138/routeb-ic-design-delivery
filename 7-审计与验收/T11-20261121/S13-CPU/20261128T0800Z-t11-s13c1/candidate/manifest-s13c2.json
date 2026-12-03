@@ -1,0 +1,45 @@
+{
+ "task_id": "s13c2",
+ "package": "S13-CPU-P2",
+ "round": 0,
+ "candidate_unchanged": true,
+ "candidate_source": {
+  "path": "src/candidate/student_mini_native_nano.c",
+  "sha256": "8054299774836b01e247a03e80a81ce82c21436d35414147cfc6890444ad1d7a"
+ },
+ "candidate_bios": {
+  "elf": {
+   "path": "pkg/bin/CAND/bios.elf",
+   "sha256": "ebc7c05fd86595e70ccfe4ce1a8335ee5999294606df3695a00c29165442a472",
+   "bytes": 382784
+  },
+  "bin": {
+   "path": "pkg/bin/CAND/bios.bin",
+   "sha256": "c47a4cf5d36f5c1f17d4ea4f0718f7d5ff390ec572d93ec14b9c430dfd3352a0",
+   "bytes": 47004
+  }
+ },
+ "frozen_expectation": {
+  "source_sha256": "8054299774836b01e247a03e80a81ce82c21436d35414147cfc6890444ad1d7a",
+  "bios_elf_sha256": "ebc7c05fd86595e70ccfe4ce1a8335ee5999294606df3695a00c29165442a472",
+  "bios_bin_sha256": "c47a4cf5d36f5c1f17d4ea4f0718f7d5ff390ec572d93ec14b9c430dfd3352a0"
+ },
+ "arms": {
+  "A1": "M1",
+  "A2": "M1+M2",
+  "A3": "M1+M2+M3",
+  "AL": "M0-src + -falign-functions=8"
+ },
+ "build_workspace": "D:/RouteB-work/T11-S13-CPU-20261128T0800Z/ablation",
+ "runs": "四臂 x q02/q06 + CAND 12 题 + M0 12 题，全部 digest 命中锚点",
+ "simulator": {
+  "path": "bin/Vsim",
+  "sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf"
+ },
+ "run_script": {
+  "path": "tools/run_s13.sh",
+  "sha256": "9ca134e2d9d9e979759f7a3c4740c511f63ef4401ee8ae9026ca3c22e36cc43d"
+ },
+ "residual_vsim": 0,
+ "written_at": "2026-11-28T09:25+08:00"
+}

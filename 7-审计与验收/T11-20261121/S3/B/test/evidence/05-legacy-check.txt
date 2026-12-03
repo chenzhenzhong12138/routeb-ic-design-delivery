@@ -1,0 +1,41 @@
+S3-B tester · S3-A 遗留声明与控制组身份的独立复核
+（A 包没有 tester，本轮由我核；只读归档与 S2 的冻结 CSV，不重跑）
+
+## 1. 控制组身份（combo）
+来源: 8-本轮实验\nano-fixedrom-final-stride_rne15-1794285560216420872\console-000.log（归档原始 console，我直接读）
+  STUDENT_NATIVE_CPU status=0 count=5 cycles=0:6765949 instructions=0:3760500 ibus_bytes=0:2377696 dbus_bytes=0:973514 dma_bytes=0:0
+  STUDENT_NATIVE_OPERATOR op=1 cycles=0:199470 ; op=2 cycles=0:157297 ; op=3 cycles=0:1160018
+  STUDENT_NATIVE_CPU_COMPLETE count=5 p1=1 p2=4 p3=26
+-> session 6,765,949 ✓  instructions 3,760,500 ✓  op3 1,160,018 ✓  p3=26 ✓（与 A/r1/control.json 每个数逐位相同）
+-> bios.bin 45,996 B：本 tester 在 work_root 的裸建 C0 上读到 45,996 B 且 sha 前 16 位 = 026855f44d763dc6
+   = A/r1/control.json 的 bios_sha256，一致 ✓
+!! ISSUE-3: 任务书要求「与 S2/B/pairs.csv 的 combo 行比对」——S2/B/pairs.csv **没有 op3 列**，也没有 session=6,765,949 的行。
+   profile §5 说「W1K 是 S2 的 combo 控制组 build（pairs.csv 可查）」，但 W1K 行是 rom=46,252、session=7,063,696、instr=3,763,316
+   （padded 重建，不是 6,765,949 的归档 combo 身份）。combo 身份只能从归档 console 核，不能从 S2 pairs 核。
+
+## 2. S2 的 4.5235 能否从冻结 CSV 复算（能）
+S2/B/pairs.csv 三对的 pp_delta_in_pair：
+  G1-W1K: 2.8405 - (-1.6821) = 4.5226
+  G2-W2K: 2.8153 - (-1.7089) = 4.5242
+  G3-W3K: 1.9970 - (-2.5265) = 4.5235
+  中位数 = 4.5235 pp  ✓（与本包 4.5235 一致；三个上下文 spread 0.0016 pp，同一量级的配对精度）
+
+## 3. V5 源码身份
+build/A0 与 build/V5 的 course/software/student_mini_native_nano.c
+  = 11,721 B  sha256 1f8ade4eadbb6009c466a695760062801c0de76627d696b760fcc12423883512
+  = B/candidate/manifest.json 与 A/r1/candidate/manifest.json 的 source_sha256（…3512）✓
+控制组源 = 11,195 B sha256 b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b
+  = manifest 的 control_source_sha256 ✓ 且 = 归档父版源（3 中第 11 条受保护路径）✓
+6 个配对 build 的源各自不同（A 侧 3 个 sha 互不相同、C 侧 3 个互不相同）→ 确认是 6 个独立 build，不是复制同一个
+
+## 4. A/r1/instr-budget.md 的三段指令数（3,503 / 13,764 / 6,030）
+本轮不能从探针 console 复算：A/r1 目录里没有 C3P/V5P 的原始 console（只有 quick.csv 汇总与 instr-budget.md）。
+唯一可交叉的是机制表 C3P 列的 26 次合计 91,078 / 357,886 / 156,787 → ÷26 = 3,503.0 / 13,764.8 / 6,030.3，
+与 instr-budget 的 3,503 / 13,764 / 6,030 自洽（同一份数据的两种排列），但**不是独立来源**。
+判定: 该三项只能标「实现者自报 + 内部自洽」，不能标「tester 复算」。不影响 F1–F5（探针数不进任何交付数）。
+
+## 5. F1_12Q / F4 mini-board 的 NOT_APPLICABLE 复核（我自己看目录）
+8-本轮实验\CPU-Nano固定ROM-组合冻结12题-1794286018612642703\00..11：
+  每个目录只有 case-status.json / console.log / image-manifest.json / rom-policy.json / rtl-reuse.json / runner.log
+  递归找 *.init / sim_mem* ：n_init = 0 → 12 题**没有镜像字节**，造不出等大配对 build
+  同 profile §6.1 的裁定理由 ✓ → F1_12Q = NOT_APPLICABLE 成立（不是降阈值）

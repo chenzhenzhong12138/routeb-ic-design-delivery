@@ -1,0 +1,254 @@
+{
+ "schema_version": 1,
+ "root": "evidence_root",
+ "generated_at": "2026-11-27T16:51:25+08:00",
+ "round": 1,
+ "count": 49,
+ "files": [
+  {
+   "path": "A/cand-q02-vs-q06.diff",
+   "root": "evidence",
+   "sha256": "105daa33ff253437da4cb633bdc6a415ef71db61635ada3de9b973ff4210f2f7"
+  },
+  {
+   "path": "A/candidate/build-q02.log",
+   "root": "evidence",
+   "sha256": "f3f819243970d26a7d97f28d2055c1777e3fcbe0af965ae2c7b6834a61d0f361"
+  },
+  {
+   "path": "A/candidate/build-q06.log",
+   "root": "evidence",
+   "sha256": "4f3e734a81640d682c992a285afe0654bad5e76a90992d9cf3d8930278512f3a"
+  },
+  {
+   "path": "A/candidate/notes.md",
+   "root": "evidence",
+   "sha256": "a78498ad6e7ed49c64d18727edcc3db4bedc48488eb7172b8744c0d40de4776c"
+  },
+  {
+   "path": "A/candidate/src/cand_q02_s12.cu",
+   "root": "evidence",
+   "sha256": "2ee4f6dba4408efdedcc1ec825e1cb9b501c4e00b99bf21184e0300c6b56a102"
+  },
+  {
+   "path": "A/candidate/src/cand_q06_s12.cu",
+   "root": "evidence",
+   "sha256": "64b3877edfea25330a88de7265d07ec3a8e9c8efdd35e1fbd98d9d4ef1e2c992"
+  },
+  {
+   "path": "A/disasm-attn_O2.s",
+   "root": "evidence",
+   "sha256": "fd9e511a3b350049811d4d18bf668746ec64370f1b603ad03d580ebbe29046f1"
+  },
+  {
+   "path": "A/disasm-decode.md",
+   "root": "evidence",
+   "sha256": "525d2db454cc3ea85cb8f47c4d2dd9c71b9bb9e8e1d1bd04ae3dc44aaad29fa3"
+  },
+  {
+   "path": "A/disasm-tu.cpp",
+   "root": "evidence",
+   "sha256": "b9ac3b10a251a8060e3d0115ce9629b3e406cd9e0469710d5e63848157034fb6"
+  },
+  {
+   "path": "A/disasm-tu_O2.s",
+   "root": "evidence",
+   "sha256": "61126a3f6789bd30013610cc3811bbb776f0d5c9d508d5ae245c695834f55a14"
+  },
+  {
+   "path": "A/equivalence.md",
+   "root": "evidence",
+   "sha256": "67976b036e9156e076605e8c1ff9e94e8f52b2a0e43f9e5cf11814df1c5cc5ee"
+  },
+  {
+   "path": "A/final-ps.txt",
+   "root": "evidence",
+   "sha256": "b68a5131baf4bf1354729351007bb96a5fa07910a15a5f7fcec71be1d101ceb0"
+  },
+  {
+   "path": "A/gate-A.md",
+   "root": "evidence",
+   "sha256": "b5cc1a84e4c0fcdb69f32787e9ca7120291fd3af879ac9eb357664fe1e4a392d"
+  },
+  {
+   "path": "A/identity-raw.txt",
+   "root": "evidence",
+   "sha256": "5f125595301948c2e450f287b23a3dc8b9c4a06763fedacfe009e5ba115da940"
+  },
+  {
+   "path": "A/identity.md",
+   "root": "evidence",
+   "sha256": "1e015fbb8cfc75b06279b0706e07772fb345c1fbea82b5f45137ca7173a5dacb"
+  },
+  {
+   "path": "A/locate.md",
+   "root": "evidence",
+   "sha256": "f7af038253e2518df3bf374052ad64b10255f25175c7aa8ce00d850cad8c564e"
+  },
+  {
+   "path": "A/micro/build.log",
+   "root": "evidence",
+   "sha256": "def19ef0c1d649b8ce3f782030091db7238f954dafb780f5b4ac0d68542d716b"
+  },
+  {
+   "path": "A/micro/build.txt",
+   "root": "evidence",
+   "sha256": "e0f64765f580b4217b8440e8872094fefc725b768e08f8e54f9f8185dcf26b4e"
+  },
+  {
+   "path": "A/micro/launch.txt",
+   "root": "evidence",
+   "sha256": "8c7c3c5c97527f198f8a8cbd3f696dbdc2287a91a7b15076e28499a6cc8914fd"
+  },
+  {
+   "path": "A/micro/maps-window.txt",
+   "root": "evidence",
+   "sha256": "9bfd987153cb1835d511eb12175ce9109e7aa2da9cc768d2e66a2236c6af2c02"
+  },
+  {
+   "path": "A/micro/micro_s12a.cu",
+   "root": "evidence",
+   "sha256": "25b32dcf6b5e5e162fe1da777cbc8b17fa147fe3548128bcceec3aeb1c581020"
+  },
+  {
+   "path": "A/micro/perturb.txt",
+   "root": "evidence",
+   "sha256": "eac121652fbb3cc95c44c788af7ac18f53db552397009df814aa0389e13c968f"
+  },
+  {
+   "path": "A/micro/run.log",
+   "root": "evidence",
+   "sha256": "8efa5f2aec7486ce0a0d07cc67e58f6528688d97afce7304345955a3e4df4753"
+  },
+  {
+   "path": "A/micro/runs.csv",
+   "root": "evidence",
+   "sha256": "3e448b22ba315383b881da58561dac8a7e294637c61754b5790d849bf82e855d"
+  },
+  {
+   "path": "A/micro/stats.csv",
+   "root": "evidence",
+   "sha256": "9a3b3e3c0bdea0caff9cf7b13142fe8072317ae53bc6fda5bfbd391c7f50394b"
+  },
+  {
+   "path": "A/micro/superseded/runs-prefreeze.csv",
+   "root": "evidence",
+   "sha256": "b848d52c95cacef1dc156a6316b11b4caf49f67ecf8d4a8f1fe5c256d884668a"
+  },
+  {
+   "path": "A/micro/verdict-A.md",
+   "root": "evidence",
+   "sha256": "6a6f33aaca1050ddde064a5e61f7e9026b57ff14549dd601527dbccb132f96f0"
+  },
+  {
+   "path": "A/onecut-q06.diff",
+   "root": "evidence",
+   "sha256": "1a2116f81dc971b9f59621290065f8cc9ce07bbf3fd3c3a95e7d2765029b65db"
+  },
+  {
+   "path": "A/onecut.diff",
+   "root": "evidence",
+   "sha256": "03984f9c5da640c4a5c91947082dc947aec83b134db57f0b7e4ab6ea9767d6d7"
+  },
+  {
+   "path": "A/probe/launch-q02.txt",
+   "root": "evidence",
+   "sha256": "54d72aafe1807688a7f26750feb9965791d9978f29f1aa188b181a433c895602"
+  },
+  {
+   "path": "A/probe/launch-q06.txt",
+   "root": "evidence",
+   "sha256": "ec98da070fa75400de2a6885e16b0a492fe210e480e4e11a61c9d22295bd7bf6"
+  },
+  {
+   "path": "A/probe/maps-window-q02.txt",
+   "root": "evidence",
+   "sha256": "c475b44b9e035cfd79b311fc331be339ebc938fa5390dce69a2909b141b447a9"
+  },
+  {
+   "path": "A/probe/maps-window-q06.txt",
+   "root": "evidence",
+   "sha256": "7be8ccde655b34eb9cc74998c8964e3d7d91638bdacd60b57eb5eaa63b8c1580"
+  },
+  {
+   "path": "A/probe/probe_s12a_q02.cu",
+   "root": "evidence",
+   "sha256": "e3c0dbd7333154a7ceb6d7eb9df0dd278c9bc75d1527a5e8fa3eeb0aa3406530"
+  },
+  {
+   "path": "A/probe/probe_s12a_q06.cu",
+   "root": "evidence",
+   "sha256": "cba38d0c4b6aaec33a76fbe58170d0e356bdcc4ee05258eae8acda7ec3379e9c"
+  },
+  {
+   "path": "A/probe/probelines-q02.txt",
+   "root": "evidence",
+   "sha256": "dd679e578497444cfc965ed8663c38321241caea2cc242bb524cac051f207f99"
+  },
+  {
+   "path": "A/probe/probelines-q06.txt",
+   "root": "evidence",
+   "sha256": "51a59ea30f929eadffbe04a48eeb577ad59b31bdf9a33c9bc4a2218125bc8a51"
+  },
+  {
+   "path": "A/probe/result.json",
+   "root": "evidence",
+   "sha256": "9149c9afff2a6b39e346b79c6190c7757ce6360e117d365cbcb86d0a83d7790b"
+  },
+  {
+   "path": "A/probe/run-q02.log",
+   "root": "evidence",
+   "sha256": "582d6e37a5981ae5534d35461537c191bd820dc590cfea0f2430436f4661e69d"
+  },
+  {
+   "path": "A/probe/run-q06.log",
+   "root": "evidence",
+   "sha256": "b993e979cad4cff9e49fd8e255d163eb9476c69d0ffa848bfbfb37566735730c"
+  },
+  {
+   "path": "A/scripts/s12a_build.sh",
+   "root": "evidence",
+   "sha256": "a9b8559e32ae1a8b4cf2c2822663b69ed014ece7ef012a8fee00ca423355a45a"
+  },
+  {
+   "path": "A/scripts/s12a_build_cand.sh",
+   "root": "evidence",
+   "sha256": "224cd0f2fdfb93771d68dd3a1b8d3d80dcef76a07aac08ecac59b4ce96eb9e53"
+  },
+  {
+   "path": "A/scripts/s12a_disasm.sh",
+   "root": "evidence",
+   "sha256": "a65ac9bcfa6e66463688fb785ef2e07b74f5c17d01ea069a1c30bc50088ea484"
+  },
+  {
+   "path": "A/scripts/s12a_finalize.sh",
+   "root": "evidence",
+   "sha256": "07a62cb01f20ca24f4d4197baf9c18eae77896fada53de3eefcb535ef9a24636"
+  },
+  {
+   "path": "A/scripts/s12a_freeze_files.sh",
+   "root": "evidence",
+   "sha256": "471b142d4f1645385f3f0e25057b55fc7e4fc1618eef968562fed18235bfa22d"
+  },
+  {
+   "path": "A/scripts/s12a_identity.sh",
+   "root": "evidence",
+   "sha256": "41c86ef996088e75019d6cba0b4ec20489d0c8e3a34fa95e8dd5077550e60194"
+  },
+  {
+   "path": "A/scripts/s12a_run.sh",
+   "root": "evidence",
+   "sha256": "3e0c58cf7966757bbeed784a1c0272c3dc378d6324d2aba0b0ed662a230b547c"
+  },
+  {
+   "path": "A/scripts/s12a_stage1.sh",
+   "root": "evidence",
+   "sha256": "c5d812c634973c6f086f208c4b298f89fce98df4414289995466a45929e7e5fa"
+  },
+  {
+   "path": "A/scripts/s12a_stage2.sh",
+   "root": "evidence",
+   "sha256": "f4a877c2b0193e96a886fc0443f18a3d5f486614cc6861ebd116ad5b0e91a6e0"
+  }
+ ]
+}

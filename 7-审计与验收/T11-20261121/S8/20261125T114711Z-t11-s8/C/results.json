@@ -1,0 +1,110 @@
+{
+ "schema_version": 1,
+ "task_id": "S8-C",
+ "role": "implementer",
+ "round": 0,
+ "status": "BLOCKED",
+ "blocked_code": "BLOCKED(env)",
+ "blocked_reason": "GPU toolchain missing: 9-GPU复现/tools/ 只剩 verilator; chipstar/bin/cucc, chipstar/lib/libCHIP.so, pocl/lib/libpocl.so.2.14.0, llvm-vortex/bin/clang-20 all absent, so neither build (C3) nor run (C4) can start",
+ "environment": {
+  "wsl": "Ubuntu 24.04.5 LTS / Linux 6.18.58.1-microsoft-standard-WSL2 x86_64",
+  "rtlsim": {
+   "libvortex_rtlsim_sha256": "83114d4ca894d95510bda45b1da3d872923f0fde534cc3f6c5eadf0b293a11cf",
+   "libvortex_rtlsim_bytes": 107528,
+   "librtlsim_sha256": "81028debeff2b9cd2ec1158701f868c27b681cb682b65fc3e997fee38bdc0e8c",
+   "librtlsim_bytes": 2138824
+  },
+  "images": {
+   "q02": {
+    "bytes": 1066432,
+    "sha256": "916941cb2e26280e30be46a82e9769bdd68fa7a44d641171ee16af2da3b34fda",
+    "prompt_tokens": [
+     1,
+     2,
+     46,
+     3
+    ]
+   },
+   "q06": {
+    "bytes": 1066432,
+    "sha256": "94d7434739bf16bc8c4e488804e5a92cc6a90a1bbf3dfcb2f57e79c2a7976d96",
+    "prompt_tokens": [
+     1,
+     2,
+     18,
+     51,
+     51,
+     82,
+     63,
+     14,
+     80,
+     111,
+     3
+    ]
+   }
+  },
+  "missing": [
+   "/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/chipstar/bin/cucc",
+   "/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/pocl/lib/libpocl.so.2.14.0",
+   "/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/bin/clang-20",
+   "/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/riscv32-gnu-toolchain",
+   "/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/chipstar/lib (libCHIP.so, 见 ldd)"
+  ],
+  "ps_before": "empty (no rtlsim/vortex/Vsim/native_nano)",
+  "ps_after": "empty"
+ },
+ "derivation": {
+  "rule": "per-question diff of T10 .cu is exactly 3 macros: COURSE_NANO_SEGMENT_USER_UTF8_SIZE, COURSE_NANO_SEGMENT_PROMPT_TOKENS_U32_SIZE, COURSE_NANO_PROMPT_TOKENS; values read verbatim from img/qNN/student_mini_native_image.h",
+  "macro_diff_vs_header": "ctrl_00.cu macro block vs img/q02 & img/q06 headers: exactly these 3 macros differ, all other COURSE_NANO_* defines identical",
+  "variants": [
+   {
+    "name": "ctrl_q02",
+    "src_sha256": "6bbf015f018d84669af54a9de9d118da8b99558d1737e83daca740979c062846",
+    "changed_lines": 6
+   },
+   {
+    "name": "port_q02",
+    "src_sha256": "f21112fdc2eb660ff0e7113fff4eef886ee3b41f592e9f43b3233ce4c35ad042",
+    "changed_lines": 6
+   },
+   {
+    "name": "ctrl_q06",
+    "src_sha256": "1b6d412e4042fdc0975c5f307c8467b5868091fd98e3757a6d2c7789a0ed015c",
+    "changed_lines": 6
+   },
+   {
+    "name": "port_q06",
+    "src_sha256": "14e294a490576c5b87fcbfd91c323741def86e9eaa86ba5a47db017049c87d2d",
+    "changed_lines": 6
+   }
+  ],
+  "values": {
+   "q02": {
+    "USER_UTF8_SIZE": "3u",
+    "PROMPT_TOKENS_U32_SIZE": "16u",
+    "PROMPT_TOKENS": "4u"
+   },
+   "q06": {
+    "USER_UTF8_SIZE": "24u",
+    "PROMPT_TOKENS_U32_SIZE": "44u",
+    "PROMPT_TOKENS": "11u"
+   }
+  },
+  "base_sha256": {
+   "ctrl_00_cu": "274c4742654139c4ff567dd1286cc9edae7f70948e9dd9659aeaa6fb9c6941be",
+   "port_00_cu": "648bde0329cc5df45123be129e9a166651d30727cb50948d8ee4cbd754968a91"
+  }
+ },
+ "build": {
+  "attempted": false,
+  "binaries": [],
+  "reason": "cucc absent"
+ },
+ "runs": {
+  "attempted": false,
+  "reason": "pocl/libpocl absent; existing T10 binaries also fail ldd (libCHIP.so not found)"
+ },
+ "pairs": [],
+ "verdict": "BLOCKED",
+ "boundary": "GPU 两题的设备端周期不能与 CPU 侧 2.2717% 相加或互换；本包不改变任何 CPU 结论与晋升状态（HOLD 不变）。"
+}

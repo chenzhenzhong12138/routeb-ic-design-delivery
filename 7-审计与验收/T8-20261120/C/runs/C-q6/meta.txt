@@ -1,0 +1,15 @@
+round=T8 question=06 (今天天气怎么样？)
+start_local=2026-11-20T21:22:52+08:00
+timeout_budget_s=1800.0
+cmd=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/8-本轮实验/Nano冻结问题GPU目标-20261108/06/kernel-source-and-binary/native_nano /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/8-本轮实验/Nano冻结问题GPU目标-20261108/06/image/image.bin
+bin_sha256=96f2052ff4996faa37bbfb567a9e45cf4667de2a7f66d5c2d721cda2f2760fa1
+img_sha256=94d7434739bf16bc8c4e488804e5a92cc6a90a1bbf3dfcb2f57e79c2a7976d96
+expected_tokens=67,69,84,97,90,56,71,51,82,8,4
+expected_steps=11
+vortex_driver=rtlsim
+ld_library_path=/home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/vortex/third_party/ramulator:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/chipstar/lib:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/pocl/lib:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/sw/runtime:/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib:/usr/lib/x86_64-linux-gnu
+ocl_icd_vendors=/home/czz/t7-q0/icd
+ocl_loader=/home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu/libOpenCL.so.1.0.0
+pocl_icd=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/pocl/lib/libpocl.so.2.14.0
+llvm_prefix=/home/czz/t7-q0/shim/llvm
+clang=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/bin/clang-20

@@ -1,0 +1,7 @@
+tag=ctrl_q06 q=06 bin=/mnt/d/RouteB-work/T11-S9-GPU-20261125T195013Z-t11-s9-gpu/gpu/bin/ctrl_q06
+img=/home/czz/t10/img/q06/image.bin
+start=2026-11-26T04:09:15+08:00
+=== ps-before:ctrl_q06 2026-11-26T04:09:15+08:00 ===
+end=2026-11-26T04:11:29+08:00
+rc=0
+=== ps-after:ctrl_q06 2026-11-26T04:11:29+08:00 ===

@@ -1,0 +1,11 @@
+# probe_perturb = (probe_session - uninstrumented_session)/uninstrumented_session
+# 两件都用**该二进制自己的整会话 PERF cycles**（同口径；表格 session 列按 profile §9 变更 3 另填最后一步 STEP_CYCLE，两者不得混用）
+
+q02: probe(attr3)=5335625  uninstrumented(port)=5096153  delta=239472  perturb=4.699074%  SC3 触发(>1.0%)
+    tokens probe=[23, 52, 109, 4]
+    tokens uninstr=[23, 52, 109, 4] same=True
+    与 tester 复算值比对：4.699074 / 4.341194（本文件同公式同代入）
+q06: probe(attr3)=18395821  uninstrumented(port)=17630449  delta=765372  perturb=4.341194%  SC3 触发(>1.0%)
+    tokens probe=[67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4]
+    tokens uninstr=[67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4] same=True
+    与 tester 复算值比对：4.699074 / 4.341194（本文件同公式同代入）

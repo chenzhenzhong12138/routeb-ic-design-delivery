@@ -1,0 +1,21 @@
+[
+ {
+  "q": "q06",
+  "member": "A2",
+  "prompt_tokens": 11,
+  "rom_bytes": 46884,
+  "crc32": "35ead7fd",
+  "imm_hits": 2,
+  "selfcheck_imm": true,
+  "selfcheck_crc": true,
+  "arch_equal": false,
+  "init_sha256": "7db6915534e56d77b25cc2df137df427e322fae433d175f348886db5f3707e13",
+  "base_imm": 9,
+  "imm_offsets": [
+   10672,
+   10740
+  ],
+  "session_addr": 10024,
+  "session_size": 1448
+ }
+]

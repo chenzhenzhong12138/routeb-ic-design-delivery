@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "manifest_rev": 2,
+  "manifest_rev_note": "rev2 只补登对照臂 SHA；候选本体字段（source_sha256 / image_sha256 / binary_sha256）与 rev1 逐字相同，未重编、未改源。",
+  "task_id": "s14c2",
+  "frozen_at": "2026-11-30T15:54:00+08:00",
+  "round": 1,
+  "workroot": "D:/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付",
+  "evidence_root": "7-审计与验收/T11-20261121/S14-CPU/20261130T070000Z-t11-s14cpu",
+  "candidate": {
+    "touched_files": [
+      "7-审计与验收/T11-20261121/S14-CPU/20261130T070000Z-t11-s14cpu/src/candidate14/student_mini_native_nano.c",
+      "D:/RouteB-work/T11-S14-CPU-20261130T070000Z/c2/build/M0/course/software/student_mini_native_nano.c"
+    ],
+    "source_sha256": {
+      "7-审计与验收/T11-20261121/S14-CPU/20261130T070000Z-t11-s14cpu/src/candidate14/student_mini_native_nano.c": "21697dbdba50cd0fcb0c69608d391c9d5c470b28c19a8aa0b7ca8f0ac54f9b65",
+      "S13 parent src/candidate/student_mini_native_nano.c": "8054299774836b01e247a03e80a81ce82c21436d35414147cfc6890444ad1d7a"
+    },
+    "image_sha256": "fc684ab95a19bb6da880885e97be89217aed800d39639d2b559f8f35d14b4c5c",
+    "binary_sha256": "65bed3ed8c93429e157a2b06e71d1971af85aef64f24a74832cceca9109b0632",
+    "image_bytes": 47028,
+    "binary_bytes": 382952,
+    "build_command": "C=/mnt/d/RouteB-work/T11-S14-CPU-20261130T070000Z/c2; ROOT=$C/build/M0; cd \"$ROOT/software/bios\"; export COURSE_ROOT=\"$ROOT/course\"; cp -f <src> \"$ROOT/course/software/student_mini_native_nano.c\"; [ -f student_mini_native_nano.o ] && mv -f student_mini_native_nano.o \"$C/keep/nano-<ARM>.o\"; make; cp -f bios.elf bios.bin \"$C/arms/<ARM>/\"",
+    "diff_lines": 10,
+    "text_bytes": 33472,
+    "rodata_bytes": 13024
+  },
+  "arms": {
+    "PARENT": {
+      "bios_elf_sha256": "ebc7c05fd86595e70ccfe4ce1a8335ee5999294606df3695a00c29165442a472",
+      "bios_bin_sha256": "c47a4cf5d36f5c1f17d4ea4f0718f7d5ff390ec572d93ec14b9c430dfd3352a0",
+      "text_bytes": 33448,
+      "note": "S13 冻结二进制，未重编；读数直接引用 Round 0"
+    },
+    "CAND": {
+      "bios_elf_sha256": "65bed3ed8c93429e157a2b06e71d1971af85aef64f24a74832cceca9109b0632",
+      "bios_bin_sha256": "fc684ab95a19bb6da880885e97be89217aed800d39639d2b559f8f35d14b4c5c",
+      "text_bytes": 33472,
+      "note": "H2 单独"
+    },
+    "PAD": {
+      "bios_elf_sha256": "0c8bd6932fd3493a1dc952113cac27608deb43e5c711b35032234b92268192b6",
+      "bios_bin_sha256": "0f4c6a981dbce4a4220d71f2d09fca3e06aa899d111ad6227cfe8d76940798b8",
+      "text_bytes": 33476,
+      "note": "父版源 + 6 条 NOP 的未执行块（N=3）；.text 比 CAND 大 4 B"
+    },
+    "pad_v1": {
+      "name": "pad_v1",
+      "member": "PAD",
+      "bios_elf_sha256": "2079c8384993379c19d5aa9cacad7736f7d554705b1b3eb857ed3dc3d6854a03",
+      "bios_bin_sha256": "55d74c4be86c1c7ed72f66a9e71b50d5b60790aecde9c28e6a4cfa105838191e",
+      "bios_elf_bytes": 382832,
+      "bios_bin_bytes": 47012,
+      "text_bytes": 33456,
+      "text_delta_vs_parent": 8,
+      "purpose": "落位噪声样本 v1：父版源 + 文件作用域 2 条 NOP（插在最后一个 #include 之后 ⇒ 全部函数后移 8 B），不改数值路径，digest = PARENT"
+    },
+    "pad_v2": {
+      "name": "pad_v2",
+      "member": "PAD",
+      "bios_elf_sha256": "a9d1166af99b5c34063152a41161ff2fcb92688d4941cd9d50eb372ef83a7b41",
+      "bios_bin_sha256": "1d0b58ee61d710ce84b30af10019cd06bc89352fba1770ed8d39b77039562739",
+      "bios_elf_bytes": 382856,
+      "bios_bin_bytes": 47036,
+      "text_bytes": 33480,
+      "text_delta_vs_parent": 32,
+      "purpose": "落位噪声样本 v2：父版源 + 8 条 NOP（插在 mini_native_generate 定义之前 ⇒ 只后移 generate 及其后函数），digest = PARENT"
+    },
+    "pad_v3": {
+      "name": "pad_v3",
+      "member": "PAD",
+      "bios_elf_sha256": "5605bb3eb6c707629cdc50052ad626ae2b1fdf5320aafcb997949cd89f86c1f3",
+      "bios_bin_sha256": "f83090356466128b51193bde3a5d0fdbfc7af7550d03f3afde54a68704b42600",
+      "bios_elf_bytes": 382924,
+      "bios_bin_bytes": 47100,
+      "text_bytes": 33544,
+      "text_delta_vs_parent": 96,
+      "purpose": "落位噪声样本 v3：父版源 + 24 条 NOP（插在 #include 之后 ⇒ 全部函数后移 96 B），digest = PARENT"
+    },
+    "pad_v4": {
+      "name": "pad_v4",
+      "member": "PAD",
+      "bios_elf_sha256": "3d860f5f428e8985de83b2c00af0fc7f172f79746d9cf3acc476839792f2eb23",
+      "bios_bin_sha256": "36a4f27c4c1924c7d29b5ab04fcbb19c839e7de2ad9e4a69b540eb86ce691ffb",
+      "bios_elf_bytes": 383020,
+      "bios_bin_bytes": 47196,
+      "text_bytes": 33640,
+      "text_delta_vs_parent": 192,
+      "purpose": "落位噪声样本 v4：父版源 + 48 条 NOP（插在 mini_native_generate 定义之前 ⇒ 后移 192 B），digest = PARENT"
+    },
+    "ABL": {
+      "name": "ABL",
+      "member": "ABL",
+      "bios_elf_sha256": "94ef7b922db651efd0e0e14cd6892be1f929b7618c7de6ff2bbb627bc585937a",
+      "bios_bin_sha256": "7536785808adec3c5173c2e226888c0591f6f91445eb930e11201b037b238b18",
+      "bios_elf_bytes": 383484,
+      "bios_bin_bytes": 47196,
+      "text_bytes": 33636,
+      "text_delta_vs_parent": 188,
+      "purpose": "仅 H1（lm_head 256 列满展开）的消融臂，用于把 H1 与 H2 分开归因；实测净负（相对 PARENT 慢 39,879/90,935 周期、多取 223,968/586,976 B），已从候选删除"
+    }
+  },
+  "frozen_evidence": [
+    {
+      "path": "src/candidate14/student_mini_native_nano.c",
+      "sha256": "21697dbdba50cd0fcb0c69608d391c9d5c470b28c19a8aa0b7ca8f0ac54f9b65"
+    },
+    {
+      "path": "src/candidate14/candidate.diff",
+      "sha256": "c0738a32dea8adf171e4cdd21787ce6f4980a6ecc93cffaf2c4bce90d3581ec6"
+    },
+    {
+      "path": "src/pad_r1/student_mini_native_nano.pad.c",
+      "sha256": "a572e39d499775a1fcd51233650cc042e65d0d9186940e1149f18c9ce31a3eb5"
+    },
+    {
+      "path": "src/pad_r1/mk_pad2.py",
+      "sha256": "abb5e2908aed2ef11877b48c298f728060c88e98f267729d02ac4acb85748279"
+    },
+    {
+      "path": "candidate/notes.md",
+      "sha256": "91df3886d01aa8c30f3fe6ac0e4e9d6858755e44d769b0d2cbb38f0e2e2da866"
+    },
+    {
+      "path": "candidate/bin/bios.bin",
+      "sha256": "fc684ab95a19bb6da880885e97be89217aed800d39639d2b559f8f35d14b4c5c"
+    },
+    {
+      "path": "B14/build-r1.md",
+      "sha256": "890e32007b72ad2d4734ae82b97c9184d7f6d4cff532affa3c2119a99747b1ef"
+    },
+    {
+      "path": "B14/r1_PAD-bios.bin",
+      "sha256": "0f4c6a981dbce4a4220d71f2d09fca3e06aa899d111ad6227cfe8d76940798b8"
+    },
+    {
+      "path": "C14/per-question-r1.csv",
+      "sha256": "cccd23b44b6a3f02f2f4384ed49a2fa005ebf23401991f2f4c4f8dda646b301a"
+    },
+    {
+      "path": "C14/summary-r1-q02q06.md",
+      "sha256": "5700a105a302f0f5886a8775e4df0003199d798ee8a3babf310cdac8a425603c"
+    }
+  ],
+  "no_running_processes": true,
+  "tokens": [
+    23,
+    52,
+    109,
+    4
+  ],
+  "tokens_note": "tokens 为 q02 的冻结 prompt token id（profile §4）；q06 为 [67,69,84,97,90,56,71,51,82,8,4]。",
+  "notes_path": "candidate/notes.md",
+  "scope": "Round 1：候选改为 H2 单独（norm 牛顿提前跳出）。q02/q06 的 PARENT/CAND/PAD 三臂；PARENT 复用 Round 0 读数。12 题由 tester 核。",
+  "verdict": {
+    "correctness": "PASS（CAND/PAD q02+q06 digest 全命中锚点；PAD digest = PARENT；.text 差 4 B；源 diff 只有 1 个 hunk）",
+    "cycle_gain": "Δ=111,272(q02)/331,676(q06)，δ_PAD=17,230/69,289，比值 6.46/4.79 —— 仍未达 10×，按 profile §4 判「未能判定」，不登记收益",
+    "instruction_gain": "Δinsn 31,966 / 95,005，与 Round 0 的 ABL−CAND 差逐字相同（互相印证）",
+    "h1_rejected": "H1（256 列满展开）实测净负：ABL 相对 PARENT 慢 39,879/90,935 周期、多取 223,968/586,976 B，已从候选删除"
+  },
+  "known_gaps": [
+    "12 题未跑（本派发范围外，tester 核）",
+    "探索臂 H1-4x 未做（时间预算优先保 CAND/PAD 与冻结）",
+    "PAD 只一版（N=3），未做多落位重复取样；δ_PAD 仍达 0.64–0.87 % of session",
+    "bios.elf 留 W（>100 KB 单文件上限），E 内只存 bios.bin 与 sha"
+  ]
+}

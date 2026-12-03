@@ -1,0 +1,51 @@
+S11G-A refreeze check (R5)
+manifest   = /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/relay-runs/20261126T082107Z-t11-s11-gpu-rne/tasks/S11G-A/candidate/manifest.json
+run_root   = /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/relay-runs/20261126T082107Z-t11-s11-gpu-rne
+evidence   = /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S11-GPU/20261126T082107Z-t11-s11-gpu-rne
+frozen_at  = 2026-11-26T17:10:16+08:00   supersedes = 2026-11-26T16:46:14+08:00   entries = 36
+
+OK   touched_files    tasks/S11G-A/candidate/src/port1_q02.cu        root=run      e9af7a4eacc9    32325 B
+OK   touched_files    tasks/S11G-A/candidate/src/port1_q06.cu        root=run      35de4ced3e9c    32327 B
+OK   touched_files    A/micro/micro_s11a.cu                          root=evidence c344afc73a11     9582 B
+OK   touched_files    A/host-diff/s11a_hostdiff.c                    root=evidence d7f55a022332     7917 B
+OK   touched_files    A/scripts/s11a_build.sh                        root=evidence a6be9a48bfc3     2200 B
+OK   touched_files    A/scripts/s11a_run.sh                          root=evidence 355902ba1a02     3552 B
+OK   touched_files    A/scripts/s11a_env.sh                          root=evidence 6bac808034d4     1628 B
+OK   touched_files    A/scripts/s11a_disasm.sh                       root=evidence 63b0ef77e34b     2769 B
+OK   touched_files    A/scripts/s11a_stage1.sh                       root=evidence afceb164370b     1064 B
+OK   touched_files    A/scripts/s11a_hostdiff_rerun.sh               root=evidence e1f45dab44b2      714 B
+OK   frozen_evidence  A/identity.md                                  root=evidence e0c1d2bf3d2f     7296 B
+OK   frozen_evidence  A/disasm.md                                    root=evidence 8db3492e7f05    13939 B
+OK   frozen_evidence  A/equivalence.md                               root=evidence 07e5a9870dbf     4516 B
+OK   frozen_evidence  A/audit.txt                                    root=evidence 4abaa5d5571d     2313 B
+OK   frozen_evidence  A/audit-raw.txt                                root=evidence 5f311f401a34     1234 B
+OK   frozen_evidence  A/refreeze-check.py                            root=evidence b32b86aafd8a     3309 B
+OK   frozen_evidence  A/host-diff/s11a_hostdiff.c                    root=evidence d7f55a022332     7917 B
+OK   frozen_evidence  A/host-diff/build-gcc.txt                      root=evidence 9b6a88751419     1529 B
+OK   frozen_evidence  A/host-diff/run.txt                            root=evidence 6163204446e3     2733 B
+OK   frozen_evidence  A/host-diff/run-time.txt                       root=evidence 9427e4a19c60       27 B
+OK   frozen_evidence  A/host-diff/gcc-version.txt                    root=evidence 66601fa493f0       44 B
+OK   frozen_evidence  A/micro/micro_s11a.cu                          root=evidence c344afc73a11     9582 B
+OK   frozen_evidence  A/scripts/s11a_build.sh                        root=evidence a6be9a48bfc3     2200 B
+OK   frozen_evidence  A/scripts/s11a_run.sh                          root=evidence 355902ba1a02     3552 B
+OK   frozen_evidence  A/scripts/s11a_env.sh                          root=evidence 6bac808034d4     1628 B
+OK   frozen_evidence  A/scripts/s11a_disasm.sh                       root=evidence 63b0ef77e34b     2769 B
+OK   frozen_evidence  A/scripts/s11a_stage1.sh                       root=evidence afceb164370b     1064 B
+OK   frozen_evidence  A/scripts/s11a_hostdiff_rerun.sh               root=evidence e1f45dab44b2      714 B
+OK   frozen_evidence  A/micro/build.txt                              root=evidence a091d9fa12d7     2644 B
+OK   frozen_evidence  A/micro/runs.csv                               root=evidence 044dab93559e      418 B
+OK   frozen_evidence  A/micro/perturb.txt                            root=evidence b4190e677558     1572 B
+OK   frozen_evidence  A/micro/verdict-A.md                           root=evidence 481868466e3e     3678 B
+OK   frozen_evidence  A/micro/run-micro_s11a.log                     root=evidence 4e39e70dd718     3645 B
+OK   frozen_evidence  A/micro/launch.txt                             root=evidence 52fed18d5895     1568 B
+OK   frozen_evidence  A/micro/ps.txt                                 root=evidence 4b55613c84ea     5051 B
+OK   frozen_evidence  A/micro/diag-inline-link-failure.log           root=evidence e0a4917bfc5e      617 B
+
+OK   CANDIDATE_SRC_UNCHANGED tasks/S11G-A/candidate/src/port1_q02.cu    e9af7a4eacc9bbf2af687d145903475e96648ba8d784c2d4f68b33a0e577c356
+OK   CANDIDATE_SRC_UNCHANGED tasks/S11G-A/candidate/src/port1_q06.cu    35de4ced3e9c31ca044e3033cd270187bba8feb3475e4c178a91b221a3299601
+
+NOTE 本轮没有重跑主机穷举与三臂小内核：gate_numbers 照抄 Round 0 冻结值
+     A-G1 groups=134283264 mismatches=0 / A-G2 boundary 26 fail=0 / A-G3 335.80->183.33 cyc per call = 45.40% / A-G5 rdcycle 126.5 cyc
+NOTE 本轮只补证据链与清单，未改任何候选源码、未改 gate_numbers。
+nosha=0
+unresolved=0 sha_mismatch=0

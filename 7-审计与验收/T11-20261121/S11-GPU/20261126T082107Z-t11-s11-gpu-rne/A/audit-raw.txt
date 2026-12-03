@@ -1,0 +1,28 @@
+﻿{
+  "status": "SELECTED_SEALED_EVIDENCE_PASS_WITH_OPEN_GATES",
+  "checked_at": "2026-11-26T09:08:38.249157+00:00",
+  "scope": "Offline selected evidence only; not all historical files, no fresh CPU/GPU execution or clean-environment replay",
+  "completion": 81.25,
+  "teacher_score": null,
+  "formal_promotion": "HOLD",
+  "physical_signoff": false,
+  "selected_evidence": {
+    "gpu_baseline_1000_sealed": true,
+    "gpu_candidate_1000_sealed": true,
+    "cpu_combo_reset3x2_frozen12": true,
+    "cpu_manifest_files": 286,
+    "ff_four_state_records": 5326,
+    "mapped_leaf_cells": 1547376,
+    "physical_exact_bindings": 32,
+    "physical_total_bindings": 50,
+    "report_consistency": "REPORT_DATA_LINK_AND_CLAIM_CONSISTENCY_PASS"
+  },
+  "open_gates": [
+    "ԭ������Դ��18��δƥ�䣬��Ӳ����������",
+    "ӳ��������ȼۡ����ֲ��߼���ȡ��ʱ��δ�ջ�",
+    "�������ܺ�֤��δ���",
+    "GPU Nano�Ż�ǰ�󽻻����ܶ���δ���",
+    "����ZIP/CRC�������ɾ���������δ���",
+    "��ʽ�Ż�������HOLD"
+  ]
+}

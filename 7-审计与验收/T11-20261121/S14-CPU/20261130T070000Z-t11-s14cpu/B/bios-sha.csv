@@ -1,0 +1,9 @@
+member,path,role,sha256,bytes
+parent-src,<workroot>/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/src/candidate/student_mini_native_nano.c,reference,8054299774836b01e247a03e80a81ce82c21436d35414147cfc6890444ad1d7a,16141
+parent-elf,<workroot>/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/pkg/bin/CAND/bios.elf,reference,ebc7c05fd86595e70ccfe4ce1a8335ee5999294606df3695a00c29165442a472,382784
+parent-bin,<workroot>/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/pkg/bin/CAND/bios.bin,reference,c47a4cf5d36f5c1f17d4ea4f0718f7d5ff390ec572d93ec14b9c430dfd3352a0,47004
+probe2-src,<E_cpu>/src/probe/student_mini_native_nano.probe2.c,probe,33e8ded00d7162ea064bea695569ec8dfdec94c9a26dbc0b843de70987c45e84,21397
+probe2-elf,W/c1/pkg/bin/PROBE2/bios.elf,probe,685c6846a4696c83b36ce8d06d5fc6ea22c2515a752866f11a26c7faae11abef,391428
+probe2-bin,W/c1/pkg/bin/PROBE2/bios.bin,probe,61e3c510bd39bf2347ec6275d9dde76b514241578de98d09893d1d97eac7d314,48796
+vsim,W/c1/pkg/bin/Vsim,simulator,aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf,11848488
+runner,W/c1/tools/run_s13.sh,tool,9ca134e2d9d9e979759f7a3c4740c511f63ef4401ee8ae9026ca3c22e36cc43d,7533

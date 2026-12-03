@@ -1,0 +1,11 @@
+--- a/student_mini_native_nano.c
++++ b/student_mini_native_nano.c
+@@ -87,7 +87,7 @@
+     float sum=0;
+     for(unsigned j=0;j<16;++j) sum+=x[j]*x[j];
+     float target=sum/16.0f+0.000001f, root=target>1.0f ? target : 1.0f;
+-    for(unsigned j=0;j<12;++j) root=0.5f*(root+target/root);
++    for(unsigned j=0;j<12;++j){ float nr=0.5f*(root+target/root); if(nr==root) break; root=nr; }
+     {   /* M4 · norm 权重常量表（父版 91 行）。位一致依据：int8 权重乘 scale 的乘积只由 id 与模型决定，
+            首次按 id 算好后直接取用；float 乘法确定性、文件头要求不开 fast-math 与 FP 收缩，同一对操作数同一顺序 ⇒ 逐位相同。
+            表槽按**具名 id**映射（MINI_FINAL_NORM=2 / MINI_ATTN_NORM=3 / MINI_MOE_NORM=4），三种 norm 调用点全部命中；

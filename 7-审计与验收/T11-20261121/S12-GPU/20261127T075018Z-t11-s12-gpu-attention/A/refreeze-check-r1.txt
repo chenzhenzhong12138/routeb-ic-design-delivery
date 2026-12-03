@@ -1,0 +1,10 @@
+S12G-A r1 FINAL refreeze check @ 2026-11-27T16:51:25+08:00
+manifest sha256 = 01c314b1ce66bda6a03cb3baf343f229297f1609f0f9c53bbe9586361d3e5321
+frozen_evidence entries=50 checked=50 unresolved=0 sha_mismatch=0
+evidence bytes=387498 (0.370 MiB) < 200 MiB: true
+candidate fields identical to r0: true
+gate_numbers existing values identical to r0 (strict): true
+A/micro/runs.csv == rebuilt-from-runlog (160/160 cells): true
+A/micro/superseded/runs-prefreeze.csv preserved (old sha): true
+repair-r1.json recorded manifest sha: true
+no_running_processes=true tokens=[0]

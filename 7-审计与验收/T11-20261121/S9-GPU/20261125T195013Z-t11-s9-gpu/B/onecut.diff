@@ -1,0 +1,31 @@
+### diff port_q02.cu port1_q02.cu
+--- port_q02.cu	2026-11-25 20:57:50.092913500 +0800
++++ port1_q02.cu	2026-11-26 04:50:57.683194100 +0800
+@@ -435,9 +435,9 @@
+             matmul(m,MINI_ATTN_OUT,value,8,16,0,projected);
+             for(unsigned j=0;j<16;++j) hidden[row][j]=rounded(hidden[row][j]+projected[j]);
+             norm(m,MINI_MOE_NORM,hidden[row],normalized[row]);
+-            matmul(m,MINI_ROUTER,normalized[row],16,2,0,router);
+-            unsigned expert=router[1]>router[0] ? 1 : 0;
+             float s=quantize(normalized[row],16,activation);
++            matmul_q(m,MINI_ROUTER,activation,s,16,2,0,router);
++            unsigned expert=router[1]>router[0] ? 1 : 0;
+             if(mini_native_scalar_expert(user,expert,activation,s,m,routed) || mini_native_scalar_expert(user,2,activation,s,m,shared)) return -3;
+             result->p3_calls+=2;
+             for(unsigned j=0;j<16;++j) hidden[row][j]=rounded(hidden[row][j]+(bf(routed[j])+bf(shared[j])));
+
+### diff port_q06.cu port1_q06.cu
+--- port_q06.cu	2026-11-25 20:57:50.161147900 +0800
++++ port1_q06.cu	2026-11-26 04:50:57.684195000 +0800
+@@ -435,9 +435,9 @@
+             matmul(m,MINI_ATTN_OUT,value,8,16,0,projected);
+             for(unsigned j=0;j<16;++j) hidden[row][j]=rounded(hidden[row][j]+projected[j]);
+             norm(m,MINI_MOE_NORM,hidden[row],normalized[row]);
+-            matmul(m,MINI_ROUTER,normalized[row],16,2,0,router);
+-            unsigned expert=router[1]>router[0] ? 1 : 0;
+             float s=quantize(normalized[row],16,activation);
++            matmul_q(m,MINI_ROUTER,activation,s,16,2,0,router);
++            unsigned expert=router[1]>router[0] ? 1 : 0;
+             if(mini_native_scalar_expert(user,expert,activation,s,m,routed) || mini_native_scalar_expert(user,2,activation,s,m,shared)) return -3;
+             result->p3_calls+=2;
+             for(unsigned j=0;j<16;++j) hidden[row][j]=rounded(hidden[row][j]+(bf(routed[j])+bf(shared[j])));

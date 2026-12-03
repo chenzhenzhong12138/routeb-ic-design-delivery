@@ -1,0 +1,3 @@
+q,rows_total,calls_total,S1,S2,S3,S4,Sigma4,outer_row_expert,outer_call,unattributed_expert_minus_Sigma4,coverage_pct_vs_expert,coverage_pct_call_frame,S2S4_pct_of_expert,S3_pct_of_expert,expert_pct_of_session,S2S4_pct_of_session,session_cycles
+q02,7,14,161705,394893,1765090,167896,2489584,2665581,2385580,175997,93.397,97.581,21.113,66.218,49.958,10.548,5335625
+q06,21,42,510528,1182852,5298156,499380,7490916,8053296,7153722,562380,93.017,97.577,20.889,65.789,43.778,9.145,18395821

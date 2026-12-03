@@ -1,0 +1,44 @@
+{
+ "Cp_vs_Vp": {
+  "common_text_symbols": 132,
+  "addr_diff": 0,
+  "size_diff": 0,
+  "addr_diff_syms": [],
+  "size_diff_syms": [],
+  "only_in_Vp": [],
+  "only_in_Cp": [],
+  "expert_Cp": [
+   12504,
+   892
+  ],
+  "expert_Vp": [
+   12504,
+   892
+  ]
+ },
+ "Vp_vs_Xp": {
+  "common_text_symbols": 132,
+  "addr_diff": 3,
+  "size_diff": 1,
+  "addr_diff_syms": [
+   "mini_native_scalar_attention",
+   "mini_native_scalar_attention.part.0",
+   "mini_native_scalar_expert"
+  ],
+  "size_diff_syms": [
+   "mini_native_scalar_expert"
+  ],
+  "only_in_Xp": [
+   "bf16_q.part.0"
+  ],
+  "only_in_Vp": [],
+  "expert_Vp": [
+   12504,
+   892
+  ],
+  "expert_Xp": [
+   13848,
+   700
+  ]
+ }
+}

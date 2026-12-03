@@ -1,0 +1,17 @@
+件,路径,SHA256,字节,期望值,结论
+Vsim(源),D:\RouteB-work\T11-S7-artifact12-20261124T095634Z-t11-s7-artifact12\preflight\Vsim,aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf,11848488,aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf,MATCH
+Vsim(副本),D:\RouteB-work\T11-S8-20261125T114711Z-t11-s8\preflight\Vsim,aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf,11848488,aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf,MATCH
+rom12.py(源),D:\RouteB-work\T11-S7-artifact12-20261124T095634Z-t11-s7-artifact12\tools\rom12.py,369d4bcf6c265144acdb02184a45459837b0e34225c4bcfae213c072c7d041e6,5533,无冻结期望值(工具脚本),N/A-EXPECTED
+rom12.py(副本),D:\RouteB-work\T11-S8-20261125T114711Z-t11-s8\tools\rom12.py,369d4bcf6c265144acdb02184a45459837b0e34225c4bcfae213c072c7d041e6,5533,等于源,MATCH
+run1.py(源),D:\RouteB-work\T11-S7-artifact12-20261124T095634Z-t11-s7-artifact12\tools\run1.py,32608aa900bca99576188bc67dc2daa95242a927548b38f97f206cb0480884bc,6558,无冻结期望值(工具脚本),N/A-EXPECTED
+run1.py(副本),D:\RouteB-work\T11-S8-20261125T114711Z-t11-s8\tools\run1.py,32608aa900bca99576188bc67dc2daa95242a927548b38f97f206cb0480884bc,6558,等于源,MATCH
+norm_console.py(源),D:\RouteB-work\T11-S7-artifact12-20261124T095634Z-t11-s7-artifact12\tools\norm_console.py,873dba0fa71c8dc6885fdc8829bea137d9181e2259fc0c5707a7294d6f407de0,2252,无冻结期望值(工具脚本),N/A-EXPECTED
+norm_console.py(副本),D:\RouteB-work\T11-S8-20261125T114711Z-t11-s8\tools\norm_console.py,873dba0fa71c8dc6885fdc8829bea137d9181e2259fc0c5707a7294d6f407de0,2252,等于源,MATCH
+quant_nano.c(源),D:\RouteB-work\T11-S7-followup-20261124T071008Z-t11-s7-followup\src\quant_nano.c,2b58635771f833644211980f0495c2548d31813aef9b74fb134c8c9762729fc2,11887,2b58635771f833644211980f0495c2548d31813aef9b74fb134c8c9762729fc2,MATCH
+quant_nano.c(副本),D:\RouteB-work\T11-S8-20261125T114711Z-t11-s8\src\quant_nano.c,2b58635771f833644211980f0495c2548d31813aef9b74fb134c8c9762729fc2,11887,2b58635771f833644211980f0495c2548d31813aef9b74fb134c8c9762729fc2,MATCH
+bios.bin(Q0,源),D:\RouteB-work\T11-S7-followup-20261124T071008Z-t11-s7-followup\build\Q0\software\bios\bios.bin,f19bdb6352b4ce05ce82d314df32e4a39a65cfa4e3486c7f659b8c7652615681,46196,f19bdb6352b4ce05ce82d314df32e4a39a65cfa4e3486c7f659b8c7652615681,MATCH
+bios.bin(Q0,副本),D:\RouteB-work\T11-S8-20261125T114711Z-t11-s8\build\Q0\software\bios\bios.bin,f19bdb6352b4ce05ce82d314df32e4a39a65cfa4e3486c7f659b8c7652615681,46196,f19bdb6352b4ce05ce82d314df32e4a39a65cfa4e3486c7f659b8c7652615681,MATCH
+bios.elf(Q0,源),D:\RouteB-work\T11-S7-followup-20261124T071008Z-t11-s7-followup\build\Q0\software\bios\bios.elf,f16d8a4a920b84d310c18daf7cde245cd66e176e937cc9d7fecc3b806e4c3a2d,376700,f16d8a4a920b84d310c18daf7cde245cd66e176e937cc9d7fecc3b806e4c3a2d,MATCH
+bios.elf(Q0,副本),D:\RouteB-work\T11-S8-20261125T114711Z-t11-s8\build\Q0\software\bios\bios.elf,f16d8a4a920b84d310c18daf7cde245cd66e176e937cc9d7fecc3b806e4c3a2d,376700,f16d8a4a920b84d310c18daf7cde245cd66e176e937cc9d7fecc3b806e4c3a2d,MATCH
+bios.bin(M0,只读参照),D:\RouteB-work\T11-S7-followup-20261124T071008Z-t11-s7-followup\build\M0\software\bios\bios.bin,5aa7a54dcdb66845f60668ebbcc54218fb7d1c0fd7ce344b8f4472fca7d26432,46332,5aa7a54dcdb66845f60668ebbcc54218fb7d1c0fd7ce344b8f4472fca7d26432,MATCH
+12题题面归档,D:\BaiduNetdiskDownload\集成电路设计与分析-RouteB交付\8-本轮实验\CPU-Nano固定ROM-组合冻结12题-1794286018612642703,-,-,可读且含 00..11 共12个子目录,MATCH(可读;prompt_tokens 逐题读自 image-manifest.json)

@@ -1,0 +1,134 @@
+# T6 P0 baseline q0 - ldd / dependency dump
+# host: Linux 6.18.58.1-microsoft-standard-WSL2 x86_64 ; date: 2026-11-20T16:18:18+08:00
+
+## LD_LIBRARY_PATH used
+RT:RAM:BUILD/sw/runtime:chipstar/lib:pocl/lib:llvm-vortex/lib:/usr/lib/x86_64-linux-gnu
+  RT    = /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization
+  RAM   = /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/vortex/third_party/ramulator
+  BUILD = /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/sw/runtime
+
+## ldd native_nano  (frozen q0 executable)
+	linux-vdso.so.1 (0x00007254464c4000)
+	libCHIP.so => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/chipstar/lib/libCHIP.so (0x00007254460d6000)
+	libstdc++.so.6 => /usr/lib/x86_64-linux-gnu/libstdc++.so.6 (0x0000725445e00000)
+	libm.so.6 => /usr/lib/x86_64-linux-gnu/libm.so.6 (0x0000725445d17000)
+	libgcc_s.so.1 => /usr/lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007254460a6000)
+	libc.so.6 => /usr/lib/x86_64-linux-gnu/libc.so.6 (0x0000725445a00000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007254464c6000)
+	libOpenCL.so.1 => not found
+
+## ldd librtlsim.so
+	linux-vdso.so.1 (0x000076e540913000)
+	libramulator.so => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/vortex/third_party/ramulator/libramulator.so (0x000076e540220000)
+	libstdc++.so.6 => /usr/lib/x86_64-linux-gnu/libstdc++.so.6 (0x000076e53fe00000)
+	libm.so.6 => /usr/lib/x86_64-linux-gnu/libm.so.6 (0x000076e540137000)
+	libgcc_s.so.1 => /usr/lib/x86_64-linux-gnu/libgcc_s.so.1 (0x000076e540107000)
+	libc.so.6 => /usr/lib/x86_64-linux-gnu/libc.so.6 (0x000076e53fa00000)
+	/lib64/ld-linux-x86-64.so.2 (0x000076e540915000)
+
+## ldd libvortex-rtlsim.so
+	linux-vdso.so.1 (0x000071ac1b968000)
+	librtlsim.so => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/librtlsim.so (0x000071ac1b77d000)
+	libstdc++.so.6 => /usr/lib/x86_64-linux-gnu/libstdc++.so.6 (0x000071ac1b400000)
+	libgcc_s.so.1 => /usr/lib/x86_64-linux-gnu/libgcc_s.so.1 (0x000071ac1b74f000)
+	libc.so.6 => /usr/lib/x86_64-linux-gnu/libc.so.6 (0x000071ac1b000000)
+	/lib64/ld-linux-x86-64.so.2 (0x000071ac1b96a000)
+	libramulator.so => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/vortex/third_party/ramulator/libramulator.so (0x000071ac1aae5000)
+	libm.so.6 => /usr/lib/x86_64-linux-gnu/libm.so.6 (0x000071ac1b317000)
+
+## ldd libCHIP.so  (NEEDS libOpenCL.so.1 = the missing piece)
+ 0x0000000000000001 (NEEDED)             Shared library: [libOpenCL.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]
+ 0x000000000000001d (RUNPATH)            Library runpath: [/usr/lib/x86_64-linux-gnu]
+
+## ldd libpocl.so.2.14.0
+	linux-vdso.so.1 (0x0000790731890000)
+	libclang-cpp.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libclang-cpp.so.20.1 (0x000079072caab000)
+	libLLVMX86AsmParser.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMX86AsmParser.so.20.1 (0x000079072c9b8000)
+	libLLVMX86CodeGen.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMX86CodeGen.so.20.1 (0x000079072c3a7000)
+	libLLVMX86Desc.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMX86Desc.so.20.1 (0x000079072c0cc000)
+	libLLVMX86Info.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMX86Info.so.20.1 (0x000079072c0c7000)
+	libLLVMRISCVAsmParser.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMRISCVAsmParser.so.20.1 (0x000079072c090000)
+	libLLVMRISCVCodeGen.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMRISCVCodeGen.so.20.1 (0x000079072b92a000)
+	libLLVMRISCVDesc.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMRISCVDesc.so.20.1 (0x000079072b666000)
+	libLLVMRISCVInfo.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMRISCVInfo.so.20.1 (0x000079072b65f000)
+	libLLVMOption.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMOption.so.20.1 (0x000079072b648000)
+	libLLVMPasses.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMPasses.so.20.1 (0x000079072b3d2000)
+	libLLVMipo.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMipo.so.20.1 (0x000079072b040000)
+	libLLVMVectorize.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMVectorize.so.20.1 (0x000079072ad8e000)
+	libLLVMLinker.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMLinker.so.20.1 (0x000079072ad67000)
+	libLLVMCodeGen.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMCodeGen.so.20.1 (0x000079072a54d000)
+	libLLVMTarget.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMTarget.so.20.1 (0x000079072a539000)
+	libLLVMObjCARCOpts.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMObjCARCOpts.so.20.1 (0x000079072a50e000)
+	libLLVMScalarOpts.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMScalarOpts.so.20.1 (0x000079072a155000)
+	libLLVMInstCombine.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMInstCombine.so.20.1 (0x0000790729fa7000)
+	libLLVMTransformUtils.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMTransformUtils.so.20.1 (0x0000790729c74000)
+	libLLVMBitWriter.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMBitWriter.so.20.1 (0x0000790729c24000)
+	libLLVMAnalysis.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMAnalysis.so.20.1 (0x00007907296e4000)
+	libLLVMIRReader.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMIRReader.so.20.1 (0x00007907296da000)
+	libLLVMMC.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMMC.so.20.1 (0x00007907295b5000)
+	libLLVMBitReader.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMBitReader.so.20.1 (0x0000790729521000)
+	libLLVMCore.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMCore.so.20.1 (0x00007907290c7000)
+	libLLVMTargetParser.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMTargetParser.so.20.1 (0x0000790729050000)
+	libLLVMSupport.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMSupport.so.20.1 (0x0000790728de2000)
+	libLLVMDemangle.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMDemangle.so.20.1 (0x0000790728d93000)
+	libvortex.so => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/student-mini-v1-cpu-gpu/sources/build/student-mini/native-gpu/a6e2b2f44258a0a7f694d57f18f00ea059d99b7767d103b29dbe9f2b4c5dac17/vortex-build/sw/runtime/libvortex.so (0x0000790728d55000)
+	libstdc++.so.6 => /usr/lib/x86_64-linux-gnu/libstdc++.so.6 (0x0000790728a00000)
+	libgcc_s.so.1 => /usr/lib/x86_64-linux-gnu/libgcc_s.so.1 (0x0000790728d27000)
+	libc.so.6 => /usr/lib/x86_64-linux-gnu/libc.so.6 (0x0000790728600000)
+	/lib64/ld-linux-x86-64.so.2 (0x0000790731892000)
+	libLLVMCoverage.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMCoverage.so.20.1 (0x0000790728cd2000)
+	libLLVMFrontendDriver.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMFrontendDriver.so.20.1 (0x0000790728ccd000)
+	libLLVMFrontendHLSL.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMFrontendHLSL.so.20.1 (0x0000790728cc8000)
+	libLLVMLTO.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMLTO.so.20.1 (0x0000790728989000)
+	libLLVMTextAPIBinaryReader.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMTextAPIBinaryReader.so.20.1 (0x0000790728cb6000)
+	libLLVMOrcDebugging.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMOrcDebugging.so.20.1 (0x0000790728c91000)
+	libLLVMMCJIT.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMMCJIT.so.20.1 (0x0000790728c82000)
+	libLLVMOrcJIT.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMOrcJIT.so.20.1 (0x0000790728409000)
+	libLLVMHipStdPar.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMHipStdPar.so.20.1 (0x0000790728980000)
+	libLLVMFrontendOpenMP.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMFrontendOpenMP.so.20.1 (0x00007907288d9000)
+	libLLVMFrontendOffloading.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMFrontendOffloading.so.20.1 (0x00007907288c5000)
+	libLLVMIRPrinter.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMIRPrinter.so.20.1 (0x00007907288bf000)
+	libLLVMInstrumentation.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMInstrumentation.so.20.1 (0x000079072824d000)
+	libLLVMWindowsDriver.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMWindowsDriver.so.20.1 (0x00007907288b6000)
+	libLLVMExecutionEngine.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMExecutionEngine.so.20.1 (0x0000790728890000)
+	libLLVMProfileData.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMProfileData.so.20.1 (0x000079072810e000)
+	libLLVMOrcTargetProcess.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMOrcTargetProcess.so.20.1 (0x0000790728864000)
+	libLLVMObject.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMObject.so.20.1 (0x0000790727f62000)
+	libLLVMMCParser.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMMCParser.so.20.1 (0x0000790727ec7000)
+	libLLVMBitstreamReader.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMBitstreamReader.so.20.1 (0x0000790728853000)
+	libLLVMTextAPI.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMTextAPI.so.20.1 (0x0000790727e6e000)
+	libLLVMBinaryFormat.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMBinaryFormat.so.20.1 (0x000079072881c000)
+	libm.so.6 => /usr/lib/x86_64-linux-gnu/libm.so.6 (0x0000790727d85000)
+	libLLVMAsmPrinter.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMAsmPrinter.so.20.1 (0x0000790727c60000)
+	libLLVMCFGuard.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMCFGuard.so.20.1 (0x0000790727c57000)
+	libLLVMGlobalISel.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMGlobalISel.so.20.1 (0x0000790727a99000)
+	libLLVMSelectionDAG.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMSelectionDAG.so.20.1 (0x0000790727643000)
+	libLLVMMCDisassembler.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMMCDisassembler.so.20.1 (0x000079072763a000)
+	libLLVMCodeGenTypes.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMCodeGenTypes.so.20.1 (0x0000790727634000)
+	libLLVMCoroutines.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMCoroutines.so.20.1 (0x00007907275c9000)
+	libLLVMAggressiveInstCombine.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMAggressiveInstCombine.so.20.1 (0x00007907275a9000)
+	libLLVMSandboxIR.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMSandboxIR.so.20.1 (0x0000790727553000)
+	libLLVMCGData.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMCGData.so.20.1 (0x0000790727528000)
+	libLLVMAsmParser.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMAsmParser.so.20.1 (0x000079072748e000)
+	libLLVMRemarks.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMRemarks.so.20.1 (0x0000790727457000)
+	libz.so.1 => /usr/lib/x86_64-linux-gnu/libz.so.1 (0x000079072743b000)
+	libLLVMDebugInfoDWARF.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMDebugInfoDWARF.so.20.1 (0x000079072734c000)
+	libLLVMJITLink.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMJITLink.so.20.1 (0x0000790727264000)
+	libLLVMRuntimeDyld.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMRuntimeDyld.so.20.1 (0x00007907271db000)
+	libLLVMOrcShared.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMOrcShared.so.20.1 (0x00007907271ce000)
+	libLLVMFrontendAtomic.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMFrontendAtomic.so.20.1 (0x00007907271c5000)
+	libLLVMSymbolize.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMSymbolize.so.20.1 (0x0000790727185000)
+	libLLVMDebugInfoCodeView.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMDebugInfoCodeView.so.20.1 (0x00007907270bb000)
+	libLLVMDebugInfoPDB.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMDebugInfoPDB.so.20.1 (0x0000790726fb3000)
+	libLLVMDebugInfoBTF.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMDebugInfoBTF.so.20.1 (0x0000790726f9f000)
+	libLLVMDebugInfoMSF.so.20.1 => /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/llvm-vortex/lib/libLLVMDebugInfoMSF.so.20.1 (0x0000790726f89000)
+
+## system-wide search for the ICD loader
+ldconfig -p | grep -i opencl  ->  (no output)
+dpkg -l | grep -iE 'ocl-icd|opencl'  ->  (no packages)
+find / -xdev -name 'libOpenCL.so*'   ->  (no results)

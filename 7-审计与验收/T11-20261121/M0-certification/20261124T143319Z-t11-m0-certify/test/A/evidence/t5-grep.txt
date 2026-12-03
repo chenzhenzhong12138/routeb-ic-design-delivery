@@ -1,0 +1,11 @@
+T5 grep 结果（A/ 5 文件 + candidate/notes.md）
+命中的关键词全部为否定/禁令句，逐条人工判读：
+score-evidence.csv L2/L5/L6 "0 分/满分" -> 条款逐字(rubric 原文) 与 notes 禁令，非断言
+scoring-reconciliation.md L5 "不给总分…既不写 0 分也不写满分" -> 否认
+scoring-reconciliation.md L30 "本项 0 分且无可用来源" -> 唯一实质断言 0 分；与 T4-1 同源（operator_gain status=本轮未审 却写 0）
+scoring-reconciliation.md L152 / comparisons.md L6,L49 / evidence-binding.md L38 / notes.md L16 "9.1012" -> 全部为"不得相加"
+comparisons.md L5,L79 / evidence-binding.md L39 / notes.md L16 "7,184,546" -> 全部为"只作旁注、不得当分母"
+comparisons.md L25,L33,L110 / scoring-reconciliation.md L107,L123 / notes.md L16 "5.92" -> 全部为"变快 5.92%，不是贴近回退门"
+comparisons.md L108 "12 题输出一致 ≠ 开放回答合理性满分" -> 否认
+scoring-reconciliation.md L146 "不得写 Δpower=0 或 功耗不变" -> 否认
+未命中: "全项目通过"、"完成度"、"总分 xx/100"、任何把正式晋升写成已完成的断言句

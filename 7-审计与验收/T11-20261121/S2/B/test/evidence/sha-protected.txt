@@ -1,0 +1,15 @@
+# E1/E5/E3：13 条受保护路径（sha-before vs sha-after vs 现值）
+path | before==after | now==after
+8-本轮实验/nano-fixedrom-baseline-1794284177187099883/student_mini_native_nano.c | true | true
+8-本轮实验/nano-fixedrom-final-rne15-1794285416597010558/student_mini_native_nano.c | true | true
+8-本轮实验/nano-fixedrom-final-stride_rne15-1794285560216420872/student_mini_native_nano.c | true | true
+8-本轮实验/nano-fixedrom-stride-1794284999705911797/student_mini_native_nano.c | true | true
+WORKFLOW.md | true | true
+relay/IMPLEMENTER-CARD.md | true | true
+relay/MAIN-CARD.md | true | true
+relay/PLANNER-BRIEF.md | true | true
+relay/TESTER-CARD.md | true | true
+relay/briefs/S1.md | true | true
+relay/briefs/S2.md | true | true
+student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-timing-boundary/13ab94a264ee072d8176ff1f10159f64d1ac7be5af3081c64dec6113cb8a4545/boundary/gpu_fault_memory_adapter.sv | true | true
+student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-timing-boundary/13ab94a264ee072d8176ff1f10159f64d1ac7be5af3081c64dec6113cb8a4545/boundary/gpu_status_command_adapter.sv | true | true

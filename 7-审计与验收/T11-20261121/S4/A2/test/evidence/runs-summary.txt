@@ -1,0 +1,8 @@
+run|wall_ms|pgrep|tokens|COMPLETE|cycles
+q03_arch|bb19729f2e93869f|7419025|67 73 58 30 68 8 4 |CPU_COMPLETE count=7 p1=1 p2=6 p3=26
+q08_arch|57d5ba63ff45789e|11996095|67 69 84 97 90 56 71 51 82 8 4 |CPU_COMPLETE count=11 p1=1 p2=10 p3=38
+cand_q03|bb19729f2e93869f|7331556|67 73 58 30 68 8 4 |CPU_COMPLETE count=7 p1=1 p2=6 p3=26
+re_C_norm|1b815094d7fce43c|7258594|92 16 15 8 4 |CPU_COMPLETE count=5 p1=1 p2=4 p3=26
+re_A_norm|1b815094d7fce43c|6923929|92 16 15 8 4 |CPU_COMPLETE count=5 p1=1 p2=4 p3=26
+archive q03: 67 73 58 30 68 8 4 
+archive q08: 67 69 84 97 90 56 71 51 82 8 4 

@@ -1,0 +1,89 @@
+# e1-probe.txt - git 来源绑定实测 (s14e1, 2026-11-30T14:50:19.9355507+08:00)
+# cwd = D:\BaiduNetdiskDownload\集成电路设计与分析-RouteB交付
+
+## git --version
+exit=0
+git version 2.54.0.windows.1
+
+## git rev-parse --verify HEAD
+exit=128
+git : fatal: not a git repository (or any of the parent directories): .git
+所在位置 行:12 字符: 7
++ $o = (git rev-parse --verify HEAD 2>&1 | Out-String); $log.Add('exit= ...
++       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (fatal: not a gi...ectories): .git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+## git status --porcelain
+exit=128
+git : fatal: not a git repository (or any of the parent directories): .git
+所在位置 行:15 字符: 7
++ $o = (git status --porcelain 2>&1 | Out-String); $log.Add('exit=' + $ ...
++       ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (fatal: not a gi...ectories): .git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+## git rev-parse --show-toplevel
+exit=128
+git : fatal: not a git repository (or any of the parent directories): .git
+所在位置 行:18 字符: 7
++ $o = (git rev-parse --show-toplevel 2>&1 | Out-String); $log.Add('exi ...
++       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (fatal: not a gi...ectories): .git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+## git status --short (full output)
+exit=128
+git : fatal: not a git repository (or any of the parent directories): .git
+所在位置 行:21 字符: 7
++ $o = (git status 2>&1 | Out-String); $log.Add('exit=' + $LASTEXITCODE ...
++       ~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (fatal: not a gi...ectories): .git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+## 向上查找 .git (workroot 及其祖先)
+NOT FOUND: workroot 及其所有祖先目录下均无 .git
+
+## workroot 顶层条目
+[D] 00-教师审阅
+[D] 1-技术栈与环境
+[D] 2-CPU算子与Nano复现
+[D] 3-优化链-P1
+[D] 4-六baseline证据
+[D] 5-技术报告
+[D] 6-源码引用
+[D] 7-审计与验收
+[D] 8-本轮实验
+[D] 9-GPU复现
+[D] docs
+[D] relay
+[D] relay-runs
+[D] student-mini-v1-cpu-gpu
+[F] 5
+[F] AGENTS.md
+[F] archive_history.py
+[F] audit_delivery.py
+[F] HANDOFF.md
+[F] initialize_workspace.py
+[F] nano.py
+[F] package_delivery.py
+[F] prepare_local.py
+[F] README.md
+[F] reproduce.py
+[F] setup.sh
+[F] WORKFLOW.md
+[F] 工程全景数据.json
+[F] 工程生产流程全景图.html
+[F] 成果汇报与考核对照.html
+[F] 成果汇报数据.json
+[F] 成果页使用说明.md
+
+## 摘要（s14e1 清理后的结论，原文在上）
+1. git 版本：git 2.54.0.windows.1（exit 0）。
+2. workroot `git rev-parse --verify HEAD`：exit 128，fatal: not a git repository (or any of the parent directories): .git。
+3. workroot `git status --porcelain`：exit 128，同上。
+4. workroot 及全部祖先目录均无 .git（脚本自 cwd 上溯到盘根）。
+5. 树内 9-GPU复现/vortex/.git 目录存在但当前不可用（缺 refs/），git 判 not a repository，HEAD 与 porcelain 均不可复现；S0/SOURCE-BINDING.json 里 b8c5a243…/2430 行是 2026-11-21 的历史记录，本轮未复现，不得当现有事实。
+6. 结论：E1 的 git HEAD/porcelain 在 workroot 层面恒不可得，非本轮缺证；补齐方案见 A/e1-options.md（推荐方案 C：外置 git-dir + 交付树作 work-tree）。
+7. 本包未执行任何 git 写操作。
+

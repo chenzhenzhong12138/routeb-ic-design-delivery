@@ -1,0 +1,3 @@
+{"stage": "START", "tag": "B-parent-q00", "image": "/home/czz/t9/img/q00", "candidate": "/home/czz/t9/vsrc/parent/student_mini_native_nano.c"}
+{"stage": "BINDINGS", "count": 20}
+{"stage": "BUILD_DONE", "rc": 0, "seconds": 31.26}

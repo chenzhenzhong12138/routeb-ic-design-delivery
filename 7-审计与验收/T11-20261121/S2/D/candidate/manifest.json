@@ -1,0 +1,156 @@
+{
+ "schema_version": 1,
+ "task_id": "S2-T-D",
+ "round": 1,
+ "status": "frozen",
+ "frozen_at": "2026-11-22T03:58:25+08:00",
+ "workroot": "D:\\BaiduNetdiskDownload\\集成电路设计与分析-RouteB交付",
+ "deliverable_root": "7-审计与验收/T11-20261121/S2/D",
+ "role": "implementer",
+ "runtime": "dsh",
+ "candidate": {
+  "kind": "decision_package",
+  "touched_files": [],
+  "source_sha256": {},
+  "image_sha256": null,
+  "binary_sha256": null,
+  "build_command": null,
+  "diff_lines": 0,
+  "note": "本包为判定书，不含源码候选、不跑 build、不产生新测量"
+ },
+ "hashes_of_deliverables": {
+  "S2/D/ceilings.csv": "a8e89e00678415b723370f83cb5af165466f8a5d7c018bfd353eff200bb39386",
+  "S2/D/decision.md": "26c36b4b2016529a85841894d313f2496a73043fe90d4064742958c1f80aae32",
+  "S2/D/candidate/notes.md": "2538296112b49a783dac41d9beff8e704d199185b611553201020868cd7f76a8"
+ },
+ "frozen_evidence": [
+  {
+   "path": "S2/D/ceilings.csv",
+   "sha256": "a8e89e00678415b723370f83cb5af165466f8a5d7c018bfd353eff200bb39386"
+  },
+  {
+   "path": "S2/D/decision.md",
+   "sha256": "26c36b4b2016529a85841894d313f2496a73043fe90d4064742958c1f80aae32"
+  },
+  {
+   "path": "S2/D/candidate/notes.md",
+   "sha256": "2538296112b49a783dac41d9beff8e704d199185b611553201020868cd7f76a8"
+  }
+ ],
+ "inputs_readonly": [
+  {
+   "path": "S2/A/pairs.csv",
+   "bytes": 4790,
+   "sha256": "4640e63a1c59b557f8b0c9f2adb671eca696de3639bd33487dc8c2eba3a8e439"
+  },
+  {
+   "path": "S2/A/controlled-method.md",
+   "bytes": 8139,
+   "sha256": "c953a79f316af504bdd038705abcb2a33cd5009ead583d3bfa9d72094ba421f0"
+  },
+  {
+   "path": "S2/C/results.json",
+   "bytes": 14638,
+   "sha256": "5c6a5b4ab403236e61a9a33e7280d79b70e0d11f6609e50c13886bde560dd1da"
+  },
+  {
+   "path": "S2/B/pairs.csv",
+   "bytes": 8694,
+   "sha256": "6a1abb455c9f25a0cd1c63945c8b79e13aa7b9cbd56f8baf3acc069d64479dbb"
+  },
+  {
+   "path": "S2/B/algebra.md",
+   "bytes": 4743,
+   "sha256": "43c3d1de57420f9fb609306c964e772bea0c9e8cfb427782f19fb8c92b01a200"
+  },
+  {
+   "path": "S2/B/verdicts.md",
+   "bytes": 11336,
+   "sha256": "231ffb6d05b109d43a53e16659015628ec7e47985bfc82d318489c90f5c53d7b"
+  },
+  {
+   "path": "S1/T-C/results.json",
+   "bytes": 12786,
+   "sha256": "883f2c5e3dd171717034ed27f5e3e32406898f71bc45085fb9dc74a62e32aa59"
+  }
+ ],
+ "decision": {
+  "rule_source": "relay-runs/2026-11-21T161858Z-t11-s2/plan.md §4",
+  "precision_paired_pp": 0.0066,
+  "precision_unpaired_pp": 1.0621,
+  "control_label": "L1_fallback",
+  "gates": {
+   "G-L1": {
+    "status": "fail",
+    "r2_ibus": 0.969287,
+    "r2_threshold": 0.5,
+    "pin_feasible": false
+   },
+   "G-L2": {
+    "status": "fail",
+    "div_share": 0.140461,
+    "div_share_threshold": 0.2,
+    "bit_exact_div_free": true,
+    "tag": "SC2"
+   },
+   "G-L3": {
+    "status": "pass",
+    "lhs_pp": 5.13,
+    "rhs_pp": 0.0132
+   },
+   "G-M": {
+    "status": "pass_magnitude_only",
+    "threshold_pp": 0.0132
+   }
+  },
+  "ceilings_pp": {
+   "L1": 13.3134,
+   "L2": 4.8108,
+   "L3": 5.13,
+   "L3_sensitivity": 6.1663
+  },
+  "selection": {
+   "eliminated": [
+    "L1",
+    "L2"
+   ],
+   "survivor": "L3",
+   "winner": "L3_p3_weight_residency",
+   "ceiling_pp": 5.13,
+   "sensitivity_pp": 6.1663,
+   "tie_rule_triggered": false,
+   "none_rule_triggered": false,
+   "robustness_note": "|5.1300-4.8108|=0.3192<=0.5 -> 即使 L2 幸存并列规则仍取 L3"
+  },
+  "rewritten_history": {
+   "s1_arith_zero_claim": "不成立",
+   "decomposition": "5.827 = 1.3035 (布局/尺寸) + 4.5235 (代码改写, 含 ≈0.4700 取指)",
+   "ub_arith_pp": 4.5309,
+   "ub_note": "4.5309 = 4.524266 + 0.0066（plan §19 收口）；S2/B/algebra.md 的 4.5308 为三位截断",
+   "ub_is_ceiling_not_achieved": true
+  }
+ },
+ "does_not_claim": {
+  "no_gain_produced": true,
+  "no_receipt_written": true,
+  "ceiling_is_not_achieved": true,
+  "no_hardware_change": true,
+  "l1_ceiling_unrealizable": true
+ },
+ "delivery_bytes_excl_test": 17153,
+ "delivery_bytes_total": 17153,
+ "no_running_processes": true,
+ "tokens": [
+  0
+ ],
+ "constraints_respected": [
+  "未跑 build",
+  "未改 S2/A、S2/C、S2/B、S1/T-C 任何文件",
+  "未改 gate 阈值（0.5/0.20/0.50）与选择规则",
+  "未新增候选",
+  "未写 验收结论.json / 未更新 HTML / 未删除文件",
+  "未使用「完成度 %」"
+ ],
+ "notes_path": "candidate/notes.md",
+ "delivery_bytes_note": "S2/D 全树 4 个文件（含本 manifest）；无 test/ 目录，两栏同值；上限 20 MiB"
+}

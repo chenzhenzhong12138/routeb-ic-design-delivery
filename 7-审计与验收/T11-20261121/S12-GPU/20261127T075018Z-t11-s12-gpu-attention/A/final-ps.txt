@@ -1,0 +1,2 @@
+=== FINAL_PS 2026-11-27T16:32:28+08:00 ===
+    305       0 bash /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S12-GPU/20261127T075018Z-t11-s12-gpu-attention/A/scripts/s12a_finalize.sh

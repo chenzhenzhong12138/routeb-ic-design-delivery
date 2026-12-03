@@ -1,0 +1,19 @@
+# T-C arithmetic (tester)
+S_instr(passB) = 6505088
+prologue = 100235
+sum_inner = 6188003 (declared 6188003, equal=true)
+loop_call_overhead = 114358
+dump_printf = 91949
+unattributed = 10543
+identity = 6505088  == S_instr: true
+step_loop = 6302361; sum_inner+overhead = 6302361 equal=true
+closure_before_B = 0.998379
+closure_after_B = 0.997395
+closure_before_A = 0.940764  <- below 0.98
+closure_after_A = 0.937262 <- below 0.98
+overhead_A = 7.278%  > 0.05
+overhead_B = -9.457%
+unattributed reading(a) = 10543/6505088 = 0.1621%
+unattributed reading(b) = 124901/6505088 = 1.9201%
+quantize: abs=2228145 share=34.2523% calls=142 per_call=15691.1620 declared=15691.16
+leaf_blocks missing id: 6 of 11

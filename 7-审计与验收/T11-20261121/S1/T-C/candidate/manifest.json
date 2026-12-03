@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "task_id": "S1-T-C",
+  "candidate_id": "S1-T-C-instr-r2-20261121T1805Z",
+  "round": 3,
+  "created_at": "2026-11-21T18:05:00+08:00",
+  "status": "frozen",
+  "built_from": {
+    "path": "student-mini-v1-cpu-gpu/sources/software/student_mini_native_nano.c",
+    "sha256": "3d45d0a4587ebcc0489f97835dd874781648d9c4561bbe0e044ad8e197cbd1e6"
+  },
+  "build": {
+    "toolchain": "riscv64-unknown-elf-gcc 13.2.0",
+    "entry": "sources/integration/litex/native_nano_bios/Makefile",
+    "cflags": "-ffp-contract=off -fno-fast-math",
+    "sim": "archived Vsim",
+    "vsim_sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+    "rom_limit": 131072
+  },
+  "artifacts": [
+    {
+      "path": "7-审计与验收/T11-20261121/S1/T-C/results.json",
+      "sha256": "36613aad11716e9bc74924fb89d65fba5db49c00eb43d7af439ba8f54a4c4f57"
+    },
+    {
+      "path": "7-审计与验收/T11-20261121/S1/T-C/decomposition.md",
+      "sha256": "a6647314da2ee26c6e13dc944e370073d65c9a0e84d7f1b458e30be72cd31c6c"
+    },
+    {
+      "path": "7-审计与验收/T11-20261121/S1/T-C/disjointness.md",
+      "sha256": "4133d4b334e853c5ff59b8f8d927dbf65a68a5300ec457d01db0a1a9b9630edd"
+    },
+    {
+      "path": "7-审计与验收/T11-20261121/S1/T-C/callsites.md",
+      "sha256": "aa6bb5796db1d85a5dec7db85d84e4401be45027093e883e1e1da08f5d406e49"
+    },
+    {
+      "path": "7-审计与验收/T11-20261121/S1/T-C/instr.patch",
+      "sha256": "93381a24b9eab0c620882510cdc5a127de4d068cb48906855bcbf35c1fa94917"
+    },
+    {
+      "path": "7-审计与验收/T11-20261121/S1/T-C/instr-passA.patch",
+      "sha256": "f22740f1b40f3ee38f8199de593a2455a2244e36e774e6ebf42962396e799bb6"
+    },
+    {
+      "path": "7-审计与验收/T11-20261121/S1/T-C/instr-passB.c",
+      "sha256": "e44a6489e5c4df4d419991f15970dac36e98b48257b9200e9177254e6d12d1f2"
+    },
+    {
+      "path": "7-审计与验收/T11-20261121/S1/T-C/instr-passA.c",
+      "sha256": "10cf48832ed5e3c4ff581b8aae572a299a691b21843c5733a050daf2d3dc4c12"
+    },
+    {
+      "path": "7-审计与验收/T11-20261121/S1/T-C/instr-empty.c",
+      "sha256": "b2b70719ceb8ba4d4845ed441458c149af3ee3201c83417784f281298a4829d7"
+    },
+    {
+      "path": "7-审计与验收/T11-20261121/S1/T-C/tc_probe-passB.h",
+      "sha256": "54214beb309d0eecf4b5123d0ee9653be626c620d0a60bc406074b31b09a3931"
+    },
+    {
+      "path": "7-审计与验收/T11-20261121/S1/T-C/tc_probe-passA.h",
+      "sha256": "54214beb309d0eecf4b5123d0ee9653be626c620d0a60bc406074b31b09a3931"
+    },
+    {
+      "path": "7-审计与验收/T11-20261121/S1/T-C/raw/empty.json",
+      "sha256": "240eac3a1bb3c3c373b78c2d4c10754c243819a2a28a72fa4fbab9a7fba75401"
+    },
+    {
+      "path": "7-审计与验收/T11-20261121/S1/T-C/raw/passA.json",
+      "sha256": "956d712b338d4af2c519c1785cc8da7d1dd5bec574ff1d47fbba403bbc45d513"
+    },
+    {
+      "path": "7-审计与验收/T11-20261121/S1/T-C/raw/passB.json",
+      "sha256": "529a75e10bfd575de92864a7236eb7a7de85a7ca011f59cf6a0a9deeea715cd2"
+    },
+    {
+      "path": "7-审计与验收/T11-20261121/S1/T-C/gates/passB/console.log",
+      "sha256": "2d5b65858e3a12f5c16cf82a51d7b1b608e9a5d5b83e55c1bc8bd484cc73bcb7"
+    },
+    {
+      "path": "7-审计与验收/T11-20261121/S1/T-C/gates/passB/console.norm.digest",
+      "sha256": "0c0ebc2d811e4987401faee4cbdea665b2b29eece11a4bb6833ccf3aaaa89e11"
+    },
+    {
+      "path": "7-审计与验收/T11-20261121/S1/T-C/gates/passA/console.norm.digest",
+      "sha256": "0c0ebc2d811e4987401faee4cbdea665b2b29eece11a4bb6833ccf3aaaa89e11"
+    },
+    {
+      "path": "7-审计与验收/T11-20261121/S1/T-C/gates/empty/console.norm.digest",
+      "sha256": "0c0ebc2d811e4987401faee4cbdea665b2b29eece11a4bb6833ccf3aaaa89e11"
+    }
+  ],
+  "gates": {
+    "bit_exact_digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+    "all_three_equal_V0": true,
+    "overlap_lines": 0,
+    "pgrep_violations": 0,
+    "passA": {
+      "closure_before": 0.940764,
+      "closure_after": 0.937262,
+      "s_instr": 7707436,
+      "overhead_vs_V0": 0.07278,
+      "passed": false,
+      "rerun_in_round2": false,
+      "note": "未达标，不得用于任何 S2 决策"
+    },
+    "passB": {
+      "closure_before": 0.998379,
+      "closure_after": 0.997395,
+      "unattributed_pct": 0.16,
+      "s_instr": 6505088,
+      "rom_bytes": 48644,
+      "unattributed_readings": {
+        "independent_block_pct": 0.1621,
+        "residual_bucket_pct": 1.9201
+      }
+    }
+  },
+  "does_not_claim": [
+    "不改硬件",
+    "不声称性能收益",
+    "不做 synth/place/route/STA",
+    "passA 未在 r2 重跑，其闭合仍为 0.9408/0.9373",
+    "passA 未达标，其分块数字不得用于任何 S2 决策（closure_before 0.940764 / closure_after 0.937262，S_instr 7,707,436 相对 V0 +7.28%）",
+    "单趟 passB 是唯一闸门；passA 仅为已跑但未达门的对照"
+  ]
+}

@@ -1,0 +1,15 @@
+tag=probe_q02
+bin=/mnt/d/RouteB-work/T11-S12-GPU-20261127T075018Z-t11-s12-gpu-attention/bin/probe_s12a_q02
+img=/home/czz/t10/img/q02/image.bin
+img_sha256=916941cb2e26280e30be46a82e9769bdd68fa7a44d641171ee16af2da3b34fda
+bin_sha256=41851b796f16be70771980c203898aecdc4b54a2124722c4d4e8517ea1888de5
+start=2026-11-27T16:10:34+08:00
+=== ps-before:probe_q02 2026-11-27T16:10:34+08:00 ===
+    312       5 bash /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S12-GPU/20261127T075018Z-t11-s12-gpu-attention/A/scripts/s12a_stage1.sh
+    438       0 bash /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S12-GPU/20261127T075018Z-t11-s12-gpu-attention/A/scripts/s12a_run.sh probe_q02 /mnt/d/RouteB-work/T11-S12-GPU-20261127T075018Z-t11-s12-gpu-attention/bin/probe_s12a_q02 /home/czz/t10/img/q02/image.bin
+launcher_pid=455
+end=2026-11-27T16:11:12+08:00
+rc=0
+=== ps-after:probe_q02 2026-11-27T16:11:12+08:00 ===
+    312      43 bash /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S12-GPU/20261127T075018Z-t11-s12-gpu-attention/A/scripts/s12a_stage1.sh
+    438      38 bash /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S12-GPU/20261127T075018Z-t11-s12-gpu-attention/A/scripts/s12a_run.sh probe_q02 /mnt/d/RouteB-work/T11-S12-GPU-20261127T075018Z-t11-s12-gpu-attention/bin/probe_s12a_q02 /home/czz/t10/img/q02/image.bin

@@ -1,0 +1,23 @@
+{
+ "tag": "probe_q02",
+ "exit": 0,
+ "tokens": [
+  23,
+  52,
+  109,
+  4
+ ],
+ "steps": 4,
+ "instrs": 508699,
+ "cycles": 4993217,
+ "ipc": 0.102,
+ "probe": [
+  "S12_PROBE step=0 prefill=1 rows=4 length=4 visible=10 count=10 cyc_total=405585 cyc_scores=38114 cyc_softmax=78927 cyc_out=285039 score_calls=10",
+  "S12_PROBE step=1 prefill=0 rows=1 length=5 visible=5 count=5 cyc_total=134998 cyc_scores=19166 cyc_softmax=42483 cyc_out=70999 score_calls=5",
+  "S12_PROBE step=2 prefill=0 rows=1 length=6 visible=6 count=6 cyc_total=147546 cyc_scores=22192 cyc_softmax=51710 cyc_out=71294 score_calls=6",
+  "S12_PROBE step=3 prefill=0 rows=1 length=7 visible=7 count=7 cyc_total=157878 cyc_scores=25740 cyc_softmax=59991 cyc_out=69797 score_calls=7"
+ ],
+ "complete": [
+  "STUDENT_NATIVE_GPU_COMPLETE count=4 p1=1 p2=3 p3=14"
+ ]
+}

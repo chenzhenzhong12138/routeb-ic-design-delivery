@@ -1,0 +1,11 @@
+# A3 recompute — div_share three legs
+source: runs/P2/console.log S2PROBE (q0=3029674, nall=142, n16=109, n8=17, noth=16, nsum=3208, div4096=1048730, add4096=528416)
+cycles_per_div = (div4096 - add4096)/4096 = (1048730-528416)/4096 = 127.02978515625
+dynamic_count  = calls + Sigma_n = 142 + 3208 = 3350   (div_per_call = 23.5915)
+counter-consistency: n16+n8+noth = 109+17+16 = 142 = nall OK; n16*16 + n8*8 = 1880 <= Sigma_n (3208); the 16 'other' calls carry 1328 divisions total -- NOT derivable from the console beyond the nsum field, so Sigma_n is single-sourced.
+div_cycles_total = 127.02978515625 * 3350 = 425549.8
+div_share = 425549.8 / 3029674 = 0.140461 = 14.0461%
+legs: Q2 division = 142*cpd = 18038.2 ; Q3 division = 3208*cpd = 407511.6 ; sum = 425549.8
+bound check: div_cycles (425550) <= Q2+Q3 (2740677) OK; div_cycles + non-div blocks = 3013561.0 <= Q0 3029674 OK
+static leg: 2 jal __divsf3 sites (0x3094, 0x3254) reported in quantize-split.md 3.1; bios.elf is NOT in the delivery tree, so this leg is report-only (not re-verified by tester).
+VERDICT A3: 14.0461% reproduced to 6 digits; <20% -> L2_ELIMINATED_SC2 stands.

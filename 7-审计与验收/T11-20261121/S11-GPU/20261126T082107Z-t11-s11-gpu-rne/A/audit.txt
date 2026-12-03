@@ -1,0 +1,52 @@
+# A/audit.txt · audit_delivery 采样记录（R3 补录）
+
+## 命令（逐字）与工作目录
+
+```
+cwd = D:\BaiduNetdiskDownload\集成电路设计与分析-RouteB交付
+python audit_delivery.py
+```
+
+## 返回码
+
+`AUDIT_RC=0`（采样时刻 2026-11-26T17:08:08+08:00；stdout+stderr 共 28 行，全文见 `A/audit-raw.txt`）
+
+## 采样阶段
+
+**并行维护轮 `20261126T041743Z-t11-review-sync` 已收口。** 依据（只读查看，未改任何文件）：
+该 run 目录下已存在 `handoff.md`(2026-11-26 13:36:51)、`user-summary.md`(13:36:28)、`main-state.json`(13:37:07)、`dispatch.json`(13:36:41)，
+即 main 已完成派发与收口写盘，晚于本 run 起始（08:21:07Z / 16:21+08:00）。
+
+## 原始输出末尾 20 行（UTF-8 原文，取自 A/audit-raw.txt）
+
+```
+  "selected_evidence": {
+    "gpu_baseline_1000_sealed": true,
+    "gpu_candidate_1000_sealed": true,
+    "cpu_combo_reset3x2_frozen12": true,
+    "cpu_manifest_files": 286,
+    "ff_four_state_records": 5326,
+    "mapped_leaf_cells": 1547376,
+    "physical_exact_bindings": 32,
+    "physical_total_bindings": 50,
+    "report_consistency": "REPORT_DATA_LINK_AND_CLAIM_CONSISTENCY_PASS"
+  },
+  "open_gates": [
+    "ԭ������Դ��18��δƥ�䣬��Ӳ����������",
+    "ӳ��������ȼۡ����ֲ��߼���ȡ��ʱ��δ�ջ�",
+    "�������ܺ�֤��δ���",
+    "GPU Nano�Ż�ǰ�󽻻����ܶ���δ���",
+    "����ZIP/CRC�������ɾ���������δ���",
+    "��ʽ�Ż�������HOLD"
+  ]
+}
+
+```
+
+## 口径声明
+
+- tester Round 0 复跑得 `rc=0`（并在其报告里记为 review-sync 的成果）。**本轮 rc=0 与 Round 0 期间的 rc=1 差异，
+  属并行维护轮 review-sync 的落盘结果，不计入本 run 的回归，也不用于改判任何门。**
+- 本记录**只记录**，未修改任何报告 / 登记文件 / `INDEX.md` / 成果页；`git status` 无法提供（workroot 不是 git 仓库，见 `A/identity.md` §4）。
+- 已知占位差异：`open_gates` 段落含中文，PowerShell 控制台写入时为 UTF-8，`A/audit-raw.txt` 为原文；
+  若终端以 GBK 显示会出现乱码，以文件内容为准。

@@ -1,0 +1,4 @@
+{"stage": "START", "tag": "parent-q00", "image": "/home/czz/t9/img/q00", "candidate": "/home/czz/t9/src/parent.c"}
+{"stage": "BINDINGS", "count": 20}
+{"stage": "BUILD_DONE", "rc": 0, "seconds": 29.39}
+{"stage": "RUN_DONE", "complete": false, "seconds": 0.0}

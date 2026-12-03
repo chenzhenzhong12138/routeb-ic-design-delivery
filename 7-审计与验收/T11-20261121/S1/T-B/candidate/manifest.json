@@ -1,0 +1,478 @@
+{
+  "schema_version": "s1-t-b-manifest-3",
+  "task_id": "S1-T-B",
+  "role": "implementer",
+  "round": 2,
+  "status": "frozen",
+  "frozen_at": "2026-11-21T09:17:03.080Z",
+  "supersedes": "round 0（σ=0.0000 结论作废，见 SIGMA.md §4）",
+  "workroot": "D:\\BaiduNetdiskDownload\\集成电路设计与分析-RouteB交付",
+  "deliverable_root": "7-审计与验收/T11-20261121/S1/T-B",
+  "toolchain": {
+    "cross_gcc": "riscv64-unknown-elf-gcc 13.2.0",
+    "litex": "2024.12 (pip；仅软件构建)",
+    "cflags_contract": "-ffp-contract=off -fno-fast-math；-O/-march/-mabi 未改"
+  },
+  "simulator": {
+    "Vsim_sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+    "rebuilt_with_verilator5020": false
+  },
+  "v0_anchor": {
+    "bios_bin_sha256": "a785f1420368fbb5ba5932d17654975dd83fc5a1dbd9b1e8b01d8f71e823a59c",
+    "sim_rom_init_sha256": "495d1ebdc636a907d198147ce83072ba0a7e57c52eeaef2639b38bac0abfc9c1",
+    "byte_identical_to_sealed_baseline": true,
+    "digest_functional": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+    "note": "bios.bin a785f142… 与 sim_rom 495d1ebd… 均与封存 baseline 相同；console 功能版/strict 版摘要都与 console-000.log 相等"
+  },
+  "classification": {
+    "ANCHOR": 1,
+    "NOOP": [
+      "V1",
+      "V2",
+      "V3",
+      "V5",
+      "V9",
+      "V10",
+      "V16"
+    ],
+    "LAYOUT": [
+      "V4",
+      "V6",
+      "V7",
+      "V8",
+      "V11",
+      "V12",
+      "V13",
+      "V14",
+      "V15"
+    ],
+    "VOID": [],
+    "layout_distinct_rom": [
+      "V4",
+      "V6",
+      "V7",
+      "V11",
+      "V12",
+      "V13",
+      "V14",
+      "V15"
+    ],
+    "duplicate_rom_excluded": [
+      "V8"
+    ]
+  },
+  "sigma": {
+    "caliber_used_for_verdict": "sigma_core",
+    "sigma_core": {
+      "n_layout": 8,
+      "n_build": 17,
+      "mu": 6862279.25,
+      "sd_cycles": 412994.4826785674,
+      "sigma_pp": 5.748372724992886,
+      "R_pp": 16.894066792807784,
+      "caliber": "judgement (all LAYOUT, pairwise distinct ROM)",
+      "samples": [
+        "V4",
+        "V6",
+        "V7",
+        "V11",
+        "V12",
+        "V13",
+        "V14",
+        "V15"
+      ]
+    },
+    "sigma_trim5": {
+      "n": 5,
+      "mu": 7163977.6,
+      "sd_cycles": 120470.4441007835,
+      "sigma_pp": 1.676799676705856,
+      "R_pp": 5.136427548797099,
+      "caliber": "NON-GATE sensitivity only",
+      "samples": [
+        "V4",
+        "V6",
+        "V7",
+        "V13",
+        "V14"
+      ],
+      "excluded_samples": [
+        "V11",
+        "V12",
+        "V15"
+      ],
+      "note": "profile §9 禁止抽样代替全量，不得作为判定口径"
+    },
+    "band": "sigma_pp > 2.0 -> 过去所有单变量结论需重测（SC3）",
+    "sc3_triggered": true,
+    "rename_note": "r2 命名修正：原 sigma_all(5.7484) → sigma_core；原 sigma_core(1.6768) → sigma_trim5。数值与判定均未变。"
+  },
+  "variants": [
+    {
+      "variant_id": "V0",
+      "status": "ANCHOR",
+      "layout_class": "none",
+      "bit_exact": "true",
+      "rom_diff": false,
+      "func_addrs": "same",
+      "source_sha256": "3d45d0a4587ebcc0489f97835dd874781648d9c4561bbe0e044ad8e197cbd1e6",
+      "elf_sha256": "cd55a4b3955738011dea04f008d83ad481a8ddb535bd7d839a45550b57f82cd5",
+      "bios_bin_sha256": "a785f1420368fbb5ba5932d17654975dd83fc5a1dbd9b1e8b01d8f71e823a59c",
+      "sim_rom_init_sha256": "495d1ebdc636a907d198147ce83072ba0a7e57c52eeaef2639b38bac0abfc9c1",
+      "rom_bytes": "46020",
+      "session_cycles": "7184546",
+      "ttft_cycles": "3859315",
+      "decode_x100": "83125050",
+      "delta_vs_V0_pp": "0.0000"
+    },
+    {
+      "variant_id": "V1",
+      "status": "NOOP",
+      "layout_class": "W1",
+      "bit_exact": "true",
+      "rom_diff": false,
+      "func_addrs": "same",
+      "source_sha256": "ab46abca96f2a8975473f5e2b2c42d65a855ffb86b5cb0514fd88410189a31f8",
+      "elf_sha256": "e8d516431ce2156dd0c2655fb9cdb79b05d9af7db19e2738c8b053653135db51",
+      "bios_bin_sha256": "a785f1420368fbb5ba5932d17654975dd83fc5a1dbd9b1e8b01d8f71e823a59c",
+      "sim_rom_init_sha256": "495d1ebdc636a907d198147ce83072ba0a7e57c52eeaef2639b38bac0abfc9c1",
+      "rom_bytes": "46020",
+      "session_cycles": "7184546",
+      "ttft_cycles": "3859315",
+      "decode_x100": "83125050",
+      "delta_vs_V0_pp": "0.0000"
+    },
+    {
+      "variant_id": "V2",
+      "status": "NOOP",
+      "layout_class": "W1",
+      "bit_exact": "true",
+      "rom_diff": false,
+      "func_addrs": "same",
+      "source_sha256": "da82c46c7c108ce9da4292428998ad0fb768bb170d0014721deec21a0a4b7ef8",
+      "elf_sha256": "911f3092ba6702659cbee8d149fa995b606188575b58448183bf00ebebd53668",
+      "bios_bin_sha256": "a785f1420368fbb5ba5932d17654975dd83fc5a1dbd9b1e8b01d8f71e823a59c",
+      "sim_rom_init_sha256": "495d1ebdc636a907d198147ce83072ba0a7e57c52eeaef2639b38bac0abfc9c1",
+      "rom_bytes": "46020",
+      "session_cycles": "7184546",
+      "ttft_cycles": "3859315",
+      "decode_x100": "83125050",
+      "delta_vs_V0_pp": "0.0000"
+    },
+    {
+      "variant_id": "V3",
+      "status": "NOOP",
+      "layout_class": "W1",
+      "bit_exact": "true",
+      "rom_diff": false,
+      "func_addrs": "same",
+      "source_sha256": "f77c2e87f774a67c82e6ab50ee9382ed2653fef00d3d53ca526458b15c0c03c9",
+      "elf_sha256": "c2c0e26b555d3403c5498ff4bb430dd57b3d683e0e32b396e47de1181e3e4e31",
+      "bios_bin_sha256": "a785f1420368fbb5ba5932d17654975dd83fc5a1dbd9b1e8b01d8f71e823a59c",
+      "sim_rom_init_sha256": "495d1ebdc636a907d198147ce83072ba0a7e57c52eeaef2639b38bac0abfc9c1",
+      "rom_bytes": "46020",
+      "session_cycles": "7184546",
+      "ttft_cycles": "3859315",
+      "decode_x100": "83125050",
+      "delta_vs_V0_pp": "0.0000"
+    },
+    {
+      "variant_id": "V4",
+      "status": "LAYOUT",
+      "layout_class": "W3",
+      "bit_exact": "true",
+      "rom_diff": true,
+      "func_addrs": "changed",
+      "source_sha256": "1d5f02099157f31c837739edf10746b49afdf4393a7fe01606b947e0802e1bfc",
+      "elf_sha256": "99b1df16994ec82d72079563d3236e9c4d65ed60052f117c48656c98907e8a53",
+      "bios_bin_sha256": "11487e41857d2e5775f7a8a19f967b3321c5ad51d1e708d43015c7d8bb1b18db",
+      "sim_rom_init_sha256": "7eb7827791af6641e2b16e29ab8af2975bd98d25717b1151acef45d3a59a406c",
+      "rom_bytes": "46212",
+      "session_cycles": "7384562",
+      "ttft_cycles": "3958087",
+      "decode_x100": "85656150",
+      "delta_vs_V0_pp": "2.7840"
+    },
+    {
+      "variant_id": "V5",
+      "status": "NOOP",
+      "layout_class": "W3",
+      "bit_exact": "true",
+      "rom_diff": false,
+      "func_addrs": "same",
+      "source_sha256": "134bbbd7d556c44eda3b957504db416d10812a0a76793523d0c3a497e492de6e",
+      "elf_sha256": "0b4379c24f87e711381b65efb957654ca2761339239b5baa576e60eb410c420b",
+      "bios_bin_sha256": "a785f1420368fbb5ba5932d17654975dd83fc5a1dbd9b1e8b01d8f71e823a59c",
+      "sim_rom_init_sha256": "495d1ebdc636a907d198147ce83072ba0a7e57c52eeaef2639b38bac0abfc9c1",
+      "rom_bytes": "46020",
+      "session_cycles": "7184546",
+      "ttft_cycles": "3859315",
+      "decode_x100": "83125050",
+      "delta_vs_V0_pp": "0.0000"
+    },
+    {
+      "variant_id": "V6",
+      "status": "LAYOUT",
+      "layout_class": "W2",
+      "bit_exact": "true",
+      "rom_diff": true,
+      "func_addrs": "changed",
+      "source_sha256": "5c8f8586cfddb8230b9ef5768ecf8b1dc32d427108501c065254406dfeb827c8",
+      "elf_sha256": "b3a7a63ea2ef41b9266fcc2d88075ed2019d45a5999f0ca6eedf8169508464a6",
+      "bios_bin_sha256": "c9264a743cf86050794ef0d1c402607d24697bd0c7db073f5f969e8ebe1b32c5",
+      "sim_rom_init_sha256": "45814f6f33c5fb12c4e3a5479d45d0ea61e033315ca9bf9c81f4c59fc7d521e1",
+      "rom_bytes": "46156",
+      "session_cycles": "7135212",
+      "ttft_cycles": "3830689",
+      "decode_x100": "82607350",
+      "delta_vs_V0_pp": "-0.6867"
+    },
+    {
+      "variant_id": "V7",
+      "status": "LAYOUT",
+      "layout_class": "W2",
+      "bit_exact": "true",
+      "rom_diff": true,
+      "func_addrs": "changed",
+      "source_sha256": "951247399e9f830c8f4bb8ff29a81bd21baad3f6be41a5482433c6b74bf68498",
+      "elf_sha256": "b99e3fe37a6353011ccc94793cf711a65fd27c7a10736dfc0a68dce716a383c4",
+      "bios_bin_sha256": "03fe1bcbc08ef0d91d74eb1472ed01c05afd2d92396c18b8e12723413f63a8ee",
+      "sim_rom_init_sha256": "9d42366c050ace16498f46319bf49d011fb70d7627bd33e35d7988496118f19b",
+      "rom_bytes": "46060",
+      "session_cycles": "7015533",
+      "ttft_cycles": "3770125",
+      "decode_x100": "81129475",
+      "delta_vs_V0_pp": "-2.3525"
+    },
+    {
+      "variant_id": "V8",
+      "status": "LAYOUT",
+      "layout_class": "W1+W2",
+      "bit_exact": "true",
+      "rom_diff": true,
+      "func_addrs": "changed",
+      "source_sha256": "87683fcb22b1262374ffc01170043b97ced172680d4afb71c21437a6760dfd9f",
+      "elf_sha256": "0ff71de89e744b8bd7a6877be2a96566949ab6a1c23f3800702bd8b299e28aca",
+      "bios_bin_sha256": "c9264a743cf86050794ef0d1c402607d24697bd0c7db073f5f969e8ebe1b32c5",
+      "sim_rom_init_sha256": "45814f6f33c5fb12c4e3a5479d45d0ea61e033315ca9bf9c81f4c59fc7d521e1",
+      "rom_bytes": "46156",
+      "session_cycles": "7135212",
+      "ttft_cycles": "3830689",
+      "decode_x100": "82607350",
+      "delta_vs_V0_pp": "-0.6867"
+    },
+    {
+      "variant_id": "V9",
+      "status": "NOOP",
+      "layout_class": "W4",
+      "bit_exact": "true",
+      "rom_diff": false,
+      "func_addrs": "same",
+      "source_sha256": "d8f63717c7a52ad418771c9105c36eacbf607f48322089f22418bab1b61780bf",
+      "elf_sha256": "cd55a4b3955738011dea04f008d83ad481a8ddb535bd7d839a45550b57f82cd5",
+      "bios_bin_sha256": "a785f1420368fbb5ba5932d17654975dd83fc5a1dbd9b1e8b01d8f71e823a59c",
+      "sim_rom_init_sha256": "495d1ebdc636a907d198147ce83072ba0a7e57c52eeaef2639b38bac0abfc9c1",
+      "rom_bytes": "46020",
+      "session_cycles": "7184546",
+      "ttft_cycles": "3859315",
+      "decode_x100": "83125050",
+      "delta_vs_V0_pp": "0.0000"
+    },
+    {
+      "variant_id": "V10",
+      "status": "NOOP",
+      "layout_class": "W1+W4",
+      "bit_exact": "true",
+      "rom_diff": false,
+      "func_addrs": "same",
+      "source_sha256": "301c32301cf2d4fb4cd6ebd5a50a17ac4bb0abd89710626afb90a53e80f57d4d",
+      "elf_sha256": "b2212d865b5280d823f43b42550a0b56dd0af9e33b385bcfab85d8e622eb4dfa",
+      "bios_bin_sha256": "a785f1420368fbb5ba5932d17654975dd83fc5a1dbd9b1e8b01d8f71e823a59c",
+      "sim_rom_init_sha256": "495d1ebdc636a907d198147ce83072ba0a7e57c52eeaef2639b38bac0abfc9c1",
+      "rom_bytes": "46020",
+      "session_cycles": "7184546",
+      "ttft_cycles": "3859315",
+      "decode_x100": "83125050",
+      "delta_vs_V0_pp": "0.0000"
+    },
+    {
+      "variant_id": "V11",
+      "status": "LAYOUT",
+      "layout_class": "W2(aligned 4096)",
+      "bit_exact": "true",
+      "rom_diff": true,
+      "func_addrs": "changed",
+      "source_sha256": "17b505b60f5a4cf32d56246c359c346eaed6c0b6ceba9896446aeafddddf47c0",
+      "elf_sha256": "e0a8dd845018679c7d2322ad619040e75bf3f9bec5e62cca40e36c8e82c0b6ab",
+      "bios_bin_sha256": "02a160cea58f93f533aa39bf8d96db9c095f55ba748c701abbfcdb7fed1768c8",
+      "sim_rom_init_sha256": "8cda67f840734e33814c65e7f8fcc72589fea3636a4e2bd8b38cb7916d7e86bb",
+      "rom_bytes": "54252",
+      "session_cycles": "6342099",
+      "ttft_cycles": "3457838",
+      "decode_x100": "72100800",
+      "delta_vs_V0_pp": "-11.7258"
+    },
+    {
+      "variant_id": "V12",
+      "status": "LAYOUT",
+      "layout_class": "W2(aligned 2048/64)",
+      "bit_exact": "true",
+      "rom_diff": true,
+      "func_addrs": "changed",
+      "source_sha256": "fe3b3d37b06420f7498074f49eafc930f148f58fdc32726460544ef2afde18d2",
+      "elf_sha256": "f40ba745e9710054a67b5975e1186bcfc124dabd7582c7db6ef76bfb03011897",
+      "bios_bin_sha256": "855a138801382ae7441680fca884b67b880a669e5507369d5b050eb89304e20d",
+      "sim_rom_init_sha256": "4befa7421df278ae9379ae5081dcb92527526cd6cb01f68004c57addb7483a24",
+      "rom_bytes": "49556",
+      "session_cycles": "6565447",
+      "ttft_cycles": "3559099",
+      "decode_x100": "75152975",
+      "delta_vs_V0_pp": "-8.6171"
+    },
+    {
+      "variant_id": "V13",
+      "status": "LAYOUT",
+      "layout_class": "W2(aligned 1024/128)",
+      "bit_exact": "true",
+      "rom_diff": true,
+      "func_addrs": "changed",
+      "source_sha256": "259953ea104609ca8bb297489ea3a5f4eaf5b5466ebee688727b68fb424424e4",
+      "elf_sha256": "4d1f54e333e4eae6a43771d9d61d840b7656d650316d222bed9e0f855fc2cc33",
+      "bios_bin_sha256": "759057bb2b05944674d239962324ce6f63f3ee2c42d123e2b0cb029ef242d024",
+      "sim_rom_init_sha256": "1eba5c8a0ca9ad4a0c67a43f56a83e23bd6d6c78a376aeba8cb3557dfb2c23d5",
+      "rom_bytes": "47692",
+      "session_cycles": "7149510",
+      "ttft_cycles": "3797703",
+      "decode_x100": "83789450",
+      "delta_vs_V0_pp": "-0.4877"
+    },
+    {
+      "variant_id": "V14",
+      "status": "LAYOUT",
+      "layout_class": "W2(aligned 256/64/32)",
+      "bit_exact": "true",
+      "rom_diff": true,
+      "func_addrs": "changed",
+      "source_sha256": "513c091c3cafae0fba41dc38e9b46b400c59ea4e2d43c7acb6c7ef7d43064c1d",
+      "elf_sha256": "7755f5f616163318585aec25fbc9125a163d219f474019f76f1b88bd65ed8672",
+      "bios_bin_sha256": "af4d538d86651d7d03261bba38af47e265b0402a7358943e02e6334bb5222b43",
+      "sim_rom_init_sha256": "d90ecaf05966a5e315a5e49eb2c0c3beceb9c39940d857d63a07d913cde02645",
+      "rom_bytes": "46492",
+      "session_cycles": "7135071",
+      "ttft_cycles": "3837550",
+      "decode_x100": "82432300",
+      "delta_vs_V0_pp": "-0.6886"
+    },
+    {
+      "variant_id": "V15",
+      "status": "LAYOUT",
+      "layout_class": "W3(256 nop  per-call)",
+      "bit_exact": "true",
+      "rom_diff": true,
+      "func_addrs": "changed",
+      "source_sha256": "a1bbf4d41eb410f0d745df00683ffd1e5daf3061b4775d81f4d76af1ad90b2d9",
+      "elf_sha256": "425c87422c39692e73e216f527c74c15d99fc402d7365854e23caeeabaa3ccc9",
+      "bios_bin_sha256": "6f480bea35b913e9fb1adae394d0774be44c66244d038cc82340ea429c1612a9",
+      "sim_rom_init_sha256": "94764e9453cd9d0b88c0f960bd9171b0a77748544b6e4608dd65cebf6926b555",
+      "rom_bytes": "47044",
+      "session_cycles": "6170800",
+      "ttft_cycles": "3337870",
+      "decode_x100": "70817525",
+      "delta_vs_V0_pp": "-14.1101"
+    },
+    {
+      "variant_id": "V16",
+      "status": "NOOP",
+      "layout_class": "W2+L1(-falign-functions=64)",
+      "bit_exact": "true",
+      "rom_diff": false,
+      "func_addrs": "same",
+      "source_sha256": "3d45d0a4587ebcc0489f97835dd874781648d9c4561bbe0e044ad8e197cbd1e6",
+      "elf_sha256": "20673fb0aebb776c04e6a3ac74598432689264e898df68f67bb9cdc2b3b5b851",
+      "bios_bin_sha256": "a785f1420368fbb5ba5932d17654975dd83fc5a1dbd9b1e8b01d8f71e823a59c",
+      "sim_rom_init_sha256": "495d1ebdc636a907d198147ce83072ba0a7e57c52eeaef2639b38bac0abfc9c1",
+      "rom_bytes": "46020",
+      "session_cycles": "7184546",
+      "ttft_cycles": "3859315",
+      "decode_x100": "83125050",
+      "delta_vs_V0_pp": "0.0000"
+    }
+  ],
+  "gates": {
+    "V0": {
+      "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+      "console_norm_sha256": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8"
+    },
+    "V1": {
+      "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+      "console_norm_sha256": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8"
+    },
+    "V2": {
+      "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+      "console_norm_sha256": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8"
+    },
+    "V3": {
+      "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+      "console_norm_sha256": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8"
+    },
+    "V4": {
+      "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+      "console_norm_sha256": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8"
+    },
+    "V5": {
+      "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+      "console_norm_sha256": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8"
+    },
+    "V6": {
+      "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+      "console_norm_sha256": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8"
+    },
+    "V7": {
+      "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+      "console_norm_sha256": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8"
+    },
+    "V8": {
+      "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+      "console_norm_sha256": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8"
+    },
+    "V9": {
+      "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+      "console_norm_sha256": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8"
+    },
+    "V10": {
+      "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+      "console_norm_sha256": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8"
+    },
+    "V11": {
+      "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+      "console_norm_sha256": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8"
+    },
+    "V12": {
+      "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+      "console_norm_sha256": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8"
+    },
+    "V13": {
+      "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+      "console_norm_sha256": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8"
+    },
+    "V14": {
+      "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+      "console_norm_sha256": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8"
+    },
+    "V15": {
+      "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+      "console_norm_sha256": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8"
+    },
+    "V16": {
+      "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+      "console_norm_sha256": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8"
+    }
+  },
+  "notes": [
+    "round 1 判据：ANCHOR/NOOP/LAYOUT/VOID 三分类（NOOP = sim_rom_init 与 V0 相同，代码未挪动，不进 σ）。",
+    "18 个构建，VOID=0（全部 bit_exact=true）；7 个 NOOP 是\"编译器把改动吃掉\"的证据，保留在 results.csv。",
+    "σ 判定用 σ_all（n=8，ROM 两两不同）；σ_core（剔除 |Δ|>5pp 的 V11/V12/V15，n=5）作保守下界，两者都 > 0.5。",
+    "串行：每次运行前 pgrep -c Vsim=0，运行中 ≤1；未改 .sv/.v，未用 verilator 5.020，未改 sources/** 与 8-本轮实验/**。",
+    "r2 文档层修正：σ 命名对齐 plan r2（σ_core=判定口径=5.7484；σ_trim5=非闸门=1.6768），补 n_layout=8 / n_build=17；未重跑任何 Vsim，未改 results.csv 数据单元格，未改判定档位。"
+  ]
+}

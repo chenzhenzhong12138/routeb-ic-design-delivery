@@ -1,0 +1,31 @@
+member,q,metric,value,unit,source_path
+CAND,q02,session_cycles,2689727,cycles,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/C/runs/CAND/runs/CAND/q02/run.json
+CAND,q02,ttft_cycles,1311054,cycles,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/C/runs/CAND/runs/CAND/q02/run.json
+CAND,q02,decode_cycles_per_token,459481.3333333333,cycles/token,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/C/runs/CAND/runs/CAND/q02/run.json
+CAND,q02,instructions,1544881,insn,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/C/runs/CAND/runs/CAND/q02/run.json
+CAND,q02,ibus_bytes,748608,byte,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/C/runs/CAND/runs/CAND/q02/run.json
+CAND,q02,dbus_bytes,419796,byte,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/C/runs/CAND/runs/CAND/q02/run.json
+CAND,q02,dma_bytes,0,byte,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/C/runs/CAND/runs/CAND/q02/run.json
+CAND,q02,ops1,78933,cycles,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/C/runs/CAND/runs/CAND/q02/run.json
+CAND,q02,ops2,87115,cycles,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/C/runs/CAND/runs/CAND/q02/run.json
+CAND,q02,ops3,495534,cycles,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/C/runs/CAND/runs/CAND/q02/run.json
+CAND,q02,n_token,4,token,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/C/runs/CAND/runs/CAND/q02/run.json
+CAND,q02,digest,324c7cb8d628421f31f6c4598013b6684e4be400ffb39fa9c23f6dcd9899f7b0,sha256,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/C/runs/CAND/runs/CAND/q02/run.json
+CAND,q02,complete_line,STUDENT_NATIVE_CPU_COMPLETE count=4 p1=1 p2=3 p3=14,text,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/C/runs/CAND/runs/CAND/q02/run.json
+CAND,q02,pgrep_before,0,count,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/C/runs/CAND/runs/CAND/q02/run.json
+CAND,q02,pgrep_after,0,count,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/C/runs/CAND/runs/CAND/q02/run.json
+CAND,q06,session_cycles,7984561,cycles,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/C/runs/CAND/runs/CAND/q06/run.json
+CAND,q06,ttft_cycles,3096707,cycles,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/C/runs/CAND/runs/CAND/q06/run.json
+CAND,q06,decode_cycles_per_token,488762.5,cycles/token,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/C/runs/CAND/runs/CAND/q06/run.json
+CAND,q06,instructions,4570138,insn,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/C/runs/CAND/runs/CAND/q06/run.json
+CAND,q06,ibus_bytes,2294080,byte,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/C/runs/CAND/runs/CAND/q06/run.json
+CAND,q06,dbus_bytes,1237600,byte,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/C/runs/CAND/runs/CAND/q06/run.json
+CAND,q06,dma_bytes,0,byte,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/C/runs/CAND/runs/CAND/q06/run.json
+CAND,q06,ops1,264941,cycles,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/C/runs/CAND/runs/CAND/q06/run.json
+CAND,q06,ops2,498348,cycles,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/C/runs/CAND/runs/CAND/q06/run.json
+CAND,q06,ops3,1480240,cycles,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/C/runs/CAND/runs/CAND/q06/run.json
+CAND,q06,n_token,11,token,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/C/runs/CAND/runs/CAND/q06/run.json
+CAND,q06,digest,88953f841b504d473bc17f6ce5648ef3d265a7e1e2c0abb02ad46230399428c0,sha256,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/C/runs/CAND/runs/CAND/q06/run.json
+CAND,q06,complete_line,STUDENT_NATIVE_CPU_COMPLETE count=11 p1=1 p2=10 p3=42,text,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/C/runs/CAND/runs/CAND/q06/run.json
+CAND,q06,pgrep_before,0,count,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/C/runs/CAND/runs/CAND/q06/run.json
+CAND,q06,pgrep_after,0,count,/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S13-CPU/20261128T0800Z-t11-s13c1/C/runs/CAND/runs/CAND/q06/run.json

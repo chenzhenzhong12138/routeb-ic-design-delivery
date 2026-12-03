@@ -1,0 +1,492 @@
+{
+ "schema_version": 1,
+ "task_id": "S2-T-B",
+ "round": 1,
+ "status": "frozen",
+ "frozen": true,
+ "frozen_at": "2026-11-22T02:52:11.062722+08:00",
+ "role": "implementer",
+ "runtime": "dsh",
+ "runtime_id": "impl-b",
+ "workroot": "D:\\BaiduNetdiskDownload\\集成电路设计与分析-RouteB交付",
+ "work_root": "D:\\RouteB-work\\T11-20261121-S2",
+ "deliverable_root": "7-审计与验收/T11-20261121/S2/B",
+ "toolchain": {
+  "gcc": "riscv64-unknown-elf-gcc 13.2.0",
+  "cflags_contract": "-ffp-contract=off -fno-fast-math",
+  "O_level": "unchanged (-Os)"
+ },
+ "simulator": {
+  "Vsim_sha256": "aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf",
+  "rebuilt": false
+ },
+ "anchor": {
+  "V0_session_cycles": 7184546,
+  "bit_exact_v1": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8"
+ },
+ "method": {
+  "name": "pair-equal-size-v3 + pin_common-v1",
+  "T_bytes": 46140,
+  "K_bytes": 96,
+  "delta_bytes": {
+   "rne15": 72,
+   "combo": 48
+  },
+  "padding": "volatile asm .rept n + .word 0x00000013 at function body head; 52 B placed before matmul start",
+  "controls": "S2/A 的 C1/C2/C3（复用，未重跑）",
+  "pin_result": "fail（quantize -112 B / -136 B；91 个下游符号 -4 B）；结构性原因见 verdicts.md §2",
+  "min_T_for_full_pin": {
+   "rne15": 46228,
+   "combo": 46252
+  }
+ },
+ "precision": {
+  "precision_paired_pp": 0.0066,
+  "source": "S2/A",
+  "used_in": "sigma_th = max(spread, 0.0066)",
+  "precision_unpaired_pp": 1.0621,
+  "note": "precision_unpaired 未用于三选一（任务书禁止）"
+ },
+ "builds": [
+  {
+   "build_id": "R1",
+   "unit": "rne15",
+   "control": "C1",
+   "source_sha256": "dcd551ef4449c6d6b3c18e5e930445d7b2fd4d7f36be1e8cebedd062184680e3",
+   "rom_bytes": 46140,
+   "sim_rom_init_sha256": "cce2148d46c3e1c2431904ea1d839438d2a0a25cdc00261790fcd940add75db5",
+   "symvec_sha256": "6db76cc608fc7e011725fd3c73fe7204e4f74bc32e44fec8af2a2e7599a81eb8",
+   "bit_exact": true,
+   "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+   "instructions": 3891968,
+   "ibus_bytes": 2803904,
+   "dbus_bytes": 962422,
+   "dma_bytes": 0,
+   "session_cycles": 7200058,
+   "ttft_cycles": 3905533,
+   "per_token_decode": 823570.5,
+   "pp_vs_V0": 0.2159,
+   "delta_instr": -98960,
+   "pads": [
+    [
+     "rne15",
+     48
+    ],
+    [
+     "quantize",
+     4
+    ],
+    [
+     "matmul",
+     116
+    ]
+   ],
+   "pin_common_v1": {
+    "n_common": 144,
+    "n_equal": 50,
+    "unequal_hist": {
+     "-112": 1,
+     "-108": 2,
+     "-4": 91
+    },
+    "unequal": {
+     "quantize": -112,
+     "matmul": null,
+     "norm": -4,
+     "rope": -4
+    },
+    "excluded": [
+     {
+      "name": "rne_div",
+      "only_in": "control",
+      "addr_hex": "0x2e84"
+     },
+     {
+      "name": "rne15",
+      "only_in": "variant",
+      "addr_hex": "0x2e84"
+     }
+    ],
+    "verdict": "fail",
+    "reason": "quantize 地址差 -112 B：rne_div(276B)->rne15(116B) 与 rne15 内联进 quantize(+108B) 使两侧内部间距差 108 B；T=46,140 下非负填充不可能同时对齐 quantize 与 matmul（见 verdicts.md §2）"
+   }
+  },
+  {
+   "build_id": "R2",
+   "unit": "rne15",
+   "control": "C2",
+   "source_sha256": "6fc0694e10d5e6b5b70f9ad542eb8ab754fe0a14a8ac8eac2a05b1e4367a4344",
+   "rom_bytes": 46140,
+   "sim_rom_init_sha256": "a434d913b308baf4b4b17f3b675b1407d35c02474d4555e764fdbb1ae05181c4",
+   "symvec_sha256": "bdb1c06edd5605ab2fe9270aaabb55d08ce573f01f28eaaaf2c47a1a6ba7ca76",
+   "bit_exact": true,
+   "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+   "instructions": 3890096,
+   "ibus_bytes": 2803904,
+   "dbus_bytes": 962422,
+   "dma_bytes": 0,
+   "session_cycles": 7198222,
+   "ttft_cycles": 3904256,
+   "per_token_decode": 823430.75,
+   "pp_vs_V0": 0.1904,
+   "delta_instr": -98960,
+   "pads": [
+    [
+     "rne15",
+     48
+    ],
+    [
+     "quantize",
+     4
+    ],
+    [
+     "matmul",
+     20
+    ],
+    [
+     "norm",
+     96
+    ]
+   ],
+   "pin_common_v1": {
+    "n_common": 144,
+    "n_equal": 50,
+    "unequal_hist": {
+     "-112": 1,
+     "-108": 2,
+     "-4": 91
+    },
+    "unequal": {
+     "quantize": -112,
+     "matmul": null,
+     "norm": -4,
+     "rope": -4
+    },
+    "excluded": [
+     {
+      "name": "rne_div",
+      "only_in": "control",
+      "addr_hex": "0x2e84"
+     },
+     {
+      "name": "rne15",
+      "only_in": "variant",
+      "addr_hex": "0x2e84"
+     }
+    ],
+    "verdict": "fail",
+    "reason": "quantize 地址差 -112 B：rne_div(276B)->rne15(116B) 与 rne15 内联进 quantize(+108B) 使两侧内部间距差 108 B；T=46,140 下非负填充不可能同时对齐 quantize 与 matmul（见 verdicts.md §2）"
+   }
+  },
+  {
+   "build_id": "K1",
+   "unit": "combo",
+   "control": "C1",
+   "source_sha256": "8d8a38e40ea853f2909e5a8f3146177e09cde788a36f5deae9fabf949c7607c9",
+   "rom_bytes": 46140,
+   "sim_rom_init_sha256": "316e776a5da1fcb7fd3ff46a515f7793fa0ddd59640d43053fefff8448992f16",
+   "symvec_sha256": "d4b737c4539e4091a5b58b850463d9964637de8bf29d120d968dc58c13d71b1e",
+   "bit_exact": true,
+   "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+   "instructions": 3767403,
+   "ibus_bytes": 2808544,
+   "dbus_bytes": 962186,
+   "dma_bytes": 0,
+   "session_cycles": 7074995,
+   "ttft_cycles": 3854866,
+   "per_token_decode": 804971.5,
+   "pp_vs_V0": -1.5248,
+   "delta_instr": -223525,
+   "pads": [
+    [
+     "rne15",
+     24
+    ],
+    [
+     "quantize",
+     28
+    ],
+    [
+     "matmul",
+     92
+    ]
+   ],
+   "pin_common_v1": {
+    "n_common": 144,
+    "n_equal": 50,
+    "unequal_hist": {
+     "-136": 1,
+     "-108": 2,
+     "-4": 91
+    },
+    "unequal": {
+     "quantize": -136,
+     "matmul": null,
+     "norm": -4,
+     "rope": -4
+    },
+    "excluded": [
+     {
+      "name": "rne_div",
+      "only_in": "control",
+      "addr_hex": "0x2e84"
+     },
+     {
+      "name": "rne15",
+      "only_in": "variant",
+      "addr_hex": "0x2e84"
+     }
+    ],
+    "verdict": "fail",
+    "reason": "quantize 地址差 -136 B：rne_div(276B)->rne15(116B) 与 rne15 内联进 quantize(+108B) 使两侧内部间距差 108 B；T=46,140 下非负填充不可能同时对齐 quantize 与 matmul（见 verdicts.md §2）"
+   }
+  },
+  {
+   "build_id": "K2",
+   "unit": "combo",
+   "control": "C2",
+   "source_sha256": "70048c64720d58bb68498ac63e28c72b47f00dbcb1b04daab19dae5bef1a483b",
+   "rom_bytes": 46140,
+   "sim_rom_init_sha256": "687fd211683782c6589a4e892e7e8766def98f1fdbeea199263fd7c580afa41e",
+   "symvec_sha256": "a6d95c4da9fea31f2f0410986f8ed49484328462a856cf237e88e556ab902a28",
+   "bit_exact": true,
+   "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+   "instructions": 3765609,
+   "ibus_bytes": 2808544,
+   "dbus_bytes": 962186,
+   "dma_bytes": 0,
+   "session_cycles": 7073188,
+   "ttft_cycles": 3853560,
+   "per_token_decode": 804846.25,
+   "pp_vs_V0": -1.55,
+   "delta_instr": -223447,
+   "pads": [
+    [
+     "rne15",
+     24
+    ],
+    [
+     "quantize",
+     28
+    ],
+    [
+     "norm",
+     92
+    ]
+   ],
+   "pin_common_v1": {
+    "n_common": 144,
+    "n_equal": 51,
+    "unequal_hist": {
+     "-136": 1,
+     "-108": 2,
+     "-4": 90
+    },
+    "unequal": {
+     "quantize": -136,
+     "matmul": null,
+     "norm": null,
+     "rope": -4
+    },
+    "excluded": [
+     {
+      "name": "rne_div",
+      "only_in": "control",
+      "addr_hex": "0x2e84"
+     },
+     {
+      "name": "rne15",
+      "only_in": "variant",
+      "addr_hex": "0x2e84"
+     }
+    ],
+    "verdict": "fail",
+    "reason": "quantize 地址差 -136 B：rne_div(276B)->rne15(116B) 与 rne15 内联进 quantize(+108B) 使两侧内部间距差 108 B；T=46,140 下非负填充不可能同时对齐 quantize 与 matmul（见 verdicts.md §2）"
+   }
+  },
+  {
+   "build_id": "K3",
+   "unit": "combo",
+   "control": "C3",
+   "source_sha256": "8cbff0b582234d10ffd1dca66e9a18b8b21ebb5fed29de750c85bcbd6f8177c0",
+   "rom_bytes": 46140,
+   "sim_rom_init_sha256": "c9df5fa3c46cdc057a7bd9153bd8365b359dd7c3bda00adf819627fffd845c5d",
+   "symvec_sha256": "64dd6e4cd8b5eed3b7176dfe6b278edf22d098386cbe025e67b32d3839693fbb",
+   "bit_exact": true,
+   "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+   "instructions": 3765494,
+   "ibus_bytes": 2748064,
+   "dbus_bytes": 962186,
+   "dma_bytes": 0,
+   "session_cycles": 7034702,
+   "ttft_cycles": 3830287,
+   "per_token_decode": 801043.0,
+   "pp_vs_V0": -2.0856,
+   "delta_instr": -223442,
+   "pads": [
+    [
+     "rne15",
+     24
+    ],
+    [
+     "quantize",
+     28
+    ],
+    [
+     "rope",
+     92
+    ]
+   ],
+   "pin_common_v1": {
+    "n_common": 144,
+    "n_equal": 52,
+    "unequal_hist": {
+     "-136": 1,
+     "-108": 2,
+     "-4": 89
+    },
+    "unequal": {
+     "quantize": -136,
+     "matmul": null,
+     "norm": null,
+     "rope": null
+    },
+    "excluded": [
+     {
+      "name": "rne_div",
+      "only_in": "control",
+      "addr_hex": "0x2e84"
+     },
+     {
+      "name": "rne15",
+      "only_in": "variant",
+      "addr_hex": "0x2e84"
+     }
+    ],
+    "verdict": "fail",
+    "reason": "quantize 地址差 -136 B：rne_div(276B)->rne15(116B) 与 rne15 内联进 quantize(+108B) 使两侧内部间距差 108 B；T=46,140 下非负填充不可能同时对齐 quantize 与 matmul（见 verdicts.md §2）"
+   }
+  }
+ ],
+ "runs": {
+  "ids": [
+   "R1",
+   "R2",
+   "K1",
+   "K2",
+   "K3"
+  ],
+  "pgrep_pre": 0,
+  "pgrep_post": 0,
+  "readmem_missing": 0,
+  "wall_seconds": [
+   20,
+   20,
+   20,
+   19,
+   19
+  ],
+  "single_instance": true,
+  "console": "S2/B/runs/<bid>/console.log",
+  "pgrep": "S2/B/runs/<bid>/pgrep.txt"
+ },
+ "pairs": {
+  "file": "S2/B/pairs.csv",
+  "rows": 16,
+  "a_rows": 11,
+  "new_rows": 5,
+  "columns": "A 的 21 列 + ttft_cycles, per_token_decode, unit, source"
+ },
+ "verdicts": {
+  "stride": {
+   "m_pp": 1.7335,
+   "spread_pp": 0.0066,
+   "sigma_th_pp": 0.0066,
+   "delta_hist_pp": 2.47,
+   "verdict": "仍成立",
+   "magnitude": "量级改变",
+   "deltas": [
+    1.7295,
+    1.7335,
+    1.7345,
+    1.7361,
+    1.7317
+   ]
+  },
+  "rne15": {
+   "m_pp": 1.3089,
+   "spread_pp": 0.0012,
+   "sigma_th_pp": 0.0066,
+   "delta_hist_pp": 1.189,
+   "verdict": "仍成立",
+   "magnitude": "量级改变",
+   "deltas": [
+    1.3095,
+    1.3083
+   ]
+  },
+  "combo": {
+   "m_pp": 3.0487,
+   "spread_pp": 0.0449,
+   "sigma_th_pp": 0.0449,
+   "delta_hist_pp": 5.826,
+   "verdict": "仍成立",
+   "magnitude": "量级改变",
+   "deltas": [
+    3.0502,
+    3.0487,
+    3.0053
+   ]
+  }
+ },
+ "algebra": {
+  "ub_arith_pp": 3.0951,
+  "layout_size_part_pp": 2.7783,
+  "decomposition": "5.827 = 2.7783 (layout/size) + 3.0487 (arithmetic, <= UB 3.0951)",
+  "assumptions": [
+   "H1 等大+公共符号地址抵消布局项（只对到热区：matmul 全等，下游 -4 B，quantize -112/-136 B）",
+   "H2 三个填充锚点覆盖 S1 布局分布主体（实为 C1/C2/C3 三点，未覆盖 C4/C5）",
+   "H3 算术改写不改数据流（bit-exact 5/5）",
+   "H4 算术效应可加（stride+rne15 = 3.0424 vs combo 3.0487，差 0.0063）"
+  ],
+  "refutation": "任一上下文 |Delta_gain(combo)-median| > 1.0 pp -> UB 失效改报区间；实测最大 0.0434 pp，未触发",
+  "rewrite_trigger": "median Delta_gain(combo) = 3.0487 >= 1.0 pp -> S1 的算术贡献=0.000% 不成立，4.486+1.341 必须整体重写"
+ },
+ "family": {
+  "sd_base_pp": 0.859,
+  "sd_cand_pp": 0.3168,
+  "abs_diff_pp": 0.5422,
+  "H_dist_threshold_pp": 0.5,
+  "H_dist": "不成立",
+  "pure_translation_max_dev_pp": 0.0434,
+  "pure_translation": "纯平移",
+  "mu_base_pp": 1.5625,
+  "mu_cand_pp": -1.7201
+ },
+ "footprint_bytes": {
+  "delivery_bytes_excl_test": 119147,
+  "delivery_bytes_total": 119147,
+  "files_excl_test": 28,
+  "files_total": 28,
+  "S2_total_bytes": 933204,
+  "work_root_bytes": 7800325411,
+  "encoding": "bytes = sum of file sizes (os.path.getsize), 不是 du 的块占用"
+ },
+ "does_not_claim": [
+  "本包不产生任何收益、不出候选、不写收据",
+  "UB_arith_pp 是上界，不是已得收益",
+  "pin_common-v1 = fail：Delta_gain 是「热区钉住、quantize 未钉住」的配对差",
+  "只测一个输入（V0 的 prompt/session），不是对输入空间的证明",
+  "未折算 known_offset（dInstr 含填充被执行的分量）"
+ ],
+ "checks": {
+  "bit_exact_5_of_5": true,
+  "rom_bytes_46140_5_of_5": true,
+  "pgrep_before_after_zero": true,
+  "readmem_missing_zero": true,
+  "S2_A_C_untouched": true,
+  "no_sv_v_change": true,
+  "sha_before_after_identical": true,
+  "single_instance": true
+ }
+}

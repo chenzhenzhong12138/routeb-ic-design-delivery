@@ -1,0 +1,6 @@
+# E2 footprint（tester 自算，字节=文件大小之和）
+S2/A: files=112 bytes=701024 MiB=0.669
+S2/C: files=29 bytes=113033 MiB=0.108
+S2/B: files=75 bytes=298719 MiB=0.285
+S2: files=216 bytes=1112776 MiB=1.061
+no S2/work dir: true

@@ -1,0 +1,32 @@
+ new Debian package, version 2.0.
+ size 38530 bytes: control archive=2273 bytes.
+    1112 bytes,    25 lines      control
+     727 bytes,     9 lines      md5sums
+      42 bytes,     1 lines      shlibs
+    5646 bytes,   148 lines      symbols
+      75 bytes,     2 lines      triggers
+ Package: ocl-icd-libopencl1
+ Source: ocl-icd
+ Version: 2.3.2-1build1
+ Architecture: amd64
+ Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+ Installed-Size: 140
+ Depends: libc6 (>= 2.34)
+ Suggests: opencl-icd
+ Conflicts: amd-app, libopencl1, nvidia-libopencl1-dev
+ Replaces: amd-app, libopencl1, nvidia-libopencl1-dev
+ Provides: libopencl-1.1-1, libopencl-1.2-1, libopencl-2.0-1, libopencl-2.1-1, libopencl-2.2-1, libopencl-3.0-1, libopencl1
+ Section: libs
+ Priority: optional
+ Multi-Arch: same
+ Homepage: https://github.com/OCL-dev/ocl-icd
+ Description: Generic OpenCL ICD Loader
+  OpenCL (Open Computing Language) is a multivendor open standard for
+  general-purpose parallel programming of heterogeneous systems that include
+  CPUs, GPUs and other processors.
+  .
+  This package contains an installable client driver loader (ICD Loader)
+  library that can be used to load any (free or non-free) installable client
+  driver (ICD) for OpenCL. It acts as a demultiplexer so several ICD can
+  be installed and used together.
+ Original-Maintainer: Debian OpenCL Maintainers <pkg-opencl-devel@lists.alioth.debian.org>

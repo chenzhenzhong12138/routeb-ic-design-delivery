@@ -1,0 +1,72 @@
+=== GLOBAL-before-all 2026-11-26T17:20:06+08:00 ===
+    308       0 bash -lc bash '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh' 2>&1 | tee '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/logs/run-console.txt'
+    406       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+    412       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+=== before:ctrl_q02 2026-11-26T17:20:07+08:00 ===
+    308       1 bash -lc bash '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh' 2>&1 | tee '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/logs/run-console.txt'
+    406       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+    425       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+=== after:ctrl_q02 2026-11-26T17:20:44+08:00 ===
+    308      37 bash -lc bash '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh' 2>&1 | tee '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/logs/run-console.txt'
+    406      37 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+    491       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+=== before:cand_q02 2026-11-26T17:20:45+08:00 ===
+    308      38 bash -lc bash '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh' 2>&1 | tee '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/logs/run-console.txt'
+    406      38 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+    511       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+=== after:cand_q02 2026-11-26T17:21:23+08:00 ===
+    308      76 bash -lc bash '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh' 2>&1 | tee '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/logs/run-console.txt'
+    406      75 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+    571       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+=== before:ctrl_q02/rep2 2026-11-26T17:21:24+08:00 ===
+    308      77 bash -lc bash '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh' 2>&1 | tee '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/logs/run-console.txt'
+    406      76 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+    591       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+=== after:ctrl_q02/rep2 2026-11-26T17:22:01+08:00 ===
+    308     113 bash -lc bash '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh' 2>&1 | tee '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/logs/run-console.txt'
+    406     113 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+    652       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+=== before:cand_q02/rep2 2026-11-26T17:22:01+08:00 ===
+    308     114 bash -lc bash '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh' 2>&1 | tee '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/logs/run-console.txt'
+    406     113 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+    672       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+=== after:cand_q02/rep2 2026-11-26T17:22:39+08:00 ===
+    308     151 bash -lc bash '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh' 2>&1 | tee '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/logs/run-console.txt'
+    406     150 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+    732       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+=== before:ctrl_q06 2026-11-26T17:22:39+08:00 ===
+    308     151 bash -lc bash '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh' 2>&1 | tee '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/logs/run-console.txt'
+    406     151 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+    752       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+=== after:ctrl_q06 2026-11-26T17:24:41+08:00 ===
+    308     270 bash -lc bash '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh' 2>&1 | tee '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/logs/run-console.txt'
+    406     270 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+    812       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+=== before:cand_q06 2026-11-26T17:24:41+08:00 ===
+    308     271 bash -lc bash '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh' 2>&1 | tee '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/logs/run-console.txt'
+    406     270 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+    832       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+=== after:cand_q06 2026-11-26T17:26:43+08:00 ===
+    308     391 bash -lc bash '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh' 2>&1 | tee '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/logs/run-console.txt'
+    406     390 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+    894       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+=== before:ctrl_q06/rep2 2026-11-26T17:26:44+08:00 ===
+    308     392 bash -lc bash '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh' 2>&1 | tee '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/logs/run-console.txt'
+    406     391 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+    914       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+=== after:ctrl_q06/rep2 2026-11-26T17:28:50+08:00 ===
+    308     517 bash -lc bash '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh' 2>&1 | tee '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/logs/run-console.txt'
+    406     517 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+    974       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+=== before:cand_q06/rep2 2026-11-26T17:28:51+08:00 ===
+    308     518 bash -lc bash '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh' 2>&1 | tee '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/logs/run-console.txt'
+    406     518 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+    994       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+=== after:cand_q06/rep2 2026-11-26T17:30:53+08:00 ===
+    308     640 bash -lc bash '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh' 2>&1 | tee '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/logs/run-console.txt'
+    406     640 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+   1056       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+=== GLOBAL-after-all 2026-11-26T17:30:54+08:00 ===
+    308     641 bash -lc bash '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh' 2>&1 | tee '/mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/logs/run-console.txt'
+    406     640 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh
+   1068       0 bash /mnt/d/RouteB-work/T11-S11-GPU-20261126T082107Z-t11-s11-gpu-rne/scripts/s11b_run.sh

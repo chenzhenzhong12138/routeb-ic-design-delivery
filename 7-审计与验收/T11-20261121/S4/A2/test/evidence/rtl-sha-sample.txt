@@ -1,0 +1,5 @@
+<DL>/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-timing-boundary/13ab94a264ee072d8176ff1f10159f64d1ac7be5af3081c64dec6113cb8a4545/boundary/gpu_fault_memory_adapter.sv|3713|2026-11-19T17:16:00|5ef56b0c67bc08c9e3629b6bdbd0b0fe
+<DL>/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-timing-boundary/13ab94a264ee072d8176ff1f10159f64d1ac7be5af3081c64dec6113cb8a4545/boundary/gpu_status_command_adapter.sv|4069|2026-11-19T17:16:00|9709855410d00767ed0dec79d2ae0d71
+<DL>/student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-timing-boundary/13ab94a264ee072d8176ff1f10159f64d1ac7be5af3081c64dec6113cb8a4545/boundary/vortex_physical_top.sv|5663|2026-11-19T17:16:00|26274b6f1acd07f130292440af011d3e
+<DL>/student-mini-v1-cpu-gpu/sources/exercises/05-integration/05.01-ibex-accelerator/solution/rtl/accelerator_shell.sv|2005|2026-11-19T17:16:20|dd757adb90ef1324fed153d9e70ec804
+<DL>/student-mini-v1-cpu-gpu/sources/integration/student-mini/cpu_dfi_output_cut.sv|508|2026-11-19T15:11:12|04f7eaabaa78242e0f8cb71bb0e90aaf

@@ -1,0 +1,14 @@
+# S7-A · src/sha256.txt（源与补丁身份，2026-11-23 实测）
+
+    11,195  b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b  combo → D:/RouteB-work/T11-20261121-S4/src/combo_nano.c
+    11,887  2b58635771f833644211980f0495c2548d31813aef9b74fb134c8c9762729fc2  Q0    → 7-审计与验收/T10-20261121/A/candidate.c
+    11,721  1f8ade4eadbb6009c466a695760062801c0de76627d696b760fcc12423883512  A0    → D:/RouteB-work/T11-20261121-S4/src/V5_nano.c
+    12,413  c20ddd351584172293ea66ffab6a4b577c609b01653cbd4deb4a87e3f51284c0  M0    → 本包新增 A/src/combined_nano.c（V5 + T10 两 hunk）
+     2,969  b1288738a8c3b714ca373977830b7a47ceb74ee388c8dd7412d5dcd73082e73e  T10 patch（原件，WSL 转义头）
+     2,324  3e1b3388ab503b797daf5810fb8cf0f7c5900c63d433febb482526b55fd922f6  S3 p3-v3 patch（原件，带 # 注释行）
+     2,398  e4c3dcbd133aef660f5b9f6220ac7b94b09a3975a2798746ab4ba49116347193  T10 patch（本题规整头 a/nano.c，A/src/patches/normalized-t10.patch）
+     2,157  cd59fc47b1a6f554055c2745824155a15eefc531c18cba437f0deaa9c41742cd  p3 patch（同上，normalized-p3.patch）
+     2,540  eb70aa616c7c28a8b2d659c7c9d2917d4b49ff166556b5a07baaab5fb3d778f8  dM = diff(A0, M0)（A/src/patches/dM.patch）
+     2,233  d9a600ffcdc0029c5c6003febb9ba9635352d7aff73bbba2d9c597693cebfedd  dQ = diff(Q0, M0)（A/src/patches/dQ.patch）
+
+    11,848,488  aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf  Vsim（D:/RouteB-work/T11-20261121-S4/preflight/Vsim，与 profile §6 登记值逐位相同）

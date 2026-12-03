@@ -1,0 +1,167 @@
+{
+ "schema_version": 1,
+ "task_id": "S12G-A",
+ "round": 1,
+ "repaired_at": "2026-11-27T16:51:25+08:00",
+ "status": "frozen",
+ "items": [
+  {
+   "id": "R1",
+   "what": "A/micro/runs.csv 由 A/micro/run.log 重建（160 行逐格）；旧件移动到 A/micro/superseded/runs-prefreeze.csv（未删除）",
+   "files": [
+    {
+     "path": "A/micro/runs.csv",
+     "before_sha256": "b848d52c95cacef1dc156a6316b11b4caf49f67ecf8d4a8f1fe5c256d884668a",
+     "after_sha256": "3e448b22ba315383b881da58561dac8a7e294637c61754b5790d849bf82e855d",
+     "action": "rebuilt-from-runlog"
+    },
+    {
+     "path": "A/micro/superseded/runs-prefreeze.csv",
+     "before_sha256": "b848d52c95cacef1dc156a6316b11b4caf49f67ecf8d4a8f1fe5c256d884668a",
+     "after_sha256": "b848d52c95cacef1dc156a6316b11b4caf49f67ecf8d4a8f1fe5c256d884668a",
+     "action": "moved (not deleted)"
+    },
+    {
+     "path": "A/micro/stats.csv",
+     "before_sha256": "9a3b3e3c0bdea0caff9cf7b13142fe8072317ae53bc6fda5bfbd391c7f50394b",
+     "after_sha256": "9a3b3e3c0bdea0caff9cf7b13142fe8072317ae53bc6fda5bfbd391c7f50394b",
+     "action": "复核：与重建件逐格一致，无需重算"
+    }
+   ],
+   "selfcheck": {
+    "cells_from_runlog": 160,
+    "cells_in_runs_csv": 160,
+    "cells_equal": 160,
+    "cells_mismatch": 0,
+    "old_table_vs_runlog_cycle_mismatch": "160/160（旧表不得作为 A-G4 明细）"
+   }
+  },
+  {
+   "id": "R2",
+   "what": "A/locate.md §3 末尾补披露 decode 三段和 2,737,575 vs Σcyc_total 2,761,858，差 24,283 cyc（0.88%）未归段",
+   "files": [
+    {
+     "path": "A/locate.md",
+     "before_sha256": "a246cdd75ef0b68fd535e6c2fa3f33b24d9c3cd9304d8cdff96d3c0a1d75bfea",
+     "after_sha256": "f7af038253e2518df3bf374052ad64b10255f25175c7aa8ce00d850cad8c564e"
+    }
+   ],
+   "selfcheck": {
+    "residual_cycles": 24283,
+    "residual_pct": 0.88,
+    "shares_unchanged": true
+   }
+  },
+  {
+   "id": "R3",
+   "what": "以真实时刻重冻结 manifest（frozen_at 改为实际重冻结时刻），frozen_evidence 重列 50 条，新增 4 个 A-G4 披露字段与 1 个 A-G1 残差字段",
+   "files": [
+    {
+     "path": "A/candidate/manifest.json",
+     "before_sha256": "434feddc1ed29a01d473d647493b9c9bdbd5c1248295d6c3a6ac4379b65b7c37",
+     "after_sha256": "890c4167495c4ea5468cfc8357f69171f6efd560c0a259aee9ebee1873273808"
+    },
+    {
+     "path": "A/sha-manifest.json",
+     "before_sha256": "ac41b24bab6f9063b2ddaba8a88d4e3826d20f73f28ab1aa5d13dc819733a710",
+     "after_sha256": "f24d58b939398b9cc3d259493f8a3765a3090ff7f90995f259089fc16d211851"
+    },
+    {
+     "path": "A/verdict-A.md",
+     "before_sha256": "5114c85a0508cb578818244a2cf9be9f901b66f4c37372743f37390e426e14e0",
+     "after_sha256": "6a6f33aaca1050ddde064a5e61f7e9026b57ff14549dd601527dbccb132f96f0"
+    },
+    {
+     "path": "A/gate-A.md",
+     "before_sha256": "f248e1111293e6f3debbcde9d5d8dbd86a340858cebbc48769c4cd575d51adbc",
+     "after_sha256": "b5cc1a84e4c0fcdb69f32787e9ca7120291fd3af879ac9eb357664fe1e4a392d"
+    },
+    {
+     "path": "A/candidate/notes.md",
+     "before_sha256": "6ca1de7495ebdcae028cf7575e4b657c55ea38b6b804808fd8206f92631fba41",
+     "after_sha256": "a78498ad6e7ed49c64d18727edcc3db4bedc48488eb7172b8744c0d40de4776c"
+    }
+   ],
+   "selfcheck": {
+    "frozen_at": "2026-11-27T16:51:25+08:00",
+    "entries": 50,
+    "unresolved": 0,
+    "sha_mismatch": 0,
+    "candidate_fields_unchanged": true,
+    "gate_numbers_existing_unchanged": true,
+    "aggregate_reading": {
+     "orig_median": 149980,
+     "cand_median": 144681,
+     "drop_cycles": 5299,
+     "drop_pct": 3.533,
+     "two_x_max_single_arm_spread": 4016
+    }
+   }
+  },
+  {
+   "id": "R4",
+   "what": "交叉核对：候选 2 件 sha 与 r0 相同；5 个二进制 sha 与 r0 相同（未重编）；S11 只读件 mtime/sha 未变",
+   "files": [
+    {
+     "path": "A/refreeze-check-r1.txt",
+     "before_sha256": null,
+     "after_sha256": "b5ab6d9c9988872573eb8e7a2c282f6a2b71c13994b70e2a4e439034bfa08a53"
+    }
+   ],
+   "selfcheck": {
+    "cand_q02_s12_src_match_r0": true,
+    "cand_q06_s12_src_match_r0": true,
+    "probe_q02_bin_match_r0": true,
+    "probe_q06_bin_match_r0": true,
+    "cand_q02_s12_bin_match_r0": true,
+    "cand_q06_s12_bin_match_r0": true,
+    "micro_s12a_bin_match_r0": true,
+    "s11_readonly_sampled": [
+     "B/src/cand_q02.cu",
+     "B/src/cand_q06.cu",
+     "B/build.csv",
+     "B/runs/cand_q02/result.json",
+     "B/runs/cand_q06/result.json"
+    ],
+    "s11_readonly_mtime_all_2026_11_26": true,
+    "note": "S11 证据目录内没有二进制原件（S11 的 bin/ 留在其工作区），故只读抽查取 4 件源码/清单 + 2 件运行结果 json，sha 前缀 e9af7a4e/35de4ced/8362563c/46f35212/db318029，mtime 均 2026-11-26，未被本轮触碰"
+   }
+  },
+  {
+   "id": "R5",
+   "what": "本文件 tasks/S12G-A/candidate/repair-r1.json",
+   "files": [
+    {
+     "path": "tasks/S12G-A/candidate/repair-r1.json",
+     "before_sha256": null,
+     "after_sha256": null
+    }
+   ],
+   "selfcheck": {}
+  }
+ ],
+ "declarations": {
+  "recompiled": false,
+  "rerun_device": false,
+  "candidate_changed": false,
+  "gate_values_changed": false,
+  "files_deleted": 0,
+  "moved_only": [
+   "A/micro/runs.csv -> A/micro/superseded/runs-prefreeze.csv"
+  ],
+  "touched_scope": "仅 evidence_root 的 A/** 与 run 目录 tasks/S12G-A/**"
+ },
+ "selfcheck_summary": {
+  "frozen_evidence": 50,
+  "checked": 50,
+  "unresolved": 0,
+  "sha_mismatch": 0,
+  "gate_numbers_existing_values_identical_to_r0": true,
+  "total_bytes": 387498
+ },
+ "refrozen_manifest": {
+  "path": "A/candidate/manifest.json",
+  "sha256": "01c314b1ce66bda6a03cb3baf343f229297f1609f0f9c53bbe9586361d3e5321",
+  "frozen_at": "2026-11-27T16:51:25+08:00"
+ }
+}

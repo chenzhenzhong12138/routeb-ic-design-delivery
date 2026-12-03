@@ -1,0 +1,40 @@
+{
+ "round": "T8",
+ "question": "10",
+ "question_text": "1+1是多少？",
+ "exit": 0,
+ "timed_out": false,
+ "wall_s": 77.295,
+ "end_local": "2026-11-20T21:36:10+08:00",
+ "tokens": [
+  92,
+  16,
+  15,
+  8,
+  4
+ ],
+ "steps": 5,
+ "expected_tokens": [
+  92,
+  16,
+  15,
+  8,
+  4
+ ],
+ "expected_steps": 5,
+ "instrs": 1052998,
+ "cycles": 10494628,
+ "ipc": 0.1,
+ "cache_hit": true,
+ "fresh_build": false,
+ "ttft_wall_s": 77.18,
+ "token_wall_s": [
+  77.18,
+  77.18,
+  77.18,
+  77.252,
+  77.252
+ ],
+ "bin_sha256": "a64758c0388e826a44be779a789c423a1f76982184aba8301bb8a8ccb8c3fd8e",
+ "img_sha256": "273538f160b6289b351f70f649d647df4e67690bb5fca590b4476cb5a385657f"
+}

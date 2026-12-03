@@ -1,0 +1,84 @@
+{
+ "schema_version": 1,
+ "task_id": "S4-C",
+ "generated": "2026-11-22T23:27:23+0800",
+ "X0": 7184546,
+ "T": 46228,
+ "T_alt": 46436,
+ "anchor": "norm",
+ "K_words": 24,
+ "members": {
+  "C": {
+   "src": "src/combo_nano.c",
+   "bare_bytes": 45996,
+   "comp_bytes": 232
+  },
+  "A": {
+   "src": "src/V5_nano.c",
+   "bare_bytes": 46132,
+   "comp_bytes": 96
+  }
+ },
+ "n_questions": 12,
+ "n_voided": 0,
+ "mean_cumulative_pp": 9.302732628849014,
+ "median_cumulative_pp": 9.101172688016751,
+ "spread_cumulative_pp": 4.906266867802085,
+ "mean_median_disagree_pp": 0.20155994083226325,
+ "verdict_value_pp": 9.101172688016751,
+ "verdict_basis": "lower_of_mean_median(disagree>=0.2)",
+ "mean_delta_measured_pp": 4.8450266261315145,
+ "mean_known_offset_main_pp": 0.06579399728250053,
+ "mean_known_offset_strict_pp": 0.0385688949587072,
+ "mean_delta_adjusted_pp": 4.779232628849013,
+ "median_delta_adjusted_pp": 4.577672688016751,
+ "max_regress_pct": -3.748409492902975,
+ "signature_constant_pp": 4.5235,
+ "known_offset": {
+  "main_col": "100*3*(232/4)*p3(q)/X0",
+  "strict_col": "100*3*(136/4)*p3(q)/X0",
+  "note": "p3(q) 取该题 STUDENT_NATIVE_CPU_COMPLETE 行；主栏判档"
+ },
+ "sensitivity": [
+  {
+   "q": "q03",
+   "p3": 26,
+   "parent_session_T46228": 7952107,
+   "cand_session_T46228": 7617917,
+   "parent_session_T46436": 7367863,
+   "cand_session_T46436": 7076371,
+   "delta_T46228": 4.651511730873461,
+   "delta_T46436": 4.057208346915727,
+   "offset_pp": -0.5943033839577332,
+   "tokens_eq_archive_C": true,
+   "tokens_eq_archive_A": true
+  },
+  {
+   "q": "q08",
+   "p3": 38,
+   "parent_session_T46228": 12925909,
+   "cand_session_T46228": 12441393,
+   "parent_session_T46436": 11928157,
+   "cand_session_T46436": 11504607,
+   "delta_T46228": 6.74386384331035,
+   "delta_T46436": 5.895292479162914,
+   "offset_pp": -0.8485713641474355,
+   "tokens_eq_archive_C": true,
+   "tokens_eq_archive_A": true
+  }
+ ],
+ "sensitivity_note": "两题（q03/q08）在 T=46,228 与 T′=46,436 的 (C,V) 差分对照；只给量级，不外推成每题确定值",
+ "verdict": "NOT_CROSSED",
+ "verdict_rule": "主判据 = 12 题 cumulative 均值；中位数并列；分歧 >=0.2 pp 取低；>=10.0 记 TIER2_CANDIDATE，否则 NOT_CROSSED",
+ "f1_all_ok": true,
+ "uncertainty": {
+  "authority_quote": "等大配对的增量对两成员的绝对填充量（即热代码的落位）敏感：在差分恒为 136 B、锚点 K 恒为 96 B 的条件下，把绝对填充从 (136, 0) 提到 (344, 208)，Δ(C,V) 就从 4.6581 pp 变到 4.0779 pp，偏移 −0.5802 pp（≈88 σ_th，且跑次噪声为 0 cycles）。",
+  "quote_source": "7-审计与验收/T11-20261121/S4/B/test/report-r2.md §4.2",
+  "sigma_th": 0.0066,
+  "sigma_th_scope": "只覆盖重复性（本机实测跑次噪声 0 cycles）",
+  "method_uncertainty_pp_at_least": 0.5802,
+  "conversion_cap_pp": 0.718,
+  "note": "9.1187 pp 是 T=46,228 单点测量；距 10% 档线 0.8813 pp 在本方法精度内不可判定"
+ },
+ "voided": []
+}

@@ -1,0 +1,21 @@
+{
+ "tag": "port1_q02_libs",
+ "exit": 0,
+ "tokens": [
+  23,
+  52,
+  109,
+  4
+ ],
+ "steps": 4,
+ "instrs": 509495,
+ "cycles": 5007746,
+ "ipc": 0.102,
+ "status": 0,
+ "status_count": 4,
+ "complete_count": 4,
+ "status_line": "STUDENT_NATIVE_GPU status=0 count=4",
+ "complete_line": "STUDENT_NATIVE_GPU_COMPLETE count=4",
+ "ld_debug": "ld-debug.log",
+ "host_seconds": 49.46
+}

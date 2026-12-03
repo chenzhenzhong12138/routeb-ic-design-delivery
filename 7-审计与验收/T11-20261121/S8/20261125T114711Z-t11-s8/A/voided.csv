@@ -1,0 +1,2 @@
+q,member,decision,kept_record,note
+NONE,-,无 voided 运行,不适用,四题 Q0 均一次通过:pgrep 前后为 0、complete=True、timeout=False、digest 全部等于冻结值;未发生重跑,故本表无数据行

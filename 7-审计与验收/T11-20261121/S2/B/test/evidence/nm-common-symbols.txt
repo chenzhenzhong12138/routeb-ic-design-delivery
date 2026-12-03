@@ -1,0 +1,7 @@
+# nm 公共符号对比（tester 自解析 ELF32 .symtab）
+# 首版用 Map 按名折叠，会把 RISC-V 的 $x/$d 重名映射符号折叠掉 -> 已作废，结论以下面口径为准：
+# 5/5 pair：唯名公共符号 287，真实符号 284 个地址全等（0 diff）；
+#          仅 $x<arch>/$d/$x 三个汇编映射符号的地址多重集不同（见 nm/pairs-compare.txt）。
+# quantize 0x2f98 两侧相等；matmul 0x381c；norm 0x3998(G1)/0x3938(G2)；rope 0x3af8(G1,G2)/0x3a98(G3)。
+# 排除集：onlyV=rne15@0x2f24，onlyC=rne_div@0x2e84。
+# 逐 build 符号转储：nm/<id>.sym.txt；逐对比较：nm/pairs-compare.txt。

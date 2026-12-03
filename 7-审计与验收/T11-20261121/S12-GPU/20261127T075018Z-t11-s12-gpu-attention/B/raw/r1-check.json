@@ -1,0 +1,158 @@
+{
+ "determinism": {
+  "ctrl_q02": {
+   "r0_cycles": 4983099,
+   "r1_cycles": 4983099,
+   "r0_instrs": 507538,
+   "r1_instrs": 507538,
+   "tokenlines_sha_equal": true,
+   "identical": true
+  },
+  "cand_q02": {
+   "r0_cycles": 4920062,
+   "r1_cycles": 4920062,
+   "r0_instrs": 501125,
+   "r1_instrs": 501125,
+   "tokenlines_sha_equal": true,
+   "identical": true
+  },
+  "ctrl_q02/rep2": {
+   "r0_cycles": 4983099,
+   "r1_cycles": 4983099,
+   "r0_instrs": 507538,
+   "r1_instrs": 507538,
+   "tokenlines_sha_equal": true,
+   "identical": true
+  },
+  "cand_q02/rep2": {
+   "r0_cycles": 4920062,
+   "r1_cycles": 4920062,
+   "r0_instrs": 501125,
+   "r1_instrs": 501125,
+   "tokenlines_sha_equal": true,
+   "identical": true
+  },
+  "ctrl_q06": {
+   "r0_cycles": 17286552,
+   "r1_cycles": 17286552,
+   "r0_instrs": 1747803,
+   "r1_instrs": 1747803,
+   "tokenlines_sha_equal": true,
+   "identical": true
+  },
+  "cand_q06": {
+   "r0_cycles": 16692853,
+   "r1_cycles": 16692853,
+   "r0_instrs": 1687652,
+   "r1_instrs": 1687652,
+   "tokenlines_sha_equal": true,
+   "identical": true
+  },
+  "ctrl_q06/rep2": {
+   "r0_cycles": 17286552,
+   "r1_cycles": 17286552,
+   "r0_instrs": 1747803,
+   "r1_instrs": 1747803,
+   "tokenlines_sha_equal": true,
+   "identical": true
+  },
+  "cand_q06/rep2": {
+   "r0_cycles": 16692853,
+   "r1_cycles": 16692853,
+   "r0_instrs": 1687652,
+   "r1_instrs": 1687652,
+   "tokenlines_sha_equal": true,
+   "identical": true
+  }
+ },
+ "traffic": {},
+ "all_identical": true,
+ "traffic_compare": {
+  "q02": {
+   "read": {
+    "ctrl": [
+     13640
+    ],
+    "cand": [
+     13420
+    ],
+    "delta": -220,
+    "pct": -1.6129
+   },
+   "write": {
+    "ctrl": [
+     2712
+    ],
+    "cand": [
+     2684
+    ],
+    "delta": -28,
+    "pct": -1.0324
+   },
+   "other": {
+    "ctrl": [
+     0
+    ],
+    "cand": [
+     0
+    ],
+    "delta": 0,
+    "pct": null
+   },
+   "mem_cycles": {
+    "ctrl": [
+     4986796
+    ],
+    "cand": [
+     4923742
+    ],
+    "delta": -63054,
+    "pct": -1.2644
+   },
+   "any_regression_gt_5pct": false
+  },
+  "q06": {
+   "read": {
+    "ctrl": [
+     34088
+    ],
+    "cand": [
+     33572
+    ],
+    "delta": -516,
+    "pct": -1.5137
+   },
+   "write": {
+    "ctrl": [
+     5288
+    ],
+    "cand": [
+     5320
+    ],
+    "delta": 32,
+    "pct": 0.6051
+   },
+   "other": {
+    "ctrl": [
+     0
+    ],
+    "cand": [
+     0
+    ],
+    "delta": 0,
+    "pct": null
+   },
+   "mem_cycles": {
+    "ctrl": [
+     17290240
+    ],
+    "cand": [
+     16696524
+    ],
+    "delta": -593716,
+    "pct": -3.4338
+   },
+   "any_regression_gt_5pct": false
+  }
+ }
+}

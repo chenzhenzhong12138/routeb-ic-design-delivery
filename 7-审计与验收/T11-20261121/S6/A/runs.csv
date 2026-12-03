@@ -1,0 +1,9 @@
+run_id,root,build,rep,session,instructions,ibus,dbus,dma,digest,count,p1,p2,p3,pgrep_before,pgrep_after,wall_ms
+a-r1,a,B0a,1,5936571,3623303,1331584,874466,0,1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8,5,1,4,26,0,0,17723
+a-r2,a,B0a,2,5936571,3623303,1331584,874466,0,1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8,5,1,4,26,0,0,16725
+a-r3,a,B0a,3,5936571,3623303,1331584,874466,0,1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8,5,1,4,26,0,0,17503
+b-r1,b,B0b,1,5936571,3623303,1331584,874466,0,1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8,5,1,4,26,0,0,17128
+# session/instructions/ibus/dbus/dma 取自 console.log 的 STUDENT_NATIVE_CPU status=0 行（ibus/dbus 单位 byte，与 S4 同口径）
+# digest = console.norm 的 sha256；count/p1/p2/p3 取自 STUDENT_NATIVE_CPU_COMPLETE 行
+# 4 次运行由同一个脚本 s6_run_one.sh 串行跑完；每次全新运行目录（preflight 全量复制 + 覆盖该 build 的 sim_rom.init）
+# 每次运行前/后 pgrep -x -c Vsim 均 0；全程只存在一个 Vsim 进程

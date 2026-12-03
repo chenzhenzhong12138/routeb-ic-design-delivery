@@ -1,0 +1,27 @@
+path,kind,bytes,status,note
+A/identity.md,doc,,present,三源 SHA + 两 patch 复现 + 与 S4/T10 对照
+A/merge.md,doc,,present,M0 构造 + 双差判据命令与结果
+A/self-check.md,doc,,present,环境阻塞实录（命令+输出）+ 已完成/未完成清单
+A/build-commands.md,doc,,present,解封后照抄的 A3–A5 命令（本轮未执行）
+A/builds.csv,table,,present,4 行 NOT_RUN（构建被阻塞）
+A/src/combined_nano.c,source,12413,present,M0 源；sha256 c20ddd351584172293ea66ffab6a4b577c609b01653cbd4deb4a87e3f51284c0
+A/src/sha256.txt,table,,present,源与补丁 SHA 清单
+A/src/patches/normalized-t10.patch,patch,2398,present,规整头 a/nano.c；sha256 e4c3dcbd133aef660f5b9f6220ac7b94b09a3975a2798746ab4ba49116347193
+A/src/patches/normalized-p3.patch,patch,2157,present,sha256 cd59fc47b1a6f554055c2745824155a15eefc531c18cba437f0deaa9c41742cd
+A/src/patches/dM.patch,patch,2540,present,diff(A0,M0)；sha256 eb70aa616c7c28a8b2d659c7c9d2917d4b49ff166556b5a07baaab5fb3d778f8
+A/src/patches/dQ.patch,patch,2233,present,diff(Q0,M0)；sha256 d9a600ffcdc0029c5c6003febb9ba9635352d7aff73bbba2d9c597693cebfedd
+A/candidate/manifest.json,json,,present,status BLOCKED / frozen false
+A/candidate/notes.md,doc,,present,
+A/artifacts.csv,table,,present,本清单
+A/_identity_check.py,script,,present,本轮身份核验脚本（只写 %TEMP%，不写交付树）
+A/_identity.json,json,,ABSENT,该脚本原始返回只落在 %TEMP%（子进程无法写入交付树）；正文要点已抄进 identity.md / merge.md
+A/_diag.py,script,,present,行尾差异诊断脚本（第二轮修好 autocrlf 前的取证）
+A/_envprobe.ps1,script,,present,环境探测脚本（wsl/写权限/工具链）
+A/symbols-C0.csv,table,,ABSENT,依赖构建
+A/symbols-Q0.csv,table,,ABSENT,依赖构建
+A/symbols-A0.csv,table,,ABSENT,依赖构建
+A/symbols-M0.csv,table,,ABSENT,依赖构建
+A/disasm.md,doc,,ABSENT,依赖构建
+A/bind.csv,table,,ABSENT,依赖构建
+A/smoke.csv,table,,ABSENT,依赖运行
+A/runs/,dir,,ABSENT,依赖运行

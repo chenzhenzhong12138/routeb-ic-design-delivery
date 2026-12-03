@@ -1,0 +1,10 @@
+{
+ "cold_root": "D:\\RouteB-cold\\T11-20261121T0710Z",
+ "batch2_rows": 2630,
+ "moved": 2630,
+ "moved_bytes": 1050311848,
+ "skipped_missing": 0,
+ "failed": [],
+ "manifest_rows_total": 53880,
+ "manifest_bytes_total": 24756325877
+}

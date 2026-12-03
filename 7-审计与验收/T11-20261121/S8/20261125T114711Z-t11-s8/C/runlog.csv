@@ -1,0 +1,2 @@
+tag,q,member,started_at,ended_at,rc,cycles,instrs,ipc,steps,tokens,complete_line,note
+# NO_RUN: BLOCKED(env) — pocl/libpocl.so.2.14.0 absent, libCHIP.so not found (ldd); no process was started

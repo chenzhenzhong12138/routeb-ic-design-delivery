@@ -1,0 +1,59 @@
+{
+ "tag": "q02_attr3",
+ "exit": 0,
+ "tokens": [
+  23,
+  52,
+  109,
+  4
+ ],
+ "steps": 4,
+ "instrs": 542729,
+ "cycles": 5335625,
+ "ipc": 0.102,
+ "status": 0,
+ "status_count": 4,
+ "complete_count": 4,
+ "status_line": "STUDENT_NATIVE_GPU status=0 count=4",
+ "complete_line": "STUDENT_NATIVE_GPU_COMPLETE count=4",
+ "sections": {
+  "prefill_proj_q": "204288",
+  "prefill_attn": "491371",
+  "prefill_expert": "1520194",
+  "prefill_lm": "255671",
+  "decode_proj_q": "160387",
+  "decode_attn": "673507",
+  "decode_expert": "1149745",
+  "decode_lm": "766958"
+ },
+ "gen_cycle": 5229467,
+ "step_cycles": [
+  2473905,
+  3370561,
+  4290776,
+  5229020
+ ],
+ "sub": [
+  {
+   "phase": "prefill",
+   "rows": 4,
+   "s1": 91064,
+   "s2": 225143,
+   "s3": 1007195,
+   "s4": 95630,
+   "outer_call": 1360734,
+   "outer_row": 1518191
+  },
+  {
+   "phase": "decode",
+   "rows": 3,
+   "s1": 70641,
+   "s2": 169750,
+   "s3": 757895,
+   "s4": 72266,
+   "outer_call": 1024846,
+   "outer_row": 1147390
+  }
+ ],
+ "host_seconds": 46.67
+}

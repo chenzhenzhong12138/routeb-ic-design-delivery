@@ -1,0 +1,40 @@
+{
+ "round": "T8",
+ "question": "09",
+ "question_text": "一加一等于几？",
+ "exit": 0,
+ "timed_out": false,
+ "wall_s": 80.201,
+ "end_local": "2026-11-20T21:34:53+08:00",
+ "tokens": [
+  92,
+  16,
+  15,
+  8,
+  4
+ ],
+ "steps": 5,
+ "expected_tokens": [
+  92,
+  16,
+  15,
+  8,
+  4
+ ],
+ "expected_steps": 5,
+ "instrs": 1050872,
+ "cycles": 10474240,
+ "ipc": 0.1,
+ "cache_hit": true,
+ "fresh_build": false,
+ "ttft_wall_s": 80.089,
+ "token_wall_s": [
+  80.089,
+  80.089,
+  80.089,
+  80.16,
+  80.16
+ ],
+ "bin_sha256": "35fc43bf9f29814548e79d98cf66ea5dc5a252cc93e4c7d3786ce2ab7e23c131",
+ "img_sha256": "6c51d6680ed34474bfe9a2267ecddeca2c492724faa857044ab1ee9d6067f5f5"
+}

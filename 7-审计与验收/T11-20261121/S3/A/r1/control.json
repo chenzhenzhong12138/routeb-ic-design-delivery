@@ -1,0 +1,54 @@
+{
+ "schema_version": 1,
+ "task_id": "S3-A",
+ "round": 1,
+ "build_id": "C3",
+ "role": "control",
+ "sources": {
+  "course/software/student_mini_native_nano.c": {
+   "path": "/mnt/d/RouteB-work/T11-20261121-S3/src/combo_nano.c",
+   "sha256": "b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b",
+   "origin": "8-本轮实验/nano-fixedrom-final-stride_rne15-1794285560216420872/student_mini_native_nano.c (pristine combo)"
+  },
+  "course/software/operator_scalar.c": {
+   "path": "/mnt/d/RouteB-work/T11-20261121-S3/src/pristine_operator.c",
+   "sha256": "0033aeca594b264570c6d4ddfd03d11bb4c3c69e7d3b6238970a4120c065c910",
+   "origin": "S2 chain/course/software/operator_scalar.c (byte-identical to Q2 build)"
+  },
+  "course/integration/litex/native_nano_bios/student_mini_native_session.c": {
+   "path": "/mnt/d/RouteB-work/T11-20261121-S3/course/integration/litex/native_nano_bios/student_mini_native_session.c",
+   "sha256": "ba182e227fbacbbad8d71916c78e67191f954b925e010264e4d65d79b27518ce",
+   "origin": "S2 chain/course copy == Q2 build tree"
+  }
+ },
+ "link_set": "S3_REBUILD_OURS=1: reuse the archived litex/int bios objects from S2 chain/software, rebuild only student_mini_native_nano.o and operator_scalar.o -> reproduces the Q2 link set",
+ "bios_bytes": 45996,
+ "bios_sha256": "026855f44d763dc68b8db1af2666a915f9da50cdc6d4427844bad39a1909f248",
+ "init_sha256": "0deae0f18130690f2fa2db266c2038e515a97ea7b77c1ec1af094f974959ebbf",
+ "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+ "count": "5",
+ "p1": 1,
+ "p2": 4,
+ "p3": 26,
+ "instructions": 3760500,
+ "session": 6765949,
+ "op1": 199470,
+ "op2": 157297,
+ "op3": 1160018,
+ "ibus_bytes": 2377696,
+ "dbus_bytes": 973514,
+ "nm_sizes": {
+  "mini_native_scalar_expert": 548,
+  "course_int32_scale_to_q5_11": 448,
+  "course_q22_requantize_int8": 516,
+  "course_silu_q11": 96
+ },
+ "anchor_check": {
+  "bios_bytes_expected": 45996,
+  "bios_ok": true,
+  "op3_expected": 1160018,
+  "op3_ok": true,
+  "session_expected": 6765949,
+  "session_ok": true
+ }
+}

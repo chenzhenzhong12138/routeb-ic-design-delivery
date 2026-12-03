@@ -1,0 +1,97 @@
+# B/e4-measured.txt · E4 展开体积实测（原文 + 口径说明）
+
+## 0 口径偏差声明（必须先读）
+
+任务书要求 `python package_delivery.py --plan-output <W_eng>/plan.json`，但该工具第 66 行有硬约束：
+
+```python
+path=a.plan_output.resolve();assert path.is_relative_to(R),'plan must remain in RouteB'
+```
+
+`R = Path(__file__).resolve().parent` = workroot。也就是说 **`--plan-output` 指向 `D:/RouteB-work` 必然触发 assert 失败**，
+而本包又禁止让工具写进交付树。两条约束冲突，处理办法：
+
+- 用驱动脚本 `D:/RouteB-work/T11-S14-ENG-20261130T070000Z/plan_s14e1.py` **按模块导入** `package_delivery.py`（不改工具源码），
+  把 `mod.R` 显式指向 workroot，直接调 `inventory()`，再用与第 61–66 行**逐字相同**的 summary 口径落盘到 `W_eng/plan.json`。
+- 未改 `EXCLUDED`、未改 `cache_reason`、未改去重 SHA 检查、未改 `EXPANDED_LIMIT`。
+- 落盘位置：`D:/RouteB-work/T11-S14-ENG-20261130T070000Z/plan.json`（2,111,882 B，非证据，不进交付树）。
+- 若 planner 坚持要工具自身 stdout，可改派一次带写权限的包、把 `--plan-output` 指向 workroot 内某临时路径后立即移出——**但那会写交付树，本包不做**。
+
+> **Round 1 补记**：该驱动随后验出副作用——用 `import` 载入 `package_delivery.py` 时 Python 自动在 workroot 下写了 `__pycache__/package_delivery.cpython-311.pyc`（16,956 B）。该文件已按 planner 裁定删除（见 `pyc-cleanup.txt`）。**以后一律用 `python -B` 或 `PYTHONDONTWRITEBYTECODE=1` 驱动**，避免再次落 pyc。
+
+## 1 stdout 原文（驱动脚本输出，summary 字段与工具同名同义）
+
+```json
+{
+  "status": "PLAN_READY",
+  "files": 12402,
+  "bytes": 1306056678,
+  "expanded_limit": 3221225472,
+  "omitted_rebuildable_cache_files": 36,
+  "omitted_rebuildable_cache_bytes": 11505673,
+  "deduplicated_physical_view_files": 0,
+  "deduplicated_physical_view_bytes": 0,
+  "workspace_files_deleted": 0,
+  "scope": "actual target binaries, reference, sources, inputs, raw evidence and failure records retained; identified caches omitted; historical byte-identical GPU views have an explicit canonical path and SHA",
+  "build_requested": false
+}
+inventory_elapsed_sec=5.63
+plan_json=D:\\RouteB-work\\T11-S14-ENG-20261130T070000Z\\plan.json bytes=2111882
+```
+
+## 2 与阈值、与 S13 记录的对齐
+
+| 项 | 值（B） |
+|---|---:|
+| 本次实测（2026-11-30T14:52+08:00，S14 进行中） | **1,306,056,678** |
+| 文件数 | 12,402 |
+| 阈值（WORKFLOW §5 E4，1.2 GiB = 1,288,490,188） | 1,288,490,188 |
+| **当前超限 = 实测 − 阈值** | **17,566,490** |
+| S13 收口实测（`S13/B/r2/package_delivery-r2.txt`） | 1,305,833,396（12,367 文件） |
+| 本次 − S13 收口 | **+223,282**（+35 文件） |
+| S13 开工前起点（`S13/B/E4-volume.md` §4 C1 冻结值） | 1,297,166,596 |
+| **既有超限 = 起点 − 阈值** | **8,676,408**（与 S13 记录逐字一致） |
+| 自 S13 起点以来净增 = 本次 − 起点 | 8,890,082 |
+| 工具内置门 `expanded_limit` | 3,221,225,472（**不作判据**，与 1.2 GiB 不一致是既知问题） |
+
+**+223,282 的归因（部分）**：本次 `7-审计与验收/T11-20261121/S14-ENG` = 1 文件 / 2,739 B；
+`7-审计与验收/relay-runs/20261130T063700Z-t11-s14-cpu-timing` = 14 文件 / 72,883 B；
+`S14-CPU`、`S14-GPU` 两个证据根在本次盘点时刻 **0 文件**（c1/g1 尚未落盘）。
+余下约 147,660 B 未逐条归因（S14 各包在 S13 收口后新增的 relay 记录与小证据），
+**不做推测**：本次只声明"实测 − S13 收口 = +223,282"这一条可复算的差。
+
+**这条实测是 T+0 快照**：c1/c2/g1 的证据落盘后必须复算。按 profile §6「重资产不进交付树」，
+每个包预计 ≤10 MB，本方案已预留 ≥172 MB 余量（见 `e4-options.md` §3），足以吸收。
+
+## 3 一级目录实测（selected_files 聚合）
+
+| 一级目录 | 字节 | 文件数 | 占总量 |
+|---|---:|---:|---:|
+| 8-本轮实验 | 981,989,077 | 7,107 | 75.19% |
+| 7-审计与验收 | 208,071,579 | 3,727 | 15.93% |
+| 6-源码引用 | 36,793,188 | 804 | 2.82% |
+| docs | 34,894,752 | 7 | 2.67% |
+| 9-GPU复现 | 33,909,483 | 665 | 2.60% |
+| 4-六baseline证据 | 9,544,306 | 8 | 0.73% |
+| 5-技术报告 | 196,164 | 12 | 0.02% |
+| 其余（散件 + 4 个顶层 HTML/JSON） | 约 1.66 MB | 72 | 0.13% |
+
+## 4 重资产类别实测
+
+| 类别 | 文件数 | 字节 | 说明 |
+|---|---:|---:|---|
+| 文件名 == `Vsim` | 20 | 236,969,760 | 每份 11,848,488，SHA 全为 `aab301bb…f224cf`（同一硬件模型） |
+| `obj_dir/` 构建树 | 16 | 189,575,808 | 16 份 Vsim 全在这里（`8-本轮实验/*/soc/gateware/obj_dir/Vsim`） |
+| `soc/gateware/` 构建树 | 85 | 204,170,613 | RTL 包装 + 生成物 |
+| sim 运行期副本（`sim_mem*.init`/`sim.v`/`console.raw`/`sim.vcd`） | 285 | 43,678,529 | 可重建 |
+| `*.so` | 176 | 50,930,600 | 含 `librtlsim.so` 等，多为 SHA 已绑定的产物 |
+| `*.il` | 1 | 92,998,376 | `generic-checkpoint.il`（GPU 物理映射中间件） |
+| `*.gds` | 4 | 31,210,306 | 版图产物 |
+| `*.a` | 0 | 0 | 已清空（CLEANUP 已移出 11.18 GB libc.a） |
+
+## 5 本包声明
+
+- **未移动、未删除、未重命名交付树内任何文件**；未 `git init`；未跑 `Vsim`/`native_nano`；未改任何源码。
+- **本包写入清单（Round 1 按事实订正）**：Round 0 实际写入 **6 份 / 33,413 B** 的 md/txt（`A/e1-probe.txt` 3,471、`A/e1-options.md` 5,970、`B/e4-measured.txt` 5,261、`B/e4-options.md` 6,805、`B/c0-gap.md` 5,657、`C/ACTIONS.md` 6,249；Round 0 收尾时实测，Round 1 修复后数字会变），**外加 1 个误落的 pyc**：`<workroot>/__pycache__/package_delivery.cpython-311.pyc`（16,956 B，2026-11-30T14:51:28，sha256 `3c5e9adcd58078ec94fd0ac19dc16788127b7587878344afd572046420217121`）。原写「唯一写进交付树的是 5 份」**不准确**，此处撤回。
+- 该 pyc 已于 Round 1 删除，`__pycache__` 删空后一并删除空目录；前后 `ls` 原文在 `B/pyc-cleanup.txt`。**现已恢复为零**（删除后复核：`__pycache__` 存在=False、pyc 存在=False）。
+- 工具输出（`plan.json` 2.1 MB、驱动脚本、聚合脚本）全部在 `D:/RouteB-work/T11-S14-ENG-20261130T070000Z/`。

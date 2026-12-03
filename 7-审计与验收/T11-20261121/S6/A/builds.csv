@@ -1,0 +1,6 @@
+build_id,root,src,src_sha,rom_bytes,bios_sha256,init_sha256,built_at
+B0a,D:/RouteB-work/T11-20261121-S6/a,src/V6_nano.c,e5ddcad12a7e65d202f375c694b83855054cd16ccb98b6f296993780fbc91fbb,46524,56bf297210ab64a1ebdc3299d4661b089a44f29781bbdd1aef2999914f5ef2fd,431eaf5ceeab3aa8822ee403760adf7fa5e2e1b1965255c4a689f4179f2cb983,2026-11-23T19:37:28+08:00
+B0b,D:/RouteB-work/T11-20261121-S6/b,src/V6_nano.c,e5ddcad12a7e65d202f375c694b83855054cd16ccb98b6f296993780fbc91fbb,46524,56bf297210ab64a1ebdc3299d4661b089a44f29781bbdd1aef2999914f5ef2fd,431eaf5ceeab3aa8822ee403760adf7fa5e2e1b1965255c4a689f4179f2cb983,2026-11-23T19:37:55+08:00
+# built_at = 构建结束时刻（WSL date -Iseconds，本机 +08:00）；两次时间戳不同，是「不同时间两次独立构建」的证据
+# 两行 rc=0；rom_bytes 均 46,524 B；bios.bin 与 sim_rom.init 的 SHA 两根相同，且是本次重新构建所得（未复用 S4/build/B0）
+# 首次尝试（19:36:09 / 19:36:36）同命令产物 SHA 与上表完全相同，但脚本末尾写 out/build_<bid>.json 时因根内缺 out/ 目录 rc=1；补建 out/ 后整套重跑，上表为 rc=0 的那一次

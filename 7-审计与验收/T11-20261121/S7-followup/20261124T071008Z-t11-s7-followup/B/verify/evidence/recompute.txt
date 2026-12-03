@@ -1,0 +1,15 @@
+S7F-B tester-b 独立复核原始证据（2026-11-24）
+[bios] C0p 5976ad616e975ffccb423b34f85f26be7352099367caca7e2e1a939835699388 (46228)
+[bios] A0p 6577c9d31f0df9ae8b684537a7c41a1a93eceb265138e892abb2d69b674959e9 (46228)
+[bios] C0p-T2 ee925cf5de2484c56253eb4f387d62cb9987c7bd71c0b47c8f480f7957e12074 (46436)
+[bios] A0p-T2 6651c2d477a3fb748e03d9143cadc533e696df565a29919e62e750cd27f766be (46436)
+[S4]   C-norm 5976ad61…9388 / A-norm 6577c9d3…59e9（S4 A/candidate/manifest.json、A2/verify-a.csv）
+[sha(console.norm)] C0p-q02 324c7cb8…, A0p-q02 324c7cb8…, C0p-q06 88953f84…, A0p-q06 88953f84…,
+                    C0p-T2 324c7cb8…, A0p-T2 324c7cb8…, Q0-q06 88953f84…, C0-q06(superseded) 88953f84…
+[recompute] q02 179976/7184546=2.5050pp, r=4.5215%; q06 537341/7184546=7.4791pp, r=3.7748%; mean 4.9921pp
+[q02T2] 157561/7184546=2.1931pp; drift=|2.5050-2.1931|=0.3120; D=0.58
+[additivity] q02 -0.5588%, q06 -0.4073% (tol 1%)
+[symbols] P2 pin: 134 occ, addr_diff=0, size_diff=0, order_same=true
+[E5] cleanup: pid 4572 from own vsim.pid, kill -TERM by PID, pgrep 1->0, no pkill
+[boundary] delivery tree artifacts=0, size=0.31MiB; frozen_evidence 19/19 OK; deletions 4x39 allowed .o/.d counted
+[my rebuild] bid=C0p-testerb bios=5976ad61…9388 (46228) init=b42590db…bf23f compiled_src=a8ed198c…

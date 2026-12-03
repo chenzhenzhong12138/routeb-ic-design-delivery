@@ -1,0 +1,50 @@
+--- a/student_mini_native_nano.c
++++ b/student_mini_native_nano.c
+@@ -67,6 +67,34 @@
+     float s=quantize(x,in,a)*m->scale[id];
+     const int8_t *w=m->weight[id];
+     unsigned stride=transpose ? 1 : out;
++    /* H1 · MINI_LM_HEAD 专用满展开（只在 in==16 且 transpose 这条路上生效）。父版内层用 ++k / if(k==in) break /
++       p+=stride 逐元素簿记；这里把 16 次 int8 乘加全部摊开，簿记换成常量偏移。in==8（MINI_ATTN_OUT）等其余调用
++       仍走下面的原循环，一字未改。
++       位一致：int8×int8 的积在 int32 内精确且不溢出（16×127×127=258,064 ≪ 2^31）；逐项顺序与父版相同
++       （k=0,1,…,15 依次累加），展开只把 p 的自增折成常量偏移，acc 的位模式不变，s 不变 ⇒ rounded((float)acc*s) 不变。 */
++    if(in==16 && transpose) {
++        for(unsigned j=0;j<out;++j) {
++            const int8_t *p=w+((unsigned)j<<4);
++            int32_t acc=(int32_t)a[0]*(*p);
++            acc+=(int32_t)a[1]*(*(p+1));
++            acc+=(int32_t)a[2]*(*(p+2));
++            acc+=(int32_t)a[3]*(*(p+3));
++            acc+=(int32_t)a[4]*(*(p+4));
++            acc+=(int32_t)a[5]*(*(p+5));
++            acc+=(int32_t)a[6]*(*(p+6));
++            acc+=(int32_t)a[7]*(*(p+7));
++            acc+=(int32_t)a[8]*(*(p+8));
++            acc+=(int32_t)a[9]*(*(p+9));
++            acc+=(int32_t)a[10]*(*(p+10));
++            acc+=(int32_t)a[11]*(*(p+11));
++            acc+=(int32_t)a[12]*(*(p+12));
++            acc+=(int32_t)a[13]*(*(p+13));
++            acc+=(int32_t)a[14]*(*(p+14));
++            acc+=(int32_t)a[15]*(*(p+15));
++            y[j]=rounded((float)acc*s);
++        }
++        return;
++    }
+     for(unsigned j=0;j<out;++j) {
+         int32_t acc=0;
+         if(in) {
+@@ -87,7 +115,11 @@
+     float sum=0;
+     for(unsigned j=0;j<16;++j) sum+=x[j]*x[j];
+     float target=sum/16.0f+0.000001f, root=target>1.0f ? target : 1.0f;
+-    for(unsigned j=0;j<12;++j) root=0.5f*(root+target/root);
++    /* H2 · 牛顿迭代按位不动点提前跳出：一旦本步结果与 root 按位相等就停。
++       位一致：R(root)=0.5f*(root+target/root) 是同一对位模式的确定函数（-ffp-contract=off、无 fast-math），
++       若 R(r)==r 则 R(R(r))==R(r)，之后每步恒等；父版在此步执行 root=nr 而后 nr==root，赋值不改值 ⇒ 跳出后逐位相同。
++       若迭代进入 2-循环则 nr==root 永不成立，跑满 12 次，与父版完全一致（收益 0，不会算错）。 */
++    for(unsigned j=0;j<12;++j){ float nr=0.5f*(root+target/root); if(nr==root) break; root=nr; }
+     {   /* M4 · norm 权重常量表（父版 91 行）。位一致依据：int8 权重乘 scale 的乘积只由 id 与模型决定，
+            首次按 id 算好后直接取用；float 乘法确定性、文件头要求不开 fast-math 与 FP 收缩，同一对操作数同一顺序 ⇒ 逐位相同。
+            表槽按**具名 id**映射（MINI_FINAL_NORM=2 / MINI_ATTN_NORM=3 / MINI_MOE_NORM=4），三种 norm 调用点全部命中；

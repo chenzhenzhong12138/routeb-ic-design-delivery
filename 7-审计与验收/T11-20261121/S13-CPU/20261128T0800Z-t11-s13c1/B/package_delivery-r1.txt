@@ -1,0 +1,13 @@
+{
+  "status": "PLAN_READY",
+  "files": 12182,
+  "bytes": 1305197329,
+  "expanded_limit": 3221225472,
+  "omitted_rebuildable_cache_files": 36,
+  "omitted_rebuildable_cache_bytes": 11505673,
+  "deduplicated_physical_view_files": 0,
+  "deduplicated_physical_view_bytes": 0,
+  "workspace_files_deleted": 0,
+  "scope": "actual target binaries, reference, sources, inputs, raw evidence and failure records retained; identified caches omitted; historical byte-identical GPU views have an explicit canonical path and SHA",
+  "build_requested": false
+}

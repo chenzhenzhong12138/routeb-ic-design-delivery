@@ -1,0 +1,37 @@
+=== 冻结自检 2026-11-27T17:49:49+08:00 ===
+--- A 候选源 / A manifest（应保持 A 冻结 sha）---
+2ee4f6dba4408efdedcc1ec825e1cb9b501c4e00b99bf21184e0300c6b56a102  /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S12-GPU/20261127T075018Z-t11-s12-gpu-attention/A/candidate/src/cand_q02_s12.cu
+64b3877edfea25330a88de7265d07ec3a8e9c8efdd35e1fbd98d9d4ef1e2c992  /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S12-GPU/20261127T075018Z-t11-s12-gpu-attention/A/candidate/src/cand_q06_s12.cu
+01c314b1ce66bda6a03cb3baf343f229297f1609f0f9c53bbe9586361d3e5321  /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/relay-runs/20261127T075018Z-t11-s12-gpu-attention/tasks/S12G-A/candidate/manifest.json
+--- S11 只读源（应 e9af7a4e / 35de4ced）---
+e9af7a4eacc9bbf2af687d145903475e96648ba8d784c2d4f68b33a0e577c356  /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S11-GPU/20261126T082107Z-t11-s11-gpu-rne/B/src/cand_q02.cu
+35de4ced3e9c31ca044e3033cd270187bba8feb3475e4c178a91b221a3299601  /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S11-GPU/20261126T082107Z-t11-s11-gpu-rne/B/src/cand_q06.cu
+--- 证据根结构 ---
+A
+B
+[B/]
+build.csv
+gate.md
+identity.md
+onecut-vs-s11.diff
+ps-snapshots-r1.txt
+ps-snapshots.txt
+raw
+runs
+runs-r1
+scripts
+sha-manifest.json
+single-instance.md
+three-metrics.csv
+traffic.csv
+--- 任务侧 ---
+manifest.json
+notes.md
+--- 并发进程 ---
+NONE
+--- manifest 自检 ---
+task_id=S12G-B status=frozen round=1 frozen=167 unresolved=0
+gates=['B-G1', 'B-G2', 'B-G3', 'B-G4', 'B-G5', 'B-G6', 'B-G7']
+bad=[]
+--- 体积 ---
+698599

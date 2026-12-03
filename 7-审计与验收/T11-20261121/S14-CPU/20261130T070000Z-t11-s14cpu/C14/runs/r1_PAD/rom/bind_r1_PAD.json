@@ -1,0 +1,40 @@
+[
+ {
+  "q": "q02",
+  "member": "r1_PAD",
+  "prompt_tokens": 4,
+  "rom_bytes": 47036,
+  "crc32": "17766b60",
+  "imm_hits": 2,
+  "selfcheck_imm": true,
+  "selfcheck_crc": true,
+  "arch_equal": false,
+  "init_sha256": "87ff473c4f0dad7637b548373928a005c48d66328439bf470ce36e279c6e4f11",
+  "base_imm": 9,
+  "imm_offsets": [
+   10672,
+   10740
+  ],
+  "session_addr": 10024,
+  "session_size": 1448
+ },
+ {
+  "q": "q06",
+  "member": "r1_PAD",
+  "prompt_tokens": 11,
+  "rom_bytes": 47036,
+  "crc32": "523013fa",
+  "imm_hits": 2,
+  "selfcheck_imm": true,
+  "selfcheck_crc": true,
+  "arch_equal": false,
+  "init_sha256": "e4d22068384dbd2efd8684c65a39fe4a59a5ffc9c5e8bc14a6124add49f6b0bb",
+  "base_imm": 9,
+  "imm_offsets": [
+   10672,
+   10740
+  ],
+  "session_addr": 10024,
+  "session_size": 1448
+ }
+]

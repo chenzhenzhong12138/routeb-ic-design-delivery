@@ -1,0 +1,230 @@
+[
+ {
+  "q": "q00",
+  "member": "PARENT",
+  "prompt_tokens": 6,
+  "rom_bytes": 47004,
+  "crc32": "e7f7d696",
+  "imm_hits": 2,
+  "selfcheck_imm": true,
+  "selfcheck_crc": true,
+  "arch_equal": false,
+  "init_sha256": "5b3c8bf711a634304d723cce8059337b4a71a88714e8efcb812b7babaa21e4e5",
+  "base_imm": 9,
+  "imm_offsets": [
+   10672,
+   10740
+  ],
+  "session_addr": 10024,
+  "session_size": 1448
+ },
+ {
+  "q": "q01",
+  "member": "PARENT",
+  "prompt_tokens": 6,
+  "rom_bytes": 47004,
+  "crc32": "e7f7d696",
+  "imm_hits": 2,
+  "selfcheck_imm": true,
+  "selfcheck_crc": true,
+  "arch_equal": false,
+  "init_sha256": "5b3c8bf711a634304d723cce8059337b4a71a88714e8efcb812b7babaa21e4e5",
+  "base_imm": 9,
+  "imm_offsets": [
+   10672,
+   10740
+  ],
+  "session_addr": 10024,
+  "session_size": 1448
+ },
+ {
+  "q": "q02",
+  "member": "PARENT",
+  "prompt_tokens": 4,
+  "rom_bytes": 47004,
+  "crc32": "2974def7",
+  "imm_hits": 2,
+  "selfcheck_imm": true,
+  "selfcheck_crc": true,
+  "arch_equal": false,
+  "init_sha256": "c3792b084896736f8ef88a739f3e597ab50e0754b5ac41edc16ee8ef74b837c5",
+  "base_imm": 9,
+  "imm_offsets": [
+   10672,
+   10740
+  ],
+  "session_addr": 10024,
+  "session_size": 1448
+ },
+ {
+  "q": "q03",
+  "member": "PARENT",
+  "prompt_tokens": 7,
+  "rom_bytes": 47004,
+  "crc32": "6d0ed186",
+  "imm_hits": 2,
+  "selfcheck_imm": true,
+  "selfcheck_crc": true,
+  "arch_equal": false,
+  "init_sha256": "ddcd401659854562d7b3b9b807a49c53ed23a7897238cee3f3b1f750e80bf55d",
+  "base_imm": 9,
+  "imm_offsets": [
+   10672,
+   10740
+  ],
+  "session_addr": 10024,
+  "session_size": 1448
+ },
+ {
+  "q": "q04",
+  "member": "PARENT",
+  "prompt_tokens": 7,
+  "rom_bytes": 47004,
+  "crc32": "6d0ed186",
+  "imm_hits": 2,
+  "selfcheck_imm": true,
+  "selfcheck_crc": true,
+  "arch_equal": false,
+  "init_sha256": "ddcd401659854562d7b3b9b807a49c53ed23a7897238cee3f3b1f750e80bf55d",
+  "base_imm": 9,
+  "imm_offsets": [
+   10672,
+   10740
+  ],
+  "session_addr": 10024,
+  "session_size": 1448
+ },
+ {
+  "q": "q05",
+  "member": "PARENT",
+  "prompt_tokens": 7,
+  "rom_bytes": 47004,
+  "crc32": "6d0ed186",
+  "imm_hits": 2,
+  "selfcheck_imm": true,
+  "selfcheck_crc": true,
+  "arch_equal": false,
+  "init_sha256": "ddcd401659854562d7b3b9b807a49c53ed23a7897238cee3f3b1f750e80bf55d",
+  "base_imm": 9,
+  "imm_offsets": [
+   10672,
+   10740
+  ],
+  "session_addr": 10024,
+  "session_size": 1448
+ },
+ {
+  "q": "q06",
+  "member": "PARENT",
+  "prompt_tokens": 11,
+  "rom_bytes": 47004,
+  "crc32": "a797ea03",
+  "imm_hits": 2,
+  "selfcheck_imm": true,
+  "selfcheck_crc": true,
+  "arch_equal": false,
+  "init_sha256": "a459a0a69f1a7564fec7284b3c4b28f17bfd3385025fcb338e0889b0fbf148e2",
+  "base_imm": 9,
+  "imm_offsets": [
+   10672,
+   10740
+  ],
+  "session_addr": 10024,
+  "session_size": 1448
+ },
+ {
+  "q": "q07",
+  "member": "PARENT",
+  "prompt_tokens": 10,
+  "rom_bytes": 47004,
+  "crc32": "2d6eed13",
+  "imm_hits": 2,
+  "selfcheck_imm": true,
+  "selfcheck_crc": true,
+  "arch_equal": false,
+  "init_sha256": "2b95764b41cfb668c207668fd870074074a0020dc6ee46d54531f74b4634f13e",
+  "base_imm": 9,
+  "imm_offsets": [
+   10672,
+   10740
+  ],
+  "session_addr": 10024,
+  "session_size": 1448
+ },
+ {
+  "q": "q08",
+  "member": "PARENT",
+  "prompt_tokens": 9,
+  "rom_bytes": 47004,
+  "crc32": "6914e262",
+  "imm_hits": 2,
+  "selfcheck_imm": true,
+  "selfcheck_crc": true,
+  "arch_equal": false,
+  "init_sha256": "6a1c99add2a6d9c0ec0556b5a3e2e6872e0ab4a68df09def45888f3ef900583a",
+  "base_imm": 9,
+  "imm_offsets": [
+   10672,
+   10740
+  ],
+  "session_addr": 10024,
+  "session_size": 1448
+ },
+ {
+  "q": "q09",
+  "member": "PARENT",
+  "prompt_tokens": 10,
+  "rom_bytes": 47004,
+  "crc32": "2d6eed13",
+  "imm_hits": 2,
+  "selfcheck_imm": true,
+  "selfcheck_crc": true,
+  "arch_equal": false,
+  "init_sha256": "2b95764b41cfb668c207668fd870074074a0020dc6ee46d54531f74b4634f13e",
+  "base_imm": 9,
+  "imm_offsets": [
+   10672,
+   10740
+  ],
+  "session_addr": 10024,
+  "session_size": 1448
+ },
+ {
+  "q": "q10",
+  "member": "PARENT",
+  "prompt_tokens": 10,
+  "rom_bytes": 47004,
+  "crc32": "2d6eed13",
+  "imm_hits": 2,
+  "selfcheck_imm": true,
+  "selfcheck_crc": true,
+  "arch_equal": false,
+  "init_sha256": "2b95764b41cfb668c207668fd870074074a0020dc6ee46d54531f74b4634f13e",
+  "base_imm": 9,
+  "imm_offsets": [
+   10672,
+   10740
+  ],
+  "session_addr": 10024,
+  "session_size": 1448
+ },
+ {
+  "q": "q11",
+  "member": "PARENT",
+  "prompt_tokens": 7,
+  "rom_bytes": 47004,
+  "crc32": "6d0ed186",
+  "imm_hits": 2,
+  "selfcheck_imm": true,
+  "selfcheck_crc": true,
+  "arch_equal": false,
+  "init_sha256": "ddcd401659854562d7b3b9b807a49c53ed23a7897238cee3f3b1f750e80bf55d",
+  "base_imm": 9,
+  "imm_offsets": [
+   10672,
+   10740
+  ],
+  "session_addr": 10024,
+  "session_size": 1448
+ }
+]

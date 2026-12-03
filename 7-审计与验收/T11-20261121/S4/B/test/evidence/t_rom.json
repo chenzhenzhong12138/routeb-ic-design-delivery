@@ -1,0 +1,56 @@
+{
+ "A0": {
+  "bytes": 46132,
+  "expected_size": 46132,
+  "size_ok": true,
+  "sym": {
+   "name": "student_mini_native_session",
+   "addr": "0x2728",
+   "size": "0x5a8"
+  },
+  "addi_imm9_in_symbol": [
+   "0x29b0",
+   "0x29f4"
+  ],
+  "count_in_symbol": 2,
+  "addi_imm9_whole_file": [
+   "0x29b0",
+   "0x29f4",
+   "0x3fb8"
+  ],
+  "count_whole_file": 3,
+  "extra_hits_outside_symbol": [
+   "0x3fb8"
+  ],
+  "tail4_hex": "3bf1e343",
+  "crc32_of_prefix_ok": true,
+  "crc32_prefix": "0x43e3f13b"
+ },
+ "C0par": {
+  "bytes": 45996,
+  "expected_size": 45996,
+  "size_ok": true,
+  "sym": {
+   "name": "student_mini_native_session",
+   "addr": "0x2728",
+   "size": "0x5a8"
+  },
+  "addi_imm9_in_symbol": [
+   "0x29b0",
+   "0x29f4"
+  ],
+  "count_in_symbol": 2,
+  "addi_imm9_whole_file": [
+   "0x29b0",
+   "0x29f4",
+   "0x3f30"
+  ],
+  "count_whole_file": 3,
+  "extra_hits_outside_symbol": [
+   "0x3f30"
+  ],
+  "tail4_hex": "c44b977b",
+  "crc32_of_prefix_ok": true,
+  "crc32_prefix": "0x7b974bc4"
+ }
+}

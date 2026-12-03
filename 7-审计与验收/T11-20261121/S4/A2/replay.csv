@@ -1,0 +1,6 @@
+q,phase,rom_source,rom_bytes_text,rom_sha256_text,mem_source,tokens_this_run,tokens_archive,steps_compared,steps_equal,complete_line,pgrep_before,pgrep_after,verdict
+q00,step1_决定实验,images/q00/sim_rom.init（冷存副本，原文本）,103491,be9deb1db92559021fa60404849f5be588f2df1b8080623189a48a6be699d29e,images/q00/sim_mem*.init+sim_sram.init,23 52 109 4,23 52 109 4,4,4,CPU_COMPLETE count=4 p1=1 p2=3 p3=18,0,0,H1成立(token逐step相同)
+q07,step1_决定实验,images/q07/sim_rom.init（冷存副本，原文本）,103491,29b2ee6a8d652bdbae5a956a80f2b361c18d9510a960a91d206465112ed5a835,images/q07/sim_mem*.init+sim_sram.init,67 69 84 97 90 56 71 51 82 8 4,67 69 84 97 90 56 71 51 82 8 4,11,11,CPU_COMPLETE count=11 p1=1 p2=10 p3=40,0,0（停在litex>后pkill收尾）,H1成立(token逐step相同)
+q00,step3_候选逐题rom,build/A0/rom_q00.init（A0裸建46132B+prompt_tokens=6+CRC32）,103797,n/a,images/q00/sim_mem*.init+sim_sram.init,23 52 109 4,23 52 109 4,4,4,CPU_COMPLETE count=4 p1=1 p2=3 p3=18,0,0,候选侧绑定成立
+q07,step3_负对照(故意用错prompt_tokens=6),build/A0/patched_q07.init（A0+pt=6，应为10）,103797,n/a,images/q07/sim_mem*.init+sim_sram.init,4,67 69 84 97 90 56 71 51 82 8 4,1,0,CPU_COMPLETE count=1 p1=1 p2=0 p3=12,0,0,负对照成立(足证该立即数载荷)
+q07,step3_候选逐题rom,build/A0/rom_q07.init（A0+prompt_tokens=10+CRC32）,103797,n/a,images/q07/sim_mem*.init+sim_sram.init,67 69 84 97 90 56 71 51 82 8 4,67 69 84 97 90 56 71 51 82 8 4,11,11,CPU_COMPLETE count=11 p1=1 p2=10 p3=40,0,0,候选侧绑定成立

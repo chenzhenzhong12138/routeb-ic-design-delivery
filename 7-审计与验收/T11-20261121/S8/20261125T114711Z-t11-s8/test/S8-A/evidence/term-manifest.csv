@@ -1,0 +1,7 @@
+q,manifest_path,prompt_tokens_n,manifest_sha256,bindcsv_prompt_tokens,freeze12q_prompt_tokens,verdict
+q00,"D:\BaiduNetdiskDownload\集成电路设计与分析-RouteB交付\8-本轮实验\CPU-Nano固定ROM-组合冻结12题-1794286018612642703\00\image-manifest.json",6,a4288cb7586bd197e98da94f45db20823ce3862d750e63318c7218ef008f91ad,6,6,MATCH
+q02,"D:\BaiduNetdiskDownload\集成电路设计与分析-RouteB交付\8-本轮实验\CPU-Nano固定ROM-组合冻结12题-1794286018612642703\02\image-manifest.json",4,8a016e9a4308a84e5ef08fc2f8767988752575e5852a84c4df25bf99bdb9ee2f,(复用记录，bind.csv 无此行),4,MATCH
+q03,"D:\BaiduNetdiskDownload\集成电路设计与分析-RouteB交付\8-本轮实验\CPU-Nano固定ROM-组合冻结12题-1794286018612642703\03\image-manifest.json",7,46e0759f234216ef63a0d6099b33a21e3ef440b78f8554a101b0791960a125e5,7,7,MATCH
+q06,"D:\BaiduNetdiskDownload\集成电路设计与分析-RouteB交付\8-本轮实验\CPU-Nano固定ROM-组合冻结12题-1794286018612642703\06\image-manifest.json",11,88b09a8638789b38497030377f1c82fb9aff8b7a46e247cb2a681045b11cdfc3,(复用记录，bind.csv 无此行),11,MATCH
+q08,"D:\BaiduNetdiskDownload\集成电路设计与分析-RouteB交付\8-本轮实验\CPU-Nano固定ROM-组合冻结12题-1794286018612642703\08\image-manifest.json",9,278f1cc570252b258f2b7b92d15c1db211aabe7f27593fe7dc5cb0c3bf4c1c41,9,9,MATCH
+q09,"D:\BaiduNetdiskDownload\集成电路设计与分析-RouteB交付\8-本轮实验\CPU-Nano固定ROM-组合冻结12题-1794286018612642703\09\image-manifest.json",10,86425f6d51fbec09c463f2f826dc80e7ec89d3085091615c7583c2802ff80820,10,10,MATCH

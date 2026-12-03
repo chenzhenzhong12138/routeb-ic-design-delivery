@@ -1,0 +1,8 @@
+item,recomputed_sha256,bytes,A_reported,match,source_path
+M0 source combined_nano.c,c20ddd351584172293ea66ffab6a4b577c609b01653cbd4deb4a87e3f51284c0,12413,c20ddd35…84c0,YES,D:\RouteB-work\T11-S7-followup-20261124T071008Z-t11-s7-followup\src\combined_nano.c
+M0 bios.bin,5aa7a54dcdb66845f60668ebbcc54218fb7d1c0fd7ce344b8f4472fca7d26432,46332,5aa7a54d…6432,YES,D:\RouteB-work\T11-S7-artifact12-20261124T095634Z-t11-s7-artifact12\build\M0\software\bios\bios.bin
+Vsim,aab301bb8baa56545942c0e9188d1d26712fae494fbe7c81055d3fae39f224cf,11848488,aab301bb…24cf,YES,...\S7-artifact12\B\verify\repro\root\preflight\Vsim
+checkpoint ptq.npz,809472c0b65cab930dbf05254f23bf6dd4a13f3b6b6ee76f08e4c086a9446b74,15483,809472c0…6b74,YES,student-mini-v1-cpu-gpu\sources\build\student-mini\native-nano\876398ea…\ptq.npz
+24 ROM (bind12.csv init_sha256),24/24 ok (bad=0 missing=0),~103KB each,fc147ea3…(bind12.csv),YES,...\S7-artifact12\A\runs\<A0|M0>\<q>\sim_rom.init
+12 digests (run.json digest vs freeze-12q §5),12/12 match; A0 digest == M0 digest per question,12,12/12,YES,...\S7-artifact12\A\runs\*
+note_A0_source,V5_nano.c=1f8ade4eadbb6009c466a695760062801c0de76627d696b760fcc12423883512 / bios 125210f5…177b,11721/46132,1f8ade4e…/125210f5…,YES,D:\RouteB-work\T11-S7-followup-…\src + build\A0

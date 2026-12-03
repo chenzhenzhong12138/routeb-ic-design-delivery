@@ -1,0 +1,88 @@
+== C0 == 45996 026855f44d763dc68b8db1af2666a915f9da50cdc6d4427844bad39a1909f248
+== A0 == 46132 125210f59af14f930acec3062b48bfde68f949963d0f8c5d964564ef5cab177b
+student_mini_native_session C0 addr=0x2728 size=0x5a8 ; A0 addr=0x2728 size=0x5a8
+decoded q00 rom: lines=11499 bytes=45996 sha=ef8ed9ee2912a841f122f33efb811afcf1a47ad9f69888bf70ae289214787ee3
+diff count C0 vs q00 = 6
+  off 0x29B2  C0=0x90 -> q00=0x60  (word@0x29B0 C0=0x00900593 q00=0x00600593)
+  off 0x29F6  C0=0x90 -> q00=0x60  (word@0x29F4 C0=0x00900613 q00=0x00600613)
+  off 0xB3A8  C0=0xc4 -> q00=0x46  (word@0xB3A8 C0=0x7b974bc4 q00=0x8fc6e946)
+  off 0xB3A9  C0=0x4b -> q00=0xe9  (word@0xB3A8 C0=0x7b974bc4 q00=0x8fc6e946)
+  off 0xB3AA  C0=0x97 -> q00=0xc6  (word@0xB3A8 C0=0x7b974bc4 q00=0x8fc6e946)
+  off 0xB3AB  C0=0x7b -> q00=0x8f  (word@0xB3A8 C0=0x7b974bc4 q00=0x8fc6e946)
+SECTION .text    addr=0x00000000 fileoff=0x00000094 size=0x7eb4
+SECTION .rodata  addr=0x00007eb4 fileoff=0x00007f48 size=0x32e4
+SECTION .init    addr=0x0000b264 fileoff=0x0000b2f8 size=0x4
+SECTION .data    addr=0x10000000 fileoff=0x0000b2fc size=0x140
+SECTION .bss     addr=0x10000140 fileoff=0x0000b43c size=0x678
+.text bin size=32436, prefix equal bios.bin[0:32436]: True
+---- objdump C0 0x29a0..0x2a04 ----
+/mnt/d/RouteB-work/T11-20261121-S4/build/C0/software/bios/bios.elf:     file format elf32-littleriscv
+Disassembly of section .text:
+000029a0 <student_mini_native_session+0x278>:
+    29a0:	02f12023          	sw	a5,32(sp)
+    29a4:	00009537          	lui	a0,0x9
+    29a8:	000027b7          	lui	a5,0x2
+    29ac:	6bc78793          	addi	a5,a5,1724 # 26bc <step_done>
+    29b0:	00900593          	li	a1,9
+    29b4:	b3050513          	addi	a0,a0,-1232 # 8b30 <_frodata+0xc78>
+    29b8:	02f12223          	sw	a5,36(sp)
+    29bc:	00812c23          	sw	s0,24(sp)
+    29c0:	285020ef          	jal	5444 <printf>
+    29c4:	f00017b7          	lui	a5,0xf0001
+    29c8:	8147a023          	sw	s4,-2048(a5) # f0000800 <_fstack+0xdfffe800>
+    29cc:	8007a023          	sw	zero,-2048(a5)
+    29d0:	00100513          	li	a0,1
+    29d4:	cbdff0ef          	jal	2690 <counter>
+    29d8:	00050493          	mv	s1,a0
+    29dc:	00000513          	li	a0,0
+    29e0:	00058913          	mv	s2,a1
+    29e4:	cadff0ef          	jal	2690 <counter>
+    29e8:	02b12623          	sw	a1,44(sp)
+    29ec:	40004737          	lui	a4,0x40004
+    29f0:	400045b7          	lui	a1,0x40004
+    29f4:	00900613          	li	a2,9
+    29f8:	5c070713          	addi	a4,a4,1472 # 400045c0 <_fstack+0x300025c0>
+    29fc:	01810693          	addi	a3,sp,24
+    2a00:	02a12423          	sw	a0,40(sp)
+C0 word@0x29B0 = 0x00900593  imm=9 rd=x11 addi_zero=True
+q00 word@0x29B0 = 0x00600593  imm=6 rd=x11 addi_zero=True
+C0 word@0x29F4 = 0x00900613  imm=9 rd=x12 addi_zero=True
+q00 word@0x29F4 = 0x00600613  imm=6 rd=x12 addi_zero=True
+---- CRC32 trailer ----
+C0 trailer=c44b977b crc32_le(bios[:-4])=c44b977b match=True
+q00 bytes=45996 trailer=46e9c68f crc32_le=46e9c68f match=True
+q01 bytes=45996 trailer=46e9c68f crc32_le=46e9c68f match=True
+q02 bytes=45996 trailer=6cb160e7 crc32_le=6cb160e7 match=True
+q03 bytes=45996 trailer=53c595bb crc32_le=53c595bb match=True
+q04 bytes=45996 trailer=53c595bb crc32_le=53c595bb match=True
+q05 bytes=45996 trailer=53c595bb crc32_le=53c595bb match=True
+q06 bytes=45996 trailer=ee133113 crc32_le=ee133113 match=True
+q07 bytes=45996 trailer=fb3f6227 crc32_le=fb3f6227 match=True
+q08 bytes=45996 trailer=c44b977b crc32_le=c44b977b match=True
+q09 bytes=45996 trailer=fb3f6227 crc32_le=fb3f6227 match=True
+q10 bytes=45996 trailer=fb3f6227 crc32_le=fb3f6227 match=True
+q11 bytes=45996 trailer=53c595bb crc32_le=53c595bb match=True
+CRC hits = 13/13
+C0 imm==9 whole-file: [(10672, 11), (10740, 12), (16176, 11)]  inside session: [(10672, 11), (10740, 12)]
+A0 imm==9 whole-file: [(10672, 11), (10740, 12), (16312, 11)]  inside session: [(10672, 11), (10740, 12)]
+---- per-question prompt_tokens & imm & reconstruct ----
+q00 len=6 imm=[(10672, 11), (10740, 12)] recalc_crc=46e9c68f arch_crc=46e9c68f recon_eq=True begin=STUDENT_NATIVE_CPU_BEGIN prompt_tokens=6 max_tokens=12
+q01 len=6 imm=[(10672, 11), (10740, 12)] recalc_crc=46e9c68f arch_crc=46e9c68f recon_eq=True begin=STUDENT_NATIVE_CPU_BEGIN prompt_tokens=6 max_tokens=12
+q02 len=4 imm=[(10672, 11), (10740, 12)] recalc_crc=6cb160e7 arch_crc=6cb160e7 recon_eq=True begin=STUDENT_NATIVE_CPU_BEGIN prompt_tokens=4 max_tokens=12
+q03 len=7 imm=[(10672, 11), (10740, 12)] recalc_crc=53c595bb arch_crc=53c595bb recon_eq=True begin=STUDENT_NATIVE_CPU_BEGIN prompt_tokens=7 max_tokens=12
+q04 len=7 imm=[(10672, 11), (10740, 12)] recalc_crc=53c595bb arch_crc=53c595bb recon_eq=True begin=STUDENT_NATIVE_CPU_BEGIN prompt_tokens=7 max_tokens=12
+q05 len=7 imm=[(10672, 11), (10740, 12)] recalc_crc=53c595bb arch_crc=53c595bb recon_eq=True begin=STUDENT_NATIVE_CPU_BEGIN prompt_tokens=7 max_tokens=12
+q06 len=11 imm=[(10672, 11), (10740, 12)] recalc_crc=ee133113 arch_crc=ee133113 recon_eq=True begin=STUDENT_NATIVE_CPU_BEGIN prompt_tokens=11 max_tokens=12
+q07 len=10 imm=[(10672, 11), (10740, 12)] recalc_crc=fb3f6227 arch_crc=fb3f6227 recon_eq=True begin=STUDENT_NATIVE_CPU_BEGIN prompt_tokens=10 max_tokens=12
+q08 len=9 imm=[(10672, 11), (10740, 12)] recalc_crc=c44b977b arch_crc=c44b977b recon_eq=True begin=STUDENT_NATIVE_CPU_BEGIN prompt_tokens=9 max_tokens=12
+q09 len=10 imm=[(10672, 11), (10740, 12)] recalc_crc=fb3f6227 arch_crc=fb3f6227 recon_eq=True begin=STUDENT_NATIVE_CPU_BEGIN prompt_tokens=10 max_tokens=12
+q10 len=10 imm=[(10672, 11), (10740, 12)] recalc_crc=fb3f6227 arch_crc=fb3f6227 recon_eq=True begin=STUDENT_NATIVE_CPU_BEGIN prompt_tokens=10 max_tokens=12
+q11 len=7 imm=[(10672, 11), (10740, 12)] recalc_crc=53c595bb arch_crc=53c595bb recon_eq=True begin=STUDENT_NATIVE_CPU_BEGIN prompt_tokens=7 max_tokens=12
+ALL_12_RECON_EQ_ARCHIVE = True
+ALL_12_ARCH_IMM_EQ_LEN = False
+---- symbol sets (TF5) ----
+symbol set t/T      common=132 addr_diff=93 size_diff=1
+symbol set t/T/w/W  common=134 addr_diff=95 size_diff=1
+symbol set all      common=202 addr_diff=126 size_diff=1
+A symbols.csv exists: True
+ header: name,addr_C,addr_A,size_C,size_A  rows= 132

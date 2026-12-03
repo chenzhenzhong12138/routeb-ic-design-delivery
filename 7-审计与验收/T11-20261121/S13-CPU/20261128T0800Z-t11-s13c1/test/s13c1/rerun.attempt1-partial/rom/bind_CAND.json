@@ -1,0 +1,21 @@
+[
+ {
+  "q": "q02",
+  "member": "CAND",
+  "prompt_tokens": 4,
+  "rom_bytes": 47004,
+  "crc32": "2974def7",
+  "imm_hits": 2,
+  "selfcheck_imm": true,
+  "selfcheck_crc": true,
+  "arch_equal": false,
+  "init_sha256": "c3792b084896736f8ef88a739f3e597ab50e0754b5ac41edc16ee8ef74b837c5",
+  "base_imm": 9,
+  "imm_offsets": [
+   10672,
+   10740
+  ],
+  "session_addr": 10024,
+  "session_size": 1448
+ }
+]

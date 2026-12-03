@@ -1,0 +1,15 @@
+tag=ctrl_q02 q=02 bin=/mnt/d/RouteB-work/T11-S12-GPU-20261127T075018Z-t11-s12-gpu-attention/bin/b/ctrl_s12_q02
+img=/home/czz/t10/img/q02/image.bin
+img_sha256=916941cb2e26280e30be46a82e9769bdd68fa7a44d641171ee16af2da3b34fda
+bin_sha256=6ce0a79c12a7abaed7187a8f7d84b411446481fab2320a19e3958af3fccaf3e0
+bin_bytes=154128
+env_VORTEX_DRIVER=rtlsim env_VORTEX_PROFILING=0 POCL_VORTEX_XLEN=32
+start=2026-11-27T17:36:00+08:00
+=== ps-before:ctrl_q02 2026-11-27T17:36:00+08:00 ===
+    319       1 bash /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S12-GPU/20261127T075018Z-t11-s12-gpu-attention/B/scripts/s12b_run_r1.sh
+launcher_pid=433
+end=2026-11-27T17:36:37+08:00
+rc=0
+=== ps-after:ctrl_q02 2026-11-27T17:36:38+08:00 ===
+    319      39 bash /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/7-审计与验收/T11-20261121/S12-GPU/20261127T075018Z-t11-s12-gpu-attention/B/scripts/s12b_run_r1.sh
+RUNTIME_STATS_OK bytes=2011

@@ -1,0 +1,46 @@
+# B/audit.txt · E3 交付审计实测（r1 补录）
+
+## 1. 实测
+
+| 项 | 值 |
+|---|---|
+| 采样时刻 | **2026-11-26T17:49:44+08:00**（脚本启动）→ 2026-11-26T17:50:17+08:00（结束） |
+| cwd | /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付（workroot 根） |
+| 逐字命令 | python3 audit_delivery.py |
+| 返回码 | **AUDIT_RC=0** |
+| 原始输出 | 同名目录下 audit-raw.txt（28 行，全文保留） |
+| 采样阶段 | **review-sync 维护轮已收口阶段**（并行 run 20261126T041743Z-t11-review-sync 的维护轮已收口；A 包 2026-11-26T17:08:08 采样亦为 rc=0，本轮 17:49:44 复核仍为 rc=0） |
+| 是否改判 | **rc 值不作为本轮回归判据**（profile §6.2 E3 原文），只记录实数与采样阶段 |
+
+## 2. 原始输出末尾 20 行（逐字，未改编）
+
+```
+  "selected_evidence": {
+    "gpu_baseline_1000_sealed": true,
+    "gpu_candidate_1000_sealed": true,
+    "cpu_combo_reset3x2_frozen12": true,
+    "cpu_manifest_files": 286,
+    "ff_four_state_records": 5326,
+    "mapped_leaf_cells": 1547376,
+    "physical_exact_bindings": 32,
+    "physical_total_bindings": 50,
+    "report_consistency": "REPORT_DATA_LINK_AND_CLAIM_CONSISTENCY_PASS"
+  },
+  "open_gates": [
+    "原物理来源仍18项未匹配，新硬件单独验收",
+    "映射后整机等价、布局布线及提取后时序未闭环",
+    "功耗与能耗证据未完成",
+    "GPU Nano优化前后交互性能对照未完成",
+    "最终ZIP/CRC与完整干净环境复现未完成",
+    "正式优化晋升仍HOLD"
+  ]
+}
+```
+
+## 3. 口径声明
+
+1. **rc 值不作为本轮回归判据**：本轮只把 rc=0 与采样阶段记入证据；不把 rc 的 0/1 变化当作"优化是否成立"的依据（profile §6.2 E3、§9 第 9 条）。
+2. 本轮**未触碰**并行 run 的登记文件、INDEX.md、技术报告、成果页；audit 脚本是只读的（本轮只运行、未修改）。
+3. workroot 不是 git 仓库（git rev-parse 返回 fatal: not a git repository，rc=128，原文见 B/identity.md §4），
+   因此 §1 的"未触碰登记文件"只能靠文件 mtime 与本轮写盘清单旁证：本轮写入仅限
+   `B/`（证据根）与 `tasks/S11G-B/`（run 目录），两者都不在登记/INDEX/报告/成果页所在路径。

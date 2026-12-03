@@ -1,0 +1,5 @@
+build_id,member,src,src_sha,rom_bytes,bios_sha256,init_sha256,anchor,comp_words,built_at,compiled_src_sha,status,note
+C0,combo,src/combo_nano.c,b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b,,,,"",0,,,NOT_RUN,构建根不可写且无 WSL 交叉工具链（见 self-check.md §1）
+Q0,quant,src/quant_nano.c,2b58635771f833644211980f0495c2548d31813aef9b74fb134c8c9762729fc2,,,,"",0,,,NOT_RUN,同上
+A0,v5,src/V5_nano.c,1f8ade4eadbb6009c466a695760062801c0de76627d696b760fcc12423883512,,,,"",0,,,NOT_RUN,同上
+M0,combined,src/combined_nano.c,c20ddd351584172293ea66ffab6a4b577c609b01653cbd4deb4a87e3f51284c0,,,,"",0,,,NOT_RUN,同上；源已由双差判据验证（merge.md §2），仅未编译

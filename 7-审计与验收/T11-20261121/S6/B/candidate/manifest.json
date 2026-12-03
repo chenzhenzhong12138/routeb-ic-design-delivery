@@ -1,0 +1,136 @@
+{
+ "schema_version": 1,
+ "task_id": "S6-B",
+ "role": "implementer",
+ "run": "2026-11-23T111836Z-t11-s6",
+ "attempt": 1,
+ "frozen_at": null,
+ "stopped_at": "2026-11-23T12:28:00.000Z",
+ "status": "stopped",
+ "stop_code": "SC5_PIN_INFEASIBLE",
+ "workroot": "D:/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付",
+ "work_root": "D:/RouteB-work/T11-20261121-S6/b",
+ "frozen_candidate": null,
+ "candidate_note": "没有候选被冻结：pin 判据 P1 不满足（SC5），6 次配对运行未启动，本轮不产出 Δ。",
+ "T": 46524,
+ "T_changed": false,
+ "padding_build_attempts": 1,
+ "padding_build_budget": 3,
+ "vmd_runs": 0,
+ "builds": {
+  "C0": {
+   "src": "src/combo_nano.c",
+   "src_sha256": "b3ccf5cb4f48245a32cb0a37995ad2cfce868f5c0408cb9c0fc2764f6658225b",
+   "pad": null,
+   "rom_bytes": 45996,
+   "bios_sha256": "026855f44d763dc68b8db1af2666a915f9da50cdc6d4427844bad39a1909f248",
+   "init_sha256": "0deae0f18130690f2fa2db266c2038e515a97ea7b77c1ec1af094f974959ebbf"
+  },
+  "B0": {
+   "src": "src/V6_nano.c",
+   "src_sha256": "e5ddcad12a7e65d202f375c694b83855054cd16ccb98b6f296993780fbc91fbb",
+   "pad": null,
+   "rom_bytes": 46524,
+   "bios_sha256": "56bf297210ab64a1ebdc3299d4661b089a44f29781bbdd1aef2999914f5ef2fd",
+   "init_sha256": "431eaf5ceeab3aa8822ee403760adf7fa5e2e1b1965255c4a689f4179f2cb983"
+  },
+  "Cp": {
+   "src": "src/combo_nano_pad_h92_t40.c",
+   "src_sha256": "99535f5e60057c38d0031bf71242e976a5a3c4fb151f7c8151507bdd33c27920",
+   "pad": "head 92 words (368 B) + tail 40 words (160 B)",
+   "rom_bytes": 46524,
+   "bios_sha256": "27a42d83946cdc36627c074eb0c2e613b654f45a737f4371fdbab75cb8b88ba1",
+   "init_sha256": "58ea1acd51ea4fc5f1a06631d62ff462b73d80451cfbec8ba437346a32c364f7"
+  }
+ },
+ "tool_sha256": {
+  "tools/s4a_build.py": "3f5561972f03663c8b2181d604089566593cb238c794e2ce21746f435ebbbdea",
+  "tools/gen_init.py": "c50f1e0c31b1d622199275cab3587b469ec7bed5d77b93393da38a6369b78eba",
+  "tools/norm_console.py": "873dba0fa71c8dc6885fdc8829bea137d9181e2259fc0c5707a7294d6f407de0"
+ },
+ "pin_verdict": "PIN_INFEASIBLE",
+ "required_head_pad_bytes": 1520,
+ "budget_bytes": 528,
+ "evidence": [
+  {
+   "path": "bare.csv",
+   "sha256": "7e08b3c3ed2f80b972585548f456cd48f93efe6402212b5870ae4ad093f3e89c",
+   "bytes": 1380
+  },
+  {
+   "path": "pin.csv",
+   "sha256": "ed3e800662949949746719ba54b362554416f91065bef2f408813c715dcc46ea",
+   "bytes": 1701
+  },
+  {
+   "path": "symbols-diff.csv",
+   "sha256": "61cc25385b12f9e20a0d7771a165c9c751a8f95698fae2f97776dbb070784918",
+   "bytes": 17528
+  },
+  {
+   "path": "pad-scheme.md",
+   "sha256": "9a06668bd214f8bffcff126ec89f373a89c6b513a0555c74d73ffa0130721d6c",
+   "bytes": 7707
+  },
+  {
+   "path": "pairs.csv",
+   "sha256": "7fe567eb54d1577c5c7ad7954ec6907a03ef03b055c6e7e790c73950be9a8379",
+   "bytes": 1604
+  },
+  {
+   "path": "per-question.csv",
+   "sha256": "68113aed691c304f3f324ce6b311316795997a3bb62fa8111a3d8ab0cc5daed1",
+   "bytes": 1202
+  },
+  {
+   "path": "results.json",
+   "sha256": "1e7e4379bb0a3a3ddcd8c1fe815a0f7939aa52f72132326a3bf85818192e92b2",
+   "bytes": 5174
+  },
+  {
+   "path": "mechanism.md",
+   "sha256": "4d43d2503533a989debdcb6d0fb912d65ece2529629c515bfb74e89126038eec",
+   "bytes": 2173
+  },
+  {
+   "path": "side-effects.md",
+   "sha256": "0e2e1ee084a6ba67c85078b34c6fd3908580cd77c8e5ce78b3532cd480950719",
+   "bytes": 2230
+  },
+  {
+   "path": "build-commands.md",
+   "sha256": "983ca5219c9be6603956c3d03618f9c5bfed1177805eed36bc3f236363e724e8",
+   "bytes": 2703
+  },
+  {
+   "path": "candidate/notes.md",
+   "sha256": "fd588f0130f575319dfb0f995dc01647a5b818d448e84ca7cb3ed74b486f9a62",
+   "bytes": 1666
+  },
+  {
+   "path": "build-json/build_C0.json",
+   "sha256": "faa8e6c37d781fce08db406d7d6a0eceb3492ee2b71bfd7385d3ae2122235eac",
+   "bytes": 14081
+  },
+  {
+   "path": "build-json/build_B0.json",
+   "sha256": "68b42c1352529b91a1c7a572c8f40553d48e65152fdacba9b4e5807acb468458",
+   "bytes": 14154
+  },
+  {
+   "path": "build-json/build_Cp.json",
+   "sha256": "310e5752a4ac74741d887665b8c6f5361fa360d77b896e62dd02d9cb69c35d65",
+   "bytes": 14083
+  },
+  {
+   "path": "pad-source/combo_nano_pad_h92_t40.c",
+   "sha256": "99535f5e60057c38d0031bf71242e976a5a3c4fb151f7c8151507bdd33c27920",
+   "bytes": 11325
+  }
+ ],
+ "no_running_processes": true,
+ "delivery_tree_clean": true,
+ "s6_dir_bytes": 266105,
+ "s6_dir_files": 48,
+ "notes_path": "candidate/notes.md"
+}

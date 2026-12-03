@@ -1,0 +1,8 @@
+G1: 361 symbols
+G2: 363 symbols
+G3: 363 symbols
+W1R: 361 symbols
+W2R: 363 symbols
+W1K: 361 symbols
+W2K: 361 symbols
+W3K: 361 symbols

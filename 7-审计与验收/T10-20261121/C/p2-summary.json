@@ -1,0 +1,38 @@
+{
+ "ctrl-P1-01": {
+  "gpu": "STUDENT_GPU ordinal=0 status=0 primitive=0 bits=bc80,bd00,3d80,3d40,3d80,bda0,3dc0,0000 selected=0",
+  "instrs": 8893,
+  "cycles": 97176,
+  "fault": null
+ },
+ "cand-P1-01": {
+  "gpu": "STUDENT_GPU ordinal=0 status=0 primitive=0 bits=bc80,bd00,3d80,3d40,3d80,bda0,3dc0,0000 selected=0",
+  "instrs": 8891,
+  "cycles": 97315,
+  "fault": null
+ },
+ "ctrl-P2-02": {
+  "gpu": "STUDENT_GPU ordinal=340 status=0 primitive=0 bits=3da3,3d0d,3d2a,3d24,bcbd,3db2,bd52,bcaf selected=",
+  "instrs": 10955,
+  "cycles": 117399,
+  "fault": null
+ },
+ "cand-P2-02": {
+  "gpu": "STUDENT_GPU ordinal=340 status=0 primitive=0 bits=3da3,3d0d,3d2a,3d24,bcbd,3db2,bd52,bcaf selected=",
+  "instrs": 10899,
+  "cycles": 117049,
+  "fault": null
+ },
+ "ctrl-P2-30": {
+  "gpu": "STUDENT_GPU ordinal=620 status=6 primitive=0 bits= selected=",
+  "instrs": 1777,
+  "cycles": 26463,
+  "fault": null
+ },
+ "cand-P2-30": {
+  "gpu": "STUDENT_GPU ordinal=620 status=6 primitive=0 bits= selected=",
+  "instrs": 1777,
+  "cycles": 26676,
+  "fault": null
+ }
+}

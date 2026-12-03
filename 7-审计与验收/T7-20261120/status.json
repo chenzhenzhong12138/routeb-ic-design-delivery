@@ -1,0 +1,155 @@
+{
+ "task": "T7 / q0 — GPU Nano q0 baseline single RTLSIM run after closing T6 blocker B1",
+ "date": "2026-11-20",
+ "status": "PASS",
+ "variant": "baseline",
+ "question": "q0",
+ "primary_metric": "session",
+ "measurements": {
+  "cycles": 6689926,
+  "instructions": 672329,
+  "ipc": 0.1,
+  "tokens": [
+   23,
+   52,
+   109,
+   4
+  ],
+  "wall_seconds": 51.096,
+  "ttft": null,
+  "per_token": null,
+  "session": null
+ },
+ "acceptance_run": "runs/q0-20261120T1802",
+ "first_success_run": "runs/q0-20261120T1759",
+ "criteria": {
+  "exit_zero": true,
+  "tokens_match_23_52_109_4": true,
+  "real_rtlsim_target_counts_in_log": true,
+  "note": "criteria frozen in BUDGET.md before launch"
+ },
+ "process": {
+  "exit_code": 0,
+  "wall_seconds": 51.512,
+  "outer_timeout_seconds": 5400,
+  "timed_out": false,
+  "signal": null,
+  "start_local": "2026-11-20T17:59:07+08:00",
+  "end_local": "2026-11-20T17:59:59+08:00"
+ },
+ "env_resolution": {
+  "blocker_from_t6": "B1 libOpenCL.so.1 absent",
+  "resolved": true,
+  "method": "apt-get download (no install) + dpkg-deb -x into ~/t7-q0/deps/ocl-icd; OCL_ICD_VENDORS points at round-local icd dir",
+  "package": "ocl-icd-libopencl1 2.3.2-1build1 amd64 (noble/universe, noble-updates/main)",
+  "deb_sha256": "6d98029b06335bc23166834719ac5e697bcb4a136b40eebc263dfe481e05839b",
+  "deb_sha_matches_apt_index": true,
+  "libopencl_path": "/home/czz/t7-q0/deps/ocl-icd/usr/lib/x86_64-linux-gnu/libOpenCL.so.1.0.0",
+  "libopencl_sha256": "4f604bad7420b753bad559186002c58064d5c97813b107ea11c249fb1820b33a",
+  "pocl_icd_path": "/home/czz/t7-q0/icd/pocl.icd",
+  "pocl_icd_sha256": "60bcb8cd8ad25ae72ed402d59b337d9f8fc73a89e3e0c14761bcd7b7e5aec02b",
+  "pocl_icd_target": "/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/tools/pocl/lib/libpocl.so.2.14.0",
+  "system_package_installed": false,
+  "extra_toolchain_gaps": [
+   "llvm-vortex/bin has clang-20 but no 'clang' name",
+   "llvm-vortex/bin has generic 'lld' but no 'ld.lld'"
+  ],
+  "workaround": "~/.t7-q0/shim/llvm symlink dir (clang -> clang-20, ld.lld -> lld, lib/include/share/libexec -> delivery); LLVM_PREFIX and PATH point at it"
+ },
+ "bindings": {
+  "binary_sha256": "d1fa240e466d31f5475b086107d0ce9e96ee57582217a92075babeb962f4090b",
+  "image_sha256": "8f27d85e2e1c9abd62415c42e7e65bdac3d34589de6c91a33a3e7240dd8606c0",
+  "librtlsim_sha256": "81028debeff2b9cd2ec1158701f868c27b681cb682b65fc3e997fee38bdc0e8c",
+  "libvortex_rtlsim_sha256": "83114d4ca894d95510bda45b1da3d872923f0fde534cc3f6c5eadf0b293a11cf",
+  "libpocl_sha256": "c9cbeaf7c92ab72757315d94d70f3217fc471439ff856e3b664167c6eea59814",
+  "libchip_sha256": "1ecdc073315c5f41f995828efd97c0c8150b7b990329cf228e60c56ef8c53ddd",
+  "shipped_pocl_icd_sha256_unchanged": "dcf1af2225ad0f796ac7d86aa60c4d8787f0d6e1965f3c09f0accb1b7f4300d9",
+  "vortex_config": "-DVX_CFG_NUM_CORES=1 -DVX_CFG_NUM_WARPS=2 -DVX_CFG_NUM_THREADS=4 -DVX_CFG_FPU_TYPE=STD -DVX_CFG_TCU_TYPE_TFR -DNDEBUG -DPERF_ENABLE (VM_TRACE=0)",
+  "vortex_config_source": "inherited from T6 (identical vendor asset hashes); not rebuilt this round"
+ },
+ "backend": {
+  "driver_env": "rtlsim",
+  "proof": [
+   "LD_DEBUG trace: calling init: …/rtlsim-optimization/libvortex-rtlsim.so",
+   "LD_DEBUG trace: find library=librtlsim.so -> …/rtlsim-optimization/librtlsim.so",
+   "no simx library in loader trace",
+   "[VXDRV] queue-ring messages come from libvortex.so (Vortex runtime), only present on the real-driver path"
+  ]
+ },
+ "comparison_simx_same_binary": {
+  "source": "8-本轮实验/Nano冻结问题GPU目标-20261108/00/execute.log",
+  "simx_instrs": 672329,
+  "simx_cycles": 6688203,
+  "rtlsim_instrs": 672329,
+  "rtlsim_cycles": 6689926,
+  "delta_instrs": 0,
+  "delta_cycles": 1723,
+  "delta_cycles_pct": 0.0258
+ },
+ "attempts": [
+  {
+   "id": "q0-20261120T1749",
+   "exit": 2,
+   "wall_ms": 2892,
+   "stage": "kernel_compile",
+   "cause": "LLVM_PREFIX/bin/clang missing (only clang-20 exists)"
+  },
+  {
+   "id": "q0-20261120T1754",
+   "exit": 2,
+   "wall_ms": 3052,
+   "stage": "kernel_link",
+   "cause": "clang -fuse-ld=lld: no ld.lld alias (only generic lld)"
+  },
+  {
+   "id": "q0-20261120T1759",
+   "exit": 0,
+   "wall_ms": 51096,
+   "stage": "complete",
+   "cause": null
+  },
+  {
+   "id": "q0-20261120T1802",
+   "exit": 0,
+   "wall_ms": 51512,
+   "stage": "complete",
+   "cause": null,
+   "note": "acceptance run, LD_DEBUG=libs enabled"
+  }
+ ],
+ "evidence_dir": "7-审计与验收/T7-20261120",
+ "acceptance": {
+  "by": "independent acceptor subagent (9b93f72a)",
+  "report": "ACCEPTANCE.md",
+  "verdict": "ACCEPT_WITH_NOTES",
+  "notes": [
+   "acceptance run (T1802) hit the chipStar module cache ('Loaded from cache', 2.837 s); T1759 was a fresh build (3.461 s). Results are byte-identical, cache only changes the compile-time split.",
+   "[VXDRV] queue warnings are NOT backend evidence: the identical block appears in the SimX execute.log; they come from libvortex.so and are backend-independent.",
+   "verification of 'cycles come from the Verilated model' is indirect (plugin NEEDED librtlsim.so + vortex::Processor::run/attach_ram/dcr_read + no simx + ramulator stats), not direct.",
+   "run id is not a timestamp: q0-20261120T1802 really started 17:59:07; use meta.txt start_local/end_local."
+  ],
+  "criteria_reproduced_independently": {
+   "exit_zero": true,
+   "tokens": [
+    23,
+    52,
+    109,
+    4
+   ],
+   "instrs": 672329,
+   "cycles": 6689926,
+   "wall_ms": 51512
+  }
+ },
+ "promotable": true,
+ "formal_score_eligible": false,
+ "next_steps": [
+  "12-question scale-out needs an explicit budget: q0 measures 51 s wall / 6.69M cycles, so 12 questions ≈ 11 min if linear, but TTFT/decode split is not instrumented yet",
+  "ship the two toolchain aliases (clang, ld.lld) or the shim recipe in the delivery notes, otherwise every fresh machine repeats attempts 1-2",
+  "backfill the shipped pocl.icd path or normalize_checkout.py, otherwise every chipStar run needs OCL_ICD_VENDORS"
+ ],
+ "simulator_qualification": {
+  "note": "reused prebuilt RTLSIM from 9-GPU复现/rtlsim-optimization; its own status.json says verilator 'Verilator 5.050 2026-07-01', formal_eligible=false (tool version differs from course lock; mapped physical/protocol qualification not established)",
+  "implication": "development-time calibration only, not a scoring-grade RTLSIM per rubric"
+ }
+}

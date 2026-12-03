@@ -1,0 +1,7 @@
+rc=1
+executed_at=2026-11-26T11:42:24+08:00
+cwd=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付
+cmd=PYTHONDONTWRITEBYTECODE=1 python3 audit_delivery.py   # 从工作根执行，stdout 原样进 audit-stdout.json
+script=/mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/audit_delivery.py sha256=0f482f6cb44655bfc6fccdc8ec3dc5dd42057d9dd96e94559ab490e73694e90a
+stderr_bytes=0
+baseline=s9 rc=1

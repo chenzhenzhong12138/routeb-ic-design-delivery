@@ -1,0 +1,5 @@
+pair_id,ctrl,cand,state,n_common,n_addr_diff,n_size_diff,changed_func,changed_delta_bytes,start_equal,end_equal_after_pad,pad_needed_B,evidence,measurable
+P1,C0,Q0,REORDER_INFEASIBLE,134,96,4,matmul|norm|rope|mini_native_generate,-4|-4|-8|-16,n/a,n/a,none-infeasible,symdiff-C0-Q0.csv;order_same=false;addr_diff_symbols=96;onlyC=0;onlyK=2,false
+P2,C0,A0,PIN_FUNC_ALIGNED,134,95,1,mini_native_scalar_expert(mini_native_scalar_expert#0),+136,true,true,136 (C0 侧 expert 体内 34 words nop),symdiff-C0-A0.csv;order_same=true;addr_diff_symbols=95;onlyC=0;onlyK=0,true
+P3,A0,M0,REORDER_INFEASIBLE,134,96,4,matmul|norm|rope|mini_native_generate,-4|-4|-8|-16,n/a,n/a,none-infeasible,symdiff-A0-M0.csv;order_same=false;addr_diff_symbols=96;onlyC=0;onlyK=2,false
+P4,A0,Q0,REORDER_INFEASIBLE,134,96,5,mini_native_scalar_expert|matmul|norm|rope|mini_native_generate,-136|-4|-4|-8|-16,n/a,n/a,none-infeasible,symdiff-A0-Q0.csv;order_same=false;addr_diff_symbols=96;onlyC=0;onlyK=2,false

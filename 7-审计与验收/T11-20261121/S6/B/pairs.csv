@@ -1,0 +1,12 @@
+q,member,build_id,rom,mem_from,run_dir,pgrep_before,pgrep_after,complete,digest,arch_digest,f1,verdict
+q0,Cp,Cp,build/Cp/sim_rom.init（不 patch，preflight 自镜像）,preflight 自带（无 mem 覆盖）,NOT_CREATED,n/a,n/a,NOT_RUN,n/a,n/a,n/a,NOT_RUN_SC5
+q0,B0,B0,build/B0/sim_rom.init（不 patch，preflight 自镜像）,preflight 自带（无 mem 覆盖）,NOT_CREATED,n/a,n/a,NOT_RUN,n/a,n/a,n/a,NOT_RUN_SC5
+q03,Cp,Cp,B/roms/q03/Cp/sim_rom.init（patch 到 7 tokens）,D:/RouteB-work/T11-20261121-S4/images/q03/ 的 6 个 mem,NOT_CREATED,n/a,n/a,NOT_RUN,n/a,n/a,n/a,NOT_RUN_SC5
+q03,B0,B0,B/roms/q03/B0/sim_rom.init（patch 到 7 tokens）,D:/RouteB-work/T11-20261121-S4/images/q03/ 的 6 个 mem,NOT_CREATED,n/a,n/a,NOT_RUN,n/a,n/a,n/a,NOT_RUN_SC5
+q08,Cp,Cp,B/roms/q08/Cp/sim_rom.init（patch 到 9 tokens）,D:/RouteB-work/T11-20261121-S4/images/q08/ 的 6 个 mem,NOT_CREATED,n/a,n/a,NOT_RUN,n/a,n/a,n/a,NOT_RUN_SC5
+q08,B0,B0,B/roms/q08/B0/sim_rom.init（patch 到 9 tokens）,D:/RouteB-work/T11-20261121-S4/images/q08/ 的 6 个 mem,NOT_CREATED,n/a,n/a,NOT_RUN,n/a,n/a,n/a,NOT_RUN_SC5
+# 6 次串行运行一次都没起：P1 判据 FAIL → 任务书 §8-1 SC5，不允许跑配对
+# 归档 digest 备查：q0 1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8（S4/C/runs/single/{C,A}）
+#                q03 bb19729f2e93869f8f57056de133bf0478b0e035d32ca43911151c8a9a5796d5（S4/C/runs/q03/{C,A}）
+#                q08 57d5ba63ff45789e354b95e33ac6a4f33319e4c295c2acadc828b131ece438e2（S4/C/runs/q08/{C,A}）
+# roms/ 目录不存在：B2 一步未执行（0 份 rom 生成）

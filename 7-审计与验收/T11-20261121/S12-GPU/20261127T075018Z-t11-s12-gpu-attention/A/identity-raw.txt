@@ -1,0 +1,46 @@
+=== sampled_at ===
+2026-11-27T16:08:04+08:00
+=== wsl ===
+Linux 6.18.58.1-microsoft-standard-WSL2
+Ubuntu 24.04.5 LTS
+=== git(workroot) ===
+fatal: not a git repository (or any parent up to mount point /mnt)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+=== running sims before ===
+NONE (no matching process)
+=== sha256  bytes  mtime  path ===
+stat: cannot statx '"$f"': No such file or directory
+date: invalid date ‘@’
+e9af7a4eacc9bbf2af687d145903475e96648ba8d784c2d4f68b33a0e577c356  32325    /mnt/d/RouteB-work/T11-S12-GPU-20261127T075018Z-t11-s12-gpu-attention/src/s11/cand_q02.cu
+stat: cannot statx '"$f"': No such file or directory
+date: invalid date ‘@’
+35de4ced3e9c31ca044e3033cd270187bba8feb3475e4c178a91b221a3299601  32327    /mnt/d/RouteB-work/T11-S12-GPU-20261127T075018Z-t11-s12-gpu-attention/src/s11/cand_q06.cu
+stat: cannot statx '"$f"': No such file or directory
+date: invalid date ‘@’
+f88916ae993a6b34261f84e27f0ad2242b902031e84c4d4ae9f91c1324784542  12147    /home/czz/t11s9gpu-20261125T195013Z/tools/chipstar/bin/cucc
+stat: cannot statx '"$f"': No such file or directory
+date: invalid date ‘@’
+81028debeff2b9cd2ec1158701f868c27b681cb682b65fc3e997fee38bdc0e8c  2138824    /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/librtlsim.so
+stat: cannot statx '"$f"': No such file or directory
+date: invalid date ‘@’
+83114d4ca894d95510bda45b1da3d872923f0fde534cc3f6c5eadf0b293a11cf  107528    /mnt/d/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付/9-GPU复现/rtlsim-optimization/libvortex-rtlsim.so
+stat: cannot statx '"$f"': No such file or directory
+date: invalid date ‘@’
+916941cb2e26280e30be46a82e9769bdd68fa7a44d641171ee16af2da3b34fda  1066432    /home/czz/t10/img/q02/image.bin
+stat: cannot statx '"$f"': No such file or directory
+date: invalid date ‘@’
+94d7434739bf16bc8c4e488804e5a92cc6a90a1bbf3dfcb2f57e79c2a7976d96  1066432    /home/czz/t10/img/q06/image.bin
+=== S9 port1 只读四件（源与二进制）===
+651040bc6583dc0f970d96070deab47734ff39a5fb9cddb19c7560d3b5d969b5  154128  /mnt/d/RouteB-work/T11-S9-GPU-20261125T195013Z-t11-s9-gpu/gpu/bin/port1_q02
+086b9b5235d4723f7a412bf6ad3c31ad6b144b9c5241dc1e4af1e4928daab290  154128  /mnt/d/RouteB-work/T11-S9-GPU-20261125T195013Z-t11-s9-gpu/gpu/bin/port1_q06
+549e7da10b547ebb078055fc53b3e07162b9483c4a4eb67a48900fa8c5cd0d1a  30742  /mnt/d/RouteB-work/T11-S9-GPU-20261125T195013Z-t11-s9-gpu/gpu/src/port1_q02.cu
+56c2dba2eb02b101bc24eb3d827d07765f9effabe73d206ca57200293d0f8f79  30744  /mnt/d/RouteB-work/T11-S9-GPU-20261125T195013Z-t11-s9-gpu/gpu/src/port1_q06.cu
+=== 反向：S11 冻结件目录中是否存在未改动 ===
+=== cucc 版本串 ===
+warning: cucc is a work-in-progress. It is incomplete and may behave incorrectly.
+Please, report issues at https://github.com/CHIP-SPV/chipStar/issues.
+Hip Clang Compiler not found
+sh: 1: /home/blaisetine/vortex_ci_tools/llvm-vortex/bin/clang++: not found
+
+=== IDENTITY_DONE ===
+2026-11-27T16:08:05+08:00

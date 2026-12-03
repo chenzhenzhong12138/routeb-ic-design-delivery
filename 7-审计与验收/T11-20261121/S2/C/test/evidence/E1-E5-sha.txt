@@ -1,0 +1,43 @@
+# E1/E5 — sha-before.txt vs sha-after.txt vs recomputed SHA-256 (tester)
+WORKFLOW.md
+  before=070a8b9e0177fa3a68494374a2d60ae2d2978680e327326fe4e26c6e25bf2a17
+  after =070a8b9e0177fa3a68494374a2d60ae2d2978680e327326fe4e26c6e25bf2a17
+  now   =070a8b9e0177fa3a68494374a2d60ae2d2978680e327326fe4e26c6e25bf2a17
+  identical=true  mtime=2026-11-21T12:20:59.851Z
+relay/IMPLEMENTER-CARD.md
+  before=53084cc590b45b1d623052c5df242c2731f3c37913236bbba69d449d4c89a585
+  after =53084cc590b45b1d623052c5df242c2731f3c37913236bbba69d449d4c89a585
+  now   =53084cc590b45b1d623052c5df242c2731f3c37913236bbba69d449d4c89a585
+  identical=true  mtime=2026-11-21T08:22:17.042Z
+relay/MAIN-CARD.md
+  before=5236fafbe93cb545640b0a0b29aae0d805d82bc23bcb7647b448b5ec4cec2854
+  after =5236fafbe93cb545640b0a0b29aae0d805d82bc23bcb7647b448b5ec4cec2854
+  now   =5236fafbe93cb545640b0a0b29aae0d805d82bc23bcb7647b448b5ec4cec2854
+  identical=true  mtime=2026-11-21T08:22:17.004Z
+student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-timing-boundary/13ab94a264ee072d8176ff1f10159f64d1ac7be5af3081c64dec6113cb8a4545/boundary/gpu_fault_memory_adapter.sv
+  before=5ef56b0c67bc08c9e3629b6bdbd0b0fe443f084a413075e9e0210f36ab402663
+  after =5ef56b0c67bc08c9e3629b6bdbd0b0fe443f084a413075e9e0210f36ab402663
+  now   =5ef56b0c67bc08c9e3629b6bdbd0b0fe443f084a413075e9e0210f36ab402663
+  identical=true  mtime=2026-11-19T09:16:00.692Z
+student-mini-v1-cpu-gpu/sources/build/student-mini/gpu-timing-boundary/13ab94a264ee072d8176ff1f10159f64d1ac7be5af3081c64dec6113cb8a4545/boundary/gpu_status_command_adapter.sv
+  before=9709855410d00767ed0dec79d2ae0d71971a51187ecdb7d400397f22b2b41f04
+  after =9709855410d00767ed0dec79d2ae0d71971a51187ecdb7d400397f22b2b41f04
+  now   =9709855410d00767ed0dec79d2ae0d71971a51187ecdb7d400397f22b2b41f04
+  identical=true  mtime=2026-11-19T09:16:00.656Z
+8-本轮实验/nano-fixedrom-baseline-1794284177187099883/student_mini_native_nano.c
+  before=3d45d0a4587ebcc0489f97835dd874781648d9c4561bbe0e044ad8e197cbd1e6
+  after =3d45d0a4587ebcc0489f97835dd874781648d9c4561bbe0e044ad8e197cbd1e6
+  now   =3d45d0a4587ebcc0489f97835dd874781648d9c4561bbe0e044ad8e197cbd1e6
+  identical=true  mtime=2026-11-19T06:13:21.127Z
+8-本轮实验/nano-fixedrom-stride-1794284999705911797/student_mini_native_nano.c
+  before=1b604eaf9d17240301c0dbe76e8343cae50147f88eb60b2e537f189dc66a8305
+  after =1b604eaf9d17240301c0dbe76e8343cae50147f88eb60b2e537f189dc66a8305
+  now   =1b604eaf9d17240301c0dbe76e8343cae50147f88eb60b2e537f189dc66a8305
+  identical=true  mtime=2026-11-19T06:13:30.222Z
+
+coverage note: sha list covers WORKFLOW.md + 2 relay cards + 2 .sv + 2 read-only .c. Other files under relay/ (PLANNER-BRIEF.md, TESTER-CARD.md) are NOT individually hashed; their mtimes are 2026-11-21T08:12Z / 08:22Z, i.e. before this task started (manifest created_at 2026-11-21T18:17:08Z) -> no post-start write observed.
+relay/IMPLEMENTER-CARD.md	mtime=2026-11-21T08:22:17.042Z	sha256=53084cc590b45b1d623052c5df242c2731f3c37913236bbba69d449d4c89a585
+relay/MAIN-CARD.md	mtime=2026-11-21T08:22:17.004Z	sha256=5236fafbe93cb545640b0a0b29aae0d805d82bc23bcb7647b448b5ec4cec2854
+relay/PLANNER-BRIEF.md	mtime=2026-11-21T08:12:25.762Z	sha256=598cfe4f49b50eb948b0e7883eb5c0dc10df6848dc733c940f66af196bba4e4c
+relay/TESTER-CARD.md	mtime=2026-11-21T08:22:17.079Z	sha256=6c82c4176933659d68fe0f5be6c66ed7baac7956eb842f97dd176157bb7892c0
+WORKFLOW.md	mtime=2026-11-21T12:20:59.851Z	sha256=070a8b9e0177fa3a68494374a2d60ae2d2978680e327326fe4e26c6e25bf2a17

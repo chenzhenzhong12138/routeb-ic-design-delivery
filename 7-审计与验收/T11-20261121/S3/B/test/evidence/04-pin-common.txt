@@ -1,0 +1,18 @@
+S3-B tester · pin_common-v1 独立复核（我自己跑 riscv64-unknown-elf-nm，不经实现者）
+命令（WSL）: riscv64-unknown-elf-nm -S --defined-only <build>/software/bios/bios.elf
+
+符号总数：每侧 229 个唯一符号名（其中 147 条 T/t 条目，含同名局部/全局各一条）
+三对配对（C-matmul/A-matmul、C-norm/A-norm、C-rope/A-rope）全部：common names = 229，即 229/229 全在两侧存在。
+按 (name,size,addr) 逐名比对后，**真实差异 0 处**（唯一看起来"不等"的是 print_progress / print_size 两个同名符号：
+每侧各有一条 local 't' 与一条 global 'T'，用 join 按名字配会交叉配对，产生 4 条假差异；
+直接看 nm 原始行，两侧逐字相同：
+  00006ff4 0000008c t print_size
+  00007080 00000048 t print_progress
+  00007dc4 00000160 T print_size
+  00007f24 0000006c T print_progress )
+热区符号两侧完全一致，无排除集需求：
+  mini_native_scalar_expert  000030d8 size 000002ac(=684 B)  —— C 与 A 完全相同（136 B 差分把 C 侧也补到 684）
+  course_w8a8_expert / course_silu_q11 / course_q22_requantize_int8 / course_int32_scale_to_q5_11 / matmul / norm / rope / quantize
+  以上 9 个在两侧各出现 1 次且地址一致（本 tester 逐个 grep 确认；均未被排除）
+判定: pin_common = pass（实现者报「132 个公共 .text 符号 0 处不等」，我这边口径更宽 —— 229 个唯一名 —— 结论相同）
+备注: sym_excluded = none，与 pairs.csv 一致；排除集不含任何热区函数（profile §6 F2 的禁列全部未出现）。

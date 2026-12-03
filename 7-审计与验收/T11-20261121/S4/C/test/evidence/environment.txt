@@ -1,0 +1,20 @@
+﻿tester=S4-C fresh subagent test-s4c ; sample time 2026-11-22T23:34..2026-11-23T00:2x +0800
+S4_total_bytes=4189851 ; S4_test_bytes=291338 ; S4_excl_test_bytes=3898513
+S4_artifact *.o = 0
+S4_artifact *.elf = 0
+S4_artifact *.vcd = 0
+S4_artifact *.bin = 0
+S4_artifact Vsim = 0
+S4_artifact 验收结论.json = 0
+8-本轮实验 newest_mtime=11/21/2026 15:25:33
+7-审计与验收\T11-20261121\S1 newest_mtime=11/21/2026 20:33:44
+7-审计与验收\T11-20261121\S2 newest_mtime=11/22/2026 04:03:59
+7-审计与验收\T11-20261121\S3 newest_mtime=11/22/2026 19:20:35
+relay newest_mtime=11/22/2026 19:45:40
+5-技术报告 newest_mtime=11/20/2026 02:43:42
+html_newest=11/20/2026 02:33:57
+run12.log mtime=11/22/2026 23:31:08 size=7595
+C-T bios sha=5976ad616e975ffccb423b34f85f26be7352099367caca7e2e1a939835699388
+A-T bios sha=6577c9d31f0df9ae8b684537a7c41a1a93eceb265138e892abb2d69b674959e9
+C-T bios bytes=46228 ; A-T bytes=46228
+pgrep_final: 0 0

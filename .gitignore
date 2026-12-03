@@ -1,0 +1,46 @@
+# 本仓库只纳交付主干与证据文本，不纳实验大产物。
+# 原因：GitHub 单文件硬上限 100 MB，全量 2.59 GB 无法推送，且历史体积不可回收。
+
+# 实验、复现与参考包（体积大，且含上游 .git）
+/8-本轮实验/
+/9-GPU复现/
+/student-mini-v1-cpu-gpu/
+
+# relay 过程记录，不入交付包
+/relay-runs/
+/7-审计与验收/relay-runs/
+
+# 快照包与综合/物理大二进制
+*.zip
+*.gz
+*.il
+*.def
+*.spef
+*.pack
+*.vcd
+*.fst
+*.saif
+*.fsdb
+
+# 构建与运行产物
+__pycache__/
+*.pyc
+*.pyo
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+/build/
+/obj_dir/
+*.log
+
+# 误建的空壳条目（2026-11-30 relay 目录名拼接事故残留）
+/BaiduNetdiskDownload集成电路设计与分析-RouteB交付7-审计与验收relay-runs20261130T102116Z-t11-s15-gpu-p2a/
+/5
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store

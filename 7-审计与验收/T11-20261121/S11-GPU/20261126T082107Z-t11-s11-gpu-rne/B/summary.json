@@ -1,0 +1,282 @@
+{
+ "ctrl_q02": {
+  "dir": "/mnt/d/BaiduNetdiskDownload/\u96c6\u6210\u7535\u8def\u8bbe\u8ba1\u4e0e\u5206\u6790-RouteB\u4ea4\u4ed8/7-\u5ba1\u8ba1\u4e0e\u9a8c\u6536/T11-20261121/S11-GPU/20261126T082107Z-t11-s11-gpu-rne/B/runs/ctrl_q02",
+  "cycles": 5007746,
+  "instrs": 509495,
+  "ipc": 0.102,
+  "host": 36.74,
+  "exit": 0,
+  "tokens": [
+   23,
+   52,
+   109,
+   4
+  ],
+  "steps": 4,
+  "status_line": "STUDENT_NATIVE_GPU status=0 count=4",
+  "tokenlines_sha": "b506fb8bf7bc79c781eb4bccb4bc4691b6dcf2e585c1a7dbb4509a23dbaac56b",
+  "tokenlines_equal_baseline": true,
+  "tokenlines_bytes": 5644,
+  "traffic": {
+   "total_num_other_requests": 0,
+   "total_num_write_requests": 2720,
+   "total_num_read_requests": 13688,
+   "memory_system_cycles": 5011446
+  },
+  "log_lines": {
+   "STUDENT_NATIVE_SECTION": 0,
+   "TTFT": 0,
+   "DECODE": 0,
+   "STUDENT_NATIVE_STEP_CYCLE": 0
+  },
+  "d_cycles_vs_base_pct": 0.0
+ },
+ "cand_q02": {
+  "dir": "/mnt/d/BaiduNetdiskDownload/\u96c6\u6210\u7535\u8def\u8bbe\u8ba1\u4e0e\u5206\u6790-RouteB\u4ea4\u4ed8/7-\u5ba1\u8ba1\u4e0e\u9a8c\u6536/T11-20261121/S11-GPU/20261126T082107Z-t11-s11-gpu-rne/B/runs/cand_q02",
+  "cycles": 4983099,
+  "instrs": 507538,
+  "ipc": 0.102,
+  "host": 38.05,
+  "exit": 0,
+  "tokens": [
+   23,
+   52,
+   109,
+   4
+  ],
+  "steps": 4,
+  "status_line": "STUDENT_NATIVE_GPU status=0 count=4",
+  "tokenlines_sha": "b506fb8bf7bc79c781eb4bccb4bc4691b6dcf2e585c1a7dbb4509a23dbaac56b",
+  "tokenlines_equal_baseline": true,
+  "tokenlines_bytes": 5644,
+  "traffic": {
+   "total_num_other_requests": 0,
+   "total_num_write_requests": 2712,
+   "total_num_read_requests": 13640,
+   "memory_system_cycles": 4986796
+  },
+  "log_lines": {
+   "STUDENT_NATIVE_SECTION": 0,
+   "TTFT": 0,
+   "DECODE": 0,
+   "STUDENT_NATIVE_STEP_CYCLE": 0
+  }
+ },
+ "ctrl_q02_rep2": {
+  "dir": "/mnt/d/BaiduNetdiskDownload/\u96c6\u6210\u7535\u8def\u8bbe\u8ba1\u4e0e\u5206\u6790-RouteB\u4ea4\u4ed8/7-\u5ba1\u8ba1\u4e0e\u9a8c\u6536/T11-20261121/S11-GPU/20261126T082107Z-t11-s11-gpu-rne/B/runs/ctrl_q02/rep2",
+  "cycles": 5007746,
+  "instrs": 509495,
+  "ipc": 0.102,
+  "host": 36.15,
+  "exit": 0,
+  "tokens": [
+   23,
+   52,
+   109,
+   4
+  ],
+  "steps": 4,
+  "status_line": "STUDENT_NATIVE_GPU status=0 count=4",
+  "tokenlines_sha": "b506fb8bf7bc79c781eb4bccb4bc4691b6dcf2e585c1a7dbb4509a23dbaac56b",
+  "tokenlines_equal_baseline": true,
+  "tokenlines_bytes": 5644,
+  "traffic": {
+   "total_num_other_requests": 0,
+   "total_num_write_requests": 2720,
+   "total_num_read_requests": 13688,
+   "memory_system_cycles": 5011446
+  },
+  "log_lines": {
+   "STUDENT_NATIVE_SECTION": 0,
+   "TTFT": 0,
+   "DECODE": 0,
+   "STUDENT_NATIVE_STEP_CYCLE": 0
+  },
+  "d_cycles_vs_base_pct": 0.0
+ },
+ "cand_q02_rep2": {
+  "dir": "/mnt/d/BaiduNetdiskDownload/\u96c6\u6210\u7535\u8def\u8bbe\u8ba1\u4e0e\u5206\u6790-RouteB\u4ea4\u4ed8/7-\u5ba1\u8ba1\u4e0e\u9a8c\u6536/T11-20261121/S11-GPU/20261126T082107Z-t11-s11-gpu-rne/B/runs/cand_q02/rep2",
+  "cycles": 4983099,
+  "instrs": 507538,
+  "ipc": 0.102,
+  "host": 37.17,
+  "exit": 0,
+  "tokens": [
+   23,
+   52,
+   109,
+   4
+  ],
+  "steps": 4,
+  "status_line": "STUDENT_NATIVE_GPU status=0 count=4",
+  "tokenlines_sha": "b506fb8bf7bc79c781eb4bccb4bc4691b6dcf2e585c1a7dbb4509a23dbaac56b",
+  "tokenlines_equal_baseline": true,
+  "tokenlines_bytes": 5644,
+  "traffic": {
+   "total_num_other_requests": 0,
+   "total_num_write_requests": 2712,
+   "total_num_read_requests": 13640,
+   "memory_system_cycles": 4986796
+  },
+  "log_lines": {
+   "STUDENT_NATIVE_SECTION": 0,
+   "TTFT": 0,
+   "DECODE": 0,
+   "STUDENT_NATIVE_STEP_CYCLE": 0
+  }
+ },
+ "ctrl_q06": {
+  "dir": "/mnt/d/BaiduNetdiskDownload/\u96c6\u6210\u7535\u8def\u8bbe\u8ba1\u4e0e\u5206\u6790-RouteB\u4ea4\u4ed8/7-\u5ba1\u8ba1\u4e0e\u9a8c\u6536/T11-20261121/S11-GPU/20261126T082107Z-t11-s11-gpu-rne/B/runs/ctrl_q06",
+  "cycles": 17451278,
+  "instrs": 1763240,
+  "ipc": 0.101,
+  "host": 120.99,
+  "exit": 0,
+  "tokens": [
+   67,
+   69,
+   84,
+   97,
+   90,
+   56,
+   71,
+   51,
+   82,
+   8,
+   4
+  ],
+  "steps": 11,
+  "status_line": "STUDENT_NATIVE_GPU status=0 count=11",
+  "tokenlines_sha": "e9f4b10415585928cf1ebd8ce7f331edcdff1a4c6b0aa2e3199331ebd44f9055",
+  "tokenlines_equal_baseline": true,
+  "tokenlines_bytes": 15520,
+  "traffic": {
+   "total_num_other_requests": 0,
+   "total_num_write_requests": 5312,
+   "total_num_read_requests": 34296,
+   "memory_system_cycles": 17454968
+  },
+  "log_lines": {
+   "STUDENT_NATIVE_SECTION": 0,
+   "TTFT": 0,
+   "DECODE": 0,
+   "STUDENT_NATIVE_STEP_CYCLE": 0
+  },
+  "d_cycles_vs_base_pct": 0.0
+ },
+ "cand_q06": {
+  "dir": "/mnt/d/BaiduNetdiskDownload/\u96c6\u6210\u7535\u8def\u8bbe\u8ba1\u4e0e\u5206\u6790-RouteB\u4ea4\u4ed8/7-\u5ba1\u8ba1\u4e0e\u9a8c\u6536/T11-20261121/S11-GPU/20261126T082107Z-t11-s11-gpu-rne/B/runs/cand_q06",
+  "cycles": 17286552,
+  "instrs": 1747803,
+  "ipc": 0.101,
+  "host": 121.1,
+  "exit": 0,
+  "tokens": [
+   67,
+   69,
+   84,
+   97,
+   90,
+   56,
+   71,
+   51,
+   82,
+   8,
+   4
+  ],
+  "steps": 11,
+  "status_line": "STUDENT_NATIVE_GPU status=0 count=11",
+  "tokenlines_sha": "e9f4b10415585928cf1ebd8ce7f331edcdff1a4c6b0aa2e3199331ebd44f9055",
+  "tokenlines_equal_baseline": true,
+  "tokenlines_bytes": 15520,
+  "traffic": {
+   "total_num_other_requests": 0,
+   "total_num_write_requests": 5288,
+   "total_num_read_requests": 34088,
+   "memory_system_cycles": 17290240
+  },
+  "log_lines": {
+   "STUDENT_NATIVE_SECTION": 0,
+   "TTFT": 0,
+   "DECODE": 0,
+   "STUDENT_NATIVE_STEP_CYCLE": 0
+  }
+ },
+ "ctrl_q06_rep2": {
+  "dir": "/mnt/d/BaiduNetdiskDownload/\u96c6\u6210\u7535\u8def\u8bbe\u8ba1\u4e0e\u5206\u6790-RouteB\u4ea4\u4ed8/7-\u5ba1\u8ba1\u4e0e\u9a8c\u6536/T11-20261121/S11-GPU/20261126T082107Z-t11-s11-gpu-rne/B/runs/ctrl_q06/rep2",
+  "cycles": 17451278,
+  "instrs": 1763240,
+  "ipc": 0.101,
+  "host": 126.38,
+  "exit": 0,
+  "tokens": [
+   67,
+   69,
+   84,
+   97,
+   90,
+   56,
+   71,
+   51,
+   82,
+   8,
+   4
+  ],
+  "steps": 11,
+  "status_line": "STUDENT_NATIVE_GPU status=0 count=11",
+  "tokenlines_sha": "e9f4b10415585928cf1ebd8ce7f331edcdff1a4c6b0aa2e3199331ebd44f9055",
+  "tokenlines_equal_baseline": true,
+  "tokenlines_bytes": 15520,
+  "traffic": {
+   "total_num_other_requests": 0,
+   "total_num_write_requests": 5312,
+   "total_num_read_requests": 34296,
+   "memory_system_cycles": 17454968
+  },
+  "log_lines": {
+   "STUDENT_NATIVE_SECTION": 0,
+   "TTFT": 0,
+   "DECODE": 0,
+   "STUDENT_NATIVE_STEP_CYCLE": 0
+  },
+  "d_cycles_vs_base_pct": 0.0
+ },
+ "cand_q06_rep2": {
+  "dir": "/mnt/d/BaiduNetdiskDownload/\u96c6\u6210\u7535\u8def\u8bbe\u8ba1\u4e0e\u5206\u6790-RouteB\u4ea4\u4ed8/7-\u5ba1\u8ba1\u4e0e\u9a8c\u6536/T11-20261121/S11-GPU/20261126T082107Z-t11-s11-gpu-rne/B/runs/cand_q06/rep2",
+  "cycles": 17286552,
+  "instrs": 1747803,
+  "ipc": 0.101,
+  "host": 121.88,
+  "exit": 0,
+  "tokens": [
+   67,
+   69,
+   84,
+   97,
+   90,
+   56,
+   71,
+   51,
+   82,
+   8,
+   4
+  ],
+  "steps": 11,
+  "status_line": "STUDENT_NATIVE_GPU status=0 count=11",
+  "tokenlines_sha": "e9f4b10415585928cf1ebd8ce7f331edcdff1a4c6b0aa2e3199331ebd44f9055",
+  "tokenlines_equal_baseline": true,
+  "tokenlines_bytes": 15520,
+  "traffic": {
+   "total_num_other_requests": 0,
+   "total_num_write_requests": 5288,
+   "total_num_read_requests": 34088,
+   "memory_system_cycles": 17290240
+  },
+  "log_lines": {
+   "STUDENT_NATIVE_SECTION": 0,
+   "TTFT": 0,
+   "DECODE": 0,
+   "STUDENT_NATIVE_STEP_CYCLE": 0
+  }
+ }
+}

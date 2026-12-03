@@ -1,0 +1,272 @@
+{
+ "00": {
+  "steps": 4,
+  "tokens": [
+   23,
+   52,
+   109,
+   4
+  ],
+  "cand_tokens": [
+   23,
+   52,
+   109,
+   4
+  ],
+  "parent_eq_cand": true,
+  "parent_eq_frozen": true
+ },
+ "01": {
+  "steps": 4,
+  "tokens": [
+   23,
+   52,
+   109,
+   4
+  ],
+  "cand_tokens": [
+   23,
+   52,
+   109,
+   4
+  ],
+  "parent_eq_cand": true,
+  "parent_eq_frozen": true
+ },
+ "02": {
+  "steps": 4,
+  "tokens": [
+   23,
+   52,
+   109,
+   4
+  ],
+  "cand_tokens": [
+   23,
+   52,
+   109,
+   4
+  ],
+  "parent_eq_cand": true,
+  "parent_eq_frozen": true
+ },
+ "03": {
+  "steps": 7,
+  "tokens": [
+   67,
+   73,
+   58,
+   30,
+   68,
+   8,
+   4
+  ],
+  "cand_tokens": [
+   67,
+   73,
+   58,
+   30,
+   68,
+   8,
+   4
+  ],
+  "parent_eq_cand": true,
+  "parent_eq_frozen": true
+ },
+ "04": {
+  "steps": 7,
+  "tokens": [
+   67,
+   73,
+   58,
+   30,
+   68,
+   8,
+   4
+  ],
+  "cand_tokens": [
+   67,
+   73,
+   58,
+   30,
+   68,
+   8,
+   4
+  ],
+  "parent_eq_cand": true,
+  "parent_eq_frozen": true
+ },
+ "05": {
+  "steps": 7,
+  "tokens": [
+   67,
+   73,
+   58,
+   30,
+   68,
+   8,
+   4
+  ],
+  "cand_tokens": [
+   67,
+   73,
+   58,
+   30,
+   68,
+   8,
+   4
+  ],
+  "parent_eq_cand": true,
+  "parent_eq_frozen": true
+ },
+ "06": {
+  "steps": 11,
+  "tokens": [
+   67,
+   69,
+   84,
+   97,
+   90,
+   56,
+   71,
+   51,
+   82,
+   8,
+   4
+  ],
+  "cand_tokens": [
+   67,
+   69,
+   84,
+   97,
+   90,
+   56,
+   71,
+   51,
+   82,
+   8,
+   4
+  ],
+  "parent_eq_cand": true,
+  "parent_eq_frozen": true
+ },
+ "07": {
+  "steps": 11,
+  "tokens": [
+   67,
+   69,
+   84,
+   97,
+   90,
+   56,
+   71,
+   51,
+   82,
+   8,
+   4
+  ],
+  "cand_tokens": [
+   67,
+   69,
+   84,
+   97,
+   90,
+   56,
+   71,
+   51,
+   82,
+   8,
+   4
+  ],
+  "parent_eq_cand": true,
+  "parent_eq_frozen": true
+ },
+ "08": {
+  "steps": 11,
+  "tokens": [
+   67,
+   69,
+   84,
+   97,
+   90,
+   56,
+   71,
+   51,
+   82,
+   8,
+   4
+  ],
+  "cand_tokens": [
+   67,
+   69,
+   84,
+   97,
+   90,
+   56,
+   71,
+   51,
+   82,
+   8,
+   4
+  ],
+  "parent_eq_cand": true,
+  "parent_eq_frozen": true
+ },
+ "09": {
+  "steps": 5,
+  "tokens": [
+   92,
+   16,
+   15,
+   8,
+   4
+  ],
+  "cand_tokens": [
+   92,
+   16,
+   15,
+   8,
+   4
+  ],
+  "parent_eq_cand": true,
+  "parent_eq_frozen": true
+ },
+ "10": {
+  "steps": 5,
+  "tokens": [
+   92,
+   16,
+   15,
+   8,
+   4
+  ],
+  "cand_tokens": [
+   92,
+   16,
+   15,
+   8,
+   4
+  ],
+  "parent_eq_cand": true,
+  "parent_eq_frozen": true
+ },
+ "11": {
+  "steps": 5,
+  "tokens": [
+   92,
+   16,
+   15,
+   8,
+   4
+  ],
+  "cand_tokens": [
+   92,
+   16,
+   15,
+   8,
+   4
+  ],
+  "parent_eq_cand": true,
+  "parent_eq_frozen": true
+ }
+}

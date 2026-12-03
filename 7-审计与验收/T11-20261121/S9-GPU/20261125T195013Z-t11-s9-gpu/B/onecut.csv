@@ -1,0 +1,4 @@
+# command=由 gpu/runs/*/result.json 与 A/runs/*/result.json 计算；百分比=(new-old)/old*100
+q,port_cycles,port1_cycles,dcyc_pct,port_instrs,port1_instrs,dins_pct,proj_q_cycles_port,proj_q_cycles_port1,attn_delta,expert_delta,lm_delta,tokens_equal,ttft_port,ttft_port1,decode_port,decode_port1,session_port,session_port1
+q02,5096153,5007746,-1.7348,517419,509495,-1.5314,364215,364167,-1309,-86181,-450,true,2332573,2283179,882822,870016,4981040,4893229
+q06,17630449,17451278,-1.0163,1778038,1763240,-0.8323,1129278,1129278,-388,-104559,179,true,6171937,6117972,1128603,1123525,17457970,17353231

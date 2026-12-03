@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "task_id": "S4-B",
+  "frozen_at": "2026-11-22T14:42:57.681Z",
+  "workroot": "D:/BaiduNetdiskDownload/集成电路设计与分析-RouteB交付",
+  "work_root": "D:/RouteB-work/T11-20261121-S4",
+  "status": "settled_no_gain",
+  "candidate": {
+    "touched_files": [
+      "src/V6_nano.c"
+    ],
+    "source_sha256": {
+      "src/V5_nano.c": "1f8ade4eadbb6009c466a695760062801c0de76627d696b760fcc12423883512",
+      "src/V6_nano.c": "e5ddcad12a7e65d202f375c694b83855054cd16ccb98b6f296993780fbc91fbb"
+    },
+    "image_sha256": "n/a（本包未改镜像；用的是 8-本轮实验/nano-fixedrom-baseline-…/image/image.bin 只读）",
+    "binary_sha256": "56bf297210ab64a1ebdc3299d4661b089a44f29781bbdd1aef2999914f5ef2fd",
+    "build_command": "python3 tools/s4a_build.py --root /mnt/d/RouteB-work/T11-20261121-S4 --src 'src/V6_nano.c' --bid B0",
+    "diff_lines": 47
+  },
+  "final_candidate": "V5（T=46,228 口径不变；v2 因 T′ 装置自校验不通过仍未测得 Δ）",
+  "variants_used": 2,
+  "variants_allowed": 3,
+  "paired_variants": 0,
+  "frozen_evidence": [
+    {
+      "path": "down-semantics.md",
+      "sha256": "afb976126cb5eecb637b73a57bf4225e913cf15136aae9a1a6ccaa6d19eeb4cb"
+    },
+    {
+      "path": "equivalence-proof.md",
+      "sha256": "4b3ab5b803dc528a6b648e1061489e486fc15ac3853193298f3390a60a1e7892"
+    },
+    {
+      "path": "rejected.md",
+      "sha256": "9553a9daaaac44e5702f0c1cf069eb7f4a04b742da38bf944e6afe1af8a87ee8"
+    },
+    {
+      "path": "variants.csv",
+      "sha256": "33e416f63caede2b961b5b39972ac4b162c9a8f050f24c342ad21bb079724b0f"
+    },
+    {
+      "path": "pairs.csv",
+      "sha256": "bcab90e36fd3dc68be95f668114b2f4a7ac32c19f561ba345442bbb1e1185512"
+    },
+    {
+      "path": "bare.csv",
+      "sha256": "6563e7d720d18136b25cd043cbe5190fbedff90766b5a010a656241bf5a6c089"
+    },
+    {
+      "path": "mechanism.md",
+      "sha256": "d2c4d09f9c14eef5abfb084572c0fee7b5468f360866ea7c25d22cad0df31a34"
+    },
+    {
+      "path": "side-effects.md",
+      "sha256": "d66609b81e2e16e0a6a6684af7180ce80d045522c40aa28d54cc50f7c598392a"
+    },
+    {
+      "path": "rom-recipe-for-c.md",
+      "sha256": "19d0b53994cfe4aa835ce4674ad1513c38e08e292768993e7733e9b4028ddd23"
+    },
+    {
+      "path": "insn-account.md",
+      "sha256": "8133b7d2b22db04b3b20c8848b33df09af2117c20dc77cdb5697a0725ef26df2"
+    },
+    {
+      "path": "tprime-device.md",
+      "sha256": "e2c92bfd33d57382a006276dde4119256577c06f8348de0b9280a13e67be1dc7"
+    },
+    {
+      "path": "candidate/notes.md",
+      "sha256": "e218f0e10eb06bef2653d5f6563f6b37e06dfb17fb0929e3a73be6ea7f6c806c"
+    },
+    {
+      "path": "patches/0001-v6-down-integer-rne.patch",
+      "sha256": "fd4e0af1ad86982eccc436a8fc9288af2562d84d4eed3ed6968f7a7e7b73df1a"
+    },
+    {
+      "path": "patches/0002-v2-compact-integer-rne.patch",
+      "sha256": "22d980c627c906651bfc84b94d0333776e41f0ce4f1048de97df205bf38ad5f4"
+    }
+  ],
+  "no_running_processes": true,
+  "tokens": [
+    0
+  ],
+  "notes_path": "candidate/notes.md",
+  "runs": {
+    "total": 4,
+    "builds": [
+      "A0",
+      "B0",
+      "D1",
+      "E1",
+      "F1"
+    ],
+    "pgrep_before_after": "0/0"
+  },
+  "round": 2,
+  "compact_variant": {
+    "build_id": "F1",
+    "src": "work_root/src/V10_nano.c",
+    "bare_bytes": 46340,
+    "comp_bytes": -112,
+    "bit_exact": true,
+    "digest": "1b815094d7fce43caca4acec1a4a9b62217a3218fa16c18ac015b2e3c868e7d8",
+    "helper_insns_static": 48,
+    "insns_per_convert_dynamic": 61,
+    "delta_instr": -26186,
+    "pair": "NOT_MEASURED (comp < 0)"
+  },
+  "tprime": {
+    "T_prime": 46436,
+    "device_valid": false,
+    "delta_validate_pp": 4.0779,
+    "required_pp": 4.6581,
+    "sigma_th": 0.0066,
+    "deviation_pp": -0.5802,
+    "target_measurement": "NOT_RUN_BY_GUARD",
+    "members": {
+      "C": "Cp",
+      "V": "Vp",
+      "X": "Xp"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+T3 克隆证据 | 生成时间: 2026-11-20T02:41:02+08:00
+主机: Linux 6.18.58.1-microsoft-standard-WSL2 | 用户: czz
+发行版: Ubuntu 24.04.5 LTS
+
+[执行的命令] (交接文档 3.1)
+mkdir -p ~/work; cd ~/work; rm -rf ic-routeb; mkdir ic-routeb; cd ic-routeb; git init -q;
+git remote add origin https://github.com/Flora0901123/ic-design-analysis-routeb.git;
+git fetch --depth=1 origin 28b520b37230624a37346721e19bd11ae398d977; git checkout -q FETCH_HEAD; git log -1; du -sh .
+
+[退出码] 0
+[耗时] 64.2 s (Windows 侧 stopwatch 包裹整条 wsl 调用，含 fetch 下载)
+
+[HEAD] 28b520b37230624a37346721e19bd11ae398d977
+[期望] 28b520b37230624a37346721e19bd11ae398d977
+[判定] 一致
+
+[git log -1 --format=%H%n%an <%ae>%n%ad%n%s]
+28b520b37230624a37346721e19bd11ae398d977
+Flora0901123 <323947307+Flora0901123@users.noreply.github.com>
+Thu Nov 19 15:16:11 2026 +0800
+Import Route B source, reports and experiment evidence
+
+[git status --porcelain -uno] (追踪文件修改数) 0
+[git ls-files] 追踪文件数 21170
+
+[du -sh .git] 699M
+[du -sh .] 4.5G  (克隆完成当时实测 4.1G；该值为纳入 .venv 与诊断补件后的现状)
+[du -sh .venv] 268M
+
+[说明] fetch 使用 --depth=1 单提交抓取，未取全历史；工作树与提交一致(追踪文件无修改)。

@@ -1,0 +1,13 @@
+﻿# captured 2026-11-21T14:14:39+08:00
+$ git -C 9-GPU复现/vortex rev-parse HEAD
+b8c5a24336026d9d029a67197160eee6b017f262
+$ git -C 9-GPU复现/vortex log -1 --format="%H %ci %s"
+b8c5a24336026d9d029a67197160eee6b017f262 2026-09-30 02:22:25 -0700 Merge branch 'master' of https://github.com/vortexgpgpu/vortex
+$ git -C 9-GPU复现/vortex diff --stat   # stdout only; expect empty
+<empty>
+$ git -C 9-GPU复现/vortex diff --numstat   # stdout only; expect empty
+<empty>
+$ git -C 9-GPU复现/vortex config --get core.autocrlf ; --get core.filemode
+autocrlf=true
+filemode=false
+note: git status --porcelain 的 2430 行完整原样保存在 gpu-vortex-status-porcelain.txt；其 stderr 为逐文件 CRLF 提示，未计入。
